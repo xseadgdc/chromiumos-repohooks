@@ -19,6 +19,23 @@
     },
     {
       "key": {
+        "uuid": "AAAABn///94\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 17,
+      "author": {
+        "id": 1000107
+      },
+      "writtenOn": "2011-04-29T20:46:53Z",
+      "side": 1,
+      "message": "Hmmm.  Do we instead want to do a diff against \u0027m/master\u0027?\n\n...I\u0027m worried that we\u0027ll miss changes when we have stacked CLs.  Can you test that?  In other words:\n\n# Make changes\ngit commit -am \"Change 1\"\n# Make more changes\ngit commit -am \"Change 2\"\n\nrepo upload\n\n...I think your code will only test Change 2, right?  ...and will miss checks against Change 1.",
+      "revId": "14b1c0d040fe6b8054a2ea1c1eb6d724d225ac33",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAABn///+I\u003d",
         "filename": "pre-upload.py",
         "patchSetId": 2

@@ -1,0 +1,106 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAABn////c\u003d",
+        "filename": "checkpatch.pl",
+        "patchSetId": 1
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1000107
+      },
+      "writtenOn": "2011-04-29T18:12:52Z",
+      "side": 1,
+      "message": "From msb verbally: This file is straight from the kernel and not modified.  Thus, it uses kernel coding conventions.  \n\nI didn\u0027t read it over, but seems like it should be fine if it\u0027s straight form the kernel tree.  :)",
+      "revId": "97f8963c890890e7e30e113ba70252a9efcfaa18",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAABn////U\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 21,
+      "author": {
+        "id": 1000107
+      },
+      "writtenOn": "2011-04-29T18:12:52Z",
+      "side": 1,
+      "message": "Is this not os.path.dirname(__file__)?",
+      "revId": "97f8963c890890e7e30e113ba70252a9efcfaa18",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAABn////Y\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 30,
+      "author": {
+        "id": 1000107
+      },
+      "writtenOn": "2011-04-29T18:12:52Z",
+      "side": 1,
+      "message": "Docstring?  Arguments and return values?  Here and elsewhere.\n\n...also, can you make this a private function (here and elsewhere)?",
+      "revId": "97f8963c890890e7e30e113ba70252a9efcfaa18",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAABn////I\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 39,
+      "author": {
+        "id": 1000107
+      },
+      "writtenOn": "2011-04-29T18:12:52Z",
+      "side": 1,
+      "message": "Some comment about why chdir is there?  It sounds like you always want to run hooks w/ CWD as the directory of the project that changed.\n\nDo all hooks require the chdir, or just checkpatch?  ...or is this for the \u0027get_diff() function?  ...maybe that function could take in a path and use ---git-dir / --work-tree?",
+      "revId": "97f8963c890890e7e30e113ba70252a9efcfaa18",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAABn////M\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 40,
+      "author": {
+        "id": 1000107
+      },
+      "writtenOn": "2011-04-29T18:12:52Z",
+      "side": 1,
+      "message": "nit: \"if project in hooks\" rather than has_key?",
+      "revId": "97f8963c890890e7e30e113ba70252a9efcfaa18",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAABn////Q\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 43,
+      "author": {
+        "id": 1000107
+      },
+      "writtenOn": "2011-04-29T18:12:52Z",
+      "side": 1,
+      "message": "Please os.chdir back to the original dir after you\u0027re done.",
+      "revId": "97f8963c890890e7e30e113ba70252a9efcfaa18",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAABn///+E\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1000107
+      },
+      "writtenOn": "2011-04-29T20:37:30Z",
+      "side": 1,
+      "message": "Verbally confirmed that all of these functions will be made private.",
+      "revId": "14b1c0d040fe6b8054a2ea1c1eb6d724d225ac33",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAABn///+I\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 24,
+      "author": {
+        "id": 1000107
+      },
+      "writtenOn": "2011-04-29T20:37:30Z",
+      "side": 1,
+      "message": "Mandeep confirmed verbally that he\u0027ll try \"os.path.dirname(__file__)\"",
+      "revId": "14b1c0d040fe6b8054a2ea1c1eb6d724d225ac33",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAABn///+A\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 34,
+      "author": {
+        "id": 1000107
+      },
+      "writtenOn": "2011-04-29T20:37:30Z",
+      "side": 1,
+      "message": "Mandeep said he will add description of return values, like:\n\nReturns: a dictionary mapping project path to a list of function to run for that project.",
+      "revId": "14b1c0d040fe6b8054a2ea1c1eb6d724d225ac33",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}

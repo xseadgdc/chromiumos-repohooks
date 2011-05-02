@@ -1,0 +1,123 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAABn///3I\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1000072
+      },
+      "writtenOn": "2011-05-02T22:24:38Z",
+      "side": 1,
+      "message": "alpha order",
+      "revId": "447386816d65e2cdb67a6dc64be419c626d3d948",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAABn///3E\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 81,
+      "author": {
+        "id": 1000072
+      },
+      "writtenOn": "2011-05-02T22:24:38Z",
+      "side": 1,
+      "message": "What if we have just one _report_error API?\n\nif items:\n  msg +\u003d \u0027\\n\u0027 + \u0027\\n\u0027.join(items)",
+      "revId": "447386816d65e2cdb67a6dc64be419c626d3d948",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAABn///3A\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 112,
+      "author": {
+        "id": 1000072
+      },
+      "writtenOn": "2011-05-02T22:24:38Z",
+      "side": 1,
+      "message": "Could be simplified to:\n\u0027git\u0027, \u0027diff\u0027, \u0027--name-status\u0027, commit+\u0027^!\u0027",
+      "revId": "447386816d65e2cdb67a6dc64be419c626d3d948",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAABn///28\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 131,
+      "author": {
+        "id": 1000072
+      },
+      "writtenOn": "2011-05-02T22:24:38Z",
+      "side": 1,
+      "message": "Could be simplified to:\n\n\u0027git\u0027, \u0027log\u0027, \u0027--format\u003d%B\u0027, commit + \u0027^!\u0027",
+      "revId": "447386816d65e2cdb67a6dc64be419c626d3d948",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAABn///24\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 149,
+      "author": {
+        "id": 1000072
+      },
+      "writtenOn": "2011-05-02T22:24:38Z",
+      "side": 1,
+      "message": "Should this be removed?",
+      "revId": "447386816d65e2cdb67a6dc64be419c626d3d948",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAABn///3Y\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 274,
+      "author": {
+        "id": 1000072
+      },
+      "writtenOn": "2011-05-02T22:24:38Z",
+      "side": 1,
+      "message": "I think we can remove this now. It should no longer be necessary since buildbot now does uprevving.",
+      "revId": "447386816d65e2cdb67a6dc64be419c626d3d948",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAABn///3Q\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 333,
+      "author": {
+        "id": 1000072
+      },
+      "writtenOn": "2011-05-02T22:24:38Z",
+      "side": 1,
+      "message": "We can remove this check.",
+      "revId": "447386816d65e2cdb67a6dc64be419c626d3d948",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAABn///10\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 125,
+      "author": {
+        "id": 1000072
+      },
+      "writtenOn": "2011-05-02T23:23:04Z",
+      "side": 1,
+      "message": "Maybe we shouldn\u0027t splitlines() here. Seems conflated.\n\nIf we didn\u0027t splitlines() here the BUG\u003d and TEST\u003d check would be much simpler.",
+      "revId": "3c4620b34de428f378f3ed79853cce59ac71cf94",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAABn///1w\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 208,
+      "author": {
+        "id": 1000072
+      },
+      "writtenOn": "2011-05-02T23:23:04Z",
+      "side": 1,
+      "message": "The loop could be avoided if we didn\u0027t splitlines()",
+      "revId": "3c4620b34de428f378f3ed79853cce59ac71cf94",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAABn///1s\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 222,
+      "author": {
+        "id": 1000072
+      },
+      "writtenOn": "2011-05-02T23:23:04Z",
+      "side": 1,
+      "message": "The loop could be avoided if we didn\u0027t splitlines()",
+      "revId": "3c4620b34de428f378f3ed79853cce59ac71cf94",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAABn///1o\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 269,
+      "author": {
+        "id": 1000072
+      },
+      "writtenOn": "2011-05-02T23:23:04Z",
+      "side": 1,
+      "message": "Since this does nothing. Can we remove it?",
+      "revId": "3c4620b34de428f378f3ed79853cce59ac71cf94",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}

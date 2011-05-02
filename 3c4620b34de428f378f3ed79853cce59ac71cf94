@@ -2,6 +2,40 @@
   "comments": [
     {
       "key": {
+        "uuid": "AAAABn///1c\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 31,
+      "author": {
+        "id": 1000107
+      },
+      "writtenOn": "2011-05-02T23:48:29Z",
+      "side": 1,
+      "message": "Looking at all these function, I realized that the capitalization is wrong.  Should have noticed earlier.  :(  \n\nSupposed to be:\n\nPython code follows PEP-8, except: \n* 2-space indent instead of 4-space \n* MixedCase for method and function names (NOT lower_case_with_underscores)\n\n...I will try to fix w/ a follow-on CL.",
+      "revId": "3c4620b34de428f378f3ed79853cce59ac71cf94",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAABn///1Y\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 36,
+      "author": {
+        "id": 1000107
+      },
+      "writtenOn": "2011-05-02T23:48:29Z",
+      "side": 1,
+      "message": "I\u0027d prefer Args / Returns for all functions if possible.",
+      "revId": "3c4620b34de428f378f3ed79853cce59ac71cf94",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAABn///10\u003d",
         "filename": "pre-upload.py",
         "patchSetId": 2
@@ -64,6 +98,23 @@
       "writtenOn": "2011-05-02T23:23:04Z",
       "side": 1,
       "message": "Since this does nothing. Can we remove it?",
+      "revId": "3c4620b34de428f378f3ed79853cce59ac71cf94",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAABn///1g\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 275,
+      "author": {
+        "id": 1000107
+      },
+      "writtenOn": "2011-05-02T23:48:29Z",
+      "side": 1,
+      "message": "Can we make the some of COMMON_HOOKS _not_ apply to the kernel?  Specifically, in the kernel, you _should_ be using tabs for indentation.  Also: we probably don\u0027t want our license on kernel files.\n\nThis is important because otherwise people will get in the habit of ignoring the errors.\n\n\n\n...try running these hooks against any of the recent kernel changes and I think you\u0027ll (incorrectly) see a lot of errors.",
       "revId": "3c4620b34de428f378f3ed79853cce59ac71cf94",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false

@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAABn///ns\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 222,
+      "author": {
+        "id": 1000176
+      },
+      "writtenOn": "2011-05-03T20:09:53Z",
+      "side": 1,
+      "message": "This seems to match the empty field:\n\"BUG\u003d     \\n\\n something\"  (Ditto for \"TEST\u003d\" above)\nA regex that works is \nre.search(r\u0027(^|\\n)\\s*TEST\\s*\u003d[^\\n]*\\S+\u0027, _get_commit_desc(commit))",
+      "revId": "a941318eff904cfb2671aa5f895b9e1c3a06294b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}

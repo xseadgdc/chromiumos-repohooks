@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAABn///gw\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 223,
+      "author": {
+        "id": 1000176
+      },
+      "writtenOn": "2011-05-03T21:37:25Z",
+      "side": 1,
+      "message": "So this will not match if the BUG or TEST field is the first line of the commit message.  That makes sense, but it might be confusing if someone runs into that case - since the error message doesn\u0027t mention that.  If the error message were \"Changelist description needs BUG field (after first line)\" that would work.",
+      "revId": "92a8e0ffe087524dff01e21de60d180247280613",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}

@@ -2,8 +2,10 @@
 # Use of this source code is governed by a BSD-style license that can be
 # found in the LICENSE file.
 
+import json
 import os
 import re
+import sys
 import subprocess
 
 
@@ -136,8 +138,7 @@ def _get_commits():
 def _get_commit_desc(commit):
   """Returns the full commit message of a commit."""
   cmd = ['git', 'log', '--format=%B', commit + '^!']
-  description = subprocess.Popen(cmd, stdout=subprocess.PIPE).communicate()[0]
-  return description.splitlines()
+  return subprocess.Popen(cmd, stdout=subprocess.PIPE).communicate()[0]
 
 
 # Common Hooks
@@ -211,30 +212,17 @@ def _check_no_tabs(project, commit):
 
 def _check_change_has_test_field(project, commit):
   """Check for a non-empty 'TEST=' field in the commit message."""
-  TEST_RE = r'^\s*TEST\s*=\s*\S+.*$'
+  TEST_RE = r'\n\s*TEST\s*=[^\n]*\S+'
 
-  found_field = False
-  for line in _get_commit_desc(commit):
-
-    if re.match(TEST_RE, line):
-      found_field = True
-      break
-
-  if not found_field:
-     _report_error('Changelist description needs TEST field')
+  if not re.search(TEST_RE, _get_commit_desc(commit)):
+     _report_error('Changelist description needs TEST field (after first line)')
 
 def _check_change_has_bug_field(project, commit):
   """Check for a non-empty 'BUG=' field in the commit message."""
-  BUG_RE = r'^\s*BUG\s*=\s*\S+.*$'
+  BUG_RE = r'\n\s*BUG\s*=[^\n]*\S+'
 
-  found_field = False
-  for line in _get_commit_desc(commit):
-    if re.match(BUG_RE, line):
-      found_field = True
-      break
-
-  if not found_field:
-     _report_error('Changelist description needs BUG field')
+  if not re.search(BUG_RE, _get_commit_desc(commit)):
+     _report_error('Changelist description needs BUG field (after first line)')
 
 def _check_license(project, commit):
   """Verifies the license header."""
@@ -276,6 +264,15 @@ def _run_checkpatch(project, commit):
     _report_error('checkpatch.pl errors/warnings\n\n' + output)
 
 
+def _run_json_check(project, commit):
+  """Checks that all JSON files are syntactically valid."""
+  for f in _filter_files(_get_affected_files(commit), r'.*\.json'):
+    try:
+      json.load(open(f))
+    except Exception, e:
+      _report_error('Invalid JSON in %s: %s' % (f, e))
+
+
 # Base
 
 COMMON_HOOKS = [_check_no_long_lines,
@@ -290,6 +287,7 @@ def _setup_project_hooks():
   return {
     "chromiumos/third_party/kernel": [_run_checkpatch],
     "chromiumos/third_party/kernel-next": [_run_checkpatch],
+    "chromeos/autotest-tools": [_run_json_check],
     }
 
 def _run_project_hooks(project, hooks):
@@ -306,8 +304,14 @@ def _run_project_hooks(project, hooks):
     project_specific_hooks = hooks[project]
 
   for commit in _get_commits():
-    for hook in COMMON_HOOKS + project_specific_hooks:
-      hook(project, commit)
+    try:
+      for hook in COMMON_HOOKS + project_specific_hooks:
+        hook(project, commit)
+    except:
+      msg = 'ERROR: pre-upload failed: commit=%s, project=%s' % (commit[:8],
+                                                                 project)
+      print >> sys.stderr, msg
+      raise
   os.chdir(pwd)
 
 # Main

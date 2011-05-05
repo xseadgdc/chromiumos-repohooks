@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAABn//+fg\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 360,
+      "author": {
+        "id": 1000176
+      },
+      "writtenOn": "2011-05-05T22:37:39Z",
+      "side": 1,
+      "message": "Can we print out which project the exception came from?  In a coming change _get_commits() will be raising VerifyExceptions, and we want to show which project the error is being reported for.",
+      "revId": "deefbb6a4dd119242fd2f7b870b45f19e4b82899",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}

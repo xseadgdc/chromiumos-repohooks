@@ -87,6 +87,24 @@
       "revId": "505f9a9277ce4b6a0b47a8048e6ab74fa78509be",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAABn//+so\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 110,
+      "author": {
+        "id": 1000015
+      },
+      "writtenOn": "2011-05-05T17:28:30Z",
+      "side": 1,
+      "message": "I\u0027d actually rather keep the fatal if we know it\u0027s going to fail. So I looked up where the %B was added to git. It looks like it was first introduced in 1.7.2.0 (git hash 1367b12ad623e28546ba40c435015d94e7fbb248)\nHere\u0027s the history of pretty.c in 1.7.1.1: http://git.kernel.org/?p\u003dgit/git.git;a\u003dhistory;f\u003dpretty.c;h\u003d2777d30224618fb0ec823961c3c35ede1ac4e2e5;hb\u003da1463920565c67646507dc573d3f5280fa4cdcf3\nHere\u0027s the history of pretty.c in 1.7.2.0: http://git.kernel.org/?p\u003dgit/git.git;a\u003dhistory;f\u003dpretty.c;h\u003df85444b27d4815547f7cef542291b1f6616f77d5;hb\u003d64fdc08dac6694d1e754580e7acb82dfa4988bb9\nI\u0027ll update the min version to 1.7.2.0 and keep the fatal, fair?",
+      "parentUuid": "AAAABn//+tM\u003d",
+      "revId": "505f9a9277ce4b6a0b47a8048e6ab74fa78509be",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }

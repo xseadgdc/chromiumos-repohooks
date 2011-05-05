@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "AAAABn//+k0\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 37,
+      "author": {
+        "id": 1000176
+      },
+      "writtenOn": "2011-05-05T20:56:59Z",
+      "side": 1,
+      "message": "I added this refactoring because it makes _get_upstream_branch() - which runs 3 commands - a lot more readable.  Would you rather I not touch the other instances where subprocess.Popen() is used?",
+      "parentUuid": "AAAABn//+m0\u003d",
+      "revId": "e11c5d3c937eb9f4254eabdf000f98a82c957000",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAABn//+nA\u003d",
         "filename": "pre-upload.py",
         "patchSetId": 1
@@ -47,6 +65,24 @@
       "writtenOn": "2011-05-05T19:56:43Z",
       "side": 1,
       "message": "This should really be a separate change.",
+      "revId": "e11c5d3c937eb9f4254eabdf000f98a82c957000",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAABn//+ks\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 346,
+      "author": {
+        "id": 1000176
+      },
+      "writtenOn": "2011-05-05T20:56:59Z",
+      "side": 1,
+      "message": "I added this change because _get_commits() now might throw an exception, and I wanted it caught in the top level main() function...",
+      "parentUuid": "AAAABn//+m8\u003d",
       "revId": "e11c5d3c937eb9f4254eabdf000f98a82c957000",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false

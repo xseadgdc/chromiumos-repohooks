@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAABn//+z4\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 231,
+      "author": {
+        "id": 1000176
+      },
+      "writtenOn": "2011-05-05T02:07:33Z",
+      "side": 1,
+      "message": "To catch the case of \"\\n\\n     something\" (leading whitespace) I think we need something like \u0027\\n\\s*\\n\\s*\\S+\u0027.  Otherwise looks good.",
+      "revId": "825b84f4cf766649db1b234fe326a5256193b432",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}

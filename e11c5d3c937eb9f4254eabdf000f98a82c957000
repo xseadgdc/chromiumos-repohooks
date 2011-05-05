@@ -1,0 +1,55 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAABn//+m0\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 37,
+      "author": {
+        "id": 1000072
+      },
+      "writtenOn": "2011-05-05T19:56:43Z",
+      "side": 1,
+      "message": "This re-factoring should really be a separate change. One commit. One change.",
+      "revId": "e11c5d3c937eb9f4254eabdf000f98a82c957000",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAABn//+nA\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 38,
+      "author": {
+        "id": 1000072
+      },
+      "writtenOn": "2011-05-05T19:56:43Z",
+      "side": 1,
+      "message": "The comment here is longer than the function. I would have use a one-line docstring here but your call.",
+      "revId": "e11c5d3c937eb9f4254eabdf000f98a82c957000",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAABn//+m8\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 346,
+      "author": {
+        "id": 1000072
+      },
+      "writtenOn": "2011-05-05T19:56:43Z",
+      "side": 1,
+      "message": "This should really be a separate change.",
+      "revId": "e11c5d3c937eb9f4254eabdf000f98a82c957000",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}

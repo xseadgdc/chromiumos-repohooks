@@ -69,6 +69,24 @@
       "revId": "505f9a9277ce4b6a0b47a8048e6ab74fa78509be",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAABn//+tM\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 110,
+      "author": {
+        "id": 1000176
+      },
+      "writtenOn": "2011-05-05T17:18:38Z",
+      "side": 1,
+      "message": "Or \"\"Your GIT version is less than X, you may experience false hook errors!, please update GIT.\"\n\nAnd we can make it very noticeable (i.e.,asterisks around the warning).",
+      "parentUuid": "AAAABn//+ts\u003d",
+      "revId": "505f9a9277ce4b6a0b47a8048e6ab74fa78509be",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }

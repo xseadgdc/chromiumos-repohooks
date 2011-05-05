@@ -16,6 +16,24 @@
       "revId": "505f9a9277ce4b6a0b47a8048e6ab74fa78509be",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAABn//+uI\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 36,
+      "author": {
+        "id": 1000015
+      },
+      "writtenOn": "2011-05-05T16:47:16Z",
+      "side": 1,
+      "message": "I used the version that is installed in my chroot. Would you prefer a different version? I\u0027m not sure when this argument was introduced to git.",
+      "parentUuid": "AAAABn//+uQ\u003d",
+      "revId": "505f9a9277ce4b6a0b47a8048e6ab74fa78509be",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }

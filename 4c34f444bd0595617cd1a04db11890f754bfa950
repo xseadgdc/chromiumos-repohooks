@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "AAAABn//+0w\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 229,
+      "author": {
+        "id": 1000072
+      },
+      "writtenOn": "2011-05-05T01:50:41Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "AAAABn//+3Y\u003d",
+      "revId": "4c34f444bd0595617cd1a04db11890f754bfa950",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAABn//+2s\u003d",
         "filename": "pre-upload.py",
         "patchSetId": 4
@@ -30,6 +48,24 @@
       "writtenOn": "2011-05-05T01:00:05Z",
       "side": 1,
       "message": "the \u0027\\n\\n\u0027 will not match \"\\n   \\n something\" (trailing whitespace).  Is the fact that Change-ID being present in the last paragraph of commit a hard requirement that Gerrit needs?  If not, then this should be OK.",
+      "revId": "4c34f444bd0595617cd1a04db11890f754bfa950",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAABn//+0g\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 232,
+      "author": {
+        "id": 1000072
+      },
+      "writtenOn": "2011-05-05T01:50:41Z",
+      "side": 1,
+      "message": "Good point. I don\u0027t really know how Gerrit defines a paragraph so I should be liberal in what I call a paragraph and conservative in what I allow the user to upload.",
+      "parentUuid": "AAAABn//+2s\u003d",
       "revId": "4c34f444bd0595617cd1a04db11890f754bfa950",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false

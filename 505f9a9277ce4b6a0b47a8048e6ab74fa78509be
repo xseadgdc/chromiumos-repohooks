@@ -34,6 +34,41 @@
       "revId": "505f9a9277ce4b6a0b47a8048e6ab74fa78509be",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAABn//+t4\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 36,
+      "author": {
+        "id": 1000176
+      },
+      "writtenOn": "2011-05-05T17:05:15Z",
+      "side": 1,
+      "message": "Yup, as long as you had no issues with 1.7.2.3 it\u0027s fine.",
+      "parentUuid": "AAAABn//+uI\u003d",
+      "revId": "505f9a9277ce4b6a0b47a8048e6ab74fa78509be",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAABn//+ts\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 110,
+      "author": {
+        "id": 1000176
+      },
+      "writtenOn": "2011-05-05T17:05:15Z",
+      "side": 1,
+      "message": "Can we make this a print instead of an exception?  Since we don\u0027t know what the actual minimum version is, I think printing to stderr \"Your GIT version is less than X - you might need to update GIT\" is safer...",
+      "revId": "505f9a9277ce4b6a0b47a8048e6ab74fa78509be",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }

@@ -8,6 +8,11 @@ import re
 import sys
 import subprocess
 
+class VerifyException(Exception):
+  def __init__(self, error, commit=None, project=None):
+    self.error = error
+    self.commit = commit
+    self.project = project
 
 # General Helpers
 
@@ -90,7 +95,7 @@ def _report_error(msg, items=None):
   """
   if items:
     msg += '\n' + '\n'.join(items)
-  raise Exception(msg)
+  raise VerifyException(msg)
 
 
 # Git Helpers
@@ -335,11 +340,11 @@ def _run_project_hooks(project, hooks):
     try:
       for hook in COMMON_HOOKS + project_specific_hooks:
         hook(project, commit)
-    except:
-      msg = 'ERROR: pre-upload failed: commit=%s, project=%s' % (commit[:8],
-                                                                 project)
-      print >> sys.stderr, msg
+    except VerifyException as e:
+      e.commit = commit
+      e.project = project
       raise
+
   os.chdir(pwd)
 
 # Main
@@ -347,8 +352,26 @@ def _run_project_hooks(project, hooks):
 def main(project_list, **kwargs):
   _check_git_version()
   hooks = _setup_project_hooks()
-  for project in project_list:
-    _run_project_hooks(project, hooks)
+
+  try:
+    for project in project_list:
+      _run_project_hooks(project, hooks)
+  except VerifyException as e:
+    msg = 'ERROR: pre-upload failed: '
+
+    if e.commit:
+      msg += 'commit=%s ' % e.commit[:8]
+
+    if e.project:
+      msg += 'project=%s ' % e.project
+
+    print >> sys.stderr, msg
+    print >> sys.stderr
+    print >> sys.stderr, _get_commit_desc(e.commit)
+    print >> sys.stderr
+    print >> sys.stderr, e.error
+
+    sys.exit(1)
 
 if __name__ == '__main__':
   main()

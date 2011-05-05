@@ -16,6 +16,24 @@
       "revId": "19baef0e9434f391c2e7682e094f7cbbe756e96a",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAABn//+jQ\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 101,
+      "author": {
+        "id": 1000015
+      },
+      "writtenOn": "2011-05-05T21:28:23Z",
+      "side": 1,
+      "message": "The previous didn\u0027t work since it assumed x.y.z_ab or x.y.zab. It didn\u0027t work for 1.7.5.rc3\n\nThis version will fail for x.y version, however git doesn\u0027t use x.y versions (from the git repo anyways).",
+      "parentUuid": "AAAABn//+j0\u003d",
+      "revId": "19baef0e9434f391c2e7682e094f7cbbe756e96a",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }

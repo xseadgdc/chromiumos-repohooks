@@ -9,6 +9,7 @@ import sys
 import subprocess
 
 
+
 # General Helpers
 
 COMMON_INCLUDED_PATHS = [
@@ -33,10 +34,21 @@ COMMON_EXCLUDED_PATHS = [
   r".*[\\\/]debian[\\\/]rules$",
 ]
 
+def _run_command(cmd):
+  """Executes the passed in command and returns raw stdout output.
+
+  Args:
+    cmd: cmd list to directly pass to subprocess.Popen
+
+  Returns:
+    Raw stdout output.
+  """
+  return subprocess.Popen(cmd, stdout=subprocess.PIPE).communicate()[0]
+
 def _get_hooks_dir():
   """Returns the absolute path to the repohooks directory."""
   cmd = ['repo', 'forall', 'chromiumos/repohooks', '-c', 'pwd']
-  return subprocess.Popen(cmd, stdout=subprocess.PIPE).communicate()[0].strip()
+  return _run_command(cmd).strip()
 
 def _match_regex_list(subject, expressions):
   """Try to match a list of regular expressions to a string.
@@ -76,6 +88,10 @@ def _filter_files(files, include_list, exclude_list=[]):
       filtered.append(f)
   return filtered
 
+class HookError(Exception):
+  """Error thrown by functions in this script to indicate failure."""
+  pass
+
 def _report_error(msg, items=None):
   """Raises an exception with the passed in error message.
 
@@ -88,20 +104,36 @@ def _report_error(msg, items=None):
   """
   if items:
     msg += '\n' + '\n'.join(items)
-  raise Exception(msg)
-
+  raise HookError(msg)
 
 # Git Helpers
 
+def _get_upstream_branch():
+  """Returns the upstream tracking branch of the current branch.
+
+  Raises:
+    Error if there is no tracking branch
+  """
+  current_branch = _run_command(['git', 'symbolic-ref', 'HEAD']).strip()
+  current_branch = current_branch.replace('refs/heads/', '')
+  if not current_branch:
+    _report_error('Need to be on a tracking branch')
+
+  cfg_option = 'branch.' + current_branch + '.%s'
+  full_upstream = _run_command(['git', 'config', cfg_option % 'merge']).strip()
+  remote = _run_command(['git', 'config', cfg_option % 'remote']).strip()
+  if not remote or not full_upstream:
+    _report_error('Need to be on a tracking branch')
+
+  return full_upstream.replace('heads', 'remotes/' + remote)
+
 def _get_diff(commit):
   """Returns the diff for this commit."""
-  cmd = ['git', 'show', commit]
-  return subprocess.Popen(cmd, stdout=subprocess.PIPE).communicate()[0]
+  return _run_command(['git', 'show', commit])
 
 def _get_file_diff(file, commit):
   """Returns a list of (linenum, lines) tuples that the commit touched."""
-  cmd = ['git', 'show', '-p', '--no-ext-diff', commit, file]
-  output = subprocess.Popen(cmd, stdout=subprocess.PIPE).communicate()[0]
+  output = _run_command(['git', 'show', '-p', '--no-ext-diff', commit, file])
 
   new_lines = []
   line_num = 0
@@ -118,8 +150,7 @@ def _get_file_diff(file, commit):
 
 def _get_affected_files(commit):
   """Returns list of absolute filepaths that were modified/added."""
-  cmd = ['git', 'diff', '--name-status', commit + '^!']
-  output = subprocess.Popen(cmd, stdout=subprocess.PIPE).communicate()[0]
+  output = _run_command(['git', 'diff', '--name-status', commit + '^!'])
   files = []
   for statusline in output.splitlines():
     m = re.match('^(\w)+\t(.+)$', statusline.rstrip())
@@ -131,14 +162,12 @@ def _get_affected_files(commit):
 
 def _get_commits():
   """Returns a list of commits for this review."""
-  cmd = ['git', 'log', 'm/master..', '--format=%H']
-  commits = subprocess.Popen(cmd, stdout=subprocess.PIPE).communicate()[0]
-  return commits.split()
+  cmd = ['git', 'log', '%s..' % _get_upstream_branch(), '--format=%H']
+  return _run_command(cmd).split()
 
 def _get_commit_desc(commit):
   """Returns the full commit message of a commit."""
-  cmd = ['git', 'log', '--format=%B', commit + '^!']
-  return subprocess.Popen(cmd, stdout=subprocess.PIPE).communicate()[0]
+  return _run_command(['git', 'log', '--format=%B', commit + '^!'])
 
 
 # Common Hooks
@@ -300,9 +329,7 @@ def _setup_project_hooks():
 
 def _run_project_hooks(project, hooks):
   """For each project run its project specific hook from the hooks dictionary"""
-  cmd = ['repo', 'forall', project, '-c', 'pwd']
-  proj_dir = subprocess.Popen(cmd, stdout=subprocess.PIPE).communicate()[0]
-  proj_dir = proj_dir.strip()
+  proj_dir = _run_command(['repo', 'forall', project, '-c', 'pwd']).strip()
   pwd = os.getcwd()
   # hooks assume they are run from the root of the project
   os.chdir(proj_dir)
@@ -315,19 +342,23 @@ def _run_project_hooks(project, hooks):
     try:
       for hook in COMMON_HOOKS + project_specific_hooks:
         hook(project, commit)
-    except:
-      msg = 'ERROR: pre-upload failed: commit=%s, project=%s' % (commit[:8],
-                                                                 project)
-      print >> sys.stderr, msg
-      raise
+    except HookError as e:
+      msg = 'ERROR: pre-upload failed: commit=%s\n' % commit[:8]
+      raise HookError(msg + str(e))
   os.chdir(pwd)
+
 
 # Main
 
 def main(project_list, **kwargs):
   hooks = _setup_project_hooks()
-  for project in project_list:
-    _run_project_hooks(project, hooks)
+  try:
+    for project in project_list:
+      _run_project_hooks(project, hooks)
+  except HookError as e:
+    msg = 'ERROR: pre-upload failed: project=%s\n' % project
+    print >> sys.stderr, msg + str(e)
+    raise e
 
 if __name__ == '__main__':
   main()

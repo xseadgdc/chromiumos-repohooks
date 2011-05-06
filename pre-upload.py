@@ -34,6 +34,8 @@ COMMON_EXCLUDED_PATHS = [
 ]
 
 MIN_GIT_VERSION = [1, 7, 2]
+CONFIG_FILE = 'PRESUBMIT.config'
+DISABLE_STYLE_HOOKS_FLAG = 'DISABLE_CHROMIUMOS_STYLE_CHECKS'
 
 def _get_hooks_dir():
   """Returns the absolute path to the repohooks directory."""
@@ -92,6 +94,24 @@ def _report_error(msg, items=None):
     msg += '\n' + '\n'.join(items)
   raise Exception(msg)
 
+def _check_disable_style_hooks(project):
+  """Checks the repo presubmit hook config file for style hook disable flag.
+  
+  We run the style hooks by default, and disable it in select repos by
+  specifying the ${DISABLE_STYLE_HOOKS_FLAG} in the ${CONFIG_FILE} located at
+  the root of the repository.
+  """
+  cmd = ['repo', 'forall', project, '-c', 'pwd']
+  proj_dir = subprocess.Popen(cmd, stdout=subprocess.PIPE).communicate()[0]
+  proj_dir = proj_dir.strip()
+  config_file_path = os.path.join(proj_dir, CONFIG_FILE)
+  if os.path.exists(config_file_path):
+    contents = open(config_file_path).read()
+    if re.search(r'^%s\s*$' % DISABLE_STYLE_HOOKS_FLAG, contents, re.M):
+      return True 
+
+  return False
+  
 
 # Git Helpers
 def _check_git_version():
@@ -301,13 +321,18 @@ def _run_json_check(project, commit):
 
 # Base
 
-COMMON_HOOKS = [_check_change_has_bug_field,
-                _check_change_has_test_field,
-                _check_change_has_proper_changeid,
-                _check_no_stray_whitespace,
-                _check_no_long_lines,
-                _check_license,
-                _check_no_tabs]
+COMMIT_MSG_HOOKS = [
+    _check_change_has_bug_field,
+    _check_change_has_test_field,
+    _check_change_has_proper_changeid,
+]
+               
+STYLE_HOOKS = [
+     _check_no_stray_whitespace,
+     _check_no_long_lines,
+     _check_license,
+     _check_no_tabs,
+]
 
 def _setup_project_hooks():
   """Returns a dictionay of callbacks: dict[project] = [callback1, callback2]"""
@@ -316,6 +341,24 @@ def _setup_project_hooks():
     "chromiumos/third_party/kernel-next": [_run_checkpatch],
     "chromeos/autotest-tools": [_run_json_check],
     }
+
+def _get_applicable_hooks_for_project(project, hooks_dict):
+  """Returns a list of hooks that need to be run for a project.
+  
+  Args:
+    project: The name of the project to find hooks for
+    hooks_dict: Dictionary containing project-specific hooks
+  """
+  hooks_for_project = []
+  if project in hooks_dict:
+    hooks_for_project = hooks_dict[project]
+
+  hooks_for_project.extend(COMMIT_MSG_HOOKS)
+
+  if not _check_disable_style_hooks(project):
+    hooks_for_project.extend(STYLE_HOOKS)
+
+  return hooks_for_project
 
 def _run_project_hooks(project, hooks):
   """For each project run its project specific hook from the hooks dictionary"""
@@ -326,13 +369,9 @@ def _run_project_hooks(project, hooks):
   # hooks assume they are run from the root of the project
   os.chdir(proj_dir)
 
-  project_specific_hooks = []
-  if project in hooks:
-    project_specific_hooks = hooks[project]
-
   for commit in _get_commits():
     try:
-      for hook in COMMON_HOOKS + project_specific_hooks:
+      for hook in hooks:
         hook(project, commit)
     except:
       msg = 'ERROR: pre-upload failed: commit=%s, project=%s' % (commit[:8],
@@ -345,9 +384,10 @@ def _run_project_hooks(project, hooks):
 
 def main(project_list, **kwargs):
   _check_git_version()
-  hooks = _setup_project_hooks()
+  hooks_dict = _setup_project_hooks()
   for project in project_list:
-    _run_project_hooks(project, hooks)
+    project_hooks = _get_applicable_hooks_for_project(project, hooks_dict)
+    _run_project_hooks(project, project_hooks)
 
 if __name__ == '__main__':
   main()

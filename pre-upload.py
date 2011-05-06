@@ -94,25 +94,6 @@ def _report_error(msg, items=None):
 
 
 # Git Helpers
-def _check_git_version():
-  """Checks the git version installed, dies if it is insufficient"""
-  cmd = ['git', '--version']
-  output = subprocess.Popen(cmd, stdout=subprocess.PIPE).communicate()[0]
-
-  m = re.match('(git version )(.*)\n', output)
-  if not m or not m.group(2):
-    _report_error('Failed to get git version, git output=' + output)
-
-  version = m.group(2).split('.')
-  version = map(lambda x: int(x), version)
-  for v, mv in zip(version, MIN_GIT_VERSION):
-    if v < mv:
-      _report_error('Invalid version of git (' + m.group(2) + '), you need '
-                    + 'at least version '
-                    + ''.join([`num` + '.' for num in MIN_GIT_VERSION]))
-    elif v > mv:
-      break
-
 def _get_diff(commit):
   """Returns the diff for this commit."""
   cmd = ['git', 'show', commit]
@@ -157,8 +138,15 @@ def _get_commits():
 
 def _get_commit_desc(commit):
   """Returns the full commit message of a commit."""
-  cmd = ['git', 'log', '--format=%B', commit + '^!']
-  return subprocess.Popen(cmd, stdout=subprocess.PIPE).communicate()[0]
+  cmd = ['git', 'log', '--format=%s', commit + '^!']
+  commit_desc = subprocess.Popen(cmd, stdout=subprocess.PIPE).communicate()[0]
+
+  commit_desc += '\n'
+
+  cmd = ['git', 'log', '--format=%b', commit + '^!']
+  commit_desc += subprocess.Popen(cmd, stdout=subprocess.PIPE).communicate()[0]
+
+  return commit_desc
 
 
 # Common Hooks
@@ -345,7 +333,6 @@ def _run_project_hooks(project, hooks):
 # Main
 
 def main(project_list, **kwargs):
-  _check_git_version()
   hooks = _setup_project_hooks()
   for project in project_list:
     _run_project_hooks(project, hooks)

@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAABn//+RE\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 360,
+      "author": {
+        "id": 1000176
+      },
+      "writtenOn": "2011-05-06T04:49:06Z",
+      "side": 1,
+      "message": "I think this might fit better in _run_project_hooks(), since only for a particular hook would you have commit,project, and desc info to print out.  In the case of _get_commits() raising an exception, we can handle it separately inside _run_project_hooks() to just print out the project info.\n\nI like your second patch :).",
+      "revId": "116ccd7f75c663820225d575c26323d3713349f4",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}

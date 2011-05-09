@@ -16,6 +16,74 @@
       "revId": "2d356d39c017cc8bd64fc928221d643a1809ad98",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAABn//9cY\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 440,
+      "author": {
+        "id": 1000072
+      },
+      "writtenOn": "2011-05-09T22:48:43Z",
+      "side": 1,
+      "message": "_get_commits() doesn\u0027t raise a VerityException",
+      "revId": "2d356d39c017cc8bd64fc928221d643a1809ad98",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAABn//9cM\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 441,
+      "author": {
+        "id": 1000072
+      },
+      "writtenOn": "2011-05-09T22:48:43Z",
+      "side": 1,
+      "message": "This seems like premature abstraction (i.e. overkill). Can\u0027t we just implement a simple print_verify_exception() method.",
+      "revId": "2d356d39c017cc8bd64fc928221d643a1809ad98",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAABn//9cE\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 454,
+      "author": {
+        "id": 1000072
+      },
+      "writtenOn": "2011-05-09T22:48:43Z",
+      "side": 1,
+      "message": "Maybe instead return the number of errors found?",
+      "revId": "2d356d39c017cc8bd64fc928221d643a1809ad98",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAABn//9cw\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 480,
+      "author": {
+        "id": 1000072
+      },
+      "writtenOn": "2011-05-09T22:48:43Z",
+      "side": 1,
+      "message": "?",
+      "revId": "2d356d39c017cc8bd64fc928221d643a1809ad98",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }

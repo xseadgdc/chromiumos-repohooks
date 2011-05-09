@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAABn//9c0\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 427,
+      "author": {
+        "id": 1000176
+      },
+      "writtenOn": "2011-05-09T22:36:59Z",
+      "side": 1,
+      "message": "I will update this comment to include return value info.",
+      "revId": "2d356d39c017cc8bd64fc928221d643a1809ad98",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}

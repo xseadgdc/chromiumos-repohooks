@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAABn//9A0\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 1000072
+      },
+      "writtenOn": "2011-05-10T20:55:07Z",
+      "side": 1,
+      "message": "Explicit would be better.\n\nfrom errors import Blah, Blah2",
+      "revId": "b2770a5e763bd826e2fb7da51e34eb31e9ac123d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}

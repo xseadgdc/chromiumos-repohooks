@@ -2,6 +2,108 @@
   "comments": [
     {
       "key": {
+        "uuid": "AAAABn//9XQ\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 14,
+      "author": {
+        "id": 1000107
+      },
+      "writtenOn": "2011-05-10T00:40:12Z",
+      "side": 1,
+      "message": "nit: Shouldn\u0027t you call superclass __init__?  I think pylint generally likes that.\n\n...also: what are \u0027items\u0027 supposed to be?  Strings?",
+      "revId": "2d356d39c017cc8bd64fc928221d643a1809ad98",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAABn//9XI\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 43,
+      "author": {
+        "id": 1000107
+      },
+      "writtenOn": "2011-05-10T00:40:12Z",
+      "side": 1,
+      "message": "nit: make class private unless it needs to be public.",
+      "revId": "2d356d39c017cc8bd64fc928221d643a1809ad98",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAABn//9XM\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 73,
+      "author": {
+        "id": 1000107
+      },
+      "writtenOn": "2011-05-10T00:40:12Z",
+      "side": 1,
+      "message": "nit: Make attributes private (start w/ _) unless they need to be public.",
+      "revId": "2d356d39c017cc8bd64fc928221d643a1809ad98",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAABn//9W8\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 83,
+      "author": {
+        "id": 1000107
+      },
+      "writtenOn": "2011-05-10T00:40:12Z",
+      "side": 1,
+      "message": "Why not @staticmethod like FormatVerifyException?",
+      "revId": "2d356d39c017cc8bd64fc928221d643a1809ad98",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAABn//9Wg\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 85,
+      "author": {
+        "id": 1000107
+      },
+      "writtenOn": "2011-05-10T00:40:12Z",
+      "side": 1,
+      "message": "nit: doctest?  ...here and other staticmethods.",
+      "revId": "2d356d39c017cc8bd64fc928221d643a1809ad98",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAABn//9XA\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 95,
+      "author": {
+        "id": 1000107
+      },
+      "writtenOn": "2011-05-10T00:40:12Z",
+      "side": 1,
+      "message": "Why not @staticmethod like FormatVerifyException?",
+      "revId": "2d356d39c017cc8bd64fc928221d643a1809ad98",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAABn//9c0\u003d",
         "filename": "pre-upload.py",
         "patchSetId": 2
@@ -64,6 +166,40 @@
       "writtenOn": "2011-05-09T22:48:43Z",
       "side": 1,
       "message": "Maybe instead return the number of errors found?",
+      "revId": "2d356d39c017cc8bd64fc928221d643a1809ad98",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAABn//9Wo\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 468,
+      "author": {
+        "id": 1000107
+      },
+      "writtenOn": "2011-05-10T00:40:12Z",
+      "side": 1,
+      "message": "optional nit: doesn\u0027t seem like this belongs here.  Why not put all printing together?",
+      "revId": "2d356d39c017cc8bd64fc928221d643a1809ad98",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAABn//9Ww\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 470,
+      "author": {
+        "id": 1000107
+      },
+      "writtenOn": "2011-05-10T00:40:12Z",
+      "side": 1,
+      "message": "nit: I\u0027d rather see this in the \u0027finally\u0027 block of _run_project_hooks.  The function changing the working directory should be the one fixing it.",
       "revId": "2d356d39c017cc8bd64fc928221d643a1809ad98",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false

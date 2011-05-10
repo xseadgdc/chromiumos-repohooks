@@ -138,6 +138,24 @@
     },
     {
       "key": {
+        "uuid": "AAAABn//9VI\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 440,
+      "author": {
+        "id": 1000176
+      },
+      "writtenOn": "2011-05-10T01:37:48Z",
+      "side": 1,
+      "message": "_get_commits() calls _get_upstream_branch() which may throw VerifyException.",
+      "parentUuid": "AAAABn//9cY\u003d",
+      "revId": "2d356d39c017cc8bd64fc928221d643a1809ad98",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAABn//9cM\u003d",
         "filename": "pre-upload.py",
         "patchSetId": 2
@@ -155,6 +173,24 @@
     },
     {
       "key": {
+        "uuid": "AAAABn//9Vo\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 441,
+      "author": {
+        "id": 1000176
+      },
+      "writtenOn": "2011-05-10T01:37:48Z",
+      "side": 1,
+      "message": "Mandeep, are you referring the need to call FormatVerifyException() being a premature abstraction, or the fact that I have a class to handle the error printing?",
+      "parentUuid": "AAAABn//9cM\u003d",
+      "revId": "2d356d39c017cc8bd64fc928221d643a1809ad98",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAABn//9cE\u003d",
         "filename": "pre-upload.py",
         "patchSetId": 2
@@ -166,6 +202,24 @@
       "writtenOn": "2011-05-09T22:48:43Z",
       "side": 1,
       "message": "Maybe instead return the number of errors found?",
+      "revId": "2d356d39c017cc8bd64fc928221d643a1809ad98",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAABn//9VM\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 454,
+      "author": {
+        "id": 1000176
+      },
+      "writtenOn": "2011-05-10T01:37:48Z",
+      "side": 1,
+      "message": "That information wouldn\u0027t be used right now...",
+      "parentUuid": "AAAABn//9cE\u003d",
       "revId": "2d356d39c017cc8bd64fc928221d643a1809ad98",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
@@ -217,6 +271,24 @@
       "writtenOn": "2011-05-09T22:48:43Z",
       "side": 1,
       "message": "?",
+      "revId": "2d356d39c017cc8bd64fc928221d643a1809ad98",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAABn//9VE\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 480,
+      "author": {
+        "id": 1000176
+      },
+      "writtenOn": "2011-05-10T01:37:48Z",
+      "side": 1,
+      "message": "I think that\u0027s a quirk with Gerrit...I definitely don\u0027t have two of those lines....",
+      "parentUuid": "AAAABn//9cw\u003d",
       "revId": "2d356d39c017cc8bd64fc928221d643a1809ad98",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false

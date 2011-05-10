@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAABn//9LE\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 350,
+      "author": {
+        "id": 1000072
+      },
+      "writtenOn": "2011-05-10T15:12:41Z",
+      "side": 1,
+      "message": "Nit: I find this style of programming much harder to reason about:\n\nerror_printer \u003d ErrorPrinter(project)\n\nerror_printer.SetCommit(commit, __get_commit_desc(commit))\n\nerror_printer.PrintVerifyException(e)\n\nversus:\n\n_pretty_print_error(error_msg, project, commit)\n\nIn case 1, I have to look at the implementation of ErrorPrinter to see how the project constructor parameter is used. I have to scroll up to see that SetCommit was called, etc. In case 2, everything is clear in a single line.",
+      "revId": "223bd48c5d18fdfff5c8b5e8e0eb463f4b93e656",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAABn//9LI\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 367,
+      "author": {
+        "id": 1000072
+      },
+      "writtenOn": "2011-05-10T15:12:41Z",
+      "side": 1,
+      "message": "Nit: boolean functions should have a boolean name. In general the return value should be consistent with the name of the function.",
+      "revId": "223bd48c5d18fdfff5c8b5e8e0eb463f4b93e656",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}

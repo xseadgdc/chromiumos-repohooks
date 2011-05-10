@@ -317,6 +317,24 @@
     },
     {
       "key": {
+        "uuid": "AAAABn//9Sg\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 441,
+      "author": {
+        "id": 1000072
+      },
+      "writtenOn": "2011-05-10T03:39:36Z",
+      "side": 1,
+      "message": "The ErrorPrinter class seems like overkill. Why not just _print_verify_error()? It seems too early to add this sort of abstraction. It bloats the code by almost 100 LOC and adds indirection where its not yet necessary.",
+      "parentUuid": "AAAABn//9Vo\u003d",
+      "revId": "2d356d39c017cc8bd64fc928221d643a1809ad98",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAABn//9cE\u003d",
         "filename": "pre-upload.py",
         "patchSetId": 2

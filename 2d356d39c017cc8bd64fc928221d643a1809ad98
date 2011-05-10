@@ -335,6 +335,24 @@
     },
     {
       "key": {
+        "uuid": "AAAABn//9R4\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 441,
+      "author": {
+        "id": 1000176
+      },
+      "writtenOn": "2011-05-10T04:10:55Z",
+      "side": 1,
+      "message": "Since we want to be able to print out all errors relating to an upload (containing multiple projects and commits), organizing that information might be challenging without the ability to print context (project, commit info) only once, and indentation (the two main features of ErrorPrinter). \n\nWhat if I moved the ErrorPrinter class into another file?  The developers who want to just add hooks should never need to know about how error printing works...\n\nAnd I changed the error printing line to \"error_printer.PrintVerifyException(e)\".",
+      "parentUuid": "AAAABn//9Sg\u003d",
+      "revId": "2d356d39c017cc8bd64fc928221d643a1809ad98",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAABn//9cE\u003d",
         "filename": "pre-upload.py",
         "patchSetId": 2

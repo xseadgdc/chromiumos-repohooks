@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "AAAABn//9U4\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 14,
+      "author": {
+        "id": 1000176
+      },
+      "writtenOn": "2011-05-10T03:19:35Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "AAAABn//9XQ\u003d",
+      "revId": "2d356d39c017cc8bd64fc928221d643a1809ad98",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAABn//9XI\u003d",
         "filename": "pre-upload.py",
         "patchSetId": 2
@@ -30,6 +48,24 @@
       "writtenOn": "2011-05-10T00:40:12Z",
       "side": 1,
       "message": "nit: make class private unless it needs to be public.",
+      "revId": "2d356d39c017cc8bd64fc928221d643a1809ad98",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAABn//9U0\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 43,
+      "author": {
+        "id": 1000176
+      },
+      "writtenOn": "2011-05-10T03:19:35Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "AAAABn//9XI\u003d",
       "revId": "2d356d39c017cc8bd64fc928221d643a1809ad98",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
@@ -53,6 +89,24 @@
     },
     {
       "key": {
+        "uuid": "AAAABn//9Uw\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 73,
+      "author": {
+        "id": 1000176
+      },
+      "writtenOn": "2011-05-10T03:19:35Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "AAAABn//9XM\u003d",
+      "revId": "2d356d39c017cc8bd64fc928221d643a1809ad98",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAABn//9W8\u003d",
         "filename": "pre-upload.py",
         "patchSetId": 2
@@ -64,6 +118,24 @@
       "writtenOn": "2011-05-10T00:40:12Z",
       "side": 1,
       "message": "Why not @staticmethod like FormatVerifyException?",
+      "revId": "2d356d39c017cc8bd64fc928221d643a1809ad98",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAABn//9Us\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 83,
+      "author": {
+        "id": 1000176
+      },
+      "writtenOn": "2011-05-10T03:19:35Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "AAAABn//9W8\u003d",
       "revId": "2d356d39c017cc8bd64fc928221d643a1809ad98",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
@@ -87,6 +159,24 @@
     },
     {
       "key": {
+        "uuid": "AAAABn//9T8\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 85,
+      "author": {
+        "id": 1000176
+      },
+      "writtenOn": "2011-05-10T03:19:35Z",
+      "side": 1,
+      "message": "I\u0027ll look into this...",
+      "parentUuid": "AAAABn//9Wg\u003d",
+      "revId": "2d356d39c017cc8bd64fc928221d643a1809ad98",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAABn//9XA\u003d",
         "filename": "pre-upload.py",
         "patchSetId": 2
@@ -98,6 +188,24 @@
       "writtenOn": "2011-05-10T00:40:12Z",
       "side": 1,
       "message": "Why not @staticmethod like FormatVerifyException?",
+      "revId": "2d356d39c017cc8bd64fc928221d643a1809ad98",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAABn//9Uo\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 95,
+      "author": {
+        "id": 1000176
+      },
+      "writtenOn": "2011-05-10T03:19:35Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "AAAABn//9XA\u003d",
       "revId": "2d356d39c017cc8bd64fc928221d643a1809ad98",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
@@ -191,6 +299,24 @@
     },
     {
       "key": {
+        "uuid": "AAAABn//9To\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 441,
+      "author": {
+        "id": 1000176
+      },
+      "writtenOn": "2011-05-10T03:19:35Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "AAAABn//9Vo\u003d",
+      "revId": "2d356d39c017cc8bd64fc928221d643a1809ad98",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAABn//9cE\u003d",
         "filename": "pre-upload.py",
         "patchSetId": 2
@@ -243,6 +369,24 @@
     },
     {
       "key": {
+        "uuid": "AAAABn//9Tc\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 468,
+      "author": {
+        "id": 1000176
+      },
+      "writtenOn": "2011-05-10T03:19:35Z",
+      "side": 1,
+      "message": "Since this is optional, I\u0027ll take some liberties :).  Either we have this here, or put it in run_project_hooks() in two places - at the end of the function (if error_found \u003d True), and in the exception block after _get_commits().  Since main() handles things that don\u0027t belong to any project, this seems like it might be an ok place for printing spaces in between project error reports...",
+      "parentUuid": "AAAABn//9Wo\u003d",
+      "revId": "2d356d39c017cc8bd64fc928221d643a1809ad98",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAABn//9Ww\u003d",
         "filename": "pre-upload.py",
         "patchSetId": 2
@@ -254,6 +398,24 @@
       "writtenOn": "2011-05-10T00:40:12Z",
       "side": 1,
       "message": "nit: I\u0027d rather see this in the \u0027finally\u0027 block of _run_project_hooks.  The function changing the working directory should be the one fixing it.",
+      "revId": "2d356d39c017cc8bd64fc928221d643a1809ad98",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAABn//9Uk\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 470,
+      "author": {
+        "id": 1000176
+      },
+      "writtenOn": "2011-05-10T03:19:35Z",
+      "side": 1,
+      "message": "I moved this back into _run_project_hooks.",
+      "parentUuid": "AAAABn//9Ww\u003d",
       "revId": "2d356d39c017cc8bd64fc928221d643a1809ad98",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false

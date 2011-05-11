@@ -38,6 +38,10 @@ COMMON_EXCLUDED_PATHS = [
 ]
 
 
+_CONFIG_FILE = 'PRESUBMIT.config'
+_DISABLE_STYLE_HOOKS_FLAG = 'DISABLE_CHROMIUMOS_STYLE_CHECKS'
+
+
 # General Helpers
 
 
@@ -315,13 +319,19 @@ def _run_json_check(project, commit):
 # Base
 
 
-COMMON_HOOKS = [_check_change_has_bug_field,
-                _check_change_has_test_field,
-                _check_change_has_proper_changeid,
-                _check_no_stray_whitespace,
-                _check_no_long_lines,
-                _check_license,
-                _check_no_tabs]
+COMMIT_MSG_HOOKS = [
+    _check_change_has_bug_field,
+    _check_change_has_test_field,
+    _check_change_has_proper_changeid,
+]
+
+
+STYLE_HOOKS = [
+     _check_no_stray_whitespace,
+     _check_no_long_lines,
+     _check_license,
+     _check_no_tabs,
+]
 
 
 def _setup_project_hooks():
@@ -331,6 +341,45 @@ def _setup_project_hooks():
     "chromiumos/third_party/kernel-next": [_run_checkpatch],
     "chromeos/autotest-tools": [_run_json_check],
     }
+
+
+def _check_disable_style_hooks(project):
+  """Checks the repo presubmit hook config file for style hook disable flag.
+
+  We run the style hooks by default, and disable it in select repos by
+  specifying the ${_DISABLE_STYLE_HOOKS_FLAG} in the ${_CONFIG_FILE} located at
+  the root of the repository.
+  """
+  proj_dir = _run_command(['repo', 'forall', project, '-c', 'pwd']).strip()
+  config_file_path = os.path.join(proj_dir, _CONFIG_FILE)
+  if os.path.exists(config_file_path):
+    contents = open(config_file_path).read()
+    if re.search(r'^%s\s*$' % _DISABLE_STYLE_HOOKS_FLAG, contents, re.M):
+      return True
+
+  return False
+
+
+def _get_applicable_hooks_for_project(project, hooks_dict):
+  """Returns a list of hooks that need to be run for a project.
+
+  Args:
+    project: The name of the project to find hooks for
+    hooks_dict: Dictionary containing project-specific hooks
+  """
+  hooks_for_project = COMMIT_MSG_HOOKS
+  if project in hooks_dict:
+    hooks_for_project.extend(hooks_dict[project])
+
+  if _check_disable_style_hooks(project):
+    msg = ('WARNING: Project *%s*' % project + '- ChromiumOS style checks for '
+           'source files are disabled for this repo.\n'
+           '- See <depot_root>/src/repohooks/README for more information\n')
+    print msg
+  else:
+    hooks_for_project.extend(STYLE_HOOKS)
+
+  return hooks_for_project
 
 
 def _run_project_hooks(project, hooks):
@@ -348,10 +397,6 @@ def _run_project_hooks(project, hooks):
   # hooks assume they are run from the root of the project
   os.chdir(proj_dir)
 
-  project_specific_hooks = []
-  if project in hooks:
-    project_specific_hooks = hooks[project]
-
   try:
     commit_list = _get_commits()
   except VerifyException as e:
@@ -362,7 +407,7 @@ def _run_project_hooks(project, hooks):
   error_found = False
   for commit in commit_list:
     error_list = []
-    for hook in COMMON_HOOKS + project_specific_hooks:
+    for hook in hooks:
       hook_error = hook(project, commit)
       if hook_error:
         error_list.append(hook_error)
@@ -379,11 +424,12 @@ def _run_project_hooks(project, hooks):
 
 
 def main(project_list, **kwargs):
-  hooks = _setup_project_hooks()
+  hooks_dict = _setup_project_hooks()
 
   found_error = False
   for project in project_list:
-    if _run_project_hooks(project, hooks):
+    project_hooks = _get_applicable_hooks_for_project(project, hooks_dict)
+    if _run_project_hooks(project, project_hooks):
       found_error = True
 
   if (found_error):

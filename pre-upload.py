@@ -38,6 +38,9 @@ COMMON_EXCLUDED_PATHS = [
 ]
 
 
+_CONFIG_FILE = 'PRESUBMIT.config'
+
+
 # General Helpers
 
 
@@ -315,22 +318,70 @@ def _run_json_check(project, commit):
 # Base
 
 
-COMMON_HOOKS = [_check_change_has_bug_field,
-                _check_change_has_test_field,
-                _check_change_has_proper_changeid,
-                _check_no_stray_whitespace,
-                _check_no_long_lines,
-                _check_license,
-                _check_no_tabs]
+# A list of hooks that are not project-specific
+_COMMON_HOOKS = [
+    _check_change_has_bug_field,
+    _check_change_has_test_field,
+    _check_change_has_proper_changeid,
+    _check_no_stray_whitespace,
+    _check_no_long_lines,
+    _check_license,
+    _check_no_tabs,
+]
 
 
-def _setup_project_hooks():
-  """Returns a dictionay of callbacks: dict[project] = [callback1, callback2]"""
-  return {
+# A dictionay of project-specific hooks(callbacks), indexed by project name.
+# dict[project] = [callback1, callback2]
+
+_PROJECT_SPECIFIC_HOOKS = {
     "chromiumos/third_party/kernel": [_run_checkpatch],
     "chromiumos/third_party/kernel-next": [_run_checkpatch],
     "chromeos/autotest-tools": [_run_json_check],
-    }
+}
+
+
+# A dictionary of flags (keys) that can appear in the config file, and the hook
+# that the flag disables (value)
+
+_DISABLE_FLAGS = {
+    'DISABLE_STRAY_WHITESPACE_CHECK': _check_no_stray_whitespace,
+    'DISABLE_LONG_LINE_CHECK': _check_no_long_lines,
+    'DISABLE_CROS_LICENSE_CHECK': _check_license,
+    'DISABLE_TAB_CHECK': _check_no_tabs,
+}
+
+
+def _get_disabled_hooks(project):
+  """Returns a set of hooks disabled by flags in the project's config file."""
+  proj_dir = _run_command(['repo', 'forall', project, '-c', 'pwd']).strip()
+  config_file_path = os.path.join(proj_dir, _CONFIG_FILE)
+  disabled_hooks = []
+  if os.path.exists(config_file_path):
+    contents = open(config_file_path).read()
+    for flag in _DISABLE_FLAGS.iterkeys():
+      if re.search(r'^%s\s*$' % flag, contents, re.M):
+        disabled_hooks.append(_DISABLE_FLAGS[flag])
+  return set(disabled_hooks)
+
+
+def _get_project_hooks(project):
+  """Returns a list of hooks that need to be run for a project.
+
+  Args:
+    project: The name of the project to find hooks for
+    hooks_dict: Dictionary containing project-specific hooks
+  """
+  hooks_for_project = []
+  disabled_hooks = _get_disabled_hooks(project)
+
+  for hook in _COMMON_HOOKS:
+    if hook not in disabled_hooks:
+      hooks_for_project.append(hook)
+
+  if project in _PROJECT_SPECIFIC_HOOKS:
+    hooks_for_project.extend(_PROJECT_SPECIFIC_HOOKS[project])
+
+  return hooks_for_project
 
 
 def _run_project_hooks(project, hooks):
@@ -348,10 +399,6 @@ def _run_project_hooks(project, hooks):
   # hooks assume they are run from the root of the project
   os.chdir(proj_dir)
 
-  project_specific_hooks = []
-  if project in hooks:
-    project_specific_hooks = hooks[project]
-
   try:
     commit_list = _get_commits()
   except VerifyException as e:
@@ -362,7 +409,7 @@ def _run_project_hooks(project, hooks):
   error_found = False
   for commit in commit_list:
     error_list = []
-    for hook in COMMON_HOOKS + project_specific_hooks:
+    for hook in hooks:
       hook_error = hook(project, commit)
       if hook_error:
         error_list.append(hook_error)
@@ -379,15 +426,16 @@ def _run_project_hooks(project, hooks):
 
 
 def main(project_list, **kwargs):
-  hooks = _setup_project_hooks()
-
   found_error = False
   for project in project_list:
-    if _run_project_hooks(project, hooks):
+    project_hooks = _get_project_hooks(project)
+    if _run_project_hooks(project, project_hooks):
       found_error = True
 
   if (found_error):
     msg = ('Preupload failed due to errors in project(s). HINTS:\n'
+           '- To disable some source style checks, see '
+           '<checkout_dir>/src/repohooks/README\n'
            '- To upload only current project, run \'repo upload .\'\n'
            '- Errors may also be due to old upload hooks.  Please run '
            '\'repo sync chromiumos/repohooks\' to update.')

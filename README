@@ -1,0 +1,26 @@
+Disabling ChromiumOS source style checks
+===========================================
+
+If your project does not conform to the ChromiumOS source style (80 char lines,
+no tabs, ChromiumOS license header, etc.), you can disable the source style
+pre-upload hooks by copying (and optionally committing) the PRESUBMIT.config file in
+<checkout_dir>/src/repohooks/disable_cros_style_checks to the your project
+root.
+
+If the "DISABLE_CHROMIUMOS_STYLE_CHECKS" flag is present in the PRESUBMIT.config file
+(as it is in the sample), then the preupload script will print a warning and skip
+source style checks.
+
+Some hints
+===========================================
+
+- To upload and run hooks for just the current repository, run 'repo upload .'
+- Get the latest version of the hooks before running 'repo upload', by running
+  'repo sync chromiumos/repohooks'.
+	- When your hooks change, you will be prompted for permission to run the hooks even
+	  if you answered 'yes-never-ask-again' previously.
+
+Reporting issues
+===========================================
+
+Please report issues to rcui@google.com.

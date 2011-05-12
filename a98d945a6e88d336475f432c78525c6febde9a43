@@ -1,0 +1,55 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAAB3///64\u003d",
+        "filename": "README",
+        "patchSetId": 4
+      },
+      "lineNbr": 19,
+      "author": {
+        "id": 1000025
+      },
+      "writtenOn": "2011-05-12T14:31:27Z",
+      "side": 1,
+      "message": "Nit\nTab vs space",
+      "revId": "a98d945a6e88d336475f432c78525c6febde9a43",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAB3///6w\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 359,
+      "author": {
+        "id": 1000025
+      },
+      "writtenOn": "2011-05-12T14:31:27Z",
+      "side": 1,
+      "message": "Nit:  More pythonic to try: reading the thing\nand then catch with a pass",
+      "revId": "a98d945a6e88d336475f432c78525c6febde9a43",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAB3///60\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 377,
+      "author": {
+        "id": 1000025
+      },
+      "writtenOn": "2011-05-12T14:31:27Z",
+      "side": 1,
+      "message": "If you use sets here, you can just use subtraction to pull out the disabled hooks;  _COMMON_HOOKS\u003dset([.....]) then \n\nhooks_for_project \u003d _COMMON_HOOKS - disabled_hooks\n\nand union to add in the _PROJECT_SPECIFIC hooks",
+      "revId": "a98d945a6e88d336475f432c78525c6febde9a43",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}

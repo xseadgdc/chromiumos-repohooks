@@ -161,6 +161,10 @@ def _get_commit_desc(commit):
   """Returns the full commit message of a commit."""
   return _run_command(['git', 'log', '--format=%s%n%n%b', commit + '^!'])
 
+def _get_remote():
+  """Returns the remote reference."""
+  cmd = ['git', 'remote']
+  return _run_command(cmd)
 
 # Common Hooks
 
@@ -235,6 +239,28 @@ def _check_no_tabs(project, commit):
   if errors:
     return HookFailure('Found a tab character in:', errors)
 
+
+def _check_no_sensitive_words(project, commit):
+  """Checks that there is no sensitive words in commit."""
+  remote = _get_remote()
+  if remote == 'cros-internal':
+    return
+  # TODO(hungte) Fetch the keyword database from a private repository so every
+  # developers can share it.
+  database_file = os.path.join(_get_hooks_dir(), 'sensitive.txt')
+  if not os.path.exists(database_file):
+    return
+  diff = _get_diff(commit)
+  with open(database_file) as database:
+    keyword_list = database.read().split()
+    found_list = []
+    for keyword in keyword_list:
+      # Compare everything in case-insensitive. Also match keywords with extra
+      # numbers in postfix.
+      if re.search(r'\b' + re.escape(keyword) + r'\d*\b', diff, re.IGNORECASE):
+        found_list.append(keyword)
+  if found_list:
+    return HookFailure('Found sensitive keyword(s): ' + ', '.join(found_list))
 
 def _check_change_has_test_field(project, commit):
   """Check for a non-empty 'TEST=' field in the commit message."""
@@ -318,6 +344,7 @@ def _run_json_check(project, commit):
 COMMON_HOOKS = [_check_change_has_bug_field,
                 _check_change_has_test_field,
                 _check_change_has_proper_changeid,
+                _check_no_sensitive_words,
                 _check_no_stray_whitespace,
                 _check_no_long_lines,
                 _check_license,

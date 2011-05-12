@@ -2,6 +2,23 @@
   "comments": [
     {
       "key": {
+        "uuid": "AAAAB3///yI\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 253,
+      "author": {
+        "id": 1000176
+      },
+      "writtenOn": "2011-05-12T18:57:36Z",
+      "side": 1,
+      "message": "The _get_diff() name is a little confusing since it also gets you the commit desc.  Maybe we can format the \u0027git show\u0027 with --pretty\u003dformat:\"\", and then call _get_commit_desc() for the commit msg?",
+      "revId": "77427edfc97fd6636133e158fb7f795a4e1f7fe3",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAAB3///50\u003d",
         "filename": "pre-upload.py",
         "patchSetId": 2

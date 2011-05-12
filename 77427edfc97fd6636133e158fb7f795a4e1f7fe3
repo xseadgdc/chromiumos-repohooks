@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "AAAAB3///t8\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 243,
+      "author": {
+        "id": 1000176
+      },
+      "writtenOn": "2011-05-12T21:15:18Z",
+      "side": 1,
+      "message": "In my change http://gerrit.chromium.org/gerrit/#change,740 (under review) I am using ConfigParser to parse the PRESUBMIT.cfg file, so it should be easy to add a new section for keywords.",
+      "parentUuid": "AAAAB3///yA\u003d",
+      "revId": "77427edfc97fd6636133e158fb7f795a4e1f7fe3",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAAB3///yI\u003d",
         "filename": "pre-upload.py",
         "patchSetId": 2

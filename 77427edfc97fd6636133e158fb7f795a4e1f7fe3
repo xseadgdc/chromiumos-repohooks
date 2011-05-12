@@ -2,6 +2,40 @@
   "comments": [
     {
       "key": {
+        "uuid": "AAAAB3///50\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 255,
+      "author": {
+        "id": 1000072
+      },
+      "writtenOn": "2011-05-12T16:39:33Z",
+      "side": 1,
+      "message": "How about one keyword per line instead? That way you can handle spaces.\n\nSo:\n\ndatabase.read().splitlines()",
+      "revId": "77427edfc97fd6636133e158fb7f795a4e1f7fe3",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAB3///54\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 260,
+      "author": {
+        "id": 1000072
+      },
+      "writtenOn": "2011-05-12T16:39:33Z",
+      "side": 1,
+      "message": "What is the r\u0027\\b\u0027 in the front for?\nWhat is the r\u0027\\d*\\b\u0027 at the end for?\nWhy not just re.search(re.escape(keyword), ...)?\nWhy not allow regular expression?",
+      "revId": "77427edfc97fd6636133e158fb7f795a4e1f7fe3",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAAB3///6c\u003d",
         "filename": "pre-upload.py",
         "patchSetId": 2

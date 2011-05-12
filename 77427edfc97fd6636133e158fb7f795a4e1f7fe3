@@ -2,6 +2,23 @@
   "comments": [
     {
       "key": {
+        "uuid": "AAAAB3///yA\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 243,
+      "author": {
+        "id": 1000001
+      },
+      "writtenOn": "2011-05-12T19:12:18Z",
+      "side": 1,
+      "message": "I would move the keyword database into the per repo PRESUBMIT.config so it can be seamlessly pull in checks for each repo public or private.",
+      "revId": "77427edfc97fd6636133e158fb7f795a4e1f7fe3",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAAB3///yI\u003d",
         "filename": "pre-upload.py",
         "patchSetId": 2

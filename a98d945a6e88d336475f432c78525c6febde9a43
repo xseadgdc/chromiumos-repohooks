@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "AAAAB3///0c\u003d",
+        "filename": "README",
+        "patchSetId": 4
+      },
+      "lineNbr": 19,
+      "author": {
+        "id": 1000176
+      },
+      "writtenOn": "2011-05-12T18:25:12Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "AAAAB3///64\u003d",
+      "revId": "a98d945a6e88d336475f432c78525c6febde9a43",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAAB3///6w\u003d",
         "filename": "pre-upload.py",
         "patchSetId": 4
@@ -36,6 +54,24 @@
     },
     {
       "key": {
+        "uuid": "AAAAB3///0g\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 359,
+      "author": {
+        "id": 1000176
+      },
+      "writtenOn": "2011-05-12T18:25:12Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "AAAAB3///6w\u003d",
+      "revId": "a98d945a6e88d336475f432c78525c6febde9a43",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAAB3///60\u003d",
         "filename": "pre-upload.py",
         "patchSetId": 4
@@ -47,6 +83,24 @@
       "writtenOn": "2011-05-12T14:31:27Z",
       "side": 1,
       "message": "If you use sets here, you can just use subtraction to pull out the disabled hooks;  _COMMON_HOOKS\u003dset([.....]) then \n\nhooks_for_project \u003d _COMMON_HOOKS - disabled_hooks\n\nand union to add in the _PROJECT_SPECIFIC hooks",
+      "revId": "a98d945a6e88d336475f432c78525c6febde9a43",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAB3///28\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 377,
+      "author": {
+        "id": 1000176
+      },
+      "writtenOn": "2011-05-12T18:25:12Z",
+      "side": 1,
+      "message": "Since sets are unordered, I\u0027m afraid the ordering of the hooks may change.  The ordering is not absolutely critical, but I\u0027d like it to be predictable for the user, and for certain groups of hooks (the commit msg checks and the source style checks) to be run together (so the error output shows up together).",
+      "parentUuid": "AAAAB3///60\u003d",
       "revId": "a98d945a6e88d336475f432c78525c6febde9a43",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false

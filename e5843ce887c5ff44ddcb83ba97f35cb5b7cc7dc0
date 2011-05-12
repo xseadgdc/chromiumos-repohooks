@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "AAAAB3///+U\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 346,
+      "author": {
+        "id": 1000176
+      },
+      "writtenOn": "2011-05-12T05:27:08Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "AAAABn//8UU\u003d",
+      "revId": "e5843ce887c5ff44ddcb83ba97f35cb5b7cc7dc0",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAABn//8UA\u003d",
         "filename": "pre-upload.py",
         "patchSetId": 2
@@ -30,6 +48,24 @@
       "writtenOn": "2011-05-12T02:42:42Z",
       "side": 1,
       "message": "Nit: Maybe rename to _get_project_hooks?",
+      "revId": "e5843ce887c5ff44ddcb83ba97f35cb5b7cc7dc0",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAB3///+Q\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 363,
+      "author": {
+        "id": 1000176
+      },
+      "writtenOn": "2011-05-12T05:27:08Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "AAAABn//8UA\u003d",
       "revId": "e5843ce887c5ff44ddcb83ba97f35cb5b7cc7dc0",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
@@ -53,6 +89,24 @@
     },
     {
       "key": {
+        "uuid": "AAAAB3///+M\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 377,
+      "author": {
+        "id": 1000176
+      },
+      "writtenOn": "2011-05-12T05:27:08Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "AAAABn//8UI\u003d",
+      "revId": "e5843ce887c5ff44ddcb83ba97f35cb5b7cc7dc0",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAABn//8T0\u003d",
         "filename": "pre-upload.py",
         "patchSetId": 2
@@ -64,6 +118,24 @@
       "writtenOn": "2011-05-12T02:42:42Z",
       "side": 1,
       "message": "Just thinking. The hooks might be easier to read/update if we make the dictionary a private global and put it prominently somewhere in the file.",
+      "revId": "e5843ce887c5ff44ddcb83ba97f35cb5b7cc7dc0",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAB3///+I\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 427,
+      "author": {
+        "id": 1000176
+      },
+      "writtenOn": "2011-05-12T05:27:08Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "AAAABn//8T0\u003d",
       "revId": "e5843ce887c5ff44ddcb83ba97f35cb5b7cc7dc0",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false

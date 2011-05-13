@@ -71,6 +71,24 @@
     },
     {
       "key": {
+        "uuid": "AAAAB3///ag\u003d",
+        "filename": "disable_cros_style_checks/PRESUBMIT.cfg",
+        "patchSetId": 8
+      },
+      "lineNbr": 4,
+      "author": {
+        "id": 1000025
+      },
+      "writtenOn": "2011-05-13T15:58:34Z",
+      "side": 1,
+      "message": "This is my fault; I suggested that Ryan use ConfigParser, and that requires this syntax",
+      "parentUuid": "AAAAB3///dw\u003d",
+      "revId": "08fa43352c7dd97998695c4d48b584c29c98b757",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAAB3///hk\u003d",
         "filename": "pre-upload.py",
         "patchSetId": 8
@@ -116,6 +134,24 @@
       "writtenOn": "2011-05-13T04:35:19Z",
       "side": 1,
       "message": "This is a strange way to print parsing errors.  Did you mean to print this?",
+      "revId": "08fa43352c7dd97998695c4d48b584c29c98b757",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAB3///ac\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 8
+      },
+      "lineNbr": 365,
+      "author": {
+        "id": 1000025
+      },
+      "writtenOn": "2011-05-13T15:58:34Z",
+      "side": 1,
+      "message": "Dangit.   I lost a comment there.  \nI believe that the ConfigParser.Error is nice and printable.",
+      "parentUuid": "AAAAB3///eY\u003d",
       "revId": "08fa43352c7dd97998695c4d48b584c29c98b757",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false

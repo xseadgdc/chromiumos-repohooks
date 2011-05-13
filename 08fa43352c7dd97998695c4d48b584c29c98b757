@@ -107,6 +107,42 @@
     },
     {
       "key": {
+        "uuid": "AAAAB3///Ts\u003d",
+        "filename": "disable_cros_style_checks/PRESUBMIT.cfg",
+        "patchSetId": 8
+      },
+      "lineNbr": 4,
+      "author": {
+        "id": 1000176
+      },
+      "writtenOn": "2011-05-13T18:17:03Z",
+      "side": 1,
+      "message": "You\u0027re right, we should have the True/False convention, so that it is extensible for the future.  What if I named the section [Hook Overrides]?",
+      "parentUuid": "AAAAB3///aA\u003d",
+      "revId": "08fa43352c7dd97998695c4d48b584c29c98b757",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAB3///U8\u003d",
+        "filename": "disable_cros_style_checks/PRESUBMIT.cfg",
+        "patchSetId": 8
+      },
+      "lineNbr": 4,
+      "author": {
+        "id": 1000176
+      },
+      "writtenOn": "2011-05-13T18:17:03Z",
+      "side": 1,
+      "message": "The version of ConfigParser in python 2.6 doesn\u0027t allow no-value options.",
+      "parentUuid": "AAAAB3///ag\u003d",
+      "revId": "08fa43352c7dd97998695c4d48b584c29c98b757",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAAB3///aU\u003d",
         "filename": "pre-upload.py",
         "patchSetId": 8
@@ -158,6 +194,24 @@
     },
     {
       "key": {
+        "uuid": "AAAAB3///VQ\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 8
+      },
+      "lineNbr": 357,
+      "author": {
+        "id": 1000176
+      },
+      "writtenOn": "2011-05-13T18:17:03Z",
+      "side": 1,
+      "message": "Good point.",
+      "parentUuid": "AAAAB3///hc\u003d",
+      "revId": "08fa43352c7dd97998695c4d48b584c29c98b757",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAAB3///eY\u003d",
         "filename": "pre-upload.py",
         "patchSetId": 8
@@ -186,6 +240,24 @@
       "writtenOn": "2011-05-13T15:58:34Z",
       "side": 1,
       "message": "Dangit.   I lost a comment there.  \nI believe that the ConfigParser.Error is nice and printable.",
+      "parentUuid": "AAAAB3///eY\u003d",
+      "revId": "08fa43352c7dd97998695c4d48b584c29c98b757",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAB3///Vg\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 8
+      },
+      "lineNbr": 365,
+      "author": {
+        "id": 1000176
+      },
+      "writtenOn": "2011-05-13T18:17:03Z",
+      "side": 1,
+      "message": "Woops, that\u0027s debugging output I forgot to remove.  It should just silently return a null set.  Since a lot of projects will not run with config files, I don\u0027t want them to be constantly warned about it.",
       "parentUuid": "AAAAB3///eY\u003d",
       "revId": "08fa43352c7dd97998695c4d48b584c29c98b757",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",

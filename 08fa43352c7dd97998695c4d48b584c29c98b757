@@ -19,6 +19,58 @@
     },
     {
       "key": {
+        "uuid": "AAAAB3///ds\u003d",
+        "filename": "README",
+        "patchSetId": 8
+      },
+      "lineNbr": 6,
+      "author": {
+        "id": 1000107
+      },
+      "writtenOn": "2011-05-13T04:35:19Z",
+      "side": 1,
+      "message": "Agree.",
+      "parentUuid": "AAAAB3///hM\u003d",
+      "revId": "08fa43352c7dd97998695c4d48b584c29c98b757",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAB3///do\u003d",
+        "filename": "README",
+        "patchSetId": 8
+      },
+      "lineNbr": 13,
+      "author": {
+        "id": 1000107
+      },
+      "writtenOn": "2011-05-13T04:35:19Z",
+      "side": 1,
+      "message": "Awkward that these hints are also in the python file.  Seems like one of the two sets of hints will get out of date.  Can one reference the other?",
+      "revId": "08fa43352c7dd97998695c4d48b584c29c98b757",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAB3///dw\u003d",
+        "filename": "disable_cros_style_checks/PRESUBMIT.cfg",
+        "patchSetId": 8
+      },
+      "lineNbr": 4,
+      "author": {
+        "id": 1000107
+      },
+      "writtenOn": "2011-05-13T04:35:19Z",
+      "side": 1,
+      "message": "optional nit: I\u0027m not in love with this syntax, but won\u0027t force it.  Reading the file I\u0027d expect there to be some sort of value.",
+      "revId": "08fa43352c7dd97998695c4d48b584c29c98b757",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAAB3///hk\u003d",
         "filename": "pre-upload.py",
         "patchSetId": 8
@@ -53,6 +105,23 @@
     },
     {
       "key": {
+        "uuid": "AAAAB3///eY\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 8
+      },
+      "lineNbr": 365,
+      "author": {
+        "id": 1000107
+      },
+      "writtenOn": "2011-05-13T04:35:19Z",
+      "side": 1,
+      "message": "This is a strange way to print parsing errors.  Did you mean to print this?",
+      "revId": "08fa43352c7dd97998695c4d48b584c29c98b757",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAAB3///hg\u003d",
         "filename": "pre-upload.py",
         "patchSetId": 8
@@ -64,6 +133,40 @@
       "writtenOn": "2011-05-13T01:57:01Z",
       "side": 1,
       "message": "return  set(_DISABLE_FLAGS.iterkeys()).intersection(requested_flags)\n?",
+      "revId": "08fa43352c7dd97998695c4d48b584c29c98b757",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAB3///eQ\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 8
+      },
+      "lineNbr": 380,
+      "author": {
+        "id": 1000107
+      },
+      "writtenOn": "2011-05-13T04:35:19Z",
+      "side": 1,
+      "message": "nit: hooks_dict is not an arg.\n\noptional nit: Add \"Returns\".",
+      "revId": "08fa43352c7dd97998695c4d48b584c29c98b757",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAB3///eI\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 8
+      },
+      "lineNbr": 385,
+      "author": {
+        "id": 1000107
+      },
+      "writtenOn": "2011-05-13T04:35:19Z",
+      "side": 1,
+      "message": "optional alternate syntax:\n\nhooks_for_project \u003d [hook for hook in _COMMON_HOOKS if hook not in disabled_hooks]",
       "revId": "08fa43352c7dd97998695c4d48b584c29c98b757",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false

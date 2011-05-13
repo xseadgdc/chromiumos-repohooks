@@ -89,6 +89,24 @@
     },
     {
       "key": {
+        "uuid": "AAAAB3///aA\u003d",
+        "filename": "disable_cros_style_checks/PRESUBMIT.cfg",
+        "patchSetId": 8
+      },
+      "lineNbr": 4,
+      "author": {
+        "id": 1000107
+      },
+      "writtenOn": "2011-05-13T16:03:07Z",
+      "side": 1,
+      "message": "I think you can use ConfigParser and still have a nicer syntax, right?  I\u0027d rather:\n\n[StyleChecks]\nstray_whitespace_check: False\nlong_line_check: False\ncros_license_check: False\ntab_check: False\n\n...if something is unspecified, it\u0027s enabled/disabled by whatever the default is.\n\n...then, you can have \"generic\" checks that are disabled by default and then enabled by some projects (by saying check_name: True).",
+      "parentUuid": "AAAAB3///ag\u003d",
+      "revId": "08fa43352c7dd97998695c4d48b584c29c98b757",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAAB3///hk\u003d",
         "filename": "pre-upload.py",
         "patchSetId": 8

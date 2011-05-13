@@ -107,6 +107,23 @@
     },
     {
       "key": {
+        "uuid": "AAAAB3///aU\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 8
+      },
+      "lineNbr": 322,
+      "author": {
+        "id": 1000072
+      },
+      "writtenOn": "2011-05-13T16:04:27Z",
+      "side": 1,
+      "message": "Nit: You use one space after the comments below but not here.",
+      "revId": "08fa43352c7dd97998695c4d48b584c29c98b757",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAAB3///hk\u003d",
         "filename": "pre-upload.py",
         "patchSetId": 8
@@ -210,6 +227,23 @@
     },
     {
       "key": {
+        "uuid": "AAAAB3///aI\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 8
+      },
+      "lineNbr": 382,
+      "author": {
+        "id": 1000072
+      },
+      "writtenOn": "2011-05-13T16:04:27Z",
+      "side": 1,
+      "message": "Maybe just calls this hooks. Its obvious that these are the hooks for the project.",
+      "revId": "08fa43352c7dd97998695c4d48b584c29c98b757",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAAB3///eI\u003d",
         "filename": "pre-upload.py",
         "patchSetId": 8
@@ -221,6 +255,23 @@
       "writtenOn": "2011-05-13T04:35:19Z",
       "side": 1,
       "message": "optional alternate syntax:\n\nhooks_for_project \u003d [hook for hook in _COMMON_HOOKS if hook not in disabled_hooks]",
+      "revId": "08fa43352c7dd97998695c4d48b584c29c98b757",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAB3///aE\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 8
+      },
+      "lineNbr": 390,
+      "author": {
+        "id": 1000072
+      },
+      "writtenOn": "2011-05-13T16:04:27Z",
+      "side": 1,
+      "message": "Optional syntax:\n\nhooks_for_project +\u003d _PROJECT_SPECIFIC_HOOKS[project]",
       "revId": "08fa43352c7dd97998695c4d48b584c29c98b757",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false

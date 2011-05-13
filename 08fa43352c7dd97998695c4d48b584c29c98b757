@@ -1,0 +1,106 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAAB3///hM\u003d",
+        "filename": "README",
+        "patchSetId": 8
+      },
+      "lineNbr": 6,
+      "author": {
+        "id": 1000025
+      },
+      "writtenOn": "2011-05-13T01:57:01Z",
+      "side": 1,
+      "message": "While it\u0027s technically possible to not commit the pre-upload hooks, I don\u0027t think we should even mention the possibility; these aren\u0027t personal preferences; they\u0027re rules we want to (loosely, reasonably) enforce",
+      "revId": "08fa43352c7dd97998695c4d48b584c29c98b757",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAB3///hk\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 8
+      },
+      "lineNbr": 334,
+      "author": {
+        "id": 1000025
+      },
+      "writtenOn": "2011-05-13T01:57:01Z",
+      "side": 1,
+      "message": "Nit.  Dictionary",
+      "revId": "08fa43352c7dd97998695c4d48b584c29c98b757",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAB3///hc\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 8
+      },
+      "lineNbr": 357,
+      "author": {
+        "id": 1000025
+      },
+      "writtenOn": "2011-05-13T01:57:01Z",
+      "side": 1,
+      "message": "If we run after the chdir to the project\u0027s root, then we don\u0027t have to duplicate this code.",
+      "revId": "08fa43352c7dd97998695c4d48b584c29c98b757",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAB3///hg\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 8
+      },
+      "lineNbr": 368,
+      "author": {
+        "id": 1000025
+      },
+      "writtenOn": "2011-05-13T01:57:01Z",
+      "side": 1,
+      "message": "return  set(_DISABLE_FLAGS.iterkeys()).intersection(requested_flags)\n?",
+      "revId": "08fa43352c7dd97998695c4d48b584c29c98b757",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAB3///hY\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 8
+      },
+      "lineNbr": 405,
+      "author": {
+        "id": 1000025
+      },
+      "writtenOn": "2011-05-13T01:57:01Z",
+      "side": 1,
+      "message": "If you move this into the loop that calls this, then you won\u0027t have to duplicate this code when you try to find the hooks for the project.",
+      "revId": "08fa43352c7dd97998695c4d48b584c29c98b757",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAB3///hU\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 8
+      },
+      "lineNbr": 439,
+      "author": {
+        "id": 1000025
+      },
+      "writtenOn": "2011-05-13T01:57:01Z",
+      "side": 1,
+      "message": "Nitty nit:  not sure you need this variable anymore",
+      "revId": "08fa43352c7dd97998695c4d48b584c29c98b757",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}

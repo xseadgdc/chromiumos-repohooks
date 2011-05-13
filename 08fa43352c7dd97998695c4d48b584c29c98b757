@@ -54,6 +54,24 @@
     },
     {
       "key": {
+        "uuid": "AAAAB3///TY\u003d",
+        "filename": "README",
+        "patchSetId": 8
+      },
+      "lineNbr": 13,
+      "author": {
+        "id": 1000176
+      },
+      "writtenOn": "2011-05-13T18:21:44Z",
+      "side": 1,
+      "message": "I will remove the \u0027repo upload .\u0027 hint from this file, and keep it in the python file.  I\u0027ll remove the \u0027repo sync chromiumos/repohooks\u0027 from the python file and replace it with a reference to this file.",
+      "parentUuid": "AAAAB3///do\u003d",
+      "revId": "08fa43352c7dd97998695c4d48b584c29c98b757",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAAB3///dw\u003d",
         "filename": "disable_cros_style_checks/PRESUBMIT.cfg",
         "patchSetId": 8

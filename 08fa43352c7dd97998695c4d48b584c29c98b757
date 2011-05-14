@@ -37,6 +37,24 @@
     },
     {
       "key": {
+        "uuid": "AAAAB3///CQ\u003d",
+        "filename": "README",
+        "patchSetId": 8
+      },
+      "lineNbr": 6,
+      "author": {
+        "id": 1000176
+      },
+      "writtenOn": "2011-05-14T01:09:01Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "AAAAB3///ds\u003d",
+      "revId": "08fa43352c7dd97998695c4d48b584c29c98b757",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAAB3///do\u003d",
         "filename": "README",
         "patchSetId": 8
@@ -178,6 +196,24 @@
     },
     {
       "key": {
+        "uuid": "AAAAB3///Ko\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 8
+      },
+      "lineNbr": 322,
+      "author": {
+        "id": 1000176
+      },
+      "writtenOn": "2011-05-14T01:09:01Z",
+      "side": 1,
+      "message": "Made the other comments have no space after.",
+      "parentUuid": "AAAAB3///aU\u003d",
+      "revId": "08fa43352c7dd97998695c4d48b584c29c98b757",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAAB3///hk\u003d",
         "filename": "pre-upload.py",
         "patchSetId": 8
@@ -189,6 +225,24 @@
       "writtenOn": "2011-05-13T01:57:01Z",
       "side": 1,
       "message": "Nit.  Dictionary",
+      "revId": "08fa43352c7dd97998695c4d48b584c29c98b757",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAB3///Kk\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 8
+      },
+      "lineNbr": 334,
+      "author": {
+        "id": 1000176
+      },
+      "writtenOn": "2011-05-14T01:09:01Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "AAAAB3///hk\u003d",
       "revId": "08fa43352c7dd97998695c4d48b584c29c98b757",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
@@ -300,6 +354,42 @@
     },
     {
       "key": {
+        "uuid": "AAAAB3///Hs\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 8
+      },
+      "lineNbr": 368,
+      "author": {
+        "id": 1000176
+      },
+      "writtenOn": "2011-05-14T01:09:01Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "AAAAB3///hg\u003d",
+      "revId": "08fa43352c7dd97998695c4d48b584c29c98b757",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAB3///Cs\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 8
+      },
+      "lineNbr": 368,
+      "author": {
+        "id": 1000176
+      },
+      "writtenOn": "2011-05-14T01:09:01Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "AAAAB3///hg\u003d",
+      "revId": "08fa43352c7dd97998695c4d48b584c29c98b757",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAAB3///eQ\u003d",
         "filename": "pre-upload.py",
         "patchSetId": 8
@@ -311,6 +401,42 @@
       "writtenOn": "2011-05-13T04:35:19Z",
       "side": 1,
       "message": "nit: hooks_dict is not an arg.\n\noptional nit: Add \"Returns\".",
+      "revId": "08fa43352c7dd97998695c4d48b584c29c98b757",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAB3///Co\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 8
+      },
+      "lineNbr": 380,
+      "author": {
+        "id": 1000176
+      },
+      "writtenOn": "2011-05-14T01:09:01Z",
+      "side": 1,
+      "message": "The first line specifies the return type.",
+      "parentUuid": "AAAAB3///eQ\u003d",
+      "revId": "08fa43352c7dd97998695c4d48b584c29c98b757",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAB3///Ho\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 8
+      },
+      "lineNbr": 380,
+      "author": {
+        "id": 1000176
+      },
+      "writtenOn": "2011-05-14T01:09:01Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "AAAAB3///eQ\u003d",
       "revId": "08fa43352c7dd97998695c4d48b584c29c98b757",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
@@ -334,6 +460,42 @@
     },
     {
       "key": {
+        "uuid": "AAAAB3///HI\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 8
+      },
+      "lineNbr": 382,
+      "author": {
+        "id": 1000176
+      },
+      "writtenOn": "2011-05-14T01:09:01Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "AAAAB3///aI\u003d",
+      "revId": "08fa43352c7dd97998695c4d48b584c29c98b757",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAB3///Ck\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 8
+      },
+      "lineNbr": 382,
+      "author": {
+        "id": 1000176
+      },
+      "writtenOn": "2011-05-14T01:09:01Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "AAAAB3///aI\u003d",
+      "revId": "08fa43352c7dd97998695c4d48b584c29c98b757",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAAB3///eI\u003d",
         "filename": "pre-upload.py",
         "patchSetId": 8
@@ -345,6 +507,42 @@
       "writtenOn": "2011-05-13T04:35:19Z",
       "side": 1,
       "message": "optional alternate syntax:\n\nhooks_for_project \u003d [hook for hook in _COMMON_HOOKS if hook not in disabled_hooks]",
+      "revId": "08fa43352c7dd97998695c4d48b584c29c98b757",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAB3///Cg\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 8
+      },
+      "lineNbr": 385,
+      "author": {
+        "id": 1000176
+      },
+      "writtenOn": "2011-05-14T01:09:01Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "AAAAB3///eI\u003d",
+      "revId": "08fa43352c7dd97998695c4d48b584c29c98b757",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAB3///HM\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 8
+      },
+      "lineNbr": 385,
+      "author": {
+        "id": 1000176
+      },
+      "writtenOn": "2011-05-14T01:09:01Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "AAAAB3///eI\u003d",
       "revId": "08fa43352c7dd97998695c4d48b584c29c98b757",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
@@ -385,6 +583,42 @@
     },
     {
       "key": {
+        "uuid": "AAAAB3///Cc\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 8
+      },
+      "lineNbr": 405,
+      "author": {
+        "id": 1000176
+      },
+      "writtenOn": "2011-05-14T01:09:01Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "AAAAB3///hY\u003d",
+      "revId": "08fa43352c7dd97998695c4d48b584c29c98b757",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAB3///HU\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 8
+      },
+      "lineNbr": 405,
+      "author": {
+        "id": 1000176
+      },
+      "writtenOn": "2011-05-14T01:09:01Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "AAAAB3///hY\u003d",
+      "revId": "08fa43352c7dd97998695c4d48b584c29c98b757",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAAB3///hU\u003d",
         "filename": "pre-upload.py",
         "patchSetId": 8
@@ -396,6 +630,42 @@
       "writtenOn": "2011-05-13T01:57:01Z",
       "side": 1,
       "message": "Nitty nit:  not sure you need this variable anymore",
+      "revId": "08fa43352c7dd97998695c4d48b584c29c98b757",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAB3///HQ\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 8
+      },
+      "lineNbr": 439,
+      "author": {
+        "id": 1000176
+      },
+      "writtenOn": "2011-05-14T01:09:01Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "AAAAB3///hU\u003d",
+      "revId": "08fa43352c7dd97998695c4d48b584c29c98b757",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAB3///CY\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 8
+      },
+      "lineNbr": 439,
+      "author": {
+        "id": 1000176
+      },
+      "writtenOn": "2011-05-14T01:09:01Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "AAAAB3///hU\u003d",
       "revId": "08fa43352c7dd97998695c4d48b584c29c98b757",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false

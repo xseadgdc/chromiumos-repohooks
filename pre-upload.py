@@ -11,6 +11,7 @@ import subprocess
 from errors import (VerifyException, HookFailure, PrintErrorForProject,
                     PrintErrorsForCommit)
 
+# TESTINGTESTINGTESTING
 
 COMMON_INCLUDED_PATHS = [
   # C++ and friends

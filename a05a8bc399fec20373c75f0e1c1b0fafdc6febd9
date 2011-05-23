@@ -16,6 +16,24 @@
       "revId": "a05a8bc399fec20373c75f0e1c1b0fafdc6febd9",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAADH//9bc\u003d",
+        "filename": ".gitignore",
+        "patchSetId": 1
+      },
+      "lineNbr": 3,
+      "author": {
+        "id": 1000107
+      },
+      "writtenOn": "2011-05-23T16:54:20Z",
+      "side": 1,
+      "message": "The 2nd line also makes it ignore emacs temporary files.  That seemed like a reasonable thing to do.  I\u0027ll update my commit message.",
+      "parentUuid": "AAAADH///zY\u003d",
+      "revId": "a05a8bc399fec20373c75f0e1c1b0fafdc6febd9",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }

@@ -16,6 +16,24 @@
       "revId": "0e595d938aea4ce4bda6fa86e91aba3ffd038e0a",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAADX///ck\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 254,
+      "author": {
+        "id": 1000064
+      },
+      "writtenOn": "2011-06-14T23:01:26Z",
+      "side": 1,
+      "message": "Actually, if we are going to modify the original bit of the regexp anyway, I\u0027d vote for (and upload) a change to simply require BUG\u003d (with no spaces).",
+      "parentUuid": "AAAADX///ds\u003d",
+      "revId": "0e595d938aea4ce4bda6fa86e91aba3ffd038e0a",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }

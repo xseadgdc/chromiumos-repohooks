@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAADX///ds\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 254,
+      "author": {
+        "id": 1000176
+      },
+      "writtenOn": "2011-06-14T22:52:54Z",
+      "side": 1,
+      "message": "The \u0027\\s*\u0027 test after the \u0027\u003d\u0027 sign will capture newlines too, so you could match \"BUG\u003d\\n\\n chromium-os:99999\".  I\u0027m not sure if Gerrit will like that.\n\nWe can avoid that by using \u0027[ \\t]*\u0027 - i.e., capture only spaces and tabs.",
+      "revId": "0e595d938aea4ce4bda6fa86e91aba3ffd038e0a",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAADX///Y8\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 245,
+      "author": {
+        "id": 1000176
+      },
+      "writtenOn": "2011-06-15T00:37:28Z",
+      "side": 1,
+      "message": "One more nit - the [^\\n]* field can be removed.",
+      "revId": "bf9dadcbc2e0a88ad6b2a3341f699f3991301025",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAADn//4MA\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 254,
+      "author": {
+        "id": 1000295
+      },
+      "writtenOn": "2011-07-07T00:50:59Z",
+      "side": 1,
+      "message": "This is very restrictive, why is it needed ? It\u0027s common to refer to other trackers (e.g. chromium), or several bugs at once (with a comma), or even give a description of the bug there.",
+      "revId": "c288ca28b18f9c624bd779377973edc53aa81b31",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}

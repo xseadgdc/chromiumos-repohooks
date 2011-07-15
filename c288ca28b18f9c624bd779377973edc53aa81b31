@@ -16,6 +16,24 @@
       "revId": "c288ca28b18f9c624bd779377973edc53aa81b31",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAADn//0ZQ\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 254,
+      "author": {
+        "id": 1000064
+      },
+      "writtenOn": "2011-07-15T19:48:11Z",
+      "side": 1,
+      "message": "The previous regexp was too loose and allowed any string to be entered.  To make this field more useful this CL now simply requires the format be such that a tool could parse it and reasonably locate a bug # in a specific tracker.  \n\nThis regexp only requires that one occurrence of sometracker:NNNN be present.  Multiples are allowed.\n\nFeel free to enhance further.  CLs welcome.",
+      "parentUuid": "AAAADn//4MA\u003d",
+      "revId": "c288ca28b18f9c624bd779377973edc53aa81b31",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }

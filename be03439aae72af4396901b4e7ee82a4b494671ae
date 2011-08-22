@@ -16,6 +16,24 @@
       "revId": "be03439aae72af4396901b4e7ee82a4b494671ae",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAEH//7YY\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 311,
+      "author": {
+        "id": 1000056
+      },
+      "writtenOn": "2011-08-22T23:18:33Z",
+      "side": 1,
+      "message": "Yah, that seems better, I\u0027ll update the patch.  Where does the description say that?  The original one did, but the new one doesn\u0027t unless I\u0027m missing something.",
+      "parentUuid": "AAAAEH//7bM\u003d",
+      "revId": "be03439aae72af4396901b4e7ee82a4b494671ae",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }

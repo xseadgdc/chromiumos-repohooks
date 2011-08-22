@@ -34,6 +34,24 @@
       "revId": "be03439aae72af4396901b4e7ee82a4b494671ae",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAEH//7Xk\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 311,
+      "author": {
+        "id": 1000039
+      },
+      "writtenOn": "2011-08-22T23:30:56Z",
+      "side": 1,
+      "message": "Ah, I looked at the description in the original review request email, sorry!",
+      "parentUuid": "AAAAEH//7YY\u003d",
+      "revId": "be03439aae72af4396901b4e7ee82a4b494671ae",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }

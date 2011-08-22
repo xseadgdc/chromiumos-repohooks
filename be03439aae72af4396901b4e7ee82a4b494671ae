@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAAEH//7bM\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 311,
+      "author": {
+        "id": 1000039
+      },
+      "writtenOn": "2011-08-22T22:35:58Z",
+      "side": 1,
+      "message": "it\u0027s not a big deal and a small code duplication, but in general I would suggest refactoring it differently:\n\nvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv\ndef _run_checkpatch(project, commit, extra_param\u003d\u0027\u0027):\n\t  \"\"\"Runs checkpatch.pl on the given project\"\"\"\n \t  hooks_dir \u003d _get_hooks_dir()\n\t  cmd \u003d [\u0027%s/checkpatch.pl\u0027 % hooks_dir, extra_param, \u0027-\u0027]\n          p \u003d subprocess.Popen(cmd, stdin\u003dsubprocess.PIPE, stdout\u003dsubprocess.PIPE)\n\t  output \u003d p.communicate(_get_diff(commit))[0]\n\t  if p.returncode:\n  \t       return HookFailure(\u0027checkpatch.pl errors/warnings\\n\\n\u0027 + output)\n\n\ndef _run_checkpatch_no_tree(project, commit):\n    _run_checkpatch(project, commit, extra_param\u003d\u0027--no-tree\u0027):\n^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n \nAlso,  I am not quite following -- the CL description mentions that the change applies to both u-boot and kernel, but the code seems to be using it for u-boot only.",
+      "revId": "be03439aae72af4396901b4e7ee82a4b494671ae",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}

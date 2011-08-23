@@ -1,0 +1,7 @@
+Code-Review+2: Vadim Bendebury <vbendeb@chromium.org>
+Verified+1: Anton Staaf <robotboy@chromium.org>
+Submitted-by: Anton Staaf <robotboy@chromium.org>
+Submitted-at: Tue, 23 Aug 2011 10:09:12 -0700
+Reviewed-on: http://gerrit.chromium.org/gerrit/6403
+Project: chromiumos/repohooks
+Branch: refs/heads/master

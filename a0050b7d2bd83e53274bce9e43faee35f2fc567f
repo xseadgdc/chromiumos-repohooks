@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAAFn//vcA\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 223,
+      "author": {
+        "id": 1000176
+      },
+      "writtenOn": "2011-10-20T18:29:02Z",
+      "side": 1,
+      "message": "Since you are disabling the check for the entire repo (vs individual files), you can put a PRESUBMIT.config file in your repo root.  Follow the instructions in repohooks/disable_cros_style_checks.\n\nAnd yes, I realize this should\u0027ve been done for src/third_party/u-boot as well...",
+      "revId": "a0050b7d2bd83e53274bce9e43faee35f2fc567f",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}

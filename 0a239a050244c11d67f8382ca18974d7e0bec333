@@ -34,6 +34,24 @@
       "revId": "0a239a050244c11d67f8382ca18974d7e0bec333",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAF3///sM\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 46,
+      "author": {
+        "id": 1000649
+      },
+      "writtenOn": "2011-10-26T21:44:47Z",
+      "side": 1,
+      "message": "portage-stable is missed by this; but yes that anchoring should work.\n\nWhen we get per repo controls, than we should shift it just into those ebuild repos.",
+      "parentUuid": "AAAAFn//tEI\u003d",
+      "revId": "0a239a050244c11d67f8382ca18974d7e0bec333",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }

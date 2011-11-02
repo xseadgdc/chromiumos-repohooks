@@ -4,6 +4,7 @@
 
 import ConfigParser
 import json
+import optparse
 import os
 import re
 import sys
@@ -58,8 +59,7 @@ def _run_command(cmd):
 
 def _get_hooks_dir():
   """Returns the absolute path to the repohooks directory."""
-  cmd = ['repo', 'forall', 'chromiumos/repohooks', '-c', 'pwd']
-  return _run_command(cmd).strip()
+  return os.path.abspath(os.path.dirname(__file__))
 
 
 def _match_regex_list(subject, expressions):
@@ -402,16 +402,20 @@ def _get_project_hooks(project):
   return hooks
 
 
-def _run_project_hooks(project):
+def _run_project_hooks(project, proj_dir=None):
   """For each project run its project specific hook from the hooks dictionary.
 
   Args:
     project: name of project to run hooks for.
+    proj_dir: If non-None, this is the directory the project is in.  If None,
+        we'll ask repo.
 
   Returns:
     Boolean value of whether any errors were ecountered while running the hooks.
   """
-  proj_dir = _run_command(['repo', 'forall', project, '-c', 'pwd']).strip()
+  if not proj_dir:
+    proj_dir = _run_command(['repo', 'forall', project, '-c', 'pwd']).strip()
+
   pwd = os.getcwd()
   # hooks assume they are run from the root of the project
   os.chdir(proj_dir)
@@ -458,5 +462,36 @@ def main(project_list, **kwargs):
     sys.exit(1)
 
 
+# When you're running the hooks directly (not through repo),
+# this will be used.
+def direct_main():
+  """Run hooks directly (outside of the context of repo)."""
+  prog_name = os.path.basename(sys.argv[0])
+  desc = "Run Chromium OS pre-upload hooks on changes compared to upstream."
+  parser = optparse.OptionParser(description=desc)
+
+  parser.add_option('--project', default=None,
+                    help='The Chrome OS project name.  This is used to '
+                    'customize which hooks get run.  Examples: %s' %
+                    ', '.join(repr(x)
+                              for x in _PROJECT_SPECIFIC_HOOKS.iterkeys()))
+  parser.add_option('--dir', default='.',
+                    help='The directory to run hooks on; default is cwd')
+
+  opts, args = parser.parse_args()
+  if args:
+    print >>sys.stderr, '%s: error: Unexpected argument(s): %s' % (
+      prog_name, ', '.join(args))
+    sys.exit(1)
+
+  if not opts.project:
+    print >>sys.stderr, '%s: error: You must specify a project' % prog_name
+    sys.exit(1)
+
+  found_error = _run_project_hooks(opts.project, os.path.abspath(opts.dir))
+  if found_error:
+    sys.exit(1)
+
+
 if __name__ == '__main__':
-  main()
+  direct_main()

@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAAGH//9JU\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 479,
+      "author": {
+        "id": 1000072
+      },
+      "writtenOn": "2011-11-02T23:26:49Z",
+      "side": 1,
+      "message": "Have you considered avoiding these options altogether and just deriving the project from git config and always assuming cwd. I suspect that 95% of the time you just want to use cwd.",
+      "revId": "f7785fa15da95f358114e49cf18f8cb6aa4ed78f",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}

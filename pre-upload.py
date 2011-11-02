@@ -4,6 +4,7 @@
 
 import ConfigParser
 import json
+import optparse
 import os
 import re
 import sys
@@ -51,15 +52,15 @@ _CONFIG_FILE = 'PRESUBMIT.cfg'
 # General Helpers
 
 
-def _run_command(cmd):
+def _run_command(cmd, cwd=None):
   """Executes the passed in command and returns raw stdout output."""
-  return subprocess.Popen(cmd, stdout=subprocess.PIPE).communicate()[0]
+  p = subprocess.Popen(cmd, stdout=subprocess.PIPE, cwd=cwd)
+  return p.communicate()[0]
 
 
 def _get_hooks_dir():
   """Returns the absolute path to the repohooks directory."""
-  cmd = ['repo', 'forall', 'chromiumos/repohooks', '-c', 'pwd']
-  return _run_command(cmd).strip()
+  return os.path.abspath(os.path.dirname(__file__))
 
 
 def _match_regex_list(subject, expressions):
@@ -404,16 +405,20 @@ def _get_project_hooks(project):
   return hooks
 
 
-def _run_project_hooks(project):
+def _run_project_hooks(project, proj_dir=None):
   """For each project run its project specific hook from the hooks dictionary.
 
   Args:
     project: name of project to run hooks for.
+    proj_dir: If non-None, this is the directory the project is in.  If None,
+        we'll ask repo.
 
   Returns:
     Boolean value of whether any errors were ecountered while running the hooks.
   """
-  proj_dir = _run_command(['repo', 'forall', project, '-c', 'pwd']).strip()
+  if proj_dir is None:
+    proj_dir = _run_command(['repo', 'forall', project, '-c', 'pwd']).strip()
+
   pwd = os.getcwd()
   # hooks assume they are run from the root of the project
   os.chdir(proj_dir)
@@ -441,6 +446,9 @@ def _run_project_hooks(project):
   os.chdir(pwd)
   return error_found
 
+def _identify_project(path):
+  return _run_command(['repo', 'forall', '.', '-c', 'echo ${REPO_PROJECT}'],
+    cwd=path).strip()
 
 # Main
 
@@ -460,5 +468,49 @@ def main(project_list, **kwargs):
     sys.exit(1)
 
 
+class BadInvocation(Exception):
+
+  def __init__(self, message):
+    self.message = message
+
+
+# When you're running the hooks directly (not through repo),
+# this will be used.
+def direct_main():
+  """Run hooks directly (outside of the context of repo)."""
+  prog_name = os.path.basename(sys.argv[0])
+  desc = "Run Chromium OS pre-upload hooks on changes compared to upstream."
+  parser = optparse.OptionParser(description=desc)
+
+  parser.add_option('--project', default=None,
+                    help='The project repo path to run.  For chromite this is '
+                    'chromiumos/chromite for example.')
+
+  opts, args = parser.parse_args()
+  proj_dir_override = None
+
+  if len(args) > 1:
+    raise BadInvocation("Only one path can be specified; was given %i" %
+      len(args))
+  elif opts.project:
+    if args:
+      proj_dir_override = args[0]
+  else:
+    target = '.'
+    if args:
+      target = args[0]
+    opts.project = _identify_project(target)
+    if not opts.project:
+      raise BadInvocation("couldn't identify the project of %s" % target)
+
+  found_error = _run_project_hooks(opts.project, proj_dir=proj_dir_override)
+  if found_error:
+    return 1
+  return 0
+
 if __name__ == '__main__':
-  main()
+  try:
+   sys.exit(direct_main())
+  except BadInvocation, e:
+   print >>sys.stderr, e.message
+   sys.exit(0)

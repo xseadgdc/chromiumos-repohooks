@@ -58,8 +58,13 @@ def _run_command(cmd):
 
 def _get_hooks_dir():
   """Returns the absolute path to the repohooks directory."""
-  cmd = ['repo', 'forall', 'chromiumos/repohooks', '-c', 'pwd']
-  return _run_command(cmd).strip()
+  try:
+    # Works when file is run on its own...
+    return os.path.abspath(os.path.dirname(__file__))
+  except NameError:
+    # Works when run through repo...
+    cmd = ['repo', 'forall', 'chromiumos/repohooks', '-c', 'pwd']
+    return _run_command(cmd).strip()
 
 
 def _match_regex_list(subject, expressions):
@@ -105,8 +110,11 @@ def _filter_files(files, include_list, exclude_list=[]):
 # Git Helpers
 
 
-def _get_upstream_branch():
-  """Returns the upstream tracking branch of the current branch.
+def _get_current_branch():
+  """Returns the name of the current branch.
+
+  Returns:
+    The name of the current branch.
 
   Raises:
     Error if there is no tracking branch
@@ -116,6 +124,17 @@ def _get_upstream_branch():
   if not current_branch:
     raise VerifyException('Need to be on a tracking branch')
 
+  return current_branch
+
+
+def _get_upstream_branch():
+  """Returns the upstream tracking branch of the current branch.
+
+  Raises:
+    Error if there is no tracking branch
+  """
+  current_branch = _get_current_branch()
+
   cfg_option = 'branch.' + current_branch + '.%s'
   full_upstream = _run_command(['git', 'config', cfg_option % 'merge']).strip()
   remote = _run_command(['git', 'config', cfg_option % 'remote']).strip()
@@ -123,6 +142,32 @@ def _get_upstream_branch():
     raise VerifyException('Need to be on a tracking branch')
 
   return full_upstream.replace('heads', 'remotes/' + remote)
+
+
+def _get_upstream_project():
+  """Returns project for the upstream tracking branch of the current branch.
+
+  Raises:
+    Error if there is no tracking branch
+  """
+  current_branch = _get_current_branch()
+
+  cfg_option = 'branch.' + current_branch + '.%s'
+  remote = _run_command(['git', 'config', cfg_option % 'remote']).strip()
+  url = _run_command(['git', 'config', 'remote.%s.url' % remote]).strip()
+  if not remote or not url:
+    raise VerifyException('Need to be on a tracking branch')
+
+  scheme, _, loc = url.partition('://')
+  if not scheme in ('http', 'ssh', 'git'):
+    raise VerifyException('Unexpected remote URL: %s' % url)
+
+  host, _, project = loc.partition('/')
+
+  if not (project.startswith('chromeos/') or project.startswith('chromiumos/')):
+    raise VerifyException('Unexpected project: %s' % project)
+
+  return project[:-len('.git')]
 
 
 def _get_diff(commit):
@@ -404,16 +449,20 @@ def _get_project_hooks(project):
   return hooks
 
 
-def _run_project_hooks(project):
+def _run_project_hooks(project, proj_dir=None):
   """For each project run its project specific hook from the hooks dictionary.
 
   Args:
     project: name of project to run hooks for.
+    proj_dir: If non-None, this is the directory the project is in.  If None,
+        we'll ask repo.
 
   Returns:
     Boolean value of whether any errors were ecountered while running the hooks.
   """
-  proj_dir = _run_command(['repo', 'forall', project, '-c', 'pwd']).strip()
+  if not proj_dir:
+    proj_dir = _run_command(['repo', 'forall', project, '-c', 'pwd']).strip()
+
   pwd = os.getcwd()
   # hooks assume they are run from the root of the project
   os.chdir(proj_dir)
@@ -460,5 +509,14 @@ def main(project_list, **kwargs):
     sys.exit(1)
 
 
+# When you're running the hooks directly (not through repo),
+# this will be used.
+def direct_main():
+  """Run hooks directly (outside of the context of repo)."""
+  found_error = _run_project_hooks(_get_upstream_project(), os.getcwd())
+  if found_error:
+    sys.exit(1)
+
+
 if __name__ == '__main__':
-  main()
+  direct_main()

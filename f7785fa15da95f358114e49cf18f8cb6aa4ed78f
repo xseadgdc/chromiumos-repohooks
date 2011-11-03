@@ -34,6 +34,24 @@
       "revId": "f7785fa15da95f358114e49cf18f8cb6aa4ed78f",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAGH//9Cc\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 479,
+      "author": {
+        "id": 1000107
+      },
+      "writtenOn": "2011-11-03T01:18:46Z",
+      "side": 1,
+      "message": "Hmmm, I\u0027m also not sure I can be 100% accurate on this.  Currently all of the repo \"remote fetch\" bases don\u0027t have any directory info on them.  ...but they could.\n\nSo the information that I can get from \"git config\" is the remote URL, like:\n\n remote.cros.url\u003dhttp://git.chromium.org/chromiumos/third_party/u-boot.git\n\nThe remote URL is made up of the \"remote fetch\" plus the project.  So right now, our remote fetch is usually: \"http://git.chromium.org\"\n...then, anything that comes after that is the project name.\n\n...but what if we made our remote fetch \"http://git.chromium.org/foo/bar\"?\n\nNow u-boot\u0027s URL would be: http://git.chromium.org/foo/bar/chromiumos/third_party/u-boot.git\n\n...realizing that the project name was just \"chromiumos/third_party/u-boot\" seems impossible outside the context of a repo checkout.\n\n...or am I just being paranoid?",
+      "parentUuid": "AAAAGH//9EM\u003d",
+      "revId": "f7785fa15da95f358114e49cf18f8cb6aa4ed78f",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }

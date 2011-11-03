@@ -16,6 +16,24 @@
       "revId": "f7785fa15da95f358114e49cf18f8cb6aa4ed78f",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAGH//9EM\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 479,
+      "author": {
+        "id": 1000107
+      },
+      "writtenOn": "2011-11-03T01:07:39Z",
+      "side": 1,
+      "message": "No, I hadn\u0027t thought about using \u0027git config\u0027.  Good call.  \n\nIf I understand correctly, this might be a little tricky, but should be possible.  We\u0027d want to look at what the current branch is tracking, then look at the URL for that.  ...then, we\u0027d want to grab just the \"project\" part of that URL.  \n\nIs there any quick magic for that, or should I start putting together the set of git commands to do this?",
+      "parentUuid": "AAAAGH//9JU\u003d",
+      "revId": "f7785fa15da95f358114e49cf18f8cb6aa4ed78f",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }

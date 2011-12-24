@@ -70,6 +70,24 @@
       "revId": "f7785fa15da95f358114e49cf18f8cb6aa4ed78f",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAGX//rGQ\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 479,
+      "author": {
+        "id": 1000649
+      },
+      "writtenOn": "2011-12-24T00:32:53Z",
+      "side": 1,
+      "message": "It\u0027s not safe to rely on this convention; we\u0027re literally moving the http access from git.chromium.org/ to git.chromium.org/git/ to work around backwards compat issues while enabling compatibility with recent repo versions.\n\noffhand, look at the output of repo forall some-repo -c \u0027env | grep REPO | sort -g\u0027\n\nYou can get both the remote path chunk for the project, and the local src pathway from vars there.",
+      "parentUuid": "AAAAGH//8vo\u003d",
+      "revId": "f7785fa15da95f358114e49cf18f8cb6aa4ed78f",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }

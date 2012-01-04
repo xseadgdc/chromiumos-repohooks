@@ -1,0 +1,140 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAAG3///HQ\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1000107
+      },
+      "writtenOn": "2012-01-04T00:02:59Z",
+      "side": 1,
+      "message": "Needed now that we\u0027re executable.",
+      "revId": "7cfcab2bdaef1fd9d4143626acb7a330a8680ce5",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAG3///HI\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 58,
+      "author": {
+        "id": 1000107
+      },
+      "writtenOn": "2012-01-04T00:02:59Z",
+      "side": 1,
+      "message": "Allow you need is just a pass here--no need for all of the message stuff; moved exceptions to the top, too.",
+      "revId": "7cfcab2bdaef1fd9d4143626acb7a330a8680ce5",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAG3///HE\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 71,
+      "author": {
+        "id": 1000107
+      },
+      "writtenOn": "2012-01-04T00:02:59Z",
+      "side": 1,
+      "message": "The stderr is kinda a hack, but allows us to silence stderr.  If you want another solution, let me know.",
+      "revId": "7cfcab2bdaef1fd9d4143626acb7a330a8680ce5",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAG3///G4\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 84,
+      "author": {
+        "id": 1000107
+      },
+      "writtenOn": "2012-01-04T00:02:59Z",
+      "side": 1,
+      "message": "I realized that this change was needed to get repo upload to work reliably.  It looks like __file__ doesn\u0027t get defined by repo.",
+      "revId": "7cfcab2bdaef1fd9d4143626acb7a330a8680ce5",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAG3///Gw\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 509,
+      "author": {
+        "id": 1000107
+      },
+      "writtenOn": "2012-01-04T00:02:59Z",
+      "side": 1,
+      "message": "Changed to silence stderr.",
+      "revId": "7cfcab2bdaef1fd9d4143626acb7a330a8680ce5",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAG3///Go\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 515,
+      "author": {
+        "id": 1000107
+      },
+      "writtenOn": "2012-01-04T00:02:59Z",
+      "side": 1,
+      "message": "Added a buttload of tests to make sure this works OK.",
+      "revId": "7cfcab2bdaef1fd9d4143626acb7a330a8680ce5",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAG3///Gk\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 578,
+      "author": {
+        "id": 1000107
+      },
+      "writtenOn": "2012-01-04T00:02:59Z",
+      "side": 1,
+      "message": "Did this as an option, since it is optional.",
+      "revId": "7cfcab2bdaef1fd9d4143626acb7a330a8680ce5",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAG3///GE\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 629,
+      "author": {
+        "id": 1000107
+      },
+      "writtenOn": "2012-01-04T00:02:59Z",
+      "side": 1,
+      "message": "A bit of a hack (separate from standard argument parsing), but nice as a way to get at doctest.\n\nOther option is to force user to run:\n\n python -m doctest -v pre-upload.py",
+      "revId": "7cfcab2bdaef1fd9d4143626acb7a330a8680ce5",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}

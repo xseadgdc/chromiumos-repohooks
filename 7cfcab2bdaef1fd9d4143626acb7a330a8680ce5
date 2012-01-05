@@ -88,6 +88,24 @@
     },
     {
       "key": {
+        "uuid": "AAAAG3//9+s\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 84,
+      "author": {
+        "id": 1000107
+      },
+      "writtenOn": "2012-01-05T17:20:52Z",
+      "side": 1,
+      "message": "In the case of being run from repo we don\u0027t have __file__ since repo runs the pre-upload hook using execfile().",
+      "parentUuid": "AAAAG3//+HA\u003d",
+      "revId": "7cfcab2bdaef1fd9d4143626acb7a330a8680ce5",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAAG3///Gw\u003d",
         "filename": "pre-upload.py",
         "patchSetId": 6

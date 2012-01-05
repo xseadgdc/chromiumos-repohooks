@@ -70,6 +70,24 @@
     },
     {
       "key": {
+        "uuid": "AAAAG3//+HA\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 84,
+      "author": {
+        "id": 1000649
+      },
+      "writtenOn": "2012-01-05T08:26:59Z",
+      "side": 1,
+      "message": "__file__ comes from python actually- all modules have it, and yes, the abspath is required (sorry about that- my bad).",
+      "parentUuid": "AAAAG3///G4\u003d",
+      "revId": "7cfcab2bdaef1fd9d4143626acb7a330a8680ce5",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAAG3///Gw\u003d",
         "filename": "pre-upload.py",
         "patchSetId": 6

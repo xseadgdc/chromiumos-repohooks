@@ -53,6 +53,23 @@
     },
     {
       "key": {
+        "uuid": "AAAAG3//94c\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 82,
+      "author": {
+        "id": 1000072
+      },
+      "writtenOn": "2012-01-05T18:42:42Z",
+      "side": 1,
+      "message": "Its nice to avoid exceptions in the normal code paths. Any reason you can\u0027t just test __file__.",
+      "revId": "7cfcab2bdaef1fd9d4143626acb7a330a8680ce5",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAAG3///G4\u003d",
         "filename": "pre-upload.py",
         "patchSetId": 6

@@ -105,7 +105,7 @@ def _match_regex_list(subject, expressions):
   return False
 
 
-def _filter_files(files, include_list, exclude_list=[]):
+def _filter_files(files, include_list, exclude_list=()):
   """Filter out files based on the conditions passed in.
 
   Args:
@@ -131,72 +131,78 @@ def _filter_files(files, include_list, exclude_list=[]):
 
 # Git Helpers
 
+class Project(object):
 
-def _get_upstream_branch():
-  """Returns the upstream tracking branch of the current branch.
+  def __init__(self, name, directory=None):
+    self.name = name
+    if directory is None:
+      directory = _run_command(['repo', 'forall', name, '-c', 'pwd']).strip()
+    self.directory = directory
 
-  Raises:
-    Error if there is no tracking branch
-  """
-  current_branch = _run_command(['git', 'symbolic-ref', 'HEAD']).strip()
-  current_branch = current_branch.replace('refs/heads/', '')
-  if not current_branch:
-    raise VerifyException('Need to be on a tracking branch')
+  def _invoke(self, command):
+    return _run_command(command, cwd=self.directory)
 
-  cfg_option = 'branch.' + current_branch + '.%s'
-  full_upstream = _run_command(['git', 'config', cfg_option % 'merge']).strip()
-  remote = _run_command(['git', 'config', cfg_option % 'remote']).strip()
-  if not remote or not full_upstream:
-    raise VerifyException('Need to be on a tracking branch')
+  def GetDiff(self, commit):
+    """Returns the diff for this commit."""
+    return self._invoke(['git', 'show', commit])
 
-  return full_upstream.replace('heads', 'remotes/' + remote)
+  def GetFileDiff(self, fname, commit):
+    """Returns a list of (linenum, lines) tuples that the commit touched."""
+    output = self._invoke(['git', 'show', '-p', '--no-ext-diff', commit, fname])
 
+    new_lines = []
+    line_num = 0
+    for line in output.splitlines():
+      m = re.match(r'^@@ [0-9\,\+\-]+ \+([0-9]+)\,[0-9]+ @@', line)
+      if m:
+        line_num = int(m.groups(1)[0])
+        continue
+      if line.startswith('+') and not line.startswith('++'):
+        new_lines.append((line_num, line[1:]))
+      if not line.startswith('-'):
+        line_num += 1
+    return new_lines
 
-def _get_diff(commit):
-  """Returns the diff for this commit."""
-  return _run_command(['git', 'show', commit])
+  def GetAffectedFiles(self, commit):
+    """Returns list of absolute filepaths that were modified/added."""
+    output = self._invoke(['git', 'diff', '--name-status', commit + '^!'])
+    files = []
+    for statusline in output.splitlines():
+      m = re.match('^(\w)+\t(.+)$', statusline.rstrip())
+      # Ignore deleted files, and return absolute paths of files
+      if (m.group(1)[0] != 'D'):
+        files.append(os.path.join(self.directory, m.group(2)))
+    return files
 
+  def _get_upstream_branch(self):
+    """Returns the upstream tracking branch of the current branch.
 
-def _get_file_diff(file, commit):
-  """Returns a list of (linenum, lines) tuples that the commit touched."""
-  output = _run_command(['git', 'show', '-p', '--no-ext-diff', commit, file])
+    Raises:
+      Error if there is no tracking branch
+    """
+    current_branch = self._invoke(['git', 'symbolic-ref', 'HEAD']).strip()
+    current_branch = current_branch.replace('refs/heads/', '')
+    if not current_branch:
+      raise VerifyException('Need to be on a tracking branch')
 
-  new_lines = []
-  line_num = 0
-  for line in output.splitlines():
-    m = re.match(r'^@@ [0-9\,\+\-]+ \+([0-9]+)\,[0-9]+ @@', line)
-    if m:
-      line_num = int(m.groups(1)[0])
-      continue
-    if line.startswith('+') and not line.startswith('++'):
-      new_lines.append((line_num, line[1:]))
-    if not line.startswith('-'):
-      line_num += 1
-  return new_lines
+    cfg_option = 'branch.' + current_branch + '.%s'
+    full_upstream = self._invoke(['git', 'config', cfg_option
+                                 % 'merge']).strip()
+    remote = self._invoke(['git', 'config', cfg_option % 'remote']).strip()
+    if not remote or not full_upstream:
+      raise VerifyException('Need to be on a tracking branch')
 
+    return full_upstream.replace('heads', 'remotes/' + remote)
 
-def _get_affected_files(commit):
-  """Returns list of absolute filepaths that were modified/added."""
-  output = _run_command(['git', 'diff', '--name-status', commit + '^!'])
-  files = []
-  for statusline in output.splitlines():
-    m = re.match('^(\w)+\t(.+)$', statusline.rstrip())
-    # Ignore deleted files, and return absolute paths of files
-    if (m.group(1)[0] != 'D'):
-      pwd = os.getcwd()
-      files.append(os.path.join(pwd, m.group(2)))
-  return files
+  def GetCommits(self):
+    """Returns a list of commits for this review."""
+    upstream = self._get_upstream_branch()
+    return self._invoke(['git', 'log', '%s..' % upstream,
+                        '--format=%H']).split()
 
-
-def _get_commits():
-  """Returns a list of commits for this review."""
-  cmd = ['git', 'log', '%s..' % _get_upstream_branch(), '--format=%H']
-  return _run_command(cmd).split()
-
-
-def _get_commit_desc(commit):
-  """Returns the full commit message of a commit."""
-  return _run_command(['git', 'log', '--format=%s%n%n%b', commit + '^!'])
+  def GetCommitDesc(self, commit):
+    """Returns the full commit message of a commit."""
+    return self._invoke(['git', 'log', '--format=%s%n%n%b', commit + '^!'])
 
 
 # Common Hooks
@@ -209,12 +215,12 @@ def _check_no_long_lines(project, commit):
   MAX_LEN = 80
 
   errors = []
-  files = _filter_files(_get_affected_files(commit),
+  files = _filter_files(project.GetAffectedFiles(commit),
                         COMMON_INCLUDED_PATHS,
                         COMMON_EXCLUDED_PATHS)
 
   for afile in files:
-    for line_num, line in _get_file_diff(afile, commit):
+    for line_num, line in project.GetFileDiff(afile, commit):
       # Allow certain lines to exceed the maxlen rule.
       if (len(line) > MAX_LEN and
           not 'http://' in line and
@@ -237,12 +243,12 @@ def _check_no_long_lines(project, commit):
 def _check_no_stray_whitespace(project, commit):
   """Checks that there is no stray whitespace at source lines end."""
   errors = []
-  files = _filter_files(_get_affected_files(commit),
+  files = _filter_files(project.GetAffectedFiles(commit),
                                 COMMON_INCLUDED_PATHS,
                                 COMMON_EXCLUDED_PATHS)
 
   for afile in files:
-    for line_num, line in _get_file_diff(afile, commit):
+    for line_num, line in project.GetFileDiff(afile, commit):
       if line.rstrip() != line:
         errors.append('%s, line %s' % (afile, line_num))
     if errors:
@@ -260,14 +266,14 @@ def _check_no_tabs(project, commit):
   ]
 
   errors = []
-  files = _filter_files(_get_affected_files(commit),
+  files = _filter_files(project.GetAffectedFiles(commit),
                         COMMON_INCLUDED_PATHS,
                         COMMON_EXCLUDED_PATHS + TAB_OK_PATHS)
 
   for afile in files:
-    for line_num, line in _get_file_diff(afile, commit):
+    for line_num, line in project.GetFileDiff(afile, commit):
       if '\t' in line:
-          errors.append('%s, line %s' % (afile, line_num))
+        errors.append('%s, line %s' % (afile, line_num))
   if errors:
     return HookFailure('Found a tab character in:', errors)
 
@@ -276,7 +282,7 @@ def _check_change_has_test_field(project, commit):
   """Check for a non-empty 'TEST=' field in the commit message."""
   TEST_RE = r'\nTEST=\S+'
 
-  if not re.search(TEST_RE, _get_commit_desc(commit)):
+  if not re.search(TEST_RE, project.GetCommitDesc(commit)):
     msg = 'Changelist description needs TEST field (after first line)'
     return HookFailure(msg)
 
@@ -285,7 +291,7 @@ def _check_change_has_bug_field(project, commit):
   """Check for a correctly formatted 'BUG=' field in the commit message."""
   BUG_RE = r'\nBUG=([Nn]one|(chrome-os-partner|chromium|chromium-os):\d+)'
 
-  if not re.search(BUG_RE, _get_commit_desc(commit)):
+  if not re.search(BUG_RE, project.GetCommitDesc(commit)):
     msg = ('Changelist description needs BUG field (after first line):\n'
            'BUG=chromium-os:9999 (for public tracker)\n'
            'BUG=chrome-os-partner:9999 (for partner tracker)\n'
@@ -296,7 +302,7 @@ def _check_change_has_bug_field(project, commit):
 
 def _check_change_has_proper_changeid(project, commit):
   """Verify that Change-ID is present in last paragraph of commit message."""
-  desc = _get_commit_desc(commit)
+  desc = project.GetCommitDesc(commit)
   loc = desc.rfind('\nChange-Id:')
   if loc == -1 or re.search('\n\s*\n\s*\S+', desc[loc:]):
     return HookFailure('Change-Id must be in last paragraph of description.')
@@ -315,15 +321,18 @@ def _check_license(project, commit):
 
   license_re = re.compile(LICENSE_HEADER, re.MULTILINE)
   bad_files = []
-  files = _filter_files(_get_affected_files(commit),
+  files = _filter_files(project.GetAffectedFiles(commit),
                         COMMON_INCLUDED_PATHS,
                         COMMON_EXCLUDED_PATHS)
 
   for f in files:
     contents = open(f).read()
-    if len(contents) == 0: continue  # Ignore empty files
+    if not contents:
+      # Ignore empty files
+      continue
     if not license_re.search(contents):
       bad_files.append(f)
+
   if bad_files:
     return HookFailure('License must match:\n%s\n' % license_re.pattern +
                           'Found a bad license header in these files:',
@@ -333,12 +342,12 @@ def _check_license(project, commit):
 # Project-specific hooks
 
 
-def _run_checkpatch(project, commit, options=[]):
+def _run_checkpatch(project, commit, options=()):
   """Runs checkpatch.pl on the given project"""
   hooks_dir = _get_hooks_dir()
-  cmd = ['%s/checkpatch.pl' % hooks_dir] + options + ['-']
+  cmd = ['%s/checkpatch.pl' % hooks_dir] + list(options) + ['-']
   p = subprocess.Popen(cmd, stdin=subprocess.PIPE, stdout=subprocess.PIPE)
-  output = p.communicate(_get_diff(commit))[0]
+  output = p.communicate(project.GetDiff(commit))[0]
   if p.returncode:
     return HookFailure('checkpatch.pl errors/warnings\n\n' + output)
 
@@ -349,7 +358,7 @@ def _run_checkpatch_no_tree(project, commit):
 
 def _run_json_check(project, commit):
   """Checks that all JSON files are syntactically valid."""
-  for f in _filter_files(_get_affected_files(commit), [r'.*\.json']):
+  for f in _filter_files(project.GetAffectedFiles(commit), [r'.*\.json']):
     try:
       json.load(open(f))
     except Exception, e:
@@ -426,13 +435,12 @@ def _get_project_hooks(project):
   disabled_hooks = _get_disabled_hooks()
   hooks = [hook for hook in _COMMON_HOOKS if hook not in disabled_hooks]
 
-  if project in _PROJECT_SPECIFIC_HOOKS:
-    hooks.extend(_PROJECT_SPECIFIC_HOOKS[project])
+  hooks.extend(_PROJECT_SPECIFIC_HOOKS.get(project.name, []))
 
   return hooks
 
 
-def _run_project_hooks(project, proj_dir=None):
+def _run_project_hooks(project):
   """For each project run its project specific hook from the hooks dictionary.
 
   Args:
@@ -443,38 +451,32 @@ def _run_project_hooks(project, proj_dir=None):
   Returns:
     Boolean value of whether any errors were ecountered while running the hooks.
   """
-  if proj_dir is None:
-    proj_dir = _run_command(['repo', 'forall', project, '-c', 'pwd']).strip()
-
-  pwd = os.getcwd()
-  # hooks assume they are run from the root of the project
-  os.chdir(proj_dir)
 
   try:
-    commit_list = _get_commits()
+    commit_list = project.GetCommits()
   except VerifyException as e:
-    PrintErrorForProject(project, HookFailure(str(e)))
-    os.chdir(pwd)
+    PrintErrorForProject(project.name, HookFailure(str(e)))
     return True
 
   hooks = _get_project_hooks(project)
-  error_found = False
+
+  errors_found = False
   for commit in commit_list:
     error_list = []
     for hook in hooks:
       hook_error = hook(project, commit)
       if hook_error:
         error_list.append(hook_error)
-        error_found = True
-    if error_list:
-      PrintErrorsForCommit(project, commit, _get_commit_desc(commit),
-                           error_list)
 
-  os.chdir(pwd)
-  return error_found
+    if error_list:
+      errors_found = True
+      PrintErrorsForCommit(project.name, commit,
+                           project.GetCommitDesc(commit), error_list)
+
+  return errors_found
+
 
 # Main
-
 
 def main(project_list, **kwargs):
   """Main function invoked directly by repo.
@@ -487,9 +489,9 @@ def main(project_list, **kwargs):
     kwargs: Leave this here for forward-compatibility.
   """
   found_error = False
-  for project in project_list:
-    if _run_project_hooks(project):
-      found_error = True
+  for project_name in project_list:
+    project = Project(project_name)
+    found_error |= _run_project_hooks(project)
 
   if (found_error):
     msg = ('Preupload failed due to errors in project(s). HINTS:\n'
@@ -615,8 +617,8 @@ def direct_main(args, verbose=False):
   if verbose:
     print "Running hooks on %s" % (opts.project)
 
-  found_error = _run_project_hooks(opts.project, proj_dir=opts.dir)
-  if found_error:
+  project = Project(opts.project, opts.dir)
+  if _run_project_hooks(project):
     return 1
   return 0
 
@@ -635,7 +637,7 @@ if __name__ == '__main__':
     prog_name = os.path.basename(sys.argv[0])
     try:
       exit_code = direct_main(sys.argv)
-    except BadInvocation, e:
-      print >>sys.stderr, "%s: %s" % (prog_name, str(e))
+    except BadInvocation, failure:
+      print >> sys.stderr, "%s: %s" % (prog_name, failure)
       exit_code = 1
   sys.exit(exit_code)

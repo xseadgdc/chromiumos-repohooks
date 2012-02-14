@@ -1,0 +1,208 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAAHn//uZY\u003d",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 18,
+      "author": {
+        "id": 1000107
+      },
+      "writtenOn": "2012-02-14T20:45:32Z",
+      "side": 1,
+      "message": "Please also re-run doctests.",
+      "revId": "ed3f83d42b6f265625f07aee0e9cb1a0f85a25e9",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAHn//uZU\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 108,
+      "author": {
+        "id": 1000107
+      },
+      "writtenOn": "2012-02-14T20:45:32Z",
+      "side": 1,
+      "message": "Changes like this one could be made in a previous \u0027cleanup\u0027 CL, since they don\u0027t have anything to do with the refactor.",
+      "revId": "ed3f83d42b6f265625f07aee0e9cb1a0f85a25e9",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAHn//uaY\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 134,
+      "author": {
+        "id": 1000107
+      },
+      "writtenOn": "2012-02-14T20:45:32Z",
+      "side": 1,
+      "message": "Please describe public attributes (like .name) in the class docstring.",
+      "revId": "ed3f83d42b6f265625f07aee0e9cb1a0f85a25e9",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAHn//uag\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 136,
+      "author": {
+        "id": 1000107
+      },
+      "writtenOn": "2012-02-14T20:45:32Z",
+      "side": 1,
+      "message": "docstring describing arguments?",
+      "revId": "ed3f83d42b6f265625f07aee0e9cb1a0f85a25e9",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAHn//uaQ\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 140,
+      "author": {
+        "id": 1000107
+      },
+      "writtenOn": "2012-02-14T20:45:32Z",
+      "side": 1,
+      "message": "Please make private (_directory), since this is only used in member functions.",
+      "revId": "ed3f83d42b6f265625f07aee0e9cb1a0f85a25e9",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAHn//uZQ\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 146,
+      "author": {
+        "id": 1000107
+      },
+      "writtenOn": "2012-02-14T20:45:32Z",
+      "side": 1,
+      "message": "Please describe commit argument.",
+      "revId": "ed3f83d42b6f265625f07aee0e9cb1a0f85a25e9",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAHn//uZM\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 149,
+      "author": {
+        "id": 1000107
+      },
+      "writtenOn": "2012-02-14T20:45:32Z",
+      "side": 1,
+      "message": "Please describe arguments.",
+      "revId": "ed3f83d42b6f265625f07aee0e9cb1a0f85a25e9",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAHn//uZg\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 177,
+      "author": {
+        "id": 1000107
+      },
+      "writtenOn": "2012-02-14T20:45:32Z",
+      "side": 1,
+      "message": "Thank you for correcting capitalization elsewhere.  Why did capitalization not change on this one?",
+      "revId": "ed3f83d42b6f265625f07aee0e9cb1a0f85a25e9",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAHn//uaI\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 443,
+      "author": {
+        "id": 1000107
+      },
+      "writtenOn": "2012-02-14T20:45:32Z",
+      "side": 1,
+      "message": "Seems strange that this isn\u0027t part of the Project class.",
+      "revId": "ed3f83d42b6f265625f07aee0e9cb1a0f85a25e9",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAHn//uaA\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 447,
+      "author": {
+        "id": 1000107
+      },
+      "writtenOn": "2012-02-14T20:45:32Z",
+      "side": 1,
+      "message": "no longer a name.",
+      "revId": "ed3f83d42b6f265625f07aee0e9cb1a0f85a25e9",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAHn//uZ8\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 449,
+      "author": {
+        "id": 1000107
+      },
+      "writtenOn": "2012-02-14T20:45:32Z",
+      "side": 1,
+      "message": "no longer pass proj_dir; remove from comments.",
+      "revId": "ed3f83d42b6f265625f07aee0e9cb1a0f85a25e9",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAHn//uZc\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 454,
+      "author": {
+        "id": 1000107
+      },
+      "writtenOn": "2012-02-14T20:45:32Z",
+      "side": 1,
+      "message": "Removing the chdir could certainly be a separate CL (and the related fixes needed to make that work).  To msb\u0027s point, this would make it easier to review / verify.\n\n...in this case, I think it\u0027s just that invoke now passes a directory in for cwd.",
+      "revId": "ed3f83d42b6f265625f07aee0e9cb1a0f85a25e9",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}

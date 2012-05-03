@@ -1,0 +1,8 @@
+Code-Review+2: Benson Leung <bleung@chromium.org>
+Commit-Ready+1: Andrew de los Reyes <adlr@chromium.org>
+Verified+1: Andrew de los Reyes <adlr@chromium.org>
+Submitted-by: Gerrit <chrome-bot@google.com>
+Submitted-at: Thu, 03 May 2012 09:20:20 -0700
+Reviewed-on: https://gerrit.chromium.org/gerrit/21653
+Project: chromiumos/repohooks
+Branch: refs/heads/master

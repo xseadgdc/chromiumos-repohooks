@@ -1,0 +1,9 @@
+Code-Review+2: Ryan Cui <rcui@chromium.org>
+Commit-Ready+1: Gilad Arnold <garnold@chromium.org>
+Verified+1: Gilad Arnold <garnold@chromium.org>
+Code-Review+2: Jay Srinivasan <jaysri@chromium.org>
+Submitted-by: Gerrit <chrome-bot@google.com>
+Submitted-at: Fri, 20 Jul 2012 19:17:26 -0700
+Reviewed-on: https://gerrit.chromium.org/gerrit/28040
+Project: chromiumos/repohooks
+Branch: refs/heads/master

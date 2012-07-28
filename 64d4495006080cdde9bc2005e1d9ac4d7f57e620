@@ -3,6 +3,16 @@ Code-Review+2: Ryan Cui <rcui@chromium.org>
 Code-Review+2: Brian Harring <ferringb@chromium.org>
 Verified+1: Brian Harring <ferringb@chromium.org>
 Submitted-by: Brian Harring <ferringb@chromium.org>
+Submitted-at: Thu, 20 Oct 2011 11:18:58 -0700
+Reviewed-on: https://gerrit.chromium.org/gerrit/10264
+Project: chromiumos/repohooks
+Branch: refs/heads/master
+
+Code-Review+1: David James <davidjames@chromium.org>
+Code-Review+2: Ryan Cui <rcui@chromium.org>
+Code-Review+2: Brian Harring <ferringb@chromium.org>
+Verified+1: Brian Harring <ferringb@chromium.org>
+Submitted-by: Brian Harring <ferringb@chromium.org>
 Submitted-at: Thu, 20 Oct 2011 10:18:58 -0800
 Reviewed-on: https://gerrit.chromium.org/gerrit/10264
 Project: chromiumos/repohooks

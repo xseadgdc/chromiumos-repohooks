@@ -1,0 +1,8 @@
+Commit-Ready+1: Vincent Palatin <vpalatin@chromium.org>
+Verified+1: Vincent Palatin <vpalatin@chromium.org>
+Code-Review+2: Dave Parker <dparker@chromium.org>
+Submitted-by: Gerrit <chrome-bot@google.com>
+Submitted-at: Tue, 28 Feb 2012 14:34:35 -0700
+Reviewed-on: https://gerrit.chromium.org/gerrit/16996
+Project: chromiumos/repohooks
+Branch: refs/heads/master

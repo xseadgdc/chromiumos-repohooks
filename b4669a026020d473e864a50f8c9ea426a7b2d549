@@ -1,0 +1,9 @@
+Commit-Ready+1: Daniel Erat <derat@chromium.org>
+Verified+1: Daniel Erat <derat@chromium.org>
+Code-Review+2: David McMahon <djmm@chromium.org>
+Verified+1: David McMahon <djmm@chromium.org>
+Submitted-by: Gerrit <chrome-bot@google.com>
+Submitted-at: Tue, 10 Jan 2012 15:22:04 -0700
+Reviewed-on: https://gerrit.chromium.org/gerrit/13941
+Project: chromiumos/repohooks
+Branch: refs/heads/master

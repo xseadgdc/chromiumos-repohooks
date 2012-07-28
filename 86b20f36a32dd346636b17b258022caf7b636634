@@ -1,6 +1,14 @@
 Code-Review+2: Che-Liang Chiou <clchiou@chromium.org>
 Verified+1: Che-Liang Chiou <clchiou@chromium.org>
 Submitted-by: Che-Liang Chiou <clchiou@chromium.org>
+Submitted-at: Mon, 24 Oct 2011 17:59:31 -0700
+Reviewed-on: https://gerrit.chromium.org/gerrit/10399
+Project: chromiumos/repohooks
+Branch: refs/heads/master
+
+Code-Review+2: Che-Liang Chiou <clchiou@chromium.org>
+Verified+1: Che-Liang Chiou <clchiou@chromium.org>
+Submitted-by: Che-Liang Chiou <clchiou@chromium.org>
 Submitted-at: Mon, 24 Oct 2011 16:59:31 -0800
 Reviewed-on: https://gerrit.chromium.org/gerrit/10399
 Project: chromiumos/repohooks

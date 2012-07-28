@@ -2,6 +2,15 @@ Code-Review+2: Will Drewry <wad@chromium.org>
 Commit-Ready+1: Elly Jones <ellyjones@chromium.org>
 Verified+1: Elly Jones <ellyjones@chromium.org>
 Submitted-by: Elly Jones <ellyjones@chromium.org>
+Submitted-at: Tue, 15 Nov 2011 13:04:40 -0700
+Reviewed-on: https://gerrit.chromium.org/gerrit/11718
+Project: chromiumos/repohooks
+Branch: refs/heads/master
+
+Code-Review+2: Will Drewry <wad@chromium.org>
+Commit-Ready+1: Elly Jones <ellyjones@chromium.org>
+Verified+1: Elly Jones <ellyjones@chromium.org>
+Submitted-by: Elly Jones <ellyjones@chromium.org>
 Submitted-at: Tue, 15 Nov 2011 12:04:40 -0800
 Reviewed-on: https://gerrit.chromium.org/gerrit/11718
 Project: chromiumos/repohooks

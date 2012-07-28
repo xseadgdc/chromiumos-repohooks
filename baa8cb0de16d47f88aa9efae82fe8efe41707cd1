@@ -1,6 +1,14 @@
 Code-Review+2: Sean Paul <seanpaul@chromium.org>
 Verified+1: Sean Paul <seanpaul@chromium.org>
 Submitted-by: Sean Paul <seanpaul@chromium.org>
+Submitted-at: Fri, 06 May 2011 10:18:03 -0700
+Reviewed-on: https://gerrit.chromium.org/gerrit/426
+Project: chromiumos/repohooks
+Branch: refs/heads/master
+
+Code-Review+2: Sean Paul <seanpaul@chromium.org>
+Verified+1: Sean Paul <seanpaul@chromium.org>
+Submitted-by: Sean Paul <seanpaul@chromium.org>
 Submitted-at: Fri, 06 May 2011 09:18:03 -0800
 Reviewed-on: https://gerrit.chromium.org/gerrit/426
 Project: chromiumos/repohooks

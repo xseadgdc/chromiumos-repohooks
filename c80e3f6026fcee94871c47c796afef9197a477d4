@@ -1,0 +1,11 @@
+Code-Review+2: David James <davidjames@chromium.org>
+Commit-Ready+1: Duncan Laurie <dlaurie@chromium.org>
+Code-Review+2: Duncan Laurie <dlaurie@chromium.org>
+Commit-Ready+1: Puneet Kumar <puneetster@chromium.org>
+Verified+1: Puneet Kumar <puneetster@chromium.org>
+Code-Review+2: Randall Spangler <rspangler@chromium.org>
+Submitted-by: Gerrit <chrome-bot@google.com>
+Submitted-at: Tue, 14 Aug 2012 18:24:03 -0700
+Reviewed-on: https://gerrit.chromium.org/gerrit/30127
+Project: chromiumos/repohooks
+Branch: refs/heads/master

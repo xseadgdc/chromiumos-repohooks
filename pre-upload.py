@@ -219,18 +219,27 @@ def _check_no_long_lines(project, commit):
   for afile in files:
     for line_num, line in _get_file_diff(afile, commit):
       # Allow certain lines to exceed the maxlen rule.
-      if (len(line) > MAX_LEN and
-          not 'http://' in line and
-          not 'https://' in line and
-          not line.startswith('#define') and
-          not line.startswith('#include') and
-          not line.startswith('#import') and
-          not line.startswith('#pragma') and
-          not line.startswith('#if') and
-          not line.startswith('#endif')):
-        errors.append('%s, line %s, %s chars' % (afile, line_num, len(line)))
-        if len(errors) == 5:  # Just show the first 5 errors.
-          break
+      if (len(line) <= MAX_LEN or
+          'http://' in line or
+          'https://' in line or
+          line.startswith('#define') or
+          line.startswith('#include') or
+          line.startswith('#import') or
+          line.startswith('#pragma') or
+          line.startswith('#if') or
+          line.startswith('#endif')):
+        continue
+
+      try:
+        if len(unicode(line, 'utf-8', 'strict')) <= MAX_LEN:
+          continue
+      except UnicodeDecodeError:
+        # Not a valid UTF-8 line; continue
+        pass
+
+      errors.append('%s, line %s, %s chars' % (afile, line_num, len(line)))
+      if len(errors) == 5:  # Just show the first 5 errors.
+        break
 
   if errors:
     msg = 'Found lines longer than %s characters (first 5 shown):' % MAX_LEN

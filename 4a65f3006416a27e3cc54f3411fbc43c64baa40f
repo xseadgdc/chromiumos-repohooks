@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAAPn//63s\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 168,
+      "author": {
+        "id": 1000649
+      },
+      "writtenOn": "2012-08-28T07:02:47Z",
+      "side": 1,
+      "message": "imo... we likely should be doing the unicode decode here (with a fallback if necessary), rather than trying to do it line by line later.\n\nComments?",
+      "revId": "4a65f3006416a27e3cc54f3411fbc43c64baa40f",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAPn//63M\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 230,
+      "author": {
+        "id": 1000649
+      },
+      "writtenOn": "2012-08-28T07:02:47Z",
+      "side": 1,
+      "message": "suspect this line.startswith() bits could more sanely be done as:\n\nignore\u003dset(\u0027#\u0027 + x for x in [\u0027define\u0027, \u0027include\u0027, \u0027import\u0027, \u0027pragma\u0027, \u0027if\u0027, \u0027endif\u0027])\nif line.split()[0] in ignore ...",
+      "revId": "4a65f3006416a27e3cc54f3411fbc43c64baa40f",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}

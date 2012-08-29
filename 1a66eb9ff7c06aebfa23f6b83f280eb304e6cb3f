@@ -1,0 +1,140 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAAPn//5NM\u003d",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 3
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1000124
+      },
+      "writtenOn": "2012-08-29T18:27:48Z",
+      "side": 1,
+      "message": "File a bug, test some and update these.",
+      "revId": "1a66eb9ff7c06aebfa23f6b83f280eb304e6cb3f",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAPn//5MU\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 381,
+      "author": {
+        "id": 1000124
+      },
+      "writtenOn": "2012-08-29T18:27:48Z",
+      "side": 1,
+      "message": "Why are these both necessary?  and you say space separated but you join with \\n below",
+      "revId": "1a66eb9ff7c06aebfa23f6b83f280eb304e6cb3f",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAPn//5Mo\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 397,
+      "author": {
+        "id": 1000124
+      },
+      "writtenOn": "2012-08-29T18:27:48Z",
+      "side": 1,
+      "message": "Can you elaborate with an example in the comment",
+      "revId": "1a66eb9ff7c06aebfa23f6b83f280eb304e6cb3f",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAPn//5MQ\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 399,
+      "author": {
+        "id": 1000124
+      },
+      "writtenOn": "2012-08-29T18:27:48Z",
+      "side": 1,
+      "message": "f.write",
+      "revId": "1a66eb9ff7c06aebfa23f6b83f280eb304e6cb3f",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAPn//5L4\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 400,
+      "author": {
+        "id": 1000124
+      },
+      "writtenOn": "2012-08-29T18:27:48Z",
+      "side": 1,
+      "message": "Instead of flushing, use a bufsize of 0 when opening it.",
+      "revId": "1a66eb9ff7c06aebfa23f6b83f280eb304e6cb3f",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAPn//5NI\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 404,
+      "author": {
+        "id": 1000124
+      },
+      "writtenOn": "2012-08-29T18:27:48Z",
+      "side": 1,
+      "message": "indentation",
+      "revId": "1a66eb9ff7c06aebfa23f6b83f280eb304e6cb3f",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAPn//5M8\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 410,
+      "author": {
+        "id": 1000124
+      },
+      "writtenOn": "2012-08-29T18:27:48Z",
+      "side": 1,
+      "message": "indentation and do the if else not inline with the string formatting",
+      "revId": "1a66eb9ff7c06aebfa23f6b83f280eb304e6cb3f",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAPn//5Mw\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 411,
+      "author": {
+        "id": 1000124
+      },
+      "writtenOn": "2012-08-29T18:27:48Z",
+      "side": 1,
+      "message": "More specifc exception coming from subprocess.communicate?",
+      "revId": "1a66eb9ff7c06aebfa23f6b83f280eb304e6cb3f",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}

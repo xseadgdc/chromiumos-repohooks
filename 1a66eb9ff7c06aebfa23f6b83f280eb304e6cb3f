@@ -36,6 +36,24 @@
     },
     {
       "key": {
+        "uuid": "AAAAPn//5Ko\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 381,
+      "author": {
+        "id": 1000897
+      },
+      "writtenOn": "2012-08-29T18:55:17Z",
+      "side": 1,
+      "message": "Hmm, I guess with the newline change we don\u0027t really need _LIST.",
+      "parentUuid": "AAAAPn//5MU\u003d",
+      "revId": "1a66eb9ff7c06aebfa23f6b83f280eb304e6cb3f",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAAPn//5Mo\u003d",
         "filename": "pre-upload.py",
         "patchSetId": 3
@@ -47,6 +65,24 @@
       "writtenOn": "2012-08-29T18:27:48Z",
       "side": 1,
       "message": "Can you elaborate with an example in the comment",
+      "revId": "1a66eb9ff7c06aebfa23f6b83f280eb304e6cb3f",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAPn//5KY\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 397,
+      "author": {
+        "id": 1000897
+      },
+      "writtenOn": "2012-08-29T18:55:17Z",
+      "side": 1,
+      "message": "No longer necessary",
+      "parentUuid": "AAAAPn//5Mo\u003d",
       "revId": "1a66eb9ff7c06aebfa23f6b83f280eb304e6cb3f",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
@@ -70,6 +106,24 @@
     },
     {
       "key": {
+        "uuid": "AAAAPn//5KQ\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 399,
+      "author": {
+        "id": 1000897
+      },
+      "writtenOn": "2012-08-29T18:55:17Z",
+      "side": 1,
+      "message": "No longer there... but why not print?",
+      "parentUuid": "AAAAPn//5MQ\u003d",
+      "revId": "1a66eb9ff7c06aebfa23f6b83f280eb304e6cb3f",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAAPn//5L4\u003d",
         "filename": "pre-upload.py",
         "patchSetId": 3
@@ -81,6 +135,24 @@
       "writtenOn": "2012-08-29T18:27:48Z",
       "side": 1,
       "message": "Instead of flushing, use a bufsize of 0 when opening it.",
+      "revId": "1a66eb9ff7c06aebfa23f6b83f280eb304e6cb3f",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAPn//5KM\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 400,
+      "author": {
+        "id": 1000897
+      },
+      "writtenOn": "2012-08-29T18:55:17Z",
+      "side": 1,
+      "message": "Removed",
+      "parentUuid": "AAAAPn//5L4\u003d",
       "revId": "1a66eb9ff7c06aebfa23f6b83f280eb304e6cb3f",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
@@ -104,6 +176,24 @@
     },
     {
       "key": {
+        "uuid": "AAAAPn//5KI\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 404,
+      "author": {
+        "id": 1000897
+      },
+      "writtenOn": "2012-08-29T18:55:17Z",
+      "side": 1,
+      "message": "It is indented properly (this is a Gerrit CSS bug)",
+      "parentUuid": "AAAAPn//5NI\u003d",
+      "revId": "1a66eb9ff7c06aebfa23f6b83f280eb304e6cb3f",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAAPn//5M8\u003d",
         "filename": "pre-upload.py",
         "patchSetId": 3
@@ -121,6 +211,24 @@
     },
     {
       "key": {
+        "uuid": "AAAAPn//5KE\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 410,
+      "author": {
+        "id": 1000897
+      },
+      "writtenOn": "2012-08-29T18:55:17Z",
+      "side": 1,
+      "message": "Same as above\n\nNot sure what you mean by \"do the if else not inline with the string formatting\"?",
+      "parentUuid": "AAAAPn//5M8\u003d",
+      "revId": "1a66eb9ff7c06aebfa23f6b83f280eb304e6cb3f",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAAPn//5Mw\u003d",
         "filename": "pre-upload.py",
         "patchSetId": 3
@@ -132,6 +240,24 @@
       "writtenOn": "2012-08-29T18:27:48Z",
       "side": 1,
       "message": "More specifc exception coming from subprocess.communicate?",
+      "revId": "1a66eb9ff7c06aebfa23f6b83f280eb304e6cb3f",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAPn//5Jk\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 411,
+      "author": {
+        "id": 1000897
+      },
+      "writtenOn": "2012-08-29T18:55:17Z",
+      "side": 1,
+      "message": "Removed. Will just let any exception propagate up.",
+      "parentUuid": "AAAAPn//5Mw\u003d",
       "revId": "1a66eb9ff7c06aebfa23f6b83f280eb304e6cb3f",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false

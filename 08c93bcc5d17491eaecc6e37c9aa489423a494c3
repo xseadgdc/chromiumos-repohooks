@@ -16,6 +16,24 @@
       "revId": "08c93bcc5d17491eaecc6e37c9aa489423a494c3",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAPn//1Lc\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 366,
+      "author": {
+        "id": 1000047
+      },
+      "writtenOn": "2012-09-05T18:46:55Z",
+      "side": 1,
+      "message": "Hey, if I do it that way it no longer looks like a C programmer has been writing python! :) Done.",
+      "parentUuid": "AAAAPn//1Sk\u003d",
+      "revId": "08c93bcc5d17491eaecc6e37c9aa489423a494c3",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }

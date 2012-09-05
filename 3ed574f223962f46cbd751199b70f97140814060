@@ -1,0 +1,55 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAAPn//1uM\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 366,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2012-09-05T00:32:57Z",
+      "side": 1,
+      "message": "could this be done with one regex ?\n\n if len(_filter_files(files, [r\u0027chromeos/config\u0027])) !\u003d len(files):",
+      "revId": "3ed574f223962f46cbd751199b70f97140814060",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAPn//1uc\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 367,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2012-09-05T00:32:57Z",
+      "side": 1,
+      "message": "perhaps rephrase it like so ?\n\nChanges to chromeos/config/ and regular files must be in separate commits:\\n%s",
+      "revId": "3ed574f223962f46cbd751199b70f97140814060",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAPn//1uY\u003d",
+        "filename": "pre-upload_unittest.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 84,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2012-09-05T00:32:57Z",
+      "side": 1,
+      "message": "usually we try to keep two lines after the class and non-class code (the if statement below)",
+      "revId": "3ed574f223962f46cbd751199b70f97140814060",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}

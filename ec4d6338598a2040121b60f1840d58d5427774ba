@@ -25,6 +25,14 @@ Branch: refs/heads/master
 Code-Review+2: Ryan Cui <rcui@chromium.org>
 Verified+1: Ryan Cui <rcui@chromium.org>
 Submitted-by: Ryan Cui <rcui@chromium.org>
+Submitted-at: Mon, 02 May 2011 18:14:25 -0700
+Reviewed-on: https://gerrit.chromium.org/gerrit/106
+Project: chromiumos/repohooks
+Branch: refs/heads/master
+
+Code-Review+2: Ryan Cui <rcui@chromium.org>
+Verified+1: Ryan Cui <rcui@chromium.org>
+Submitted-by: Ryan Cui <rcui@chromium.org>
 Submitted-at: Mon, 02 May 2011 17:14:25 -0800
 Reviewed-on: https://gerrit.chromium.org/gerrit/106
 Project: chromiumos/repohooks

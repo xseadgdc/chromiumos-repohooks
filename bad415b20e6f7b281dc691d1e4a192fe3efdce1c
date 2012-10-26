@@ -22,6 +22,14 @@ Reviewed-on: https://gerrit.chromium.org/gerrit/555
 Project: chromiumos/repohooks
 Branch: refs/heads/master
 
+Code-Review+2: Paul Taysom <taysom@chromium.org>
+Verified+1: Paul Taysom <taysom@chromium.org>
+Submitted-by: Paul Taysom <taysom@chromium.org>
+Submitted-at: Tue, 10 May 2011 09:33:22 -0700
+Reviewed-on: https://gerrit.chromium.org/gerrit/555
+Project: chromiumos/repohooks
+Branch: refs/heads/master
+
 Code-Review+2: Paul Taysom <taysom@google.com>
 Verified+1: Paul Taysom <taysom@google.com>
 Submitted-by: Paul Taysom <taysom@google.com>

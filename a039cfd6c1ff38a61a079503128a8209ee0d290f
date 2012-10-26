@@ -17,6 +17,14 @@ Branch: refs/heads/master
 Verified+1: Dale Curtis <dalecurtis@chromium.org>
 Code-Review+2: Ryan Cui <rcui@chromium.org>
 Submitted-by: Dale Curtis <dalecurtis@chromium.org>
+Submitted-at: Wed, 04 May 2011 12:06:21 -0700
+Reviewed-on: https://gerrit.chromium.org/gerrit/288
+Project: chromiumos/repohooks
+Branch: refs/heads/master
+
+Verified+1: Dale Curtis <dalecurtis@chromium.org>
+Code-Review+2: Ryan Cui <rcui@chromium.org>
+Submitted-by: Dale Curtis <dalecurtis@chromium.org>
 Submitted-at: Wed, 04 May 2011 11:06:21 -0800
 Reviewed-on: https://gerrit.chromium.org/gerrit/288
 Project: chromiumos/repohooks

@@ -9,6 +9,14 @@ Branch: refs/heads/0.13.434.B
 Code-Review+2: Ryan Cui <rcui@chromium.org>
 Verified+1: Ryan Cui <rcui@chromium.org>
 Submitted-by: Ryan Cui <rcui@chromium.org>
+Submitted-at: Wed, 11 May 2011 12:44:53 -0700
+Reviewed-on: https://gerrit.chromium.org/gerrit/694
+Project: chromiumos/repohooks
+Branch: refs/heads/0.13.434.B
+
+Code-Review+2: Ryan Cui <rcui@chromium.org>
+Verified+1: Ryan Cui <rcui@chromium.org>
+Submitted-by: Ryan Cui <rcui@chromium.org>
 Submitted-at: Wed, 11 May 2011 11:44:53 -0800
 Reviewed-on: https://gerrit.chromium.org/gerrit/694
 Project: chromiumos/repohooks

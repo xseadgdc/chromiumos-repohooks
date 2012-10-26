@@ -33,6 +33,14 @@ Branch: refs/heads/master
 Code-Review+2: Doug Anderson <dianders@chromium.org>
 Verified+1: Doug Anderson <dianders@chromium.org>
 Submitted-by: Doug Anderson <dianders@chromium.org>
+Submitted-at: Mon, 02 May 2011 10:02:51 -0700
+Reviewed-on: https://gerrit.chromium.org/gerrit/99
+Project: chromiumos/repohooks
+Branch: refs/heads/master
+
+Code-Review+2: Doug Anderson <dianders@chromium.org>
+Verified+1: Doug Anderson <dianders@chromium.org>
+Submitted-by: Doug Anderson <dianders@chromium.org>
 Submitted-at: Mon, 02 May 2011 09:02:51 -0800
 Reviewed-on: https://gerrit.chromium.org/gerrit/99
 Project: chromiumos/repohooks

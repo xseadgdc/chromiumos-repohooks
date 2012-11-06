@@ -385,6 +385,19 @@ def _check_change_has_branch_field(project, commit):
     return HookFailure(msg)
 
 
+def _check_suite_scheduler_config(project, commit):
+  ini = _filter_files(_get_affected_files(commit),
+                      [r'.*files/suite_scheduler.ini$'])
+  if ini:
+    checker = os.path.join(os.path.dirname(ini[0]),
+                           'site_utils/suite_scheduler/suite_scheduler.py')
+    cmd = [checker, '-t']
+    p = subprocess.Popen(cmd, stdout=subprocess.PIPE, stderr=subprocess.PIPE)
+    output = p.communicate()[1]
+    if output:
+      return HookFailure('suite_scheduler.py -t errors/warnings\n\n' + output)
+
+
 def _run_project_hook_script(script, project, commit):
   """Runs a project hook script.
 
@@ -450,6 +463,7 @@ _PROJECT_SPECIFIC_HOOKS = {
     "chromiumos/platform/mosys": [_check_change_has_branch_field],
     "chromiumos/third_party/flashrom": [_check_change_has_branch_field],
     "chromeos/autotest-tools": [_run_json_check],
+    "chromiumos/third_party/autotest": [_check_suite_scheduler_config],
 }
 
 

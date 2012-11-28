@@ -2,6 +2,15 @@ Code-Review+1: David McMahon <djmm@google.com>
 Verified+1: David McMahon <djmm@google.com>
 Code-Review+2: Ryan Cui <rcui@chromium.org>
 Submitted-by: David McMahon <djmm@chromium.org>
+Submitted-at: Wed, 15 Jun 2011 10:26:38 -0800
+Reviewed-on: https://gerrit.chromium.org/gerrit/2639
+Project: chromiumos/repohooks
+Branch: refs/heads/master
+
+Code-Review+1: David McMahon <djmm@google.com>
+Verified+1: David McMahon <djmm@google.com>
+Code-Review+2: Ryan Cui <rcui@chromium.org>
+Submitted-by: David McMahon <djmm@chromium.org>
 Submitted-at: Wed, 15 Jun 2011 11:26:38 -0700
 Reviewed-on: https://gerrit.chromium.org/gerrit/2639
 Project: chromiumos/repohooks

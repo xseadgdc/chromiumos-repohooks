@@ -2,6 +2,15 @@ Commit-Ready+1: David James <davidjames@chromium.org>
 Verified+1: David James <davidjames@chromium.org>
 Code-Review+2: Mike Frysinger <vapier@chromium.org>
 Submitted-by: Gerrit <chrome-bot@google.com>
+Submitted-at: Mon, 06 Aug 2012 17:19:26 -0800
+Reviewed-on: https://gerrit.chromium.org/gerrit/29374
+Project: chromiumos/repohooks
+Branch: refs/heads/master
+
+Commit-Ready+1: David James <davidjames@chromium.org>
+Verified+1: David James <davidjames@chromium.org>
+Code-Review+2: Mike Frysinger <vapier@chromium.org>
+Submitted-by: Gerrit <chrome-bot@google.com>
 Submitted-at: Mon, 06 Aug 2012 18:19:26 -0700
 Reviewed-on: https://gerrit.chromium.org/gerrit/29374
 Project: chromiumos/repohooks

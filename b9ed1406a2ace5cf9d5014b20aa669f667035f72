@@ -1,6 +1,14 @@
 Code-Review+2: Anush Elangovan <anush@google.com>
 Verified+1: Mandeep Singh Baines <msb@chromium.org>
 Submitted-by: Mandeep Singh Baines <msb@chromium.org>
+Submitted-at: Fri, 29 Apr 2011 14:36:15 -0800
+Reviewed-on: https://gerrit.chromium.org/gerrit/85
+Project: chromiumos/repohooks
+Branch: refs/heads/master
+
+Code-Review+2: Anush Elangovan <anush@google.com>
+Verified+1: Mandeep Singh Baines <msb@chromium.org>
+Submitted-by: Mandeep Singh Baines <msb@chromium.org>
 Submitted-at: Fri, 29 Apr 2011 15:36:15 -0700
 Reviewed-on: https://gerrit.chromium.org/gerrit/85
 Project: chromiumos/repohooks

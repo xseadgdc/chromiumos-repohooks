@@ -2,6 +2,15 @@ Commit-Ready+1: Jon Salz <jsalz@chromium.org>
 Code-Review+2: Jon Salz <jsalz@chromium.org>
 Verified+1: Jon Salz <jsalz@chromium.org>
 Submitted-by: Gerrit <chrome-bot@google.com>
+Submitted-at: Wed, 29 Aug 2012 10:33:17 -0800
+Reviewed-on: https://gerrit.chromium.org/gerrit/30812
+Project: chromiumos/repohooks
+Branch: refs/heads/master
+
+Commit-Ready+1: Jon Salz <jsalz@chromium.org>
+Code-Review+2: Jon Salz <jsalz@chromium.org>
+Verified+1: Jon Salz <jsalz@chromium.org>
+Submitted-by: Gerrit <chrome-bot@google.com>
 Submitted-at: Wed, 29 Aug 2012 11:33:17 -0700
 Reviewed-on: https://gerrit.chromium.org/gerrit/30812
 Project: chromiumos/repohooks

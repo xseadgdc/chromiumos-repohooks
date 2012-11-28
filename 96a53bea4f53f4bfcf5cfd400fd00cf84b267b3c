@@ -1,6 +1,14 @@
 Code-Review+2: Mandeep Singh Baines <msb@chromium.org>
 Verified+1: Mandeep Singh Baines <msb@chromium.org>
 Submitted-by: Mandeep Singh Baines <msb@chromium.org>
+Submitted-at: Tue, 03 May 2011 13:41:49 -0800
+Reviewed-on: https://gerrit.chromium.org/gerrit/183
+Project: chromiumos/repohooks
+Branch: refs/heads/master
+
+Code-Review+2: Mandeep Singh Baines <msb@chromium.org>
+Verified+1: Mandeep Singh Baines <msb@chromium.org>
+Submitted-by: Mandeep Singh Baines <msb@chromium.org>
 Submitted-at: Tue, 03 May 2011 14:41:49 -0700
 Reviewed-on: https://gerrit.chromium.org/gerrit/183
 Project: chromiumos/repohooks

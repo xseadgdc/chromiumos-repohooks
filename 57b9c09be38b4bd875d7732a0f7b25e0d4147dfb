@@ -2,6 +2,15 @@ Code-Review+2: Vincent Palatin <vpalatin@chromium.org>
 Commit-Ready+1: Puneet Kumar <puneetster@chromium.org>
 Verified+1: Puneet Kumar <puneetster@chromium.org>
 Submitted-by: Gerrit <chrome-bot@google.com>
+Submitted-at: Tue, 14 Aug 2012 18:49:17 -0800
+Reviewed-on: https://gerrit.chromium.org/gerrit/30363
+Project: chromiumos/repohooks
+Branch: refs/heads/master
+
+Code-Review+2: Vincent Palatin <vpalatin@chromium.org>
+Commit-Ready+1: Puneet Kumar <puneetster@chromium.org>
+Verified+1: Puneet Kumar <puneetster@chromium.org>
+Submitted-by: Gerrit <chrome-bot@google.com>
 Submitted-at: Tue, 14 Aug 2012 19:49:17 -0700
 Reviewed-on: https://gerrit.chromium.org/gerrit/30363
 Project: chromiumos/repohooks

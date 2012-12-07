@@ -294,6 +294,28 @@ def _check_change_has_test_field(project, commit):
     return HookFailure(msg)
 
 
+def _check_lint(project, commit):
+  """Invokes run_pylint on all autotest .py files.
+
+  Args:
+    project: The name of project to run hooks for.
+    commit: The commit within given project.
+
+  Returns:
+    An errors.HookFailure object if pylint discovers any errors.
+  """
+  rgx = r'(.*third_party/autotest/files/)(.*\.py$)'
+  file_list = _filter_files(_get_affected_files(commit), [rgx])
+
+  if file_list:
+    files_dir = re.search(rgx, file_list[0])
+    run_pylint_wrapper = os.path.join(files_dir.group(1), 'utils/run_pylint.py')
+    for file in file_list:
+      errors = _run_command([run_pylint_wrapper, file])
+      if errors:
+        return HookFailure(errors)
+
+
 def _check_change_has_bug_field(project, commit):
   """Check for a correctly formatted 'BUG=' field in the commit message."""
   BUG_RE = r'\nBUG=([Nn]one|(chrome-os-partner|chromium|chromium-os):\d+)'
@@ -435,6 +457,7 @@ _COMMON_HOOKS = [
 # A dictionary of project-specific hooks(callbacks), indexed by project name.
 # dict[project] = [callback1, callback2]
 _PROJECT_SPECIFIC_HOOKS = {
+    "chromiumos/third_party/autotest": [_check_lint],
     "chromiumos/third_party/kernel": [_run_checkpatch, _kernel_configcheck],
     "chromiumos/third_party/kernel-next": [_run_checkpatch,
                                            _kernel_configcheck],

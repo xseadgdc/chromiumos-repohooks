@@ -1,0 +1,55 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAARn//7tY\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 308,
+      "author": {
+        "id": 1000649
+      },
+      "writtenOn": "2012-12-10T18:24:49Z",
+      "side": 1,
+      "message": "Nein; 1) the hooks code doesn\u0027t know of screwy autotest internals, nor should it- that violates layering, 2) this should be converted to HookFailure\u0027s (or done by a layer higher up) anyways.",
+      "revId": "f3826667cd3cd4f73cde8d48536fe199e5cc38cc",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAARn//7tk\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 312,
+      "author": {
+        "id": 1000649
+      },
+      "writtenOn": "2012-12-10T18:24:49Z",
+      "side": 1,
+      "message": "what you don\u0027t want matched should be grouped w/ (?:); that disables backref matching.\n\nThat said, I don\u0027t see a reason for the extra groupping done here....",
+      "revId": "f3826667cd3cd4f73cde8d48536fe199e5cc38cc",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAARn//7tU\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 321,
+      "author": {
+        "id": 1000649
+      },
+      "writtenOn": "2012-12-10T18:24:49Z",
+      "side": 1,
+      "message": "Strongly think this should be done in a subprocess- else you\u0027ve got whatever crap autotests does here being left in the environment potentially influencing later runs; being I don\u0027t hugely trust that code/control approach, fork\u0027ing to protect the env would probably be wise.",
+      "revId": "f3826667cd3cd4f73cde8d48536fe199e5cc38cc",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}

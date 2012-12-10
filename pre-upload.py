@@ -294,6 +294,34 @@ def _check_change_has_test_field(project, commit):
     return HookFailure(msg)
 
 
+def _check_control_file(project, commit):
+  """Checks control files to ensure all required variables are set.
+
+  Args:
+    project: The name of project to run hooks for.
+    commit: The commit within given project.
+
+  Returns:
+    An errors.HookFailure object if discovers any errors.
+
+  Raises:
+    ControlVariableException: If the control file has a missing variable.
+    ValueError: If a control file variable has been set to an invalid value.
+
+  """
+  rgx = r'(.*third_party/autotest/files/)(.*control$)'
+  file_list = _filter_files(_get_affected_files(commit), [rgx])
+  if file_list:
+    files_dir = re.search(rgx, file_list[0])
+    control_file_parser_path = os.path.join(files_dir.group(1),
+                                            'client/common_lib/')
+    sys.path.insert(0, control_file_parser_path)
+    import control_data
+    for file in file_list:
+      control_data.parse_control(file, raise_warnings=True)
+    sys.path.pop(0)
+
+
 def _check_change_has_bug_field(project, commit):
   """Check for a correctly formatted 'BUG=' field in the commit message."""
   BUG_RE = r'\nBUG=([Nn]one|(chrome-os-partner|chromium|chromium-os):\d+)'
@@ -435,6 +463,7 @@ _COMMON_HOOKS = [
 # A dictionary of project-specific hooks(callbacks), indexed by project name.
 # dict[project] = [callback1, callback2]
 _PROJECT_SPECIFIC_HOOKS = {
+    "chromiumos/third_party/autotest": [_check_control_file],
     "chromiumos/third_party/kernel": [_run_checkpatch, _kernel_configcheck],
     "chromiumos/third_party/kernel-next": [_run_checkpatch,
                                            _kernel_configcheck],

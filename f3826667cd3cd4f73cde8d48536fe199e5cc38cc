@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "AAAARn//65Y\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 308,
+      "author": {
+        "id": 1001967
+      },
+      "writtenOn": "2012-12-11T11:35:09Z",
+      "side": 1,
+      "message": "using print to pass errors back from the subprocess before it exits and converting them into HookErrors",
+      "parentUuid": "AAAARn//7tY\u003d",
+      "revId": "f3826667cd3cd4f73cde8d48536fe199e5cc38cc",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAARn//7tk\u003d",
         "filename": "pre-upload.py",
         "patchSetId": 1
@@ -36,6 +54,24 @@
     },
     {
       "key": {
+        "uuid": "AAAARn//65Q\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 312,
+      "author": {
+        "id": 1001967
+      },
+      "writtenOn": "2012-12-11T11:35:09Z",
+      "side": 1,
+      "message": "removed grouping alltogether in favor of another way to get the path I need.",
+      "parentUuid": "AAAARn//7tk\u003d",
+      "revId": "f3826667cd3cd4f73cde8d48536fe199e5cc38cc",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAARn//7tU\u003d",
         "filename": "pre-upload.py",
         "patchSetId": 1
@@ -47,6 +83,24 @@
       "writtenOn": "2012-12-10T18:24:49Z",
       "side": 1,
       "message": "Strongly think this should be done in a subprocess- else you\u0027ve got whatever crap autotests does here being left in the environment potentially influencing later runs; being I don\u0027t hugely trust that code/control approach, fork\u0027ing to protect the env would probably be wise.",
+      "revId": "f3826667cd3cd4f73cde8d48536fe199e5cc38cc",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAARn//65I\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 321,
+      "author": {
+        "id": 1001967
+      },
+      "writtenOn": "2012-12-11T11:35:09Z",
+      "side": 1,
+      "message": "using a wrapper (https://gerrit.chromium.org/gerrit/#/c/39547/) which I invoke through a subprocess.",
+      "parentUuid": "AAAARn//7tU\u003d",
       "revId": "f3826667cd3cd4f73cde8d48536fe199e5cc38cc",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false

@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAARn//64Y\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 297,
+      "author": {
+        "id": 1000438
+      },
+      "writtenOn": "2012-12-11T12:19:58Z",
+      "side": 1,
+      "message": "_autotest_check_lint",
+      "revId": "adfbf83f7ff58d04997f89cbed70b2b55367d0b5",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}

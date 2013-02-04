@@ -342,6 +342,28 @@ def _check_license(project, commit):
                           'Found a bad license header in these files:',
                           bad_files)
 
+def _check_google_copyright(project, commit):
+  """Verifies Google Inc. as copyright holder."""
+  LICENSE_HEADER = (
+     r".*? Copyright 20[-0-9]{2,7} Google Inc\."
+  )
+
+  license_re = re.compile(LICENSE_HEADER, re.MULTILINE)
+  bad_files = []
+  files = _filter_files(_get_affected_files(commit),
+                        COMMON_INCLUDED_PATHS,
+                        COMMON_EXCLUDED_PATHS)
+
+  for f in files:
+    contents = open(f).read()
+    if len(contents) == 0: continue  # Ignore empty files
+    if not license_re.search(contents):
+      bad_files.append(f)
+  if bad_files:
+    return HookFailure('Copyright must match:\n%s\n' % license_re.pattern +
+                          'Found a bad license header in these files:',
+                          bad_files)
+
 
 # Project-specific hooks
 

@@ -1,0 +1,9 @@
+Code-Review+2: David James <davidjames@chromium.org>
+Commit-Queue+1: David Hendricks <dhendrix@chromium.org>
+Code-Review+2: David Hendricks <dhendrix@chromium.org>
+Verified+1: David Hendricks <dhendrix@chromium.org>
+Submitted-by: ChromeBot <chrome-bot@google.com>
+Submitted-at: Tue, 05 Feb 2013 14:36:48 -0800
+Reviewed-on: https://gerrit.chromium.org/gerrit/42569
+Project: chromiumos/repohooks
+Branch: refs/heads/master

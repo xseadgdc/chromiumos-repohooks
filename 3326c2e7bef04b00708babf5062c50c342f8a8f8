@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAAVH//rbo\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 364,
+      "author": {
+        "id": 1000049
+      },
+      "writtenOn": "2013-02-05T19:18:32Z",
+      "side": 1,
+      "message": "No need for the question mark in this regex marking the regex as non-greedy -- a greedy regex should work fine here. If there\u0027s no difference, I think it\u0027s cleaner style to use greedy regexes.\n\nSame advice applies to the code this was adapted from (in _check_license), so it\u0027d be nice to fix those as well when you fix this.\n\nI also took a look at COMMON_INCLUDED_PATHS and found some non-greedy regexen there. It looks to me like it\u0027d also be safe to make those non-greedy.",
+      "revId": "3326c2e7bef04b00708babf5062c50c342f8a8f8",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}

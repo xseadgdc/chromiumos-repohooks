@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "AAAAVH//ry4\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 136,
+      "author": {
+        "id": 1000253
+      },
+      "writtenOn": "2013-02-05T05:16:14Z",
+      "side": 1,
+      "message": "Done, done, and done.\n\n(thanks, I am a python n00b so style hints are appreciated)",
+      "parentUuid": "AAAAVH//rzk\u003d",
+      "revId": "8eae34bbb009c7ffff8505051ad3ed0f68a4b4b8",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAAVH//rzs\u003d",
         "filename": "pre-upload.py",
         "patchSetId": 1
@@ -47,6 +65,24 @@
       "writtenOn": "2013-02-05T04:43:20Z",
       "side": 1,
       "message": "Isn\u0027t this description wrong too?  Still refers to \"license\"",
+      "revId": "8eae34bbb009c7ffff8505051ad3ed0f68a4b4b8",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAVH//ry0\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 151,
+      "author": {
+        "id": 1000253
+      },
+      "writtenOn": "2013-02-05T05:16:14Z",
+      "side": 1,
+      "message": "Yeah... I didn\u0027t want to change the strings since I was afraid of breaking something. But maybe my fears are overblown.\n\nI made this more generic by removing the word \"license.\" Let\u0027s see what happens :-)",
+      "parentUuid": "AAAAVH//rzw\u003d",
       "revId": "8eae34bbb009c7ffff8505051ad3ed0f68a4b4b8",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false

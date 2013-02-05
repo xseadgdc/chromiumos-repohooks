@@ -1,0 +1,55 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAAVH//rzk\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 136,
+      "author": {
+        "id": 1000107
+      },
+      "writtenOn": "2013-02-05T04:43:20Z",
+      "side": 1,
+      "message": "nit: please start with _ like other things in this file.  That\u0027s for non-exported things.\n\nnit: please document args and return vals.\n\nnitty nit: please end docstring with period as per PEP 257",
+      "revId": "8eae34bbb009c7ffff8505051ad3ed0f68a4b4b8",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAVH//rzs\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 146,
+      "author": {
+        "id": 1000107
+      },
+      "writtenOn": "2013-02-05T04:43:20Z",
+      "side": 1,
+      "message": "optional nit: Not new to your CL, but PEP 8 doesn\u0027t like len(blah) \u003d\u003d 0.\n\nFor sequences, (strings, lists, tuples), use the fact that empty sequences are false.",
+      "revId": "8eae34bbb009c7ffff8505051ad3ed0f68a4b4b8",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAVH//rzw\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 151,
+      "author": {
+        "id": 1000107
+      },
+      "writtenOn": "2013-02-05T04:43:20Z",
+      "side": 1,
+      "message": "Isn\u0027t this description wrong too?  Still refers to \"license\"",
+      "revId": "8eae34bbb009c7ffff8505051ad3ed0f68a4b4b8",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}

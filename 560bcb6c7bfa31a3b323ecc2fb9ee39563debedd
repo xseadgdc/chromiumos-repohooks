@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAAVH//rQo\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 27,
+      "author": {
+        "id": 1000049
+      },
+      "writtenOn": "2013-02-05T21:38:47Z",
+      "side": 1,
+      "message": "optional: Gonna fix this as well? It\u0027s got a non-greedy specifier as well that can probably be converted into a greedy specifier.",
+      "revId": "560bcb6c7bfa31a3b323ecc2fb9ee39563debedd",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}

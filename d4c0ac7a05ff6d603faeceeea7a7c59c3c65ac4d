@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAAVH//sAg\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 345,
+      "author": {
+        "id": 1000049
+      },
+      "writtenOn": "2013-02-05T00:30:33Z",
+      "side": 1,
+      "message": "This looks very similar to _check_license. Can you update these to share code?",
+      "revId": "d4c0ac7a05ff6d603faeceeea7a7c59c3c65ac4d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}

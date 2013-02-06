@@ -16,6 +16,24 @@
       "revId": "52a29acfe62480989903eada64365cd0d5d0db09",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAVH//qEE\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 370,
+      "author": {
+        "id": 1000253
+      },
+      "writtenOn": "2013-02-06T22:25:47Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "AAAAVH//qEk\u003d",
+      "revId": "52a29acfe62480989903eada64365cd0d5d0db09",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }

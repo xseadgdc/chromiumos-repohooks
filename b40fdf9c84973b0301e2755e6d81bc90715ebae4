@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "AAAAVH//qAM\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 370,
+      "author": {
+        "id": 1000253
+      },
+      "writtenOn": "2013-02-06T23:25:51Z",
+      "side": 1,
+      "message": "Hmmm, maybe \"getfqdn\" would work more consistently?",
+      "parentUuid": "AAAAVH//qC4\u003d",
+      "revId": "b40fdf9c84973b0301e2755e6d81bc90715ebae4",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAAVH//qDI\u003d",
         "filename": "pre-upload.py",
         "patchSetId": 2
@@ -30,6 +48,24 @@
       "writtenOn": "2013-02-06T22:34:51Z",
       "side": 1,
       "message": "Should you be checking .corp.google.com?\n\nFYI note that this check won\u0027t fire for hosts in golo.chromium.org. That\u0027s probably fine, just be aware :)",
+      "revId": "b40fdf9c84973b0301e2755e6d81bc90715ebae4",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAVH//qAI\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 371,
+      "author": {
+        "id": 1000253
+      },
+      "writtenOn": "2013-02-06T23:25:51Z",
+      "side": 1,
+      "message": "Yeah, I think checking .corp.google.com is fine to catch the most common cases. If not, then perhaps we can use a short white list, though that\u0027s added maintenance burden that might not be worth it.",
+      "parentUuid": "AAAAVH//qDI\u003d",
       "revId": "b40fdf9c84973b0301e2755e6d81bc90715ebae4",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false

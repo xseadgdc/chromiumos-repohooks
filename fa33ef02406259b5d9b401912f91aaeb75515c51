@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAAVH//b2Y\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 155,
+      "author": {
+        "id": 1000049
+      },
+      "writtenOn": "2013-02-27T15:05:28Z",
+      "side": 1,
+      "message": "You might want to check os.path.isfile here, in case of the remote possibility that the file turned into a directory.",
+      "revId": "fa33ef02406259b5d9b401912f91aaeb75515c51",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}

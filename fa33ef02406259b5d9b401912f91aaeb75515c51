@@ -16,6 +16,24 @@
       "revId": "fa33ef02406259b5d9b401912f91aaeb75515c51",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAVX//7Z8\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 155,
+      "author": {
+        "id": 1000185
+      },
+      "writtenOn": "2013-03-07T00:49:19Z",
+      "side": 1,
+      "message": "That\u0027s true, and I\u0027ve been holding of on committing this with the intention of adding that check, but since the possibility is pretty remote, I\u0027d have to retest, and I\u0027d like to replace this with something that actually looks at the right file contents, I\u0027ll submit this as is and then make the issue moot in a subsequent change.",
+      "parentUuid": "AAAAVH//b2Y\u003d",
+      "revId": "fa33ef02406259b5d9b401912f91aaeb75515c51",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }

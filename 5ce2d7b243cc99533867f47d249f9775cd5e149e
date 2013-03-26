@@ -1,0 +1,9 @@
+Code-Review+2: Mandeep Singh Baines <msb@chromium.org>
+Commit-Queue+1: Che-Liang Chiou <clchiou@chromium.org>
+Verified+1: Che-Liang Chiou <clchiou@chromium.org>
+Code-Review+2: Ryan Cui <rcui@chromium.org>
+Submitted-by: ChromeBot <chrome-bot@google.com>
+Submitted-at: Tue, 26 Mar 2013 11:55:50 -0700
+Reviewed-on: https://gerrit.chromium.org/gerrit/46347
+Project: chromiumos/repohooks
+Branch: refs/heads/master

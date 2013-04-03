@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAAXH///hU\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 337,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2013-04-03T19:39:12Z",
+      "side": 1,
+      "message": "i wonder if should check the separator too ..\n\n r\u0027^CQ[^[:alnum:]]*DEPEND(.*)$\u0027\n\nthis would catch things like:\n\n CQDEPEND\u003d\n CQ.DEPEND\u003d\n CQ:DEPEND\u003d",
+      "revId": "de84b8a63730817bdd3e022601bcb8f66921505c",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAXH///hI\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 344,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2013-04-03T19:39:12Z",
+      "side": 1,
+      "message": "hmm, there\u0027s even a better thing to use\n\n lib/patch.py:PaladinDependencies()\n\nit\u0027ll raise BrokenCQDepends() for us\n\nwe might have to split that logic out of the class though so we can call it here",
+      "revId": "de84b8a63730817bdd3e022601bcb8f66921505c",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}

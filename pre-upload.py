@@ -16,6 +16,14 @@ import subprocess
 from errors import (VerifyException, HookFailure, PrintErrorForProject,
                     PrintErrorsForCommit)
 
+# If repo imports us, the __name__ will be __builtin__, and the wrapper will
+# be in $CHROMEOS_CHECKOUT/.repo/repo/main.py, so we need to go two directories
+# up. The same logic also happens to work if we're executed directly.
+if __name__ in ('__builtin__', '__main__'):
+  sys.path.insert(0, os.path.join(os.path.dirname(sys.argv[0]), '..', '..'))
+
+from chromite.lib import patch
+
 
 COMMON_INCLUDED_PATHS = [
   # C++ and friends
@@ -324,6 +332,31 @@ def _check_change_has_test_field(project, commit):
     return HookFailure(msg)
 
 
+def _check_change_has_valid_cq_depend(project, commit):
+  """Check for a correctly formatted CQ-DEPEND field in the commit message."""
+  CQ_DEPEND_RE = re.compile(r'^CQ-DEPEND(.*)$', re.MULTILINE)
+  m = CQ_DEPEND_RE.search(_get_commit_desc(commit))
+  if not m:
+    return
+  msg = ('Changelist has invalid CQ-DEPEND target.\n'
+         'Example: CQ-DEPEND=CL:1234, CL:2345')
+  depend = m.group(1)
+  chunks = (' '.join(depend[1:].split(','))).split()
+  errors = []
+  if not depend.startswith('='):
+    errors.append('CQ-DEPEND must be followed by "="')
+    return HookFailure(msg, errors)
+  if not chunks:
+    errors.append('At least one dependency must be specified in CQ-DEPEND')
+  for chunk in chunks:
+    try:
+      patch.FormatPatchDep(chunk, sha1=False, allow_CL=True)
+    except ValueError as ex:
+      errors.append(str(ex))
+  if errors:
+    return HookFailure(msg, errors)
+
+
 def _check_change_has_bug_field(project, commit):
   """Check for a correctly formatted 'BUG=' field in the commit message."""
   OLD_BUG_RE = r'\nBUG=.*chromium-os'
@@ -459,6 +492,7 @@ def _run_project_hook_script(script, project, commit):
 # A list of hooks that are not project-specific
 _COMMON_HOOKS = [
     _check_change_has_bug_field,
+    _check_change_has_valid_cq_depend,
     _check_change_has_test_field,
     _check_change_has_proper_changeid,
     _check_no_stray_whitespace,

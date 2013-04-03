@@ -324,6 +324,24 @@ def _check_change_has_test_field(project, commit):
     return HookFailure(msg)
 
 
+def _check_change_has_valid_cq_depend(project, commit):
+  """Check for a correctly formatted CQ-DEPEND field in the commit message."""
+  CQ_DEPEND_RE = re.compile(r'^CQ-DEPEND(.*)$', re.MULTILINE)
+  m = CQ_DEPEND_RE.search(_get_commit_desc(commit))
+  if not m:
+    return
+  msg = ('Changelist has invalid CQ-DEPEND target.\n'
+         'Example: CQ-DEPEND=CL:1234, CL:2345')
+  depend = m.group(1)
+  chunks = (' '.join(depend[1:].split(','))).split()
+  if not chunks or not depend.startswith('='):
+    return HookFailure(msg)
+  VALID_DEPEND_RE = re.compile(r'^(CL:)?\*?(\d+|I[0-9A-F]{40})$', re.IGNORECASE)
+  for chunk in chunks:
+    if not VALID_DEPEND_RE.match(chunk):
+      return HookFailure(msg)
+
+
 def _check_change_has_bug_field(project, commit):
   """Check for a correctly formatted 'BUG=' field in the commit message."""
   OLD_BUG_RE = r'\nBUG=.*chromium-os'
@@ -459,6 +477,7 @@ def _run_project_hook_script(script, project, commit):
 # A list of hooks that are not project-specific
 _COMMON_HOOKS = [
     _check_change_has_bug_field,
+    _check_change_has_valid_cq_depend,
     _check_change_has_test_field,
     _check_change_has_proper_changeid,
     _check_no_stray_whitespace,

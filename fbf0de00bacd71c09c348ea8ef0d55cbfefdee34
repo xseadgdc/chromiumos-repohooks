@@ -1,0 +1,8 @@
+Commit-Queue+1: Vadim Bendebury <vbendeb@chromium.org>
+Verified+1: Vadim Bendebury <vbendeb@chromium.org>
+Code-Review+2: Ryan Cui <rcui@chromium.org>
+Submitted-by: ChromeBot <chrome-bot@google.com>
+Submitted-at: Mon, 06 May 2013 16:37:57 -0700
+Reviewed-on: https://gerrit.chromium.org/gerrit/50221
+Project: chromiumos/repohooks
+Branch: refs/heads/master

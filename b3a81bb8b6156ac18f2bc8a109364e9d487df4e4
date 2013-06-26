@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "AAAAbn//8b8\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 748,
+      "author": {
+        "id": 1000107
+      },
+      "writtenOn": "2013-06-26T21:55:01Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "AAAAbn//8fc\u003d",
+      "revId": "b3a81bb8b6156ac18f2bc8a109364e9d487df4e4",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAAbn//8fQ\u003d",
         "filename": "pre-upload.py",
         "patchSetId": 3
@@ -36,6 +54,24 @@
     },
     {
       "key": {
+        "uuid": "AAAAbn//8b4\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 749,
+      "author": {
+        "id": 1000107
+      },
+      "writtenOn": "2013-06-26T21:55:01Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "AAAAbn//8fQ\u003d",
+      "revId": "b3a81bb8b6156ac18f2bc8a109364e9d487df4e4",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAAbn//8fk\u003d",
         "filename": "pre-upload.py",
         "patchSetId": 3
@@ -47,6 +83,24 @@
       "writtenOn": "2013-06-26T21:21:58Z",
       "side": 1,
       "message": "you could avoid the git duplication:\n\n cmd \u003d [\u0027git\u0027, \u0027log\u0027, \u0027--since\u003d\"%s\"\u0027 % opts.rerun_since, \u0027--pretty\u003d%H\u0027]\n all_commits \u003d _run_command(cmd).splitlines()\n bot_commits \u003d_run_command(cmd + [\u0027--author\u003dchrome-bot\u0027]).splitlines()",
+      "revId": "b3a81bb8b6156ac18f2bc8a109364e9d487df4e4",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAbn//8bo\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 760,
+      "author": {
+        "id": 1000107
+      },
+      "writtenOn": "2013-06-26T21:55:01Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "AAAAbn//8fk\u003d",
       "revId": "b3a81bb8b6156ac18f2bc8a109364e9d487df4e4",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false

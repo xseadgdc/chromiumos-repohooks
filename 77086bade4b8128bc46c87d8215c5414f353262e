@@ -1,0 +1,9 @@
+Code-Review+2: Olof Johansson <olofj@chromium.org>
+Commit-Queue+1: Doug Anderson <dianders@chromium.org>
+Verified+1: Doug Anderson <dianders@chromium.org>
+Code-Review+2: Simon Glass <sjg@chromium.org>
+Submitted-by: ChromeBot <chrome-bot@google.com>
+Submitted-at: Tue, 25 Jun 2013 20:22:12 -0700
+Reviewed-on: https://gerrit.chromium.org/gerrit/60008
+Project: chromiumos/repohooks
+Branch: refs/heads/master

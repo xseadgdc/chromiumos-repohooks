@@ -587,7 +587,7 @@ def _get_project_hooks(project):
   return hooks
 
 
-def _run_project_hooks(project, proj_dir=None):
+def _run_project_hooks(project, proj_dir=None, commit_list=None):
   """For each project run its project specific hook from the hooks dictionary.
 
   Args:
@@ -605,12 +605,13 @@ def _run_project_hooks(project, proj_dir=None):
   # hooks assume they are run from the root of the project
   os.chdir(proj_dir)
 
-  try:
-    commit_list = _get_commits()
-  except VerifyException as e:
-    PrintErrorForProject(project, HookFailure(str(e)))
-    os.chdir(pwd)
-    return True
+  if commit_list is None:
+    try:
+      commit_list = _get_commits()
+    except VerifyException as e:
+      PrintErrorForProject(project, HookFailure(str(e)))
+      os.chdir(pwd)
+      return True
 
   hooks = _get_project_hooks(project)
   error_found = False
@@ -741,11 +742,29 @@ def direct_main(args, verbose=False):
                     'chromite this is chromiumos/chromite.  If not specified, '
                     'the repo tool will be used to figure this out based on '
                     'the dir.')
+  parser.add_option('--rerun-since', default=None,
+                    help='Rerun hooks on old commits since the given date.'
+                    'The date should match git log\'s concept of a date.')
+
+  parser.usage = "pre-upload.py [options] [commits]"
 
   opts, args = parser.parse_args(args[1:])
 
-  if args:
-    raise BadInvocation('Unexpected arguments: %s' % ' '.join(args))
+  if opts.rerun_since:
+    if args:
+      raise BadInvocation('Can\'t pass commits and use rerun-since: %s' %
+                          ' '.join(args))
+
+    all_commits = _run_command(['git', 'log', '--since="%s"' % opts.rerun_since,
+                                '--pretty=%H']).splitlines()
+    bot_commits = _run_command(['git', 'log', '--since="%s"' % opts.rerun_since,
+                                '--pretty=%H',
+                                '--author=chrome-bot']).splitlines()
+
+    # Eliminate chrome-bot commits but keep ordering the same...
+    bot_commits = set(bot_commits)
+    args = [c for c in all_commits if c not in bot_commits]
+
 
   # Check/normlaize git dir; if unspecified, we'll use the root of the git
   # project from CWD
@@ -770,7 +789,8 @@ def direct_main(args, verbose=False):
   if verbose:
     print "Running hooks on %s" % (opts.project)
 
-  found_error = _run_project_hooks(opts.project, proj_dir=opts.dir)
+  found_error = _run_project_hooks(opts.project, proj_dir=opts.dir,
+                                   commit_list=args)
   if found_error:
     return 1
   return 0

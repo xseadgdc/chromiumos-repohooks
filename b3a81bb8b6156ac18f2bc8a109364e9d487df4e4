@@ -1,0 +1,55 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAAbn//8fc\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 748,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2013-06-26T21:21:58Z",
+      "side": 1,
+      "message": "should be a space at the end here",
+      "revId": "b3a81bb8b6156ac18f2bc8a109364e9d487df4e4",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAbn//8fQ\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 749,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2013-06-26T21:21:58Z",
+      "side": 1,
+      "message": "could you include an example ?\n\n \u0027The date should match git log\\\u0027s concept of a date. \u0027\n \u0027e.g. 2012-06-20\u0027)",
+      "revId": "b3a81bb8b6156ac18f2bc8a109364e9d487df4e4",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAbn//8fk\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 760,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2013-06-26T21:21:58Z",
+      "side": 1,
+      "message": "you could avoid the git duplication:\n\n cmd \u003d [\u0027git\u0027, \u0027log\u0027, \u0027--since\u003d\"%s\"\u0027 % opts.rerun_since, \u0027--pretty\u003d%H\u0027]\n all_commits \u003d _run_command(cmd).splitlines()\n bot_commits \u003d_run_command(cmd + [\u0027--author\u003dchrome-bot\u0027]).splitlines()",
+      "revId": "b3a81bb8b6156ac18f2bc8a109364e9d487df4e4",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}

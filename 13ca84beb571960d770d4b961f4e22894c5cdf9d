@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAAbn//8d0\u003d",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 23,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2013-06-26T21:31:59Z",
+      "side": 1,
+      "message": "hmm, these and metadata.xml would probably be worth adding to a white list to ignore",
+      "revId": "13ca84beb571960d770d4b961f4e22894c5cdf9d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAbn//8dw\u003d",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 25,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2013-06-26T21:31:59Z",
+      "side": 1,
+      "message": "technically",
+      "revId": "13ca84beb571960d770d4b961f4e22894c5cdf9d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAAbn//60A\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 394,
+      "author": {
+        "id": 1000049
+      },
+      "writtenOn": "2013-06-27T22:25:24Z",
+      "side": 1,
+      "message": "Typically we use single quotes right? Seems to be the standard in this file.",
+      "revId": "1959f296d64db25d3c8b1b9727b237bd24f9035d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAbn//60M\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 400,
+      "author": {
+        "id": 1000049
+      },
+      "writtenOn": "2013-06-27T22:25:24Z",
+      "side": 1,
+      "message": "There are some ebuilds where they just have foo-0.0.1-r10.ebuild and that\u0027s it, so if they touch the ebuild and forget to rev it your hook won\u0027t detect anything.\n\nWorse, as you mentioned over chat, are the few weird edge cases where folks are naming ebuilds without the \u0027r\u0027 name.\n\nThis hook doesn\u0027t need to be perfect, just noting a flaw here that could be fixed by making this logic a little smarter. Probably just worth adding a TODO of some sort here.\n\nThe quote in \"-rN is not needed.",
+      "revId": "1959f296d64db25d3c8b1b9727b237bd24f9035d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}

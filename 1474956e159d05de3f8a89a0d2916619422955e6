@@ -1,0 +1,8 @@
+Commit-Queue+1: Doug Anderson <dianders@chromium.org>
+Verified+1: Doug Anderson <dianders@chromium.org>
+Code-Review+2: Mike Frysinger <vapier@chromium.org>
+Submitted-by: ChromeBot <chrome-bot@google.com>
+Submitted-at: Thu, 27 Jun 2013 18:31:53 -0700
+Reviewed-on: https://gerrit.chromium.org/gerrit/60131
+Project: chromiumos/repohooks
+Branch: refs/heads/master

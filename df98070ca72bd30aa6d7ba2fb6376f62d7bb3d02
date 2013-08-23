@@ -1,0 +1,7 @@
+Code-Review+2: Matt Tennant <mtennant@chromium.org>
+Verified+1: Mike Frysinger <vapier@chromium.org>
+Submitted-by: Mike Frysinger <vapier@chromium.org>
+Submitted-at: Fri, 23 Aug 2013 14:54:43 -0700
+Reviewed-on: https://gerrit.chromium.org/gerrit/66755
+Project: chromiumos/repohooks
+Branch: refs/heads/master

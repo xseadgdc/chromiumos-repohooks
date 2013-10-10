@@ -1,0 +1,8 @@
+Code-Review+2: Randall Spangler <rspangler@chromium.org>
+Commit-Queue+1: Mike Frysinger <vapier@chromium.org>
+Verified+1: Mike Frysinger <vapier@chromium.org>
+Submitted-by: chrome-internal-fetch <chrome-internal-fetch@google.com>
+Submitted-at: Thu, 10 Oct 2013 18:07:12 +0000
+Reviewed-on: https://chromium-review.googlesource.com/172340
+Project: chromiumos/repohooks
+Branch: refs/heads/master

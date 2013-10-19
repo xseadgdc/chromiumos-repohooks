@@ -1,0 +1,8 @@
+Commit-Queue+1: David James <davidjames@chromium.org>
+Verified+1: David James <davidjames@chromium.org>
+Code-Review+2: Aviv Keshet <akeshet@chromium.org>
+Submitted-by: chrome-internal-fetch <chrome-internal-fetch@google.com>
+Submitted-at: Sat, 19 Oct 2013 07:27:01 +0000
+Reviewed-on: https://chromium-review.googlesource.com/172893
+Project: chromiumos/repohooks
+Branch: refs/heads/master

@@ -15,6 +15,7 @@ import socket
 import sys
 import subprocess
 
+
 from errors import (VerifyException, HookFailure, PrintErrorForProject,
                     PrintErrorsForCommit)
 
@@ -25,6 +26,7 @@ if __name__ in ('__builtin__', '__main__'):
   sys.path.insert(0, os.path.join(os.path.dirname(sys.argv[0]), '..', '..'))
 
 from chromite.lib import patch
+from chromite.licensing import licenses
 
 
 COMMON_INCLUDED_PATHS = [
@@ -448,6 +450,53 @@ def _check_for_uprev(project, commit):
   return None
 
 
+def _check_ebuild_licenses(project, commit):
+  """ Check if the LICENSE field in the ebuild is correct."""
+  missing_licenses = []
+  not_whitespace_delimited = []
+  affected_paths = _get_affected_files(commit)
+  touched_ebuilds = [path for path in affected_paths
+                     if os.path.basename(path).endswith('.ebuild')]
+  exception_msg = None
+
+  for ebuild in touched_ebuilds:
+    with open(ebuild, 'r') as f:
+      for line in f:
+        if line.startswith('LICENSE='):
+          license_line = re.sub(r'"|\n','', line.split('=')[1])
+          # Check if licenses in the ebuild is whitespace-delimited.
+          if re.search(r',|;', license_line):
+            not_whitespace_delimited.append(os.path.basename(ebuild))
+            break
+          license_types = license_line.split(' ')
+          # Check if all licenses exist.
+          for license_type in license_types:
+            try:
+              licenses.Licensing.FindLicenseType(license_type)
+            except AssertionError as e:
+              exception_msg = e.message
+              missing_licenses.append('%s in %s'
+                                      % (license_type,
+                                         os.path.basename(ebuild)))
+
+  error_msgs = ['License error(s):']
+  if not_whitespace_delimited:
+    error_msgs.append(
+      '    - The LICENSE field should be whitespace delimited in the following '
+      'ebuild(s): %s' % ', '.join(not_whitespace_delimited))
+
+  if missing_licenses:
+    error_msgs.append(
+      '    - License(s) stated in the following ebuild(s) does not exist: %s'
+      % ', '.join(missing_licenses))
+
+    error_msgs.append('See the instructions below as an example to fix the '
+                      'error.\n%s\n' % exception_msg)
+
+  if not_whitespace_delimited or missing_licenses:
+    return HookFailure('\n'.join(error_msgs))
+
+
 def _check_change_has_proper_changeid(project, commit):
   """Verify that Change-ID is present in last paragraph of commit message."""
   desc = _get_commit_desc(commit)
@@ -590,6 +639,7 @@ _COMMON_HOOKS = [
     _check_change_has_valid_cq_depend,
     _check_change_has_test_field,
     _check_change_has_proper_changeid,
+    _check_ebuild_licenses,
     _check_no_stray_whitespace,
     _check_no_long_lines,
     _check_license,

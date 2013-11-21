@@ -88,6 +88,24 @@
     },
     {
       "key": {
+        "uuid": "1e8fa1ae_be84b9ad",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 467,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2013-11-21T20:26:21Z",
+      "side": 1,
+      "message": "sure, this logic should be in licenses.py.  be aware though that doing so would require access to the chroot and it seemed like you were trying to avoid that.\n\nthe metadata operation parses the full portage environment for the ebuild, not just read the ebuild itself.  for many ebuilds, LICENSE is set in an eclass that it inherits.  that\u0027s why it gets the right answer but simply reading an ebuild by itself does not.\n\ngenerally, i think a presubmit check that is fast (i.e. does not call portageq or anything) and catches most cases is OK.  although to pull that off, you might also have to implement the inherit func which would be a simple source trampoline.",
+      "parentUuid": "bea77522_bae64d98",
+      "revId": "8f9d28e0b15ed6a0c6faaacc6dcfb988cb761cd8",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "9edf117f_719ec2d3",
         "filename": "pre-upload.py",
         "patchSetId": 2

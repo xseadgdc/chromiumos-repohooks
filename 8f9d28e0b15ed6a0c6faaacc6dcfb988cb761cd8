@@ -106,6 +106,24 @@
     },
     {
       "key": {
+        "uuid": "fe8bada0_9d3d43ab",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 467,
+      "author": {
+        "id": 1001731
+      },
+      "writtenOn": "2013-11-21T21:02:33Z",
+      "side": 1,
+      "message": "Ideally, the presubmission check should be our first line of defense, keeping people from submitting ebuilds with obviously incorrect or missing licenses. It should work for most if not all cases, and has to be fast. We don\u0027t want to encourage people to disable the check.\n\nAs you said, I didn\u0027t want to enter chroot for a supposedly very fast presubmission check. But having two different logic (one using portageq and the other does not) in licenses.py is also a bit confusing.\n\nWhy did you say \"most cases\"? If I implement the inherit function, wouldn\u0027t the function work the same as portageq for our purposes (retrieving LICENSE) ?",
+      "parentUuid": "1e8fa1ae_be84b9ad",
+      "revId": "8f9d28e0b15ed6a0c6faaacc6dcfb988cb761cd8",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "9edf117f_719ec2d3",
         "filename": "pre-upload.py",
         "patchSetId": 2

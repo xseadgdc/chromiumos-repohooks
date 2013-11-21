@@ -1,0 +1,89 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "9edf117f_31943ab2",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 453,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2013-11-21T02:08:38Z",
+      "side": 1,
+      "message": "no space before the \"Check\"",
+      "revId": "8f9d28e0b15ed6a0c6faaacc6dcfb988cb761cd8",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "9edf117f_91a1c616",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 456,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2013-11-21T02:08:38Z",
+      "side": 1,
+      "message": "no need for the os.path.basename",
+      "revId": "8f9d28e0b15ed6a0c6faaacc6dcfb988cb761cd8",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "fe9d6dd4_ed05c5d8",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 465,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2013-11-21T02:08:38Z",
+      "side": 1,
+      "message": "should prob be outside of the with block",
+      "revId": "8f9d28e0b15ed6a0c6faaacc6dcfb988cb761cd8",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "fe9d6dd4_cd0a89e8",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 467,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2013-11-21T02:08:38Z",
+      "side": 1,
+      "message": "this won\u0027t work in the general case.  some ebuilds split the value across lines (like sys-kernel/linux-firmware/linux-firmware-9999.ebuild).\n\nbest case would be to source the file (ignore errors) and then read $LICENSE.  use osutils.SourceEnvironment() to do this for you.",
+      "revId": "8f9d28e0b15ed6a0c6faaacc6dcfb988cb761cd8",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "9edf117f_719ec2d3",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 499,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2013-11-21T02:08:38Z",
+      "side": 1,
+      "message": "missing_license_msg is an exception, so i don\u0027t think doing a join() on it will work",
+      "revId": "8f9d28e0b15ed6a0c6faaacc6dcfb988cb761cd8",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}

@@ -70,6 +70,24 @@
     },
     {
       "key": {
+        "uuid": "bea77522_bae64d98",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 467,
+      "author": {
+        "id": 1001731
+      },
+      "writtenOn": "2013-11-21T19:34:49Z",
+      "side": 1,
+      "message": "This is a valid point and a good suggestion. I think this should be implemented in licenses.py though.\n\nAfter looking at how licenses.py process ebuilds, I have a question. Why does licenses.py use \u0027portageq metadata\u0027? Some packages (e.g. sys-kernel/linux-headers) does not have LICENSE in the ebuild file, but \u0027portageq metadata\u0027 returns the license (GPL-2) correctly. I am not sure how portageq gets this information.",
+      "parentUuid": "fe9d6dd4_cd0a89e8",
+      "revId": "8f9d28e0b15ed6a0c6faaacc6dcfb988cb761cd8",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "9edf117f_719ec2d3",
         "filename": "pre-upload.py",
         "patchSetId": 2

@@ -124,6 +124,24 @@
     },
     {
       "key": {
+        "uuid": "be6e95ae_3359c8ec",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 467,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2013-11-21T21:15:29Z",
+      "side": 1,
+      "message": "i think fast trumps 100% correct here\n\nif you have the code generate a temp file and write the content:\n\n has() { [[ \" ${*:2} \" \u003d\u003d *\" $1 \"* ]]; }\n inherit() {\n   local eclass overlay f\n   for eclass; do\n     has ${eclass} ${_INHERITED_} \u0026\u0026 continue\n     _INHERITED_+\u003d\" ${eclass}\"\n     for overlay in \u003clist of overlays\u003e; do\n       f\u003d\"${overlay}/eclass/${eclass}\"\n       if [[ -e ${f} ]]; then\n         source \"${f}\"\n         break\n       fi\n     done\n   done\n }\n source \"\u003cebuild\u003e\"\n\nthen use the osutils source func mentioned earlier, that should cover the majority of cases i think.  you could certainly extract the code and run it against all the ebuilds and see if it works :).",
+      "parentUuid": "fe8bada0_9d3d43ab",
+      "revId": "8f9d28e0b15ed6a0c6faaacc6dcfb988cb761cd8",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "9edf117f_719ec2d3",
         "filename": "pre-upload.py",
         "patchSetId": 2

@@ -1,0 +1,72 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "be6e95ae_dc4d018a",
+        "filename": "pre-upload.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 456,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2013-11-22T22:12:20Z",
+      "side": 1,
+      "message": "no need for the os.path.basename\n\nif you use the common list comprehension var x, then it\u0027s one line:\n\n touched_ebuilds \u003d [x for x in affected_paths if x.endswith(\u0027.ebuild\u0027)]",
+      "revId": "08d30c32f1a4fe7288529a4aa8ff06671514c453",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "3e8aa59d_e854c78f",
+        "filename": "pre-upload.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 459,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2013-11-22T22:12:20Z",
+      "side": 1,
+      "message": "if you\u0027re parsing use flags, then you\u0027ll also want to ignore elements that end in \"?\"",
+      "revId": "08d30c32f1a4fe7288529a4aa8ff06671514c453",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "1e8fa1ae_245fb6aa",
+        "filename": "pre-upload.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 465,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2013-11-22T22:12:20Z",
+      "side": 1,
+      "message": "blank line above this try line",
+      "revId": "08d30c32f1a4fe7288529a4aa8ff06671514c453",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "3e8aa59d_085acbba",
+        "filename": "pre-upload.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 469,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2013-11-22T22:12:20Z",
+      "side": 1,
+      "message": "for license_type in [x for x in license_types if x not in LICENSES_IGNORE]:\n\nthere should be a blank line above this for loop too",
+      "revId": "08d30c32f1a4fe7288529a4aa8ff06671514c453",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}

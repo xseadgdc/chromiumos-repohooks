@@ -16,6 +16,24 @@
       "revId": "7a898729951997738668833a91b740a9697bc1b6",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "638d66f2_00efc62a",
+        "filename": "pre-upload.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 476,
+      "author": {
+        "id": 1001731
+      },
+      "writtenOn": "2013-11-26T07:09:41Z",
+      "side": 1,
+      "message": "license FOO could not be found in /Work/full/src/third_party/portage/licenses\n            /Work/full/src/third_party/portage-stable/licenses\n            /Work/full/src/third_party/chromiumos-overlay/licenses\n            If the license in the ebuild is correct,\n            a) a stock license should be added to portage-stable/licenses :\n            running `cros_portage_upgrade` inside of the chroot should clone this repo\n            to /tmp/portage/:\n            https://chromium.googlesource.com/chromiumos/overlays/portage/+/gentoo\n            find the new licenses under licenses, and add them to portage-stable/licenses\n            \n            b) if it\u0027s a non gentoo package with a custom license, you can copy that license\n            to third_party/chromiumos-overlay/licenses/\n                * /Work/full/src/third_party/chromiumos-overlay/net-misc/iputils/iputils-20100418-r3.ebuild",
+      "parentUuid": "5ed03988_fd372116",
+      "revId": "7a898729951997738668833a91b740a9697bc1b6",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }

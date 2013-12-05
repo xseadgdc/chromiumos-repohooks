@@ -1,0 +1,8 @@
+Code-Review+2: Yu-Ju Hong <yjhong@chromium.org>
+Commit-Queue+1: Yu-Ju Hong <yjhong@chromium.org>
+Verified+1: Yu-Ju Hong <yjhong@chromium.org>
+Submitted-by: chrome-internal-fetch <chrome-internal-fetch@google.com>
+Submitted-at: Thu, 05 Dec 2013 22:31:02 +0000
+Reviewed-on: https://chromium-review.googlesource.com/178875
+Project: chromiumos/repohooks
+Branch: refs/heads/master

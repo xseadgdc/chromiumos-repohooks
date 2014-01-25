@@ -1,0 +1,7 @@
+Code-Review+2: Gaurav Shah <gauravsh@chromium.org>
+Verified+1: Mike Frysinger <vapier@chromium.org>
+Submitted-by: Mike Frysinger <vapier@chromium.org>
+Submitted-at: Sat, 25 Jan 2014 19:33:07 +0000
+Reviewed-on: https://chromium-review.googlesource.com/183650
+Project: chromiumos/repohooks
+Branch: refs/heads/master

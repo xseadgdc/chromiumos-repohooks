@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "b2824e17_ed2d2175",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 638,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2014-01-29T19:03:06Z",
+      "side": 1,
+      "message": "ah i was confusing \\s and \\S.  i thought this was \\s+ before.\n\nimo it shouldn\u0027t be ?.  you should require a space after the colon.  to not use it breaks from what the majority of people (and tools) do.",
+      "revId": "184e1cad59e51547425661b6a246585cdd1020a9",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}

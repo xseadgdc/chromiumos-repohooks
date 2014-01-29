@@ -1,0 +1,9 @@
+Code-Review+2: Stefan Reinauer <reinauer@google.com>
+Code-Review+2: Mike Frysinger <vapier@chromium.org>
+Commit-Queue+1: Shawn Nematbakhsh <shawnn@chromium.org>
+Verified+1: Shawn Nematbakhsh <shawnn@chromium.org>
+Submitted-by: chrome-internal-fetch <chrome-internal-fetch@google.com>
+Submitted-at: Wed, 29 Jan 2014 21:33:47 +0000
+Reviewed-on: https://chromium-review.googlesource.com/184250
+Project: chromiumos/repohooks
+Branch: refs/heads/master

@@ -16,6 +16,24 @@
       "revId": "184e1cad59e51547425661b6a246585cdd1020a9",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "f2b4c6fd_65419c54",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 638,
+      "author": {
+        "id": 1001696
+      },
+      "writtenOn": "2014-01-29T19:23:25Z",
+      "side": 1,
+      "message": "Done -- You\u0027re right, all recent coreboot commits have a space there.",
+      "parentUuid": "b2824e17_ed2d2175",
+      "revId": "184e1cad59e51547425661b6a246585cdd1020a9",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }

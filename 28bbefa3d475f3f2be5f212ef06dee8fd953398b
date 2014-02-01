@@ -16,6 +16,24 @@
       "revId": "28bbefa3d475f3f2be5f212ef06dee8fd953398b",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "92138adb_a95e5d61",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 677,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2014-02-01T23:12:40Z",
+      "side": 1,
+      "message": "hmm, the output looks like:\n\n            * These virtuals have incorrect PV values.  Please adjust them:\n                virtual/glu/glu-9.0.ebuild:\n                        PV is 9.0 but should be 1\n            If this is an upstream Gentoo virtual, then you may ignore this\n            check (and re-run w/--no-verify).  Otherwise, please see this\n            page for more details:\n            http://dev.chromium.org/chromium-os/how-tos-and-troubleshooting/...\n\ni thought it was fairly evident what PV is because of the output ?",
+      "parentUuid": "f2e2061a_206f123e",
+      "revId": "28bbefa3d475f3f2be5f212ef06dee8fd953398b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }

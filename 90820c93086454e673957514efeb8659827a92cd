@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "f2e2061a_c0ecce76",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 527,
+      "author": {
+        "id": 1000049
+      },
+      "writtenOn": "2014-02-01T16:32:19Z",
+      "side": 1,
+      "message": "Why bother looking at the diff if we are just going to fall back to the original file? Seems like unnecessary complexity.",
+      "revId": "90820c93086454e673957514efeb8659827a92cd",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d2dfc254_dfe5cbf9",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 551,
+      "author": {
+        "id": 1000049
+      },
+      "writtenOn": "2014-02-01T16:32:19Z",
+      "side": 1,
+      "message": "Can you link to a doc explaining how to update an ebuild to a new EAPI?",
+      "revId": "90820c93086454e673957514efeb8659827a92cd",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}

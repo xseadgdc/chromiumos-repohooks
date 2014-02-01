@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "92138adb_29c6eddc",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 527,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2014-02-01T21:06:19Z",
+      "side": 1,
+      "message": "it was more code evolution and trying to find the answer fast. I started with code that worked on diff\u0027s before I realized that it wouldn\u0027t catch all cases - I wanted to force everyone to do an update and not just people who happened to touch the file (as some older files will rarely see an update). i guess though that people will rarely be changing the eapi line except when adding new ones, and the whole file case will be about the same.\n\nso I\u0027ll remove the diff logic.",
+      "parentUuid": "f2e2061a_c0ecce76",
+      "revId": "90820c93086454e673957514efeb8659827a92cd",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "d2dfc254_dfe5cbf9",
         "filename": "pre-upload.py",
         "patchSetId": 1
@@ -30,6 +48,24 @@
       "writtenOn": "2014-02-01T16:32:19Z",
       "side": 1,
       "message": "Can you link to a doc explaining how to update an ebuild to a new EAPI?",
+      "revId": "90820c93086454e673957514efeb8659827a92cd",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "92138adb_09c329cd",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 551,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2014-02-01T21:06:19Z",
+      "side": 1,
+      "message": "pretty sure there isn\u0027t one. I\u0027d have to write it first.",
+      "parentUuid": "d2dfc254_dfe5cbf9",
       "revId": "90820c93086454e673957514efeb8659827a92cd",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false

@@ -34,6 +34,24 @@
       "revId": "28bbefa3d475f3f2be5f212ef06dee8fd953398b",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d2dfc254_bf8e7f17",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 677,
+      "author": {
+        "id": 1000049
+      },
+      "writtenOn": "2014-02-02T03:53:50Z",
+      "side": 1,
+      "message": "How about just spelling out PV as package version?\n\n * These virtuals have incorrect PV (package version) values.\n    Please adjust them:\n        virtual/glu/glu-9.0.ebuild:\n                   PV (package version) is 9.0 but should be 1\n If this is an upstream Gentoo virtual, then you may ignore this\n check (and re-run w/--no-verify).  Otherwise, please see this\n page for more details:",
+      "parentUuid": "92138adb_a95e5d61",
+      "revId": "28bbefa3d475f3f2be5f212ef06dee8fd953398b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }

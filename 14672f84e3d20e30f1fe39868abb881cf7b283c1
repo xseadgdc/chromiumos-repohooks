@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "129ebad0_d66b3576",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 547,
+      "author": {
+        "id": 1001075
+      },
+      "writtenOn": "2014-02-06T15:35:28Z",
+      "side": 1,
+      "message": "Might be worth mentioning that setting EAPI\u003d4 for imported packages might prevent them from emerging correctly (e.g. because they fail to link to python).",
+      "revId": "14672f84e3d20e30f1fe39868abb881cf7b283c1",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}

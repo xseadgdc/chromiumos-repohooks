@@ -1,0 +1,8 @@
+Code-Review+2: Gaurav Shah <gauravsh@chromium.org>
+Commit-Queue+1: Mike Frysinger <vapier@chromium.org>
+Verified+1: Mike Frysinger <vapier@chromium.org>
+Submitted-by: chrome-internal-fetch <chrome-internal-fetch@google.com>
+Submitted-at: Fri, 07 Feb 2014 06:14:06 +0000
+Reviewed-on: https://chromium-review.googlesource.com/185134
+Project: chromiumos/repohooks
+Branch: refs/heads/master

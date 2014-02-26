@@ -52,6 +52,24 @@
       "revId": "643b874661676b196447e7aead721392f7256c1b",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "3c29d585_91cfbe6a",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 695,
+      "author": {
+        "id": 1000124
+      },
+      "writtenOn": "2014-02-26T21:38:01Z",
+      "side": 1,
+      "message": "dang yo. Fixing",
+      "parentUuid": "bc35c5d3_d8eb258b",
+      "revId": "643b874661676b196447e7aead721392f7256c1b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }

@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "1cf89137_ba116f3b",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 695,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2014-02-26T21:06:08Z",
+      "side": 1,
+      "message": "if you tweak the indentation, shouldn\u0027t you do it for the lines below too ?\n\nthe indentation was to try and visually show different lines ...",
+      "revId": "643b874661676b196447e7aead721392f7256c1b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}

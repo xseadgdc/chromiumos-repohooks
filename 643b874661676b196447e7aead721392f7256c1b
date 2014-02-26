@@ -34,6 +34,24 @@
       "revId": "643b874661676b196447e7aead721392f7256c1b",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "bc35c5d3_d8eb258b",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 695,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2014-02-26T21:32:41Z",
+      "side": 1,
+      "message": "i\u0027m referring to the indentation for this line (695) and not the previous one (694).  compare it also to the lines below.\n\nseems like all the entries are incorrect in here ... they\u0027re using 3 instead of 4.\n\n LICENSE_HEADER \u003d (\n     r\"....some long line....\"\n       r\"...wrapped part of previous line...\" \"\\n\"\n     r\"....line that fits here...\" \"\\n\"\n )",
+      "parentUuid": "5c44c956_be45e533",
+      "revId": "643b874661676b196447e7aead721392f7256c1b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }

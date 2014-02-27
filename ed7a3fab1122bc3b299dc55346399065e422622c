@@ -1,0 +1,8 @@
+Verified+1: Chris Sosa <sosa@chromium.org>
+Code-Review+2: Mike Frysinger <vapier@chromium.org>
+Commit-Queue+1: Chris Sosa <sosa@chromium.org>
+Submitted-by: chrome-internal-fetch <chrome-internal-fetch@google.com>
+Submitted-at: Thu, 27 Feb 2014 00:50:21 +0000
+Reviewed-on: https://chromium-review.googlesource.com/187996
+Project: chromiumos/repohooks
+Branch: refs/heads/master

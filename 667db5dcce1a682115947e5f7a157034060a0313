@@ -1,0 +1,8 @@
+Code-Review+2: Mike Frysinger <vapier@chromium.org>
+Commit-Queue+1: Wai-Hong Tam <waihong@chromium.org>
+Verified+1: Wai-Hong Tam <waihong@chromium.org>
+Submitted-by: chrome-internal-fetch <chrome-internal-fetch@google.com>
+Submitted-at: Thu, 27 Feb 2014 02:28:37 +0000
+Reviewed-on: https://chromium-review.googlesource.com/188072
+Project: chromiumos/repohooks
+Branch: refs/heads/master

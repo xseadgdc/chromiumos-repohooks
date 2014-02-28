@@ -1,0 +1,8 @@
+Code-Review+2: Marc MERLIN <merlin@chromium.org>
+Commit-Queue+1: Marc MERLIN <merlin@chromium.org>
+Verified+1: Marc MERLIN <merlin@chromium.org>
+Submitted-by: chrome-internal-fetch <chrome-internal-fetch@google.com>
+Submitted-at: Fri, 28 Feb 2014 02:04:54 +0000
+Reviewed-on: https://chromium-review.googlesource.com/188250
+Project: chromiumos/repohooks
+Branch: refs/heads/master

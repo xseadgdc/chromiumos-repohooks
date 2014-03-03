@@ -1,0 +1,9 @@
+Code-Review+2: Mike Frysinger <vapier@chromium.org>
+Code-Review+2: Marc MERLIN <merlin@chromium.org>
+Commit-Queue+1: Yu-Ju Hong <yjhong@chromium.org>
+Verified+1: Yu-Ju Hong <yjhong@chromium.org>
+Submitted-by: chrome-internal-fetch <chrome-internal-fetch@google.com>
+Submitted-at: Mon, 03 Mar 2014 23:27:53 +0000
+Reviewed-on: https://chromium-review.googlesource.com/188539
+Project: chromiumos/repohooks
+Branch: refs/heads/master

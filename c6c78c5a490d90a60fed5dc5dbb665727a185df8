@@ -1,0 +1,9 @@
+Code-Review+2: Shawn Nematbakhsh <shawnn@chromium.org>
+Commit-Queue+1: Shawn Nematbakhsh <shawnn@chromium.org>
+Verified+1: Shawn Nematbakhsh <shawnn@chromium.org>
+Code-Review+2: Aaron Durbin <adurbin@chromium.org>
+Submitted-by: chrome-internal-fetch <chrome-internal-fetch@google.com>
+Submitted-at: Wed, 19 Mar 2014 15:45:26 +0000
+Reviewed-on: https://chromium-review.googlesource.com/190686
+Project: chromiumos/repohooks
+Branch: refs/heads/firmware-rambi-5216.B

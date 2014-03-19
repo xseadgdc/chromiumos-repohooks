@@ -16,6 +16,24 @@
       "revId": "5e0efa7380577eab4593a746b3690e0acbaae273",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "1cffb1b9_d9560321",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 644,
+      "author": {
+        "id": 1001696
+      },
+      "writtenOn": "2014-03-19T15:49:15Z",
+      "side": 0,
+      "message": "Yeah, exactly -- since this change is landing on the FW branch only, the BRANCH fields is almost always extraneous. Ex. in most cases, people will just put BRANCH\u003dRambi here to make the pre-submit check pass.",
+      "parentUuid": "7cefcdff_99099fc4",
+      "revId": "5e0efa7380577eab4593a746b3690e0acbaae273",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }

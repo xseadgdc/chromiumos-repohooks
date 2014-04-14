@@ -1,0 +1,8 @@
+Code-Review+2: Duncan Laurie <dlaurie@chromium.org>
+Commit-Queue+1: Mike Frysinger <vapier@chromium.org>
+Verified+1: Mike Frysinger <vapier@chromium.org>
+Submitted-by: Mike Frysinger <vapier@chromium.org>
+Submitted-at: Mon, 14 Apr 2014 18:23:41 +0000
+Reviewed-on: https://chromium-review.googlesource.com/194399
+Project: chromiumos/repohooks
+Branch: refs/heads/firmware-uboot_v2-1299.B

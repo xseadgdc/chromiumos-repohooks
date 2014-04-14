@@ -1,0 +1,7 @@
+Code-Review+2: Stefan Reinauer <reinauer@chromium.org>
+Verified+1: Mike Frysinger <vapier@chromium.org>
+Submitted-by: Mike Frysinger <vapier@chromium.org>
+Submitted-at: Mon, 14 Apr 2014 19:20:03 +0000
+Reviewed-on: https://chromium-review.googlesource.com/194810
+Project: chromiumos/repohooks
+Branch: refs/heads/firmware-kiev-2.112.B

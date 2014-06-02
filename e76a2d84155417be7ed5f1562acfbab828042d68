@@ -39,6 +39,23 @@
       "revId": "e76a2d84155417be7ed5f1562acfbab828042d68",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "dfd51034_410a2241",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 828,
+      "author": {
+        "id": 1002639
+      },
+      "writtenOn": "2014-06-02T16:14:38Z",
+      "side": 1,
+      "message": "Double new-line after function definition, as above.",
+      "revId": "e76a2d84155417be7ed5f1562acfbab828042d68",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }

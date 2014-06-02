@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "3fef0c01_a44f9af1",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 823,
+      "author": {
+        "id": 1002639
+      },
+      "writtenOn": "2014-06-02T16:13:05Z",
+      "side": 1,
+      "message": "Docstring summary should fit one line. If you have a lot to say, use a microphone ;)\n\n\"\"\"Summary\n\nMore stuff\nOther files would have left a blank line here, but this doesn\u0027t, so skip it.\n\"\"\"",
+      "range": {
+        "startLine": 822,
+        "startChar": 5,
+        "endLine": 823,
+        "endChar": 23
+      },
+      "revId": "e76a2d84155417be7ed5f1562acfbab828042d68",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "dfd51034_610d1e57",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 825,
+      "author": {
+        "id": 1002639
+      },
+      "writtenOn": "2014-06-02T16:13:05Z",
+      "side": 1,
+      "message": "Is it just gerrit, or is there a blank line after the docstring. If there is, please remove it to be consistent with other functions.",
+      "revId": "e76a2d84155417be7ed5f1562acfbab828042d68",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}

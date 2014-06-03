@@ -1,0 +1,8 @@
+Code-Review+2: Prathmesh Prabhu <pprabhu@chromium.org>
+Verified+1: Bertrand Simonnet <bsimonnet@chromium.org>
+Commit-Queue+1: Bertrand Simonnet <bsimonnet@chromium.org>
+Submitted-by: chrome-internal-fetch <chrome-internal-fetch@google.com>
+Submitted-at: Tue, 03 Jun 2014 04:24:42 +0000
+Reviewed-on: https://chromium-review.googlesource.com/202440
+Project: chromiumos/repohooks
+Branch: refs/heads/master

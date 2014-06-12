@@ -2,6 +2,29 @@
   "comments": [
     {
       "key": {
+        "uuid": "7f6424c8_29b79913",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 273,
+      "author": {
+        "id": 1108774
+      },
+      "writtenOn": "2014-06-12T23:23:39Z",
+      "side": 1,
+      "message": "Could we do that without regex? it looks like git diff --raw is just a tab-separated list. It should make it simpler",
+      "range": {
+        "startLine": 273,
+        "startChar": 2,
+        "endLine": 273,
+        "endChar": 7
+      },
+      "revId": "b57becc5c5913d5bb87a7f582a0a34efebd70ca0",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "9fc0f8c0_97525420",
         "filename": "pre-upload.py",
         "patchSetId": 1

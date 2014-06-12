@@ -25,6 +25,75 @@
     },
     {
       "key": {
+        "uuid": "bf713c8e_63f52c5f",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 274,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2014-06-12T23:43:19Z",
+      "side": 1,
+      "message": "Src ...",
+      "range": {
+        "startLine": 274,
+        "startChar": 21,
+        "endLine": 274,
+        "endChar": 24
+      },
+      "revId": "b57becc5c5913d5bb87a7f582a0a34efebd70ca0",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "bf713c8e_83f24876",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 276,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2014-06-12T23:43:19Z",
+      "side": 1,
+      "message": "... Source\n\npick one ;)",
+      "range": {
+        "startLine": 276,
+        "startChar": 21,
+        "endLine": 276,
+        "endChar": 27
+      },
+      "revId": "b57becc5c5913d5bb87a7f582a0a34efebd70ca0",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "df74307d_3e426851",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 283,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2014-06-12T23:43:19Z",
+      "side": 1,
+      "message": "why bother with rstrip ?  regex can handle (and ignore) trailing whitespace itself.",
+      "range": {
+        "startLine": 283,
+        "startChar": 31,
+        "endLine": 283,
+        "endChar": 37
+      },
+      "revId": "b57becc5c5913d5bb87a7f582a0a34efebd70ca0",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "9fc0f8c0_97525420",
         "filename": "pre-upload.py",
         "patchSetId": 1
@@ -36,6 +105,131 @@
       "writtenOn": "2014-06-12T22:56:45Z",
       "side": 1,
       "message": "Meat of the check to ignore symlinks and directories. Directories were implicitly ignored before (git just doesn\u0027t report them); this makes it explicit.",
+      "revId": "b57becc5c5913d5bb87a7f582a0a34efebd70ca0",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "bf713c8e_031d58f7",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 287,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2014-06-12T23:43:19Z",
+      "side": 1,
+      "message": "this is what stat.S_ISLNK() is for",
+      "revId": "b57becc5c5913d5bb87a7f582a0a34efebd70ca0",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "7f49844c_f8fac9db",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 288,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2014-06-12T23:43:19Z",
+      "side": 1,
+      "message": "stat.S_ISDIR()",
+      "revId": "b57becc5c5913d5bb87a7f582a0a34efebd70ca0",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "df74307d_be4d9886",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 298,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2014-06-12T23:43:19Z",
+      "side": 1,
+      "message": "put a blank line above the return",
+      "revId": "b57becc5c5913d5bb87a7f582a0a34efebd70ca0",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "bf713c8e_a31d84fc",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 299,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2014-06-12T23:43:19Z",
+      "side": 1,
+      "message": "two blank lines between globals",
+      "revId": "b57becc5c5913d5bb87a7f582a0a34efebd70ca0",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "7f49844c_b8004124",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 302,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2014-06-12T23:43:19Z",
+      "side": 1,
+      "message": "the first line should be followed by a blank line.  so merge this up, or merge it down.",
+      "revId": "b57becc5c5913d5bb87a7f582a0a34efebd70ca0",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "bf713c8e_630c4ccb",
+        "filename": "pre-upload_unittest.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 288,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2014-06-12T23:43:19Z",
+      "side": 1,
+      "message": "period at the end of comments",
+      "revId": "b57becc5c5913d5bb87a7f582a0a34efebd70ca0",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "df74307d_9e39bcee",
+        "filename": "pre-upload_unittest.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 295,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2014-06-12T23:43:19Z",
+      "side": 1,
+      "message": "we don\u0027t indent the trailing ])",
+      "range": {
+        "startLine": 295,
+        "startChar": 4,
+        "endLine": 295,
+        "endChar": 8
+      },
       "revId": "b57becc5c5913d5bb87a7f582a0a34efebd70ca0",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false

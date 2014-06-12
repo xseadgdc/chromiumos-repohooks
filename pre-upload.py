@@ -18,6 +18,7 @@ import os
 import re
 import sys
 import subprocess
+import stat
 
 from errors import (VerifyException, HookFailure, PrintErrorForProject,
                     PrintErrorsForCommit)
@@ -255,9 +256,50 @@ def _get_file_diff(path, commit):
       line_num += 1
   return new_lines
 
+def _parse_affected_files(output, include_deletes=False, relative=False):
+  """Parses output of git diff --raw, returning filepaths that were
+     modified/added. This excludes symlinks.
+
+  Args:
+    output: The result of the git diff --raw command
+    include_deletes: If true we'll include delete in the list.
+    relative: Whether to return full paths to files.
+
+  Returns:
+    A list of modified/added (and perhaps deleted) files
+  """
+  files = []
+  # regex to parse git's "raw" format
+  regex = re.compile(r"""^:
+    [0-7]{6}\s     # Src mode bits
+    ([0-7]{6})\s   # Dst mode bits
+    \S+\s          # Source sha1 (likely with ellipsis)
+    \S+\s          # Dst sha1 (likely with ellipsis)
+    (\w)\d*\t      # Status (added, deleted, etc.) with optional score
+    ([^\t]+)       # Source file
+    \t?(.*)        # Optional dest file (for copies / renames)
+    $""", re.VERBOSE)
+  for statusline in output.splitlines():
+    m = regex.match(statusline.rstrip())
+    mode, status, src, dst = m.group(1, 2, 3, 4)
+    # Ignore symlinks and directories
+    imode = int(mode, 8)
+    if ((imode & stat.S_IFLNK) == stat.S_IFLNK or
+        (imode & stat.S_IFDIR) == stat.S_IFDIR):
+      continue
+
+    # Ignore deleted files, and return absolute paths of files
+    if include_deletes or status != 'D':
+      f = dst or src
+      if not relative:
+        pwd = os.getcwd()
+        f = os.path.join(pwd, f)
+      files.append(f)
+  return files
 
 def _get_affected_files(commit, include_deletes=False, relative=False):
-  """Returns list of absolute filepaths that were modified/added.
+  """Returns list of filepaths that were modified/added.
+     This excludes symlinks.
 
   Args:
     commit: The commit
@@ -267,18 +309,8 @@ def _get_affected_files(commit, include_deletes=False, relative=False):
   Returns:
     A list of modified/added (and perhaps deleted) files
   """
-  output = _run_command(['git', 'diff', '--name-status', commit + '^!'])
-  files = []
-  for statusline in output.splitlines():
-    m = re.match('^(\w)+\t(.+)$', statusline.rstrip())
-    # Ignore deleted files, and return absolute paths of files
-    if include_deletes or m.group(1)[0] != 'D':
-      f = m.group(2)
-      if not relative:
-        pwd = os.getcwd()
-        f = os.path.join(pwd, f)
-      files.append(f)
-  return files
+  output = _run_command(['git', 'diff', '--raw', commit + '^!'])
+  return _parse_affected_files(output, include_deletes, relative)
 
 
 def _get_commits():
@@ -330,7 +362,6 @@ def _check_no_stray_whitespace(_project, commit):
   files = _filter_files(_get_affected_files(commit),
                         COMMON_INCLUDED_PATHS,
                         COMMON_EXCLUDED_PATHS)
-
   for afile in files:
     for line_num, line in _get_file_diff(afile, commit):
       if line.rstrip() != line:

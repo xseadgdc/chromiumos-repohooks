@@ -1,0 +1,8 @@
+Code-Review+2: Mike Frysinger <vapier@chromium.org>
+Commit-Queue+1: Peter Ammon <pca@chromium.org>
+Verified+1: Peter Ammon <pca@chromium.org>
+Submitted-by: chrome-internal-fetch <chrome-internal-fetch@google.com>
+Submitted-at: Fri, 13 Jun 2014 22:43:39 +0000
+Reviewed-on: https://chromium-review.googlesource.com/203648
+Project: chromiumos/repohooks
+Branch: refs/heads/master

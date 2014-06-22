@@ -32,6 +32,7 @@ if __name__ in ('__builtin__', '__main__'):
 from chromite.lib import patch
 from chromite.licensing import licenses
 
+PRE_SUBMIT = 'pre-submit'
 
 COMMON_INCLUDED_PATHS = [
     # C++ and friends
@@ -210,6 +211,8 @@ def _get_upstream_branch():
 
 def _get_patch(commit):
   """Returns the patch for this commit."""
+  if commit == PRE_SUBMIT:
+    return _run_command(['git', 'diff', '--cached', 'HEAD'])
   return _run_command(['git', 'format-patch', '--stdout', '-1', commit])
 
 
@@ -235,13 +238,20 @@ def _get_file_content(path, commit):
   a full file, you should check that first.  One way to detect is that the
   content will not have any newlines.
   """
+  if commit == PRE_SUBMIT:
+    return _run_command(['git', 'diff', 'HEAD', path])
+
   return _run_command(['git', 'show', '%s:%s' % (commit, path)])
 
 
 def _get_file_diff(path, commit):
   """Returns a list of (linenum, lines) tuples that the commit touched."""
-  output = _run_command(['git', 'show', '-p', '--pretty=format:',
-                         '--no-ext-diff', commit, path])
+  if commit == PRE_SUBMIT:
+    output = _run_command(['git', 'diff', 'HEAD', '-p', '--pretty=format:',
+                           '--no-ext-diff', path])
+  else:
+    output = _run_command(['git', 'show', '-p', '--pretty=format:',
+                           '--no-ext-diff', commit, path])
 
   new_lines = []
   line_num = 0
@@ -307,6 +317,9 @@ def _get_affected_files(commit, include_deletes=False, relative=False):
   Returns:
     A list of modified/added (and perhaps deleted) files
   """
+  if commit == PRE_SUBMIT:
+    return _run_command(['git', 'diff-index', '--cached',
+                         '--name-only', 'HEAD']).split()
   output = _run_command(['git', 'diff', '--raw', commit + '^!'])
   return _parse_affected_files(output, include_deletes, relative)
 
@@ -319,6 +332,8 @@ def _get_commits():
 
 def _get_commit_desc(commit):
   """Returns the full commit message of a commit."""
+  if commit == PRE_SUBMIT:
+    return ''
   return _run_command(['git', 'log', '--format=%s%n%n%b', commit + '^!'])
 
 
@@ -393,6 +408,8 @@ def _check_no_tabs(_project, commit):
 
 def _check_change_has_test_field(_project, commit):
   """Check for a non-empty 'TEST=' field in the commit message."""
+  if commit == PRE_SUBMIT:
+    return
   TEST_RE = r'\nTEST=\S+'
 
   if not re.search(TEST_RE, _get_commit_desc(commit)):
@@ -402,6 +419,8 @@ def _check_change_has_test_field(_project, commit):
 
 def _check_change_has_valid_cq_depend(_project, commit):
   """Check for a correctly formatted CQ-DEPEND field in the commit message."""
+  if commit == PRE_SUBMIT:
+    return
   msg = 'Changelist has invalid CQ-DEPEND target.'
   example = 'Example: CQ-DEPEND=CL:1234, CL:2345'
   try:
@@ -412,6 +431,8 @@ def _check_change_has_valid_cq_depend(_project, commit):
 
 def _check_change_has_bug_field(_project, commit):
   """Check for a correctly formatted 'BUG=' field in the commit message."""
+  if commit == PRE_SUBMIT:
+    return
   OLD_BUG_RE = r'\nBUG=.*chromium-os'
   if re.search(OLD_BUG_RE, _get_commit_desc(commit)):
     msg = ('The chromium-os bug tracker is now deprecated. Please use\n'
@@ -713,6 +734,8 @@ def _check_ebuild_virtual_pv(project, commit):
 
 def _check_change_has_proper_changeid(_project, commit):
   """Verify that Change-ID is present in last paragraph of commit message."""
+  if commit == PRE_SUBMIT:
+    return
   desc = _get_commit_desc(commit)
   loc = desc.rfind('\nChange-Id:')
   if loc == -1 or re.search('\n\s*\n\s*\S+', desc[loc:]):
@@ -740,7 +763,18 @@ def _check_license(_project, commit):
 def _run_checkpatch(_project, commit, options=()):
   """Runs checkpatch.pl on the given project"""
   hooks_dir = _get_hooks_dir()
-  cmd = ['%s/checkpatch.pl' % hooks_dir] + list(options) + ['-']
+  options = list(options)
+  if commit == PRE_SUBMIT:
+    # The --ignore option must be present and include 'MISSING_SIGN_OFF' in
+    # this case.
+    option_str = ' '.join(options)
+    if '--ignore=' in option_str:
+      option_str = option_str.replace('--ignore=',
+                                      '--ignore=MISSING_SIGN_OFF,')
+      options = option_str.split()
+    else:
+      options.append('--ignore=MISSING_SIGN_OFF')
+  cmd = ['%s/checkpatch.pl' % hooks_dir] + options + ['-']
   p = subprocess.Popen(cmd, stdin=subprocess.PIPE, stdout=subprocess.PIPE)
   output = p.communicate(_get_patch(commit))[0]
   if p.returncode:
@@ -804,6 +838,8 @@ def _check_manifests(_project, commit):
 
 def _check_change_has_branch_field(_project, commit):
   """Check for a non-empty 'BRANCH=' field in the commit message."""
+  if commit == PRE_SUBMIT:
+    return
   BRANCH_RE = r'\nBRANCH=\S+'
 
   if not re.search(BRANCH_RE, _get_commit_desc(commit)):
@@ -814,6 +850,8 @@ def _check_change_has_branch_field(_project, commit):
 
 def _check_change_has_signoff_field(_project, commit):
   """Check for a non-empty 'Signed-off-by:' field in the commit message."""
+  if commit == PRE_SUBMIT:
+    return
   SIGNOFF_RE = r'\nSigned-off-by: \S+'
 
   if not re.search(SIGNOFF_RE, _get_commit_desc(commit)):
@@ -1172,7 +1210,13 @@ def direct_main(args, verbose=False):
   parser.add_option('--rerun-since', default=None,
                     help='Rerun hooks on old commits since the given date.  '
                     'The date should match git log\'s concept of a date.  '
-                    'e.g. 2012-06-20')
+                    'e.g. 2012-06-20. This option is mutually exclusive '
+                    'with --pre-submit')
+  parser.add_option('--pre-submit', action="store_true",
+                    help='Run the check against the pending commit.  '
+                    'This option should be used at the \'git commit\' '
+                    'phase as opposed to \'repo upload\'. This option '
+                    'is mutually exclusive with --rerun-since')
 
   parser.usage = "pre-upload.py [options] [commits]"
 
@@ -1191,6 +1235,14 @@ def direct_main(args, verbose=False):
     bot_commits = set(bot_commits)
     args = [c for c in all_commits if c not in bot_commits]
 
+    if opts.pre_submit:
+      raise BadInvocation('rerun-since and pre-submit can not be ' +
+                          'used together')
+  if opts.pre_submit:
+    if args:
+      raise BadInvocation('Can\'t pass commits and use pre-submit: %s' %
+                          ' '.join(args))
+    args = [PRE_SUBMIT,]
 
   # Check/normlaize git dir; if unspecified, we'll use the root of the git
   # project from CWD

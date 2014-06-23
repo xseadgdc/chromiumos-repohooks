@@ -1,0 +1,89 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "e4c40963_0466c066",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 14,
+      "author": {
+        "id": 1000039
+      },
+      "writtenOn": "2014-06-23T20:46:18Z",
+      "side": 1,
+      "message": "so, how does this work in the kernel?",
+      "revId": "9172db85658a876948e13054dbe07343a6f02eaa",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "e4db2937_4ba36326",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 21,
+      "author": {
+        "id": 1000039
+      },
+      "writtenOn": "2014-06-23T20:46:18Z",
+      "side": 1,
+      "message": "I think the  macros should be added for the benefit of style consistency.",
+      "revId": "9172db85658a876948e13054dbe07343a6f02eaa",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "e4c40963_c48208b0",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 31,
+      "author": {
+        "id": 1000039
+      },
+      "writtenOn": "2014-06-23T20:46:18Z",
+      "side": 1,
+      "message": "this one is important to keep IMO, there is no point in initializing static variables to zero, because they must be initialized by the startup code.\n\nseeing them initialized here and there IMO gives a wrong hint that actual initialization does not happen.",
+      "revId": "9172db85658a876948e13054dbe07343a6f02eaa",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "e4db2937_aedeb572",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 37,
+      "author": {
+        "id": 1000039
+      },
+      "writtenOn": "2014-06-23T20:46:18Z",
+      "side": 1,
+      "message": "again, why does depthcharge need to be different, what is the vallue of it?",
+      "revId": "9172db85658a876948e13054dbe07343a6f02eaa",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "e4c40963_24157ca3",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 43,
+      "author": {
+        "id": 1000039
+      },
+      "writtenOn": "2014-06-23T20:46:18Z",
+      "side": 1,
+      "message": "but if you ignore this it will let the trailing statements go through - which IMO is a thing to avoid. If you really want to keep placing C++ comments as trailing spaces you shoud fix checkpatch.pl",
+      "revId": "9172db85658a876948e13054dbe07343a6f02eaa",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "e4db2937_a9a07896",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 763,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2014-06-23T01:59:33Z",
+      "side": 1,
+      "message": "should be indented by 4 spaces, not 8",
+      "revId": "1bf76677256de9c986c8556492bbd16ffdb8d9e4",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}

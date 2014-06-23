@@ -1,0 +1,123 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "c4e8e5cd_82fc7ed8",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 243,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2014-06-23T03:19:10Z",
+      "side": 1,
+      "message": "drop the newline, or add it to _get_patch\n\nor change them both to:\n\n if ...\n   ...\n else:\n   ...",
+      "revId": "ce8a437d793a791657c578343478e6513bc0e2c2",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "e4db2937_29d8e8f9",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 250,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2014-06-23T03:19:10Z",
+      "side": 1,
+      "message": "the only difference here is \"diff\" vs \"show\", and commit vs \"HEAD\" (assuming commit isn\u0027t already \"HEAD\").  you should extract those out.",
+      "revId": "ce8a437d793a791657c578343478e6513bc0e2c2",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "e4db2937_49f61475",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 411,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2014-06-23T03:19:10Z",
+      "side": 1,
+      "message": "rather than stub all these out, you should change the set of hooks that are run entirely",
+      "revId": "ce8a437d793a791657c578343478e6513bc0e2c2",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "04df5d24_88cc989f",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 772,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2014-06-23T03:19:10Z",
+      "side": 1,
+      "message": "this is pretty ugly, but also unnecessary.  checkpatch can take multiple --ignore flags, so simply appends --ignore\u003dMISSING_SIGN_OFF to the options list.",
+      "revId": "ce8a437d793a791657c578343478e6513bc0e2c2",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "04df5d24_68c74c7d",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 1214,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2014-06-23T03:19:10Z",
+      "side": 1,
+      "message": "period at the end",
+      "revId": "ce8a437d793a791657c578343478e6513bc0e2c2",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "e4db2937_c9e064af",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 1219,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2014-06-23T03:19:10Z",
+      "side": 1,
+      "message": "period at the end",
+      "revId": "ce8a437d793a791657c578343478e6513bc0e2c2",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "04df5d24_48c2906e",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 1239,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2014-06-23T03:19:10Z",
+      "side": 1,
+      "message": "no need for the +",
+      "revId": "ce8a437d793a791657c578343478e6513bc0e2c2",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "e4c40963_989eb981",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 764,
+      "author": {
+        "id": 1002133
+      },
+      "writtenOn": "2014-06-23T17:55:25Z",
+      "side": 1,
+      "message": "TODO: SPACING,PREFER_PACKED,PREFER_PRINTF,PREFER_ALIGNED,GLOBAL_INITIALISERS,INITIALISED_STATIC,OPEN_BRACE,TRAILING_STATEMENTS,",
+      "revId": "58941d4ce5a040e11574e4f0dfad4bf97bf27a50",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}

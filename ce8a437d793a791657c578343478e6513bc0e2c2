@@ -72,6 +72,24 @@
     },
     {
       "key": {
+        "uuid": "649e596e_06efa822",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 250,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2014-06-24T02:39:25Z",
+      "side": 1,
+      "message": "the order is irrelevant.  `git diff HEAD ... path` works the same as `git diff ... HEAD path`.  so once you fix the ordering, it\u0027s as i described.\n\nif you don\u0027t want to merge the code paths, at least fix the argument ordering to match.",
+      "parentUuid": "c4e8e5cd_62493275",
+      "revId": "ce8a437d793a791657c578343478e6513bc0e2c2",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "e4db2937_49f61475",
         "filename": "pre-upload.py",
         "patchSetId": 2
@@ -101,6 +119,24 @@
       "side": 1,
       "message": "The list of hooks (_COMMON_HOOKS) is used in \n\ndirect_main()\n    main()\n        _run_project_hooks()\n             _get_project_hooks()\n\nnone of the three functions in the end of this chain have any indication that this is a  pre-submiot check vs pre-upload check. Do you suggest that I make the --pre-submit flag global or propagate it through the chain of calls?\n\nI think leaving it as is is no worse than either of the two options.",
       "parentUuid": "e4db2937_49f61475",
+      "revId": "ce8a437d793a791657c578343478e6513bc0e2c2",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "649e596e_4602902d",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 411,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2014-06-24T02:39:25Z",
+      "side": 1,
+      "message": "passing presubmit\u003dTrue down makes sense to me",
+      "parentUuid": "04df5d24_4845302c",
       "revId": "ce8a437d793a791657c578343478e6513bc0e2c2",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false

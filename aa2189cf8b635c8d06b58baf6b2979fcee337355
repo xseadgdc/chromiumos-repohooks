@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "995e582a_597bafd0",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 863,
+      "author": {
+        "id": 1108814
+      },
+      "writtenOn": "2014-07-10T15:28:32Z",
+      "side": 1,
+      "message": "What is the reason for using underscores in parameter names? In previous function we have \"project, _commit\", here we have the opposite - \"_project, commit\". Seems arbitrary and a bit confusing...",
+      "range": {
+        "startLine": 863,
+        "startChar": 26,
+        "endLine": 863,
+        "endChar": 34
+      },
+      "revId": "aa2189cf8b635c8d06b58baf6b2979fcee337355",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d9045004_79d8a08f",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 876,
+      "author": {
+        "id": 1108814
+      },
+      "writtenOn": "2014-07-10T15:28:32Z",
+      "side": 1,
+      "message": "So, there is no python function to get the head of the path?  It seems weird to use string split for this...",
+      "range": {
+        "startLine": 876,
+        "startChar": 24,
+        "endLine": 876,
+        "endChar": 29
+      },
+      "revId": "aa2189cf8b635c8d06b58baf6b2979fcee337355",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}

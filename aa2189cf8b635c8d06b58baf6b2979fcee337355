@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "f92594a9_9368e4bc",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 863,
+      "author": {
+        "id": 1108774
+      },
+      "writtenOn": "2014-07-10T17:21:07Z",
+      "side": 1,
+      "message": "It is here to signal that |project| is not used.\ncros lint throws an error for this but I don\u0027t know where this style rule is defined (I couldn\u0027t find it in google\u0027s or pep8...)",
+      "parentUuid": "995e582a_597bafd0",
+      "range": {
+        "startLine": 863,
+        "startChar": 26,
+        "endLine": 863,
+        "endChar": 34
+      },
+      "revId": "aa2189cf8b635c8d06b58baf6b2979fcee337355",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "d9045004_79d8a08f",
         "filename": "pre-upload.py",
         "patchSetId": 1
@@ -36,6 +60,30 @@
       "writtenOn": "2014-07-10T15:28:32Z",
       "side": 1,
       "message": "So, there is no python function to get the head of the path?  It seems weird to use string split for this...",
+      "range": {
+        "startLine": 876,
+        "startChar": 24,
+        "endLine": 876,
+        "endChar": 29
+      },
+      "revId": "aa2189cf8b635c8d06b58baf6b2979fcee337355",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "f92594a9_53203c88",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 876,
+      "author": {
+        "id": 1108774
+      },
+      "writtenOn": "2014-07-10T17:21:07Z",
+      "side": 1,
+      "message": "I could not find a function to do that in os.path.\n\nBasically we want to get \"libchromeos\" if prefix is \"libchromeos/\" or \"libchromeos\" or \"libchromeos/chromeos/dbus\", etc... It is not directly covered by python.\n\nWe could take the dirname of prefix over and over until one step before it becomes \"\" but it does not feel cleaner.",
+      "parentUuid": "d9045004_79d8a08f",
       "range": {
         "startLine": 876,
         "startChar": 24,

@@ -1,0 +1,8 @@
+Code-Review+2: Alex Vakulenko <avakulenko@chromium.org>
+Commit-Queue+1: Bertrand Simonnet <bsimonnet@chromium.org>
+Verified+1: Bertrand Simonnet <bsimonnet@chromium.org>
+Submitted-by: chrome-internal-fetch <chrome-internal-fetch@google.com>
+Submitted-at: Thu, 10 Jul 2014 21:21:32 +0000
+Reviewed-on: https://chromium-review.googlesource.com/206879
+Project: chromiumos/repohooks
+Branch: refs/heads/master

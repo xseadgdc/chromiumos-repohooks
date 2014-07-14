@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "d965302b_48742f50",
+        "filename": "pre-upload.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 892,
+      "author": {
+        "id": 1000049
+      },
+      "writtenOn": "2014-07-14T21:37:10Z",
+      "side": 1,
+      "message": "s/_DESCTIPTION_/_DESCRIPTION_/",
+      "revId": "68d76394963690eadb5066fe65c66e0bb42bc315",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}

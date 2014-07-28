@@ -1,0 +1,8 @@
+Code-Review+2: Bowgo Tsai <bowgotsai@chromium.org>
+Commit-Queue+1: Bowgo Tsai <bowgotsai@chromium.org>
+Verified+1: Bowgo Tsai <bowgotsai@chromium.org>
+Submitted-by: chrome-internal-fetch <chrome-internal-fetch@google.com>
+Submitted-at: Mon, 28 Jul 2014 05:15:20 +0000
+Reviewed-on: https://chromium-review.googlesource.com/210010
+Project: chromiumos/repohooks
+Branch: refs/heads/factory-4455.B

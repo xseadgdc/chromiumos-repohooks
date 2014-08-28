@@ -55,6 +55,24 @@
     },
     {
       "key": {
+        "uuid": "13d9696f_d19146d2",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 786,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2014-08-28T01:43:47Z",
+      "side": 1,
+      "message": "the portage(5) man page documents the layout.conf syntax.  i can refer to that here if you think it\u0027d help.  i wasn\u0027t sure it\u0027d be useful.",
+      "parentUuid": "1330897d_19958fe7",
+      "revId": "79949af118dd327a530731172a0e1491419a9dfb",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "1330897d_39616b89",
         "filename": "pre-upload.py",
         "patchSetId": 2

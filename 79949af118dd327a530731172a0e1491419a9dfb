@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "13d9696f_f1e1e260",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 786,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2014-08-28T01:33:02Z",
+      "side": 1,
+      "message": "hmm, i don\u0027t think we have any :x.  i\u0027ve just been telling people to use these settings and they trust me.  and then it gets copied \u0026 pasted everywhere.",
+      "parentUuid": "531681dd_fe4af98f",
+      "revId": "79949af118dd327a530731172a0e1491419a9dfb",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "1330897d_39616b89",
         "filename": "pre-upload.py",
         "patchSetId": 2
@@ -30,6 +48,24 @@
       "writtenOn": "2014-08-28T01:25:42Z",
       "side": 1,
       "message": "Why not just use \"and\" for the two conditions?",
+      "revId": "79949af118dd327a530731172a0e1491419a9dfb",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "f3d5b533_d3a5cc8b",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 789,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2014-08-28T01:33:02Z",
+      "side": 1,
+      "message": "because that\u0027d be too easy ;)\n\ndone",
+      "parentUuid": "1330897d_39616b89",
       "revId": "79949af118dd327a530731172a0e1491419a9dfb",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false

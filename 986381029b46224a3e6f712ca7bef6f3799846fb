@@ -1,0 +1,7 @@
+Code-Review+2: Yu-Ju Hong <yjhong@chromium.org>
+Verified+1: Mike Frysinger <vapier@chromium.org>
+Submitted-by: Mike Frysinger <vapier@chromium.org>
+Submitted-at: Sat, 30 Aug 2014 19:06:52 +0000
+Reviewed-on: https://chromium-review.googlesource.com/214582
+Project: chromiumos/repohooks
+Branch: refs/heads/master

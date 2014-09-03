@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "b395fdbe_2eccea70",
+        "filename": "checkpatch.pl",
+        "patchSetId": 1
+      },
+      "lineNbr": 2133,
+      "author": {
+        "id": 1000153
+      },
+      "writtenOn": "2014-09-03T00:40:01Z",
+      "side": 1,
+      "message": "Maybe we want gerrit info? :-)",
+      "range": {
+        "startLine": 2128,
+        "startChar": 0,
+        "endLine": 2133,
+        "endChar": 3
+      },
+      "revId": "189be683ce3991c16ff54e825fc70c87ca56804f",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}

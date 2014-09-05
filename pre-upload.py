@@ -731,7 +731,7 @@ def _check_license(_project, commit):
 
   bad_files = []
   bad_copyright_files = []
-  files = _filter_files(_get_affected_files(commit, relative=True),
+  files = _filter_files(_get_affected_files(commit),
                         COMMON_INCLUDED_PATHS,
                         COMMON_EXCLUDED_PATHS)
 

@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "b0f7b398_94d92a07",
+        "filename": "pre-upload_unittest.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 264,
+      "author": {
+        "id": 1104844
+      },
+      "writtenOn": "2014-09-09T21:55:23Z",
+      "side": 1,
+      "message": "I\u0027m not too familiar with python string escaping and specifically splitlines... but does this actually test the KEYWORDS\u003d* case?  Or will _check_ebuild_keywords splitline cause this to check the lines:\n\nKEYWORDS\u003d\"\n\n*\n\n\"\n\nas three separate lines?  Its sort of confusing to read, so unless newline escaping/splitlines isn\u0027t done within the inner \"\", and the purpose was to actually test the characters \"\\n\" in the keywords line, rather than an escaped newline, perhaps it would be easier to read/maintain if you used \\t as done in testRestrictedGlob below?",
+      "range": {
+        "startLine": 264,
+        "startChar": 44,
+        "endLine": 264,
+        "endChar": 49
+      },
+      "revId": "7f141ad329281aedc8fc8f230284710d65d2dbfc",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}

@@ -46,6 +46,30 @@
       "revId": "7f141ad329281aedc8fc8f230284710d65d2dbfc",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "70029b43_25c1263c",
+        "filename": "pre-upload_unittest.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 264,
+      "author": {
+        "id": 1104844
+      },
+      "writtenOn": "2014-09-09T22:19:58Z",
+      "side": 1,
+      "message": "So I guess the main question I have, is does the splitlines call on line 597 split the keywords into three separate lines?  Because if it does, the regex r\u0027^\\s*KEYWORDS\u003d\"(.*)\"\u0027, which is applied line by line, won\u0027t return any results since theres no matching second quotation mark on the KEYWORDS line.  So in this case, the test will never match the regex and thus never potentially throw a HookFailure.  So a test case like the following wouldn\u0027t pass since it doesn\u0027t throw a HookFailure:\n\nself._CheckContent(\u0027# HEADER\\nKEYWORDS\u003d\"\\n~arm x86\"\\nblah\\n\u0027, True)",
+      "parentUuid": "b04973a6_f6e234a7",
+      "range": {
+        "startLine": 264,
+        "startChar": 44,
+        "endLine": 264,
+        "endChar": 49
+      },
+      "revId": "7f141ad329281aedc8fc8f230284710d65d2dbfc",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }

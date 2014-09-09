@@ -94,6 +94,30 @@
       "revId": "7f141ad329281aedc8fc8f230284710d65d2dbfc",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "502037de_eb5b6d62",
+        "filename": "pre-upload_unittest.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 264,
+      "author": {
+        "id": 1104844
+      },
+      "writtenOn": "2014-09-09T23:58:14Z",
+      "side": 1,
+      "message": "I think if you get rid of the splitlines call, and switch the regex get_keywords.match to get_keywords.search, you could get it working with multiline matching?",
+      "parentUuid": "b04973a6_bc0d2b10",
+      "range": {
+        "startLine": 264,
+        "startChar": 44,
+        "endLine": 264,
+        "endChar": 49
+      },
+      "revId": "7f141ad329281aedc8fc8f230284710d65d2dbfc",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }

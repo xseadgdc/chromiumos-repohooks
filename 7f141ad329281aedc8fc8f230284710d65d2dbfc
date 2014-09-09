@@ -22,6 +22,30 @@
       "revId": "7f141ad329281aedc8fc8f230284710d65d2dbfc",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b04973a6_f6e234a7",
+        "filename": "pre-upload_unittest.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 264,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2014-09-09T21:59:23Z",
+      "side": 1,
+      "message": "you are correct, it\u0027s testing * with newlines around it.  i collapsed some whitespace related tests into these glob tests out of laziness.  i could split them out if you prefer.",
+      "parentUuid": "b0f7b398_94d92a07",
+      "range": {
+        "startLine": 264,
+        "startChar": 44,
+        "endLine": 264,
+        "endChar": 49
+      },
+      "revId": "7f141ad329281aedc8fc8f230284710d65d2dbfc",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }

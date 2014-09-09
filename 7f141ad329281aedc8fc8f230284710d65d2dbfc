@@ -70,6 +70,30 @@
       "revId": "7f141ad329281aedc8fc8f230284710d65d2dbfc",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b04973a6_bc0d2b10",
+        "filename": "pre-upload_unittest.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 264,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2014-09-09T23:52:26Z",
+      "side": 1,
+      "message": "i was thinking the current code iterates over the whole file using multiline matching.  i think i\u0027m confusing it with other things.  i\u0027ll drop the \\n.",
+      "parentUuid": "70029b43_25c1263c",
+      "range": {
+        "startLine": 264,
+        "startChar": 44,
+        "endLine": 264,
+        "endChar": 49
+      },
+      "revId": "7f141ad329281aedc8fc8f230284710d65d2dbfc",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }

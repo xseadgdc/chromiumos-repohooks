@@ -807,7 +807,7 @@ def _check_layout_conf(_project, commit):
       errors += ['enable file checking with: use-manifests = true']
 
     # Require repo-name to be set.
-    if 'repo-name = ' not in data:
+    if all('repo-name = ' not in x for x in data):
       errors += ['set the board name with: repo-name = $BOARD']
 
   # Summarize all the errors we saw (if any).

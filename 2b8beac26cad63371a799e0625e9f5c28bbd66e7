@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "101cff1d_9c4bad93",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 813,
+      "author": {
+        "id": 1104844
+      },
+      "writtenOn": "2014-09-22T20:31:02Z",
+      "side": 1,
+      "message": "TIL python for-loops can have else cases.  Thats interesting and pretty useful.",
+      "range": {
+        "startLine": 813,
+        "startChar": 4,
+        "endLine": 813,
+        "endChar": 9
+      },
+      "revId": "2b8beac26cad63371a799e0625e9f5c28bbd66e7",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}

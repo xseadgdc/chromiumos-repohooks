@@ -46,6 +46,30 @@
       "revId": "0fd541032713fcf701d45c1fbbf8ca802216f31c",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d01fc743_aa92ab44",
+        "filename": "pre-upload_unittest.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 75,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2014-09-29T23:10:52Z",
+      "side": 1,
+      "message": "i think having the test chdir is OK\n\nin setUp, have it save/chdir, and in tearDown, have it chdir back to the original path",
+      "parentUuid": "d01fc743_0ad01f02",
+      "range": {
+        "startLine": 75,
+        "startChar": 39,
+        "endLine": 75,
+        "endChar": 51
+      },
+      "revId": "0fd541032713fcf701d45c1fbbf8ca802216f31c",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }

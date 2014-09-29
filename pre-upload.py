@@ -978,15 +978,23 @@ def _check_project_prefix(_project, commit):
   prefix = os.path.dirname(prefix)
 
   # If there is no common prefix, the CL span multiple projects.
-  if prefix == '':
+  if not prefix:
     return
 
   project_name = prefix.split('/')[0]
-  alias_file = os.path.join(prefix, '.project_alias')
-  # If an alias exists, use it.
-  if os.path.isfile(alias_file):
-    with open(alias_file, 'r') as f:
-      project_name = f.read().strip()
+
+  # The common files may all be within a subdirectory of the main project
+  # directory, so walk up the tree until we find an alias file.
+  while prefix:
+    alias_file = os.path.join(prefix, '.project_alias')
+
+    # If an alias exists, use it.
+    if os.path.isfile(alias_file):
+      with open(alias_file, 'r') as f:
+        project_name = f.read().strip()
+      break
+
+    prefix = os.path.dirname(prefix)
 
   if not _get_commit_desc(commit).startswith(project_name + ': '):
     return HookFailure('The commit title for changes affecting only %s'

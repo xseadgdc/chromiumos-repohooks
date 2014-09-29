@@ -72,6 +72,45 @@ class CheckNoLongLinesTest(cros_test_lib.MoxTestCase):
                       failure.items)
 
 
+class CheckProjectPrefix(cros_test_lib.MockTestCase):
+  """Tests for _check_project_prefix."""
+
+  def setUp(self):
+    self.file_mock = self.PatchObject(pre_upload, '_get_affected_files')
+    self.desc_mock = self.PatchObject(pre_upload, '_get_commit_desc')
+
+  def testInvalidPrefix(self):
+    """Report an error when the prefix doesn't match the base directory."""
+    self.file_mock.return_value = ['foo/foo.cc', 'foo/subdir/baz.cc']
+    self.desc_mock.return_value = 'bar: Some commit'
+    failure = pre_upload._check_project_prefix('PROJECT', 'COMMIT')
+    self.assertTrue(failure)
+    self.assertEquals(('The commit title for changes affecting only foo' +
+                       ' should start with "foo: "'), failure.msg)
+
+  def testValidPrefix(self):
+    """Use a prefix that matches the base directory."""
+    self.file_mock.return_value = ['foo/foo.cc', 'foo/subdir/baz.cc']
+    self.desc_mock.return_value = 'foo: Change some files.'
+    self.assertFalse(pre_upload._check_project_prefix('PROJECT', 'COMMIT'))
+
+  def testAliasFile(self):
+    """Use .project_alias to override the project name."""
+    self.file_mock.return_value = ['testdata/foo.cc', 'testdata/subdir/bar.cc']
+    self.desc_mock.return_value = 'fake_project: Use an alias.'
+    self.assertFalse(pre_upload._check_project_prefix('PROJECT', 'COMMIT'))
+
+  def testAliasFileWithSubdirs(self):
+    """Check that .project_alias is used when only modifying subdirectories."""
+    self.file_mock.return_value = [
+        'testdata/subdir/foo.cc',
+        'testdata/subdir/bar.cc'
+        'testdata/subdir/blah/baz.cc'
+    ]
+    self.desc_mock.return_value = 'fake_project: Alias with subdirs.'
+    self.assertFalse(pre_upload._check_project_prefix('PROJECT', 'COMMIT'))
+
+
 class CheckKernelConfig(cros_test_lib.MoxTestCase):
   """Tests for _kernel_configcheck."""
 

@@ -72,6 +72,24 @@
     },
     {
       "key": {
+        "uuid": "f0220b89_cea8d7ac",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 988,
+      "author": {
+        "id": 1000042
+      },
+      "writtenOn": "2014-09-29T22:49:38Z",
+      "side": 1,
+      "message": "went with:\n  while prefix and prefix !\u003d \u0027/\u0027:\n(just \u0027cause it seems weird to rule out all single-letter directory names)",
+      "parentUuid": "d01fc743_4a4f774a",
+      "revId": "412895b85ab6fc979502c03dd950a08f05e576de",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "f0220b89_2e85eb4b",
         "filename": "pre-upload.py",
         "patchSetId": 1
@@ -83,6 +101,24 @@
       "writtenOn": "2014-09-29T22:37:07Z",
       "side": 1,
       "message": "this would be simpler:\n\n project_name \u003d osutils.ReadFile(alias_file).strip()",
+      "revId": "412895b85ab6fc979502c03dd950a08f05e576de",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d01fc743_2adb1b37",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 994,
+      "author": {
+        "id": 1000042
+      },
+      "writtenOn": "2014-09-29T22:49:38Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "f0220b89_2e85eb4b",
       "revId": "412895b85ab6fc979502c03dd950a08f05e576de",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false

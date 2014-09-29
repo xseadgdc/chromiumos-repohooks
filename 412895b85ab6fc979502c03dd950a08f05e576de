@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "d01fc743_ea5bc32d",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 981,
+      "author": {
+        "id": 1000042
+      },
+      "writtenOn": "2014-09-29T22:25:37Z",
+      "side": 1,
+      "message": "lmk if python best practices are to explicitly compare against an empty string instead of relying on empty-is-false.",
+      "revId": "412895b85ab6fc979502c03dd950a08f05e576de",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d01fc743_6a68b3bd",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 988,
+      "author": {
+        "id": 1000042
+      },
+      "writtenOn": "2014-09-29T22:25:37Z",
+      "side": 1,
+      "message": "we explicitly ask for relative paths above, but if we somehow get absolute paths instead, this can loop forever (dirname(\u0027/\u0027) is apparently \u0027/\u0027). :-/ unsure whether i should do more to guard against this, e.g. checking that dirname() returns a different directory than what was passed in to it.",
+      "revId": "412895b85ab6fc979502c03dd950a08f05e576de",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}

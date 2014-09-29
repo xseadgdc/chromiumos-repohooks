@@ -22,6 +22,30 @@
       "revId": "0fd541032713fcf701d45c1fbbf8ca802216f31c",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d01fc743_0ad01f02",
+        "filename": "pre-upload_unittest.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 75,
+      "author": {
+        "id": 1000042
+      },
+      "writtenOn": "2014-09-29T23:06:54Z",
+      "side": 1,
+      "message": "_check_project_prefix looks like it expects paths to be relative to the cwd. am i misunderstanding how this works, or would i need to additionally chdir into the temp dir at the beginning of this test and back to the original dir at the end? (i\u0027m reluctant to use absolute paths for this test, since that doesn\u0027t seem to match how the code works in reality.)",
+      "parentUuid": "d01fc743_6afef378",
+      "range": {
+        "startLine": 75,
+        "startChar": 39,
+        "endLine": 75,
+        "endChar": 51
+      },
+      "revId": "0fd541032713fcf701d45c1fbbf8ca802216f31c",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }

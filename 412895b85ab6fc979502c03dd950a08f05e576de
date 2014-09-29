@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "d046e741_a673babe",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 981,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2014-09-29T22:37:07Z",
+      "side": 1,
+      "message": "makes no diff to me ;)",
+      "parentUuid": "d01fc743_ea5bc32d",
+      "revId": "412895b85ab6fc979502c03dd950a08f05e576de",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "d01fc743_6a68b3bd",
         "filename": "pre-upload.py",
         "patchSetId": 1
@@ -30,6 +48,41 @@
       "writtenOn": "2014-09-29T22:25:37Z",
       "side": 1,
       "message": "we explicitly ask for relative paths above, but if we somehow get absolute paths instead, this can loop forever (dirname(\u0027/\u0027) is apparently \u0027/\u0027). :-/ unsure whether i should do more to guard against this, e.g. checking that dirname() returns a different directory than what was passed in to it.",
+      "revId": "412895b85ab6fc979502c03dd950a08f05e576de",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d01fc743_4a4f774a",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 988,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2014-09-29T22:37:07Z",
+      "side": 1,
+      "message": "you could have it do:\n\n while len(prefix) \u003e 1:",
+      "parentUuid": "d01fc743_6a68b3bd",
+      "revId": "412895b85ab6fc979502c03dd950a08f05e576de",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "f0220b89_2e85eb4b",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 994,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2014-09-29T22:37:07Z",
+      "side": 1,
+      "message": "this would be simpler:\n\n project_name \u003d osutils.ReadFile(alias_file).strip()",
       "revId": "412895b85ab6fc979502c03dd950a08f05e576de",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false

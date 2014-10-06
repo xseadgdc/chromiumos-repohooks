@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "50dcb82f_c0cf6035",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1000100
+      },
+      "writtenOn": "2014-10-06T23:41:51Z",
+      "side": 1,
+      "message": "+ge",
+      "range": {
+        "startLine": 7,
+        "startChar": 50,
+        "endLine": 7,
+        "endChar": 51
+      },
+      "revId": "c16fdfa688c0d670dc44a0a44bf65671b441c506",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}

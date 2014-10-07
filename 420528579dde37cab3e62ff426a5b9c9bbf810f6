@@ -1,0 +1,10 @@
+Code-Review+1: Daisuke Nojiri <dnojiri@chromium.org>
+Code-Review+2: Duncan Laurie <dlaurie@chromium.org>
+Commit-Queue+1: Vadim Bendebury <vbendeb@chromium.org>
+Verified+1: Vadim Bendebury <vbendeb@chromium.org>
+Code-Review+1: Mike Frysinger <vapier@chromium.org>
+Submitted-by: chrome-internal-fetch <chrome-internal-fetch@google.com>
+Submitted-at: Tue, 07 Oct 2014 03:37:09 +0000
+Reviewed-on: https://chromium-review.googlesource.com/221786
+Project: chromiumos/repohooks
+Branch: refs/heads/master

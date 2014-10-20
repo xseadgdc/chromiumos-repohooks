@@ -22,6 +22,30 @@
       "revId": "986381029b46224a3e6f712ca7bef6f3799846fb",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "50759875_be8e7d0c",
+        "filename": "pre-upload.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 739,
+      "author": {
+        "id": 1002086
+      },
+      "writtenOn": "2014-10-20T09:03:32Z",
+      "side": 1,
+      "message": "Maybe I should say: _get_file_content() will return the symlink \u0027path\u0027 instead of the content of the target :)",
+      "parentUuid": "d04ee855_f4157631",
+      "range": {
+        "startLine": 739,
+        "startChar": 15,
+        "endLine": 739,
+        "endChar": 32
+      },
+      "revId": "986381029b46224a3e6f712ca7bef6f3799846fb",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }

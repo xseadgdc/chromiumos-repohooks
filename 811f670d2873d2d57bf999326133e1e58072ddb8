@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "d04ee855_340e1e53",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 4
+      },
+      "lineNbr": 19,
+      "author": {
+        "id": 1002086
+      },
+      "writtenOn": "2014-10-20T07:51:37Z",
+      "side": 1,
+      "message": "https://chromium-review.googlesource.com/#/c/60105/5\n\nThe checking of revbumps of ebuilds will need the symlinks.\n\n\nNow I got:\n* Changelist probably needs a revbump of an ebuild\n  or a -r1.ebuild symlink if this is a new ebuild",
+      "range": {
+        "startLine": 18,
+        "startChar": 0,
+        "endLine": 19,
+        "endChar": 13
+      },
+      "revId": "811f670d2873d2d57bf999326133e1e58072ddb8",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}

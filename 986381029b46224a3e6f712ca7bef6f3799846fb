@@ -46,6 +46,30 @@
       "revId": "986381029b46224a3e6f712ca7bef6f3799846fb",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "15631229_591b6315",
+        "filename": "pre-upload.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 739,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2014-10-29T23:01:21Z",
+      "side": 1,
+      "message": "yes, but symlinks are already filtered out\n\nif you look above, we use _get_affected_files which calls _parse_affect_files which specifically does:\n\n    # Ignore symlinks and directories.\n    imode \u003d int(mode, 8)\n    if stat.S_ISDIR(imode) or stat.S_ISLNK(imode):\n      continue",
+      "parentUuid": "50759875_be8e7d0c",
+      "range": {
+        "startLine": 739,
+        "startChar": 15,
+        "endLine": 739,
+        "endChar": 32
+      },
+      "revId": "986381029b46224a3e6f712ca7bef6f3799846fb",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }

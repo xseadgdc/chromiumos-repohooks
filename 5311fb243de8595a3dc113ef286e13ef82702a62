@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "f582fe17_045b2a7a",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 735,
+      "author": {
+        "id": 1000325
+      },
+      "writtenOn": "2014-10-31T18:30:26Z",
+      "side": 1,
+      "message": "Shouldn\u0027t that number be 80?",
+      "revId": "5311fb243de8595a3dc113ef286e13ef82702a62",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}

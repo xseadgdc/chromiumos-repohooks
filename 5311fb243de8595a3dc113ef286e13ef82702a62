@@ -16,6 +16,24 @@
       "revId": "5311fb243de8595a3dc113ef286e13ef82702a62",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "156dd243_c98e9538",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 735,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2014-10-31T18:33:47Z",
+      "side": 1,
+      "message": "i\u0027m not hard set on 80 cols and i\u0027ve seen a decent number in the 80-100 range that were OK.  but i\u0027ve rarely seen ones in the \u003e\u003d100 range that shouldn\u0027t be broken up.",
+      "parentUuid": "f582fe17_045b2a7a",
+      "revId": "5311fb243de8595a3dc113ef286e13ef82702a62",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }

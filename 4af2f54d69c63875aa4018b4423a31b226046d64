@@ -22,6 +22,30 @@
       "revId": "4af2f54d69c63875aa4018b4423a31b226046d64",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "5ff84938_603c6c69",
+        "filename": "checkpatch.pl",
+        "patchSetId": 1
+      },
+      "lineNbr": 2949,
+      "author": {
+        "id": 1002133
+      },
+      "writtenOn": "2014-11-20T22:01:33Z",
+      "side": 1,
+      "message": "It is (to two characters, actually). The idea of this part is to catch something like regulator_min_uA_show. Only the _uA_ part (limited to two characters, matched by the [a-z][A-Z] in the middle) may violate CamelCase rules.\n\nNote that this is an upstream patch I backported as a prerequisite to my own, I didn\u0027t write it.",
+      "parentUuid": "3f0555fe_7faacb19",
+      "range": {
+        "startLine": 2949,
+        "startChar": 8,
+        "endLine": 2949,
+        "endChar": 11
+      },
+      "revId": "4af2f54d69c63875aa4018b4423a31b226046d64",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }

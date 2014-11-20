@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "3f0555fe_7faacb19",
+        "filename": "checkpatch.pl",
+        "patchSetId": 1
+      },
+      "lineNbr": 2949,
+      "author": {
+        "id": 1000039
+      },
+      "writtenOn": "2014-11-20T21:58:19Z",
+      "side": 1,
+      "message": "should this be limited to 3 character long strings only?",
+      "range": {
+        "startLine": 2949,
+        "startChar": 8,
+        "endLine": 2949,
+        "endChar": 11
+      },
+      "revId": "4af2f54d69c63875aa4018b4423a31b226046d64",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}

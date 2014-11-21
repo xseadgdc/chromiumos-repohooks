@@ -1,0 +1,9 @@
+Code-Review+1: Vadim Bendebury <vbendeb@chromium.org>
+Code-Review+2: Doug Anderson <dianders@chromium.org>
+Commit-Queue+1: Julius Werner <jwerner@chromium.org>
+Verified+1: Julius Werner <jwerner@chromium.org>
+Submitted-by: chrome-internal-fetch <chrome-internal-fetch@google.com>
+Submitted-at: Fri, 21 Nov 2014 02:38:57 +0000
+Reviewed-on: https://chromium-review.googlesource.com/231130
+Project: chromiumos/repohooks
+Branch: refs/heads/master

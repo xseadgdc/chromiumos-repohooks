@@ -239,13 +239,15 @@ def _get_file_diff(path, commit):
   return new_lines
 
 
-def _get_affected_files(commit, include_deletes=False, relative=False):
+def _get_affected_files(commit, include_deletes=False, relative=False,
+                        include_adds=True):
   """Returns list of file paths that were modified/added, excluding symlinks.
 
   Args:
     commit: The commit
     include_deletes: If true, we'll include deleted files in the result
     relative: Whether to return relative or full paths to files
+    include_adds: If true, we'll include new files in the result
 
   Returns:
     A list of modified/added (and perhaps deleted) files
@@ -258,6 +260,8 @@ def _get_affected_files(commit, include_deletes=False, relative=False):
   files = git.RawDiff(path, '%s^!' % commit)
   if not include_deletes:
     files = [x for x in files if x.status != 'D']
+  if not include_adds:
+    files = [x for x in files if x.status != 'A']
   files = [x.dst_file if x.dst_file else x.src_file for x in files]
   if relative:
     return files
@@ -383,7 +387,7 @@ def _check_change_has_bug_field(_project, commit):
     return HookFailure(msg)
 
 
-def _check_for_uprev(project, commit):
+def _check_for_uprev(project, commit, project_top=None):
   """Check that we're not missing a revbump of an ebuild in the given commit.
 
   If the given commit touches files in a directory that has ebuilds somewhere
@@ -408,6 +412,7 @@ def _check_for_uprev(project, commit):
   Args:
     project: The project to look at
     commit: The commit to look at
+    project_top: Top dir to process commits in
 
   Returns:
     A HookFailure or None.
@@ -421,7 +426,8 @@ def _check_for_uprev(project, commit):
   if project in whitelist:
     return None
 
-  affected_paths = _get_affected_files(commit, include_deletes=True)
+  affected_paths = _get_affected_files(commit, include_deletes=True,
+                                       include_adds=False)
 
   # Don't yell about changes to whitelisted files...
   whitelist = ('ChangeLog', 'Manifest', 'metadata.xml')
@@ -443,7 +449,8 @@ def _check_for_uprev(project, commit):
   # ...note: we use the current directory contents even though it may have
   # changed since the commit we're looking at.  This is just a heuristic after
   # all.  Worst case we don't flag a missing revbump.
-  project_top = os.getcwd()
+  if project_top is None:
+    project_top = os.getcwd()
   dirs_to_check = set([project_top])
   for path in affected_paths:
     path = os.path.dirname(path)

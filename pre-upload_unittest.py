@@ -697,11 +697,52 @@ class HelpersTest(cros_test_lib.MockTestCase):
   def testGetAffectedFilesDeletesRelative(self):
     """Verify _get_affected_files() works w/delete & relative."""
     self._SetupGetAffectedFiles()
-    path = os.getcwd()
     files = pre_upload._get_affected_files('HEAD', include_deletes=True,
                                            relative=True)
     exp_files = ['buildbot/constants.py', 'scripts/sync_sonic.py']
     self.assertEquals(files, exp_files)
+
+
+class CheckForUprev(cros_test_lib.MockTempDirTestCase):
+  """Tests for _check_for_uprev."""
+
+  def setUp(self):
+    self.file_mock = self.PatchObject(pre_upload, '_get_affected_files')
+
+  def _Files(self, files):
+    """Create |files| in the tempdir and return full paths to them."""
+    ret = []
+    for f in files:
+      f = os.path.join(self.tempdir, f)
+      osutils.Touch(f, makedirs=True)
+      ret.append(f)
+    return ret
+
+  def assertAccepted(self, files, project='project', commit='fake sha1'):
+    """Assert _check_for_uprev accepts |files|."""
+    self.file_mock.return_value = self._Files(files)
+    ret = pre_upload._check_for_uprev(project, commit, project_top=self.tempdir)
+    self.assertEqual(ret, None)
+
+  def assertRejected(self, files, project='project', commit='fake sha1'):
+    """Assert _check_for_uprev rejects |files|."""
+    self.file_mock.return_value = self._Files(files)
+    ret = pre_upload._check_for_uprev(project, commit, project_top=self.tempdir)
+    self.assertTrue(isinstance(ret, errors.HookFailure))
+
+  def testWhitelistOverlay(self):
+    """Skip checks on whitelisted overlays."""
+    self.assertAccepted(['chromeos-base/chromeos-base/chromeos-base-0.ebuild'],
+                        project='chromiumos/overlays/portage-stable')
+
+  def testWhitelistFiles(self):
+    """Skip checks on whitelisted files."""
+    files = ['ChangeLog', 'Manifest', 'metadata.xml']
+    self.assertAccepted([os.path.join('c', 'p', x) for x in files])
+
+  def testRejectBasic(self):
+    """Reject ebuilds missing uprevs."""
+    self.assertRejected(['chromeos-base/chromeos-base/chromeos-base-0.ebuild'])
 
 
 if __name__ == '__main__':

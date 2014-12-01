@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "bfa145bc_46da26f6",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 258,
+      "author": {
+        "id": 1000107
+      },
+      "writtenOn": "2014-12-01T22:51:12Z",
+      "side": 1,
+      "message": "Old code used to ignore symlinks.  Where does the new code handle this?",
+      "revId": "f4ef2a756e91bd0f4ba751c25f836d1e69f8fb88",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}

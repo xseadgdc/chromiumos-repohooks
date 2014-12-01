@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "ff99fd83_e7962021",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 429,
+      "author": {
+        "id": 1000107
+      },
+      "writtenOn": "2014-12-01T22:57:30Z",
+      "side": 1,
+      "message": "I guess this is OK.  I\u0027m worried that someone right add a file in their \"files\" directory and not touch the ebuild.  If their ebuild does something where it iterates through things in its \"files\" directory we\u0027ll miss the fact that we needed a revbump, right?\n\nI guess that\u0027s sufficiently rare...",
+      "revId": "e16961e43f8720439f00ba906b853e46f1c292d4",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}

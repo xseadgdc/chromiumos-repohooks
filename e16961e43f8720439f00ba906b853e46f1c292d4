@@ -16,6 +16,24 @@
       "revId": "e16961e43f8720439f00ba906b853e46f1c292d4",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "bfaea591_2c51eb26",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 429,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2014-12-01T23:45:45Z",
+      "side": 1,
+      "message": "hmm, that does come up.  i\u0027ll take a look at an example.",
+      "parentUuid": "ff99fd83_e7962021",
+      "revId": "e16961e43f8720439f00ba906b853e46f1c292d4",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }

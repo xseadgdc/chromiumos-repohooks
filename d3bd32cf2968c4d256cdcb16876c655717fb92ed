@@ -1,0 +1,7 @@
+Code-Review+2: Doug Anderson <dianders@chromium.org>
+Verified+1: Mike Frysinger <vapier@chromium.org>
+Submitted-by: Mike Frysinger <vapier@chromium.org>
+Submitted-at: Tue, 02 Dec 2014 00:11:45 +0000
+Reviewed-on: https://chromium-review.googlesource.com/231613
+Project: chromiumos/repohooks
+Branch: refs/heads/master

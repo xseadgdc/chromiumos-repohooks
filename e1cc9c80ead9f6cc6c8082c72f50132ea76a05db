@@ -1,0 +1,106 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "a43f7ab4_79cb1bb4",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 4
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1000107
+      },
+      "writtenOn": "2014-12-05T23:53:09Z",
+      "side": 1,
+      "message": "Also changes the symlink behavior.",
+      "revId": "e1cc9c80ead9f6cc6c8082c72f50132ea76a05db",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "c43aaec4_b7ff50bf",
+        "filename": "pre-upload.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 251,
+      "author": {
+        "id": 1000107
+      },
+      "writtenOn": "2014-12-05T23:53:09Z",
+      "side": 1,
+      "message": "results automatically become relative when full_details is set.  Is that OK?\n\n...it should probably be documented and maybe be an error?",
+      "revId": "e1cc9c80ead9f6cc6c8082c72f50132ea76a05db",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "c43aaec4_d4b1b263",
+        "filename": "pre-upload.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 253,
+      "author": {
+        "id": 1000107
+      },
+      "writtenOn": "2014-12-05T23:53:09Z",
+      "side": 1,
+      "message": "I guess include_adds is no longer actually used, but doesn\u0027t hurt to leave this here...",
+      "revId": "e1cc9c80ead9f6cc6c8082c72f50132ea76a05db",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "c43aaec4_f716f83f",
+        "filename": "pre-upload.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 451,
+      "author": {
+        "id": 1000107
+      },
+      "writtenOn": "2014-12-05T23:53:09Z",
+      "side": 1,
+      "message": "Probably should say \"relative\u003dTrue\" just for completeness...",
+      "revId": "e1cc9c80ead9f6cc6c8082c72f50132ea76a05db",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "c43aaec4_97d56ccb",
+        "filename": "pre-upload.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 469,
+      "author": {
+        "id": 1000107
+      },
+      "writtenOn": "2014-12-05T23:53:09Z",
+      "side": 1,
+      "message": "nit: os.path.sep instead of \u0027/\u0027?",
+      "revId": "e1cc9c80ead9f6cc6c8082c72f50132ea76a05db",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "041be66b_bcef458d",
+        "filename": "pre-upload.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 473,
+      "author": {
+        "id": 1000107
+      },
+      "writtenOn": "2014-12-05T23:53:09Z",
+      "side": 1,
+      "message": "Could also use any:\n\n return any(FinalName(obj).startswith(x) for x in ebuild_dirs)",
+      "revId": "e1cc9c80ead9f6cc6c8082c72f50132ea76a05db",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}

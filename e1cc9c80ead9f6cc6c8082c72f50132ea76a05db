@@ -227,6 +227,24 @@
       "revId": "e1cc9c80ead9f6cc6c8082c72f50132ea76a05db",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "0449267c_a3371ace",
+        "filename": "pre-upload.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 473,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2014-12-06T17:58:54Z",
+      "side": 1,
+      "message": "ah, i see that now.  sgtm.",
+      "parentUuid": "040206f8_9bd5abcb",
+      "revId": "e1cc9c80ead9f6cc6c8082c72f50132ea76a05db",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }

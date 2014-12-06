@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "0449267c_63036203",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 4
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2014-12-06T16:27:56Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a43f7ab4_79cb1bb4",
+      "revId": "e1cc9c80ead9f6cc6c8082c72f50132ea76a05db",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "c43aaec4_b7ff50bf",
         "filename": "pre-upload.py",
         "patchSetId": 4
@@ -36,6 +54,24 @@
     },
     {
       "key": {
+        "uuid": "e48332c3_e2166640",
+        "filename": "pre-upload.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 251,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2014-12-06T16:27:56Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "c43aaec4_b7ff50bf",
+      "revId": "e1cc9c80ead9f6cc6c8082c72f50132ea76a05db",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "c43aaec4_d4b1b263",
         "filename": "pre-upload.py",
         "patchSetId": 4
@@ -47,6 +83,24 @@
       "writtenOn": "2014-12-05T23:53:09Z",
       "side": 1,
       "message": "I guess include_adds is no longer actually used, but doesn\u0027t hurt to leave this here...",
+      "revId": "e1cc9c80ead9f6cc6c8082c72f50132ea76a05db",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "244c6a8a_64f80a8d",
+        "filename": "pre-upload.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 253,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2014-12-06T16:27:56Z",
+      "side": 1,
+      "message": "right, that\u0027s why i left it",
+      "parentUuid": "c43aaec4_d4b1b263",
       "revId": "e1cc9c80ead9f6cc6c8082c72f50132ea76a05db",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
@@ -87,6 +141,24 @@
     },
     {
       "key": {
+        "uuid": "244c6a8a_44fd0e7b",
+        "filename": "pre-upload.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 469,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2014-12-06T16:27:56Z",
+      "side": 1,
+      "message": "this has come up a few times in diff projects, and i don\u0027t think we have a consensus here.  i don\u0027t feel strongly in this case, but we def don\u0027t have a policy on it :).",
+      "parentUuid": "c43aaec4_97d56ccb",
+      "revId": "e1cc9c80ead9f6cc6c8082c72f50132ea76a05db",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "041be66b_bcef458d",
         "filename": "pre-upload.py",
         "patchSetId": 4
@@ -98,6 +170,24 @@
       "writtenOn": "2014-12-05T23:53:09Z",
       "side": 1,
       "message": "Could also use any:\n\n return any(FinalName(obj).startswith(x) for x in ebuild_dirs)",
+      "revId": "e1cc9c80ead9f6cc6c8082c72f50132ea76a05db",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "e48332c3_0214aa35",
+        "filename": "pre-upload.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 473,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2014-12-06T16:27:56Z",
+      "side": 1,
+      "message": "i\u0027m on the fence when it comes to packing things with map funcs like any().  it prob doesn\u0027t matter in this case, but as the input set gets larger, doing a full list comprehension instead of failing at the first entry adds unnecessary overhead.",
+      "parentUuid": "041be66b_bcef458d",
       "revId": "e1cc9c80ead9f6cc6c8082c72f50132ea76a05db",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false

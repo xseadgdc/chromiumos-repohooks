@@ -782,6 +782,7 @@ class CheckForUprev(cros_test_lib.MockTempDirTestCase):
     """Ignore changes to paths w/out ebuilds."""
     self.assertAccepted([DiffEntry(src_file='cat/pkg/files/f', status='A')])
     self.assertAccepted([DiffEntry(src_file='cat/pkg/files/g', status='M')])
+    self.assertAccepted([DiffEntry(src_file='eclass/foo.eclass', status='M')])
 
   def testModifiedFilesWithUprev(self):
     """Accept ebuilds w/uprevs and changes in files/."""
@@ -791,6 +792,11 @@ class CheckForUprev(cros_test_lib.MockTempDirTestCase):
         DiffEntry(src_file='c/p/files/f', status='M'),
         DiffEntry(src_file='c/p/p-0-r1.ebuild', src_mode='120000',
                   dst_file='c/p/p-0-r2.ebuild', dst_mode='120000', status='R')])
+
+  def testModified9999(self):
+    """Accept changes to 9999 w/out revbumps."""
+    self.assertAccepted([DiffEntry(src_file='c/p/files/f', status='A'),
+                         DiffEntry(src_file='c/p/p-9999.ebuild', status='M')])
 
 
 if __name__ == '__main__':

@@ -1,0 +1,8 @@
+Code-Review+2: Gwendal Grignou <gwendal@chromium.org>
+Commit-Queue+1: Gwendal Grignou <gwendal@chromium.org>
+Verified+1: Gwendal Grignou <gwendal@chromium.org>
+Submitted-by: chrome-internal-fetch <chrome-internal-fetch@google.com>
+Submitted-at: Tue, 09 Dec 2014 22:24:31 +0000
+Reviewed-on: https://chromium-review.googlesource.com/233912
+Project: chromiumos/repohooks
+Branch: refs/heads/master

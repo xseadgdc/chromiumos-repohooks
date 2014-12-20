@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "c138e05e_35d7287d",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 1022,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2014-12-20T20:41:51Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "811b4806_9dc5036f",
+      "revId": "8c7f0ff6d90583e259b3b903f25251555c1cfafe",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "811b4806_bdca477a",
         "filename": "pre-upload_unittest.py",
         "patchSetId": 1
@@ -36,6 +54,24 @@
     },
     {
       "key": {
+        "uuid": "c138e05e_f59540a9",
+        "filename": "pre-upload_unittest.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 811,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2014-12-20T20:41:51Z",
+      "side": 1,
+      "message": "i was using it before i switch to the chromite dir.  i\u0027ll delete it now.",
+      "parentUuid": "811b4806_bdca477a",
+      "revId": "8c7f0ff6d90583e259b3b903f25251555c1cfafe",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "c121c032_bc29ed74",
         "filename": "pre-upload_unittest.py",
         "patchSetId": 1
@@ -47,6 +83,24 @@
       "writtenOn": "2014-12-20T13:59:49Z",
       "side": 1,
       "message": "\"Bogust\"?",
+      "revId": "8c7f0ff6d90583e259b3b903f25251555c1cfafe",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "017cb82c_d1a4c4c0",
+        "filename": "pre-upload_unittest.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 834,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2014-12-20T20:41:51Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "c121c032_bc29ed74",
       "revId": "8c7f0ff6d90583e259b3b903f25251555c1cfafe",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false

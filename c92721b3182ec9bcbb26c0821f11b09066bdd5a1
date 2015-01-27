@@ -1,0 +1,8 @@
+Verified+1: Christopher Wiley <wiley@chromium.org>
+Code-Review+2: Mike Frysinger <vapier@chromium.org>
+Commit-Queue+1: Christopher Wiley <wiley@chromium.org>
+Submitted-by: ChromeOS Commit Bot <chromeos-commit-bot@chromium.org>
+Submitted-at: Tue, 27 Jan 2015 00:22:08 +0000
+Reviewed-on: https://chromium-review.googlesource.com/243316
+Project: chromiumos/repohooks
+Branch: refs/heads/master

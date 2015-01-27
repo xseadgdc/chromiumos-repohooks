@@ -747,10 +747,6 @@ def _check_commit_message_style(_project, commit):
   if len(lines) > 1 and lines[1]:
     return HookFailure('The second line of the commit message must be blank.')
 
-  # The first line should be one sentence.
-  if '. ' in lines[0]:
-    return HookFailure('The first line cannot be more than one sentence.')
-
   # The first line cannot be too long.
   MAX_FIRST_LINE_LEN = 100
   if len(lines[0]) > MAX_FIRST_LINE_LEN:

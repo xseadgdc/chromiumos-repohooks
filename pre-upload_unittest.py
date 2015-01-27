@@ -634,10 +634,6 @@ class CheckCommitMessageStyle(CommitMessageTestCase):
     """Reject messages that have stuff on the second line."""
     self.assertMessageRejected('one sentence.\nbad fish!\n')
 
-  def testFirstLineMultipleSentences(self):
-    """Reject messages that have more than one sentence in the summary."""
-    self.assertMessageRejected('one sentence. two sentence!\n')
-
   def testFirstLineTooLone(self):
     """Reject first lines that are too long."""
     self.assertMessageRejected('o' * 200)

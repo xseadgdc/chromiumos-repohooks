@@ -1,4 +1,4 @@
-#!/usr/bin/env python
+#!/usr/bin/python2
 # Copyright (c) 2012 The Chromium OS Authors. All rights reserved.
 # Use of this source code is governed by a BSD-style license that can be
 # found in the LICENSE file.
@@ -11,6 +11,7 @@ You can add new checks by adding a functions to the HOOKS constants.
 from __future__ import print_function
 
 import ConfigParser
+import fnmatch
 import functools
 import json
 import os
@@ -51,7 +52,7 @@ COMMON_INCLUDED_PATHS = [
 
 
 COMMON_EXCLUDED_PATHS = [
-    # avoid doing source file checks for kernel
+    # Avoid doing source file checks for kernel.
     r"/src/third_party/kernel/",
     r"/src/third_party/kernel-next/",
     r"/src/third_party/ktop/",
@@ -59,24 +60,30 @@ COMMON_EXCLUDED_PATHS = [
     r".*\bexperimental[\\\/].*",
     r".*\b[A-Z0-9_]{2,}$",
     r".*[\\\/]debian[\\\/]rules$",
-    # for ebuild trees, ignore any caches and manifest data
+
+    # For ebuild trees, ignore any caches and manifest data.
     r".*/Manifest$",
     r".*/metadata/[^/]*cache[^/]*/[^/]+/[^/]+$",
 
-    # ignore profiles data (like overlay-tegra2/profiles)
+    # Ignore profiles data (like overlay-tegra2/profiles).
     r"(^|.*/)overlay-.*/profiles/.*",
     r"^profiles/.*$",
 
-    # ignore minified js and jquery
+    # Ignore minified js and jquery.
     r".*\.min\.js",
     r".*jquery.*\.js",
 
     # Ignore license files as the content is often taken verbatim.
-    r'.*/licenses/.*',
+    r".*/licenses/.*",
 ]
 
 
 _CONFIG_FILE = 'PRESUBMIT.cfg'
+
+
+# File containing wildcards, one per line, matching files that should be
+# excluded from presubmit checks.
+_IGNORE_FILE = '.presubmitignore'
 
 
 # Exceptions
@@ -134,7 +141,8 @@ def _match_regex_list(subject, expressions):
   return False
 
 
-def _filter_files(files, include_list, exclude_list=()):
+def _filter_files(files, include_list, exclude_list=(),
+                  check_ignore_files=False):
   """Filter out files based on the conditions passed in.
 
   Args:
@@ -145,15 +153,62 @@ def _filter_files(files, include_list, exclude_list=()):
     exclude_list: list of regex that when matched with a file will prevent it
         from being added to the output list, even if it is also matched with a
         regex in the include_list.
+    check_ignore_files: True if files named _IGNORE_FILE should be read from
+        changed files' parent directories for additional exclusion regular
+        expressions.
 
   Returns:
     A list of filepaths that contain files matched in the include_list and not
-    in the exclude_list.
+    in the exclude_list or in _IGNORE_FILEs.
   """
+  # Keys are directories; values are lists of wildcards defined in _IGNORE_FILE
+  # within those directories (and empty if no file was present).
+  wildcard_cache = {}
+
+  def path_is_ignored(path):
+    """Check whether a path was ignored by _IGNORE_FILE.
+
+    Args:
+      path: A string containing the path of a file from a changeset.
+
+    Returns:
+      True if a file named _IGNORE_FILE in the same directory as the passed-in
+      path or in one of its parent directories contained a wildcard matching the
+      passed-in path.
+    """
+    path = os.path.abspath(path)
+    base = os.getcwd()
+
+    prefix = os.path.dirname(path)
+    while prefix.startswith(base):
+      if prefix not in wildcard_cache:
+        wildcards = []
+        dotfile_path = os.path.join(prefix, _IGNORE_FILE)
+        if os.path.exists(dotfile_path):
+          with open(dotfile_path, 'r') as dotfile:
+            for line in dotfile.readlines():
+              line = line.strip()
+              if line.startswith('#'):
+                continue
+              if line.endswith('/'):
+                line += '*'
+              wildcards.append(line)
+        wildcard_cache[prefix] = wildcards
+
+      rel_path = path[len(prefix)+1:]
+      for wildcard in wildcard_cache[prefix]:
+        if fnmatch.fnmatch(rel_path, wildcard):
+          return True
+
+      prefix = os.path.dirname(prefix)
+
+    return False
+
   filtered = []
   for f in files:
     if (_match_regex_list(f, include_list) and
-        not _match_regex_list(f, exclude_list)):
+        not _match_regex_list(f, exclude_list) and
+        not (check_ignore_files and path_is_ignored(f))):
       filtered.append(f)
   return filtered
 
@@ -315,7 +370,8 @@ def _check_no_long_lines(_project, commit):
   errors = []
   files = _filter_files(_get_affected_files(commit),
                         COMMON_INCLUDED_PATHS,
-                        COMMON_EXCLUDED_PATHS)
+                        COMMON_EXCLUDED_PATHS,
+                        check_ignore_files=True)
 
   for afile in files:
     for line_num, line in _get_file_diff(afile, commit):
@@ -337,7 +393,8 @@ def _check_no_stray_whitespace(_project, commit):
   errors = []
   files = _filter_files(_get_affected_files(commit),
                         COMMON_INCLUDED_PATHS,
-                        COMMON_EXCLUDED_PATHS)
+                        COMMON_EXCLUDED_PATHS,
+                        check_ignore_files=True)
   for afile in files:
     for line_num, line in _get_file_diff(afile, commit):
       if line.rstrip() != line:
@@ -359,7 +416,8 @@ def _check_no_tabs(_project, commit):
   errors = []
   files = _filter_files(_get_affected_files(commit),
                         COMMON_INCLUDED_PATHS,
-                        COMMON_EXCLUDED_PATHS + TAB_OK_PATHS)
+                        COMMON_EXCLUDED_PATHS + TAB_OK_PATHS,
+                        check_ignore_files=True)
 
   for afile in files:
     for line_num, line in _get_file_diff(afile, commit):
@@ -787,7 +845,8 @@ def _check_license(_project, commit):
   bad_copyright_files = []
   files = _filter_files(_get_affected_files(commit, relative=True),
                         COMMON_INCLUDED_PATHS,
-                        COMMON_EXCLUDED_PATHS)
+                        COMMON_EXCLUDED_PATHS,
+                        check_ignore_files=True)
 
   for f in files:
     contents = _get_file_content(f, commit)

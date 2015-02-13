@@ -11,6 +11,7 @@ You can add new checks by adding a functions to the HOOKS constants.
 from __future__ import print_function
 
 import ConfigParser
+import fnmatch
 import functools
 import json
 import os
@@ -51,7 +52,7 @@ COMMON_INCLUDED_PATHS = [
 
 
 COMMON_EXCLUDED_PATHS = [
-    # avoid doing source file checks for kernel
+    # Avoid doing source file checks for kernel.
     r"/src/third_party/kernel/",
     r"/src/third_party/kernel-next/",
     r"/src/third_party/ktop/",
@@ -59,24 +60,30 @@ COMMON_EXCLUDED_PATHS = [
     r".*\bexperimental[\\\/].*",
     r".*\b[A-Z0-9_]{2,}$",
     r".*[\\\/]debian[\\\/]rules$",
-    # for ebuild trees, ignore any caches and manifest data
+
+    # For ebuild trees, ignore any caches and manifest data.
     r".*/Manifest$",
     r".*/metadata/[^/]*cache[^/]*/[^/]+/[^/]+$",
 
-    # ignore profiles data (like overlay-tegra2/profiles)
+    # Ignore profiles data (like overlay-tegra2/profiles).
     r"(^|.*/)overlay-.*/profiles/.*",
     r"^profiles/.*$",
 
-    # ignore minified js and jquery
+    # Ignore minified js and jquery.
     r".*\.min\.js",
     r".*jquery.*\.js",
 
     # Ignore license files as the content is often taken verbatim.
-    r'.*/licenses/.*',
+    r".*/licenses/.*",
 ]
 
 
 _CONFIG_FILE = 'PRESUBMIT.cfg'
+
+
+# File containing wildcards, one per line, matching files that should be
+# excluded from presubmit checks. Lines beginning with '#' are ignored.
+_IGNORE_FILE = '.presubmitignore'
 
 
 # Exceptions
@@ -150,6 +157,7 @@ def _filter_files(files, include_list, exclude_list=()):
     A list of filepaths that contain files matched in the include_list and not
     in the exclude_list.
   """
+
   filtered = []
   for f in files:
     if (_match_regex_list(f, include_list) and
@@ -242,7 +250,7 @@ def _get_file_diff(path, commit):
 
 def _get_affected_files(commit, include_deletes=False, relative=False,
                         include_symlinks=False, include_adds=True,
-                        full_details=False):
+                        full_details=False, use_ignore_files=True):
   """Returns list of file paths that were modified/added, excluding symlinks.
 
   Args:
@@ -252,6 +260,8 @@ def _get_affected_files(commit, include_deletes=False, relative=False,
     include_symlinks: If true, we'll include symlinks in the result
     include_adds: If true, we'll include new files in the result
     full_details: If False, return filenames, else return structured results.
+    use_ignore_files: If True, read files named _IGNORE_FILE in changed files'
+        parent directories for exclusion wildcards.
 
   Returns:
     A list of modified/added (and perhaps deleted) files
@@ -275,6 +285,64 @@ def _get_affected_files(commit, include_deletes=False, relative=False,
 
   if not include_adds:
     files = [x for x in files if x.status != 'A']
+
+  # Cache for get_ignore_wildcards(). Keys are directories; values are lists of
+  # wildcards from _IGNORE_FILE within those directories (and empty if no file
+  # was present).
+  wildcard_cache = {}
+
+  def get_ignore_wildcards(directory):
+    """Get wildcards listed in a directory's _IGNORE_FILE.
+
+    Args:
+      directory: A string containing a directory path.
+
+    Returns:
+      A list of wildcards from _IGNORE_FILE or an empty list if _IGNORE_FILE
+      wasn't present.
+    """
+    if directory not in wildcard_cache:
+      wildcards = []
+      dotfile_path = os.path.join(directory, _IGNORE_FILE)
+      if os.path.exists(dotfile_path):
+        with open(dotfile_path, 'r') as dotfile:
+          for line in dotfile.readlines():
+            line = line.strip()
+            if line.startswith('#'):
+              continue
+            if line.endswith('/'):
+              line += '*'
+            wildcards.append(line)
+      wildcard_cache[directory] = wildcards
+
+    return wildcard_cache[directory]
+
+  def path_is_ignored(path):
+    """Check whether a path is ignored by _IGNORE_FILE.
+
+    Args:
+      path: A string containing a path.
+
+    Returns:
+      True if a file named _IGNORE_FILE in one of the passed-in path's parent
+      directories contains a wildcard matching the path.
+    """
+    path = os.path.abspath(path)
+    base = os.getcwd()
+
+    prefix = os.path.dirname(path)
+    while prefix.startswith(base):
+      rel_path = path[len(prefix) + 1:]
+      for wildcard in get_ignore_wildcards(prefix):
+        if fnmatch.fnmatch(rel_path, wildcard):
+          return True
+      prefix = os.path.dirname(prefix)
+
+    return False
+
+  if use_ignore_files:
+    is_ignored = lambda x: x.dst_file and path_is_ignored(x.dst_file)
+    files = [x for x in files if not is_ignored(x)]
 
   if full_details:
     # Caller wants the raw objects to parse status/etc... themselves.

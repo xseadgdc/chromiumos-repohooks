@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "6b3e38ec_1f6c23ed",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1000042
+      },
+      "writtenOn": "2015-02-13T23:16:54Z",
+      "side": 0,
+      "message": "a presubmit script complained about this:\n\n        Errors:\n            * Hook script \"../../chromite/bin/cros lint ${PRESUBMIT_FILES}\" failed with code 1:\n              ************* Module pre-upload\n              R:  1, 0: Shebang should be #!/usr/bin/python2 or #!/usr/bin/python3 (bad-shebang)\n              15:37:57: ERROR: linter found errors in 1 files",
+      "revId": "c92721b3182ec9bcbb26c0821f11b09066bdd5a1",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}

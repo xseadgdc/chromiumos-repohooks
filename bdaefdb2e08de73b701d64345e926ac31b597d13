@@ -16,6 +16,24 @@
       "revId": "bdaefdb2e08de73b701d64345e926ac31b597d13",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "2b69a006_b599e0e2",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 78,
+      "author": {
+        "id": 1000042
+      },
+      "writtenOn": "2015-02-14T14:22:28Z",
+      "side": 1,
+      "message": "i like that idea, but it doesn\u0027t cover all powerd prefs. some of them are multiline, like the one containing the backlight levels that should be used for different levels of ambient brightness (iirc, multiline with two space-separated numbers on each line).\n\nso i guess i could skip files that consist only of digits, decimal points, spaces, and newlines, but that might be getting a bit far afield.\n\nlooking back at the initial approach that i used here, i ought to also include \u0027.*/powerd_prefs/.*\u0027 to exclude prefs installed by BSPs.",
+      "parentUuid": "6be0f8af_7259d67a",
+      "revId": "bdaefdb2e08de73b701d64345e926ac31b597d13",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }

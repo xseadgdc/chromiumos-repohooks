@@ -34,6 +34,24 @@
       "revId": "bdaefdb2e08de73b701d64345e926ac31b597d13",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "6be0f8af_187189c5",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 78,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2015-02-15T03:58:12Z",
+      "side": 1,
+      "message": "i still would like to avoid whitelists when possible\n\nwhat if we had support for a .presubmitignore file akin to .gitignore ?",
+      "parentUuid": "2b69a006_b599e0e2",
+      "revId": "bdaefdb2e08de73b701d64345e926ac31b597d13",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }

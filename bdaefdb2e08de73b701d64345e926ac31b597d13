@@ -52,6 +52,24 @@
       "revId": "bdaefdb2e08de73b701d64345e926ac31b597d13",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "0b4dbcae_a5c9a45f",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 78,
+      "author": {
+        "id": 1000042
+      },
+      "writtenOn": "2015-02-15T13:49:08Z",
+      "side": 1,
+      "message": "sounds great to me; i\u0027ll give it a shot.",
+      "parentUuid": "6be0f8af_187189c5",
+      "revId": "bdaefdb2e08de73b701d64345e926ac31b597d13",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }

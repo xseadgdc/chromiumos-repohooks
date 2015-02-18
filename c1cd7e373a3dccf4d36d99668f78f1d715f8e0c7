@@ -1,0 +1,55 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "6b31d8d0_87d88632",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 166,
+      "author": {
+        "id": 1000042
+      },
+      "writtenOn": "2015-02-18T22:58:58Z",
+      "side": 1,
+      "message": "i wasn\u0027t sure if i should use a global variable for this instead. _filter_files() is called multiple times from different checks, so we\u0027ll end up re-reading some of the dotfiles.",
+      "revId": "c1cd7e373a3dccf4d36d99668f78f1d715f8e0c7",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "6b31d8d0_c7143e44",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 196,
+      "author": {
+        "id": 1000042
+      },
+      "writtenOn": "2015-02-18T22:58:58Z",
+      "side": 1,
+      "message": "this block of code is pretty gnarly :-(",
+      "revId": "c1cd7e373a3dccf4d36d99668f78f1d715f8e0c7",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "6b31d8d0_e73062e3",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 200,
+      "author": {
+        "id": 1000042
+      },
+      "writtenOn": "2015-02-18T22:58:58Z",
+      "side": 1,
+      "message": "the syntax described by \"git help ignore\" is pretty tricky, so i just went with simple wildcards (plus adding a \u0027*\u0027 after a trailing slash; maybe i should also add \u0027/*\u0027 after non-slash/wildcard suffixes).\n\ni started with regexes instead, but those are a pain when working with filenames due to \u0027.\u0027",
+      "revId": "c1cd7e373a3dccf4d36d99668f78f1d715f8e0c7",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}

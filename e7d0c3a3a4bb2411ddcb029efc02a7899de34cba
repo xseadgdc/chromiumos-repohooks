@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "c882ca18_8a1d6b66",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 738,
+      "author": {
+        "id": 1000042
+      },
+      "writtenOn": "2015-02-20T05:24:02Z",
+      "side": 1,
+      "message": "thanks, done",
+      "parentUuid": "288a862f_2d6badd6",
+      "range": {
+        "startLine": 736,
+        "startChar": 0,
+        "endLine": 738,
+        "endChar": 22
+      },
+      "revId": "e7d0c3a3a4bb2411ddcb029efc02a7899de34cba",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "288a862f_ad76bdba",
         "filename": "pre-upload.py",
         "patchSetId": 2
@@ -36,6 +60,24 @@
       "writtenOn": "2015-02-20T05:04:28Z",
       "side": 1,
       "message": "should look for $USE too.  don\u0027t mention it in the docs below though ;).",
+      "revId": "e7d0c3a3a4bb2411ddcb029efc02a7899de34cba",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "68a8fe90_32a94e25",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 742,
+      "author": {
+        "id": 1000042
+      },
+      "writtenOn": "2015-02-20T05:24:02Z",
+      "side": 1,
+      "message": "sure. was thinking it might be good to encourage the curly brackets with this, but you\u0027re right; not looking for $USE means it could slip by in make.defaults.",
+      "parentUuid": "288a862f_ad76bdba",
       "revId": "e7d0c3a3a4bb2411ddcb029efc02a7899de34cba",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
@@ -59,6 +101,24 @@
     },
     {
       "key": {
+        "uuid": "68a8fe90_52aed22d",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 744,
+      "author": {
+        "id": 1000042
+      },
+      "writtenOn": "2015-02-20T05:24:02Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "08978255_2c157370",
+      "revId": "e7d0c3a3a4bb2411ddcb029efc02a7899de34cba",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "288a862f_2d548d13",
         "filename": "pre-upload_unittest.py",
         "patchSetId": 2
@@ -70,6 +130,24 @@
       "writtenOn": "2015-02-20T05:04:28Z",
       "side": 1,
       "message": "why ?  previous line looked correct to me.",
+      "revId": "e7d0c3a3a4bb2411ddcb029efc02a7899de34cba",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "68a8fe90_92975ae5",
+        "filename": "pre-upload_unittest.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 41,
+      "author": {
+        "id": 1000042
+      },
+      "writtenOn": "2015-02-20T05:24:02Z",
+      "side": 1,
+      "message": "it exceeded 80 columns",
+      "parentUuid": "288a862f_2d548d13",
       "revId": "e7d0c3a3a4bb2411ddcb029efc02a7899de34cba",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
@@ -93,6 +171,24 @@
     },
     {
       "key": {
+        "uuid": "88a372b2_33e07299",
+        "filename": "pre-upload_unittest.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 182,
+      "author": {
+        "id": 1000042
+      },
+      "writtenOn": "2015-02-20T05:24:02Z",
+      "side": 1,
+      "message": "ah, thanks for explaining that. i was wondering how i managed to break something earlier by accidentally including it when it was undefined. guess it wasn\u0027t undefined. :-)",
+      "parentUuid": "a89e766a_f176e869",
+      "revId": "e7d0c3a3a4bb2411ddcb029efc02a7899de34cba",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "288a862f_8d62e1ed",
         "filename": "pre-upload_unittest.py",
         "patchSetId": 2
@@ -104,6 +200,24 @@
       "writtenOn": "2015-02-20T05:04:28Z",
       "side": 1,
       "message": "two blank lines",
+      "revId": "e7d0c3a3a4bb2411ddcb029efc02a7899de34cba",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "68a8fe90_f29ee6fc",
+        "filename": "pre-upload_unittest.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 201,
+      "author": {
+        "id": 1000042
+      },
+      "writtenOn": "2015-02-20T05:24:02Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "288a862f_8d62e1ed",
       "revId": "e7d0c3a3a4bb2411ddcb029efc02a7899de34cba",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false

@@ -1,0 +1,112 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "288a862f_2d6badd6",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 738,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2015-02-20T05:04:28Z",
+      "side": 1,
+      "message": "you can do instead:\n\n for line_number, line in enumerate(_get_file_content(path, commit).splitlines()):\n\nin this case, using \"i\" rather than \"line_number\" would be acceptable",
+      "range": {
+        "startLine": 736,
+        "startChar": 0,
+        "endLine": 738,
+        "endChar": 22
+      },
+      "revId": "e7d0c3a3a4bb2411ddcb029efc02a7899de34cba",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "288a862f_ad76bdba",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 742,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2015-02-20T05:04:28Z",
+      "side": 1,
+      "message": "should look for $USE too.  don\u0027t mention it in the docs below though ;).",
+      "revId": "e7d0c3a3a4bb2411ddcb029efc02a7899de34cba",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "08978255_2c157370",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 744,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2015-02-20T05:04:28Z",
+      "side": 1,
+      "message": "no need for the \\ ... the paren do it for you",
+      "revId": "e7d0c3a3a4bb2411ddcb029efc02a7899de34cba",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "288a862f_2d548d13",
+        "filename": "pre-upload_unittest.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 41,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2015-02-20T05:04:28Z",
+      "side": 1,
+      "message": "why ?  previous line looked correct to me.",
+      "revId": "e7d0c3a3a4bb2411ddcb029efc02a7899de34cba",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "a89e766a_f176e869",
+        "filename": "pre-upload_unittest.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 182,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2015-02-20T05:04:28Z",
+      "side": 1,
+      "message": "technically it has been set which is the problem ;).  but we don\u0027t need to mention that here to confuse people.",
+      "revId": "e7d0c3a3a4bb2411ddcb029efc02a7899de34cba",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "288a862f_8d62e1ed",
+        "filename": "pre-upload_unittest.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 201,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2015-02-20T05:04:28Z",
+      "side": 1,
+      "message": "two blank lines",
+      "revId": "e7d0c3a3a4bb2411ddcb029efc02a7899de34cba",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}

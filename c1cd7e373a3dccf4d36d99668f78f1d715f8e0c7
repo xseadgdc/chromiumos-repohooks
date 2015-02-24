@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "a55dc161_5c0191e7",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 145,
+      "author": {
+        "id": 1000042
+      },
+      "writtenOn": "2015-02-24T13:38:57Z",
+      "side": 1,
+      "message": "i wasn\u0027t sure about this. there are tests like _kernel_configcheck() that call _filter_files() and appear to be checking that certain types of files aren\u0027t mixed together. these seem like they\u0027d still want to operate over the full list of files even if some of the files themselves aren\u0027t checked.\n\non the other hand, _check_ebuild_licenses() calls _get_affected_files() without calling _filter_files() and then filters for *.ebuild itself, so it\u0027ll still check files that are excluded. (maybe i should update it to use _filter_files() instead.)",
+      "parentUuid": "05a12d5e_5c3cdd5e",
+      "revId": "c1cd7e373a3dccf4d36d99668f78f1d715f8e0c7",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "6b31d8d0_87d88632",
         "filename": "pre-upload.py",
         "patchSetId": 2
@@ -53,6 +71,24 @@
     },
     {
       "key": {
+        "uuid": "a55dc161_bcf54d88",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 168,
+      "author": {
+        "id": 1000042
+      },
+      "writtenOn": "2015-02-24T13:38:57Z",
+      "side": 1,
+      "message": "it\u0027s just a helper/implementation-detail for _filter_files(), though. seems like it\u0027d be easy to test by calling _filter_files(), no?",
+      "parentUuid": "c56c75f3_7afe7908",
+      "revId": "c1cd7e373a3dccf4d36d99668f78f1d715f8e0c7",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "6b31d8d0_c7143e44",
         "filename": "pre-upload.py",
         "patchSetId": 2
@@ -81,6 +117,24 @@
       "writtenOn": "2015-02-24T03:11:06Z",
       "side": 1,
       "message": "space around the +",
+      "revId": "c1cd7e373a3dccf4d36d99668f78f1d715f8e0c7",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "c5fd5574_b2060047",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 198,
+      "author": {
+        "id": 1000042
+      },
+      "writtenOn": "2015-02-24T13:38:57Z",
+      "side": 1,
+      "message": "ah, wasn\u0027t sure about the style here and guessed wrong. done.",
+      "parentUuid": "c56c75f3_5af9351d",
       "revId": "c1cd7e373a3dccf4d36d99668f78f1d715f8e0c7",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false

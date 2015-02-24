@@ -37,6 +37,24 @@
     },
     {
       "key": {
+        "uuid": "e5f899d4_a3355a71",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 145,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2015-02-24T22:57:14Z",
+      "side": 1,
+      "message": "in order for the files to be filtered, they\u0027d have to create this ignore file in the first place :).  i think we should apply it across the board.\n\nto make it apply everywhere, i wonder if we should do this ignore logic in get_affect_files instead.  and we\u0027d add a knob there for controlling whether we ignore things.",
+      "parentUuid": "a55dc161_5c0191e7",
+      "revId": "c1cd7e373a3dccf4d36d99668f78f1d715f8e0c7",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "6b31d8d0_87d88632",
         "filename": "pre-upload.py",
         "patchSetId": 2
@@ -152,6 +170,24 @@
       "writtenOn": "2015-02-18T22:58:58Z",
       "side": 1,
       "message": "the syntax described by \"git help ignore\" is pretty tricky, so i just went with simple wildcards (plus adding a \u0027*\u0027 after a trailing slash; maybe i should also add \u0027/*\u0027 after non-slash/wildcard suffixes).\n\ni started with regexes instead, but those are a pain when working with filenames due to \u0027.\u0027",
+      "revId": "c1cd7e373a3dccf4d36d99668f78f1d715f8e0c7",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "853d1d4f_203e0ab2",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 200,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2015-02-24T22:57:14Z",
+      "side": 1,
+      "message": "that\u0027s fine",
+      "parentUuid": "6b31d8d0_e73062e3",
       "revId": "c1cd7e373a3dccf4d36d99668f78f1d715f8e0c7",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false

@@ -2,6 +2,23 @@
   "comments": [
     {
       "key": {
+        "uuid": "05a12d5e_5c3cdd5e",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 145,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2015-02-24T03:11:06Z",
+      "side": 1,
+      "message": "why make it an option ?  seems like we\u0027d just always ignore it ?",
+      "revId": "c1cd7e373a3dccf4d36d99668f78f1d715f8e0c7",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "6b31d8d0_87d88632",
         "filename": "pre-upload.py",
         "patchSetId": 2
@@ -19,6 +36,23 @@
     },
     {
       "key": {
+        "uuid": "c56c75f3_7afe7908",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 168,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2015-02-24T03:11:06Z",
+      "side": 1,
+      "message": "seems like this should be unnested so it can be unittested",
+      "revId": "c1cd7e373a3dccf4d36d99668f78f1d715f8e0c7",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "6b31d8d0_c7143e44",
         "filename": "pre-upload.py",
         "patchSetId": 2
@@ -30,6 +64,23 @@
       "writtenOn": "2015-02-18T22:58:58Z",
       "side": 1,
       "message": "this block of code is pretty gnarly :-(",
+      "revId": "c1cd7e373a3dccf4d36d99668f78f1d715f8e0c7",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "c56c75f3_5af9351d",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 198,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2015-02-24T03:11:06Z",
+      "side": 1,
+      "message": "space around the +",
       "revId": "c1cd7e373a3dccf4d36d99668f78f1d715f8e0c7",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false

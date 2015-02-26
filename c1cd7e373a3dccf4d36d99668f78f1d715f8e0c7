@@ -55,6 +55,24 @@
     },
     {
       "key": {
+        "uuid": "827c33f2_c8184f1a",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 145,
+      "author": {
+        "id": 1000042
+      },
+      "writtenOn": "2015-02-26T17:23:43Z",
+      "side": 1,
+      "message": "i\u0027ve moved this to _get_affected_files() and moved part of the loop into a separate nested function.",
+      "parentUuid": "e5f899d4_a3355a71",
+      "revId": "c1cd7e373a3dccf4d36d99668f78f1d715f8e0c7",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "6b31d8d0_87d88632",
         "filename": "pre-upload.py",
         "patchSetId": 2

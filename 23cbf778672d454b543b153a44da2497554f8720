@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "82aef391_38176978",
+        "filename": "pre-upload.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 160,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2015-02-27T20:53:04Z",
+      "side": 1,
+      "message": "unrelated ?",
+      "revId": "23cbf778672d454b543b153a44da2497554f8720",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "02abe3f0_ac110385",
+        "filename": "pre-upload.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 263,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2015-02-27T20:53:04Z",
+      "side": 1,
+      "message": "might be simpler phrased:\n\n use_ignore_files: Whether we ignore files listed in _IGNORE_FILE files.",
+      "revId": "23cbf778672d454b543b153a44da2497554f8720",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}

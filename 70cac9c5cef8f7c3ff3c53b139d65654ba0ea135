@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "dcbd35e7_b79a4840",
+        "filename": "pre-upload_unittest.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 559,
+      "author": {
+        "id": 1000325
+      },
+      "writtenOn": "2015-03-10T18:36:19Z",
+      "side": 1,
+      "message": "Just because I\u0027m paranoid, how about another here like:\n\n\"\\nBUG\u003dbr:1234\\n\"",
+      "revId": "70cac9c5cef8f7c3ff3c53b139d65654ba0ea135",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+Commit-Queue+1: Stefan Sauer <ensonic@google.com>
+Verified+1: Stefan Sauer <ensonic@google.com>
+Code-Review+2: Mike Frysinger <vapier@chromium.org>
+Submitted-by: ChromeOS Commit Bot <chromeos-commit-bot@chromium.org>
+Submitted-at: Wed, 11 Mar 2015 20:05:43 +0000
+Reviewed-on: https://chromium-review.googlesource.com/257831
+Project: chromiumos/repohooks
+Branch: refs/heads/master

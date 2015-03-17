@@ -16,6 +16,24 @@
       "revId": "9aa3100b7427969946a15b9bddeeba4b82ff3fb8",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "66e4b8f7_3e4bc58b",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 1188,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2015-03-17T06:33:33Z",
+      "side": 1,
+      "message": "i didn\u0027t only because the code below also didn\u0027t, but i\u0027ve just made them both fatal now\n\n $ repo upload --cbr .\nERROR: Traceback (most recent call last):\n  File \"~/chromiumos/.repo/repo/project.py\", line 469, in _ExecuteHook\n    context[\u0027main\u0027](**kwargs)\n  File \"~/chromiumos/src/repohooks/pre-upload.py\", line 1334, in main\n    if _run_project_hooks(project, proj_dir\u003dworktree):\n  File \"~/chromiumos/src/repohooks/pre-upload.py\", line 1296, in _run_project_hooks\n    hooks \u003d _get_project_hooks(project, presubmit)\n  File \"~/chromiumos/src/repohooks/pre-upload.py\", line 1242, in _get_project_hooks\n    enabled_hooks, disabled_hooks \u003d _get_override_hooks(config)\n  File \"~/chromiumos/src/repohooks/pre-upload.py\", line 1199, in _get_override_hooks\n    (flag, _CONFIG_FILE, e))\nValueError: Error: parsing flag \"cros_license_check\" in \"PRESUBMIT.cfg\" failed: Not a boolean: falsef\n\nFailed to run main() for pre-upload hook; see traceback above.",
+      "parentUuid": "26be4091_a9ecbd08",
+      "revId": "9aa3100b7427969946a15b9bddeeba4b82ff3fb8",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }

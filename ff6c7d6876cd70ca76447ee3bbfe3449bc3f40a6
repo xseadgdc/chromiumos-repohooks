@@ -1,0 +1,9 @@
+Commit-Queue+1: Mike Frysinger <vapier@chromium.org>
+Trybot-Ready+1: Mike Frysinger <vapier@chromium.org>
+Verified+1: Mike Frysinger <vapier@chromium.org>
+Code-Review+2: Steve Fung <stevefung@chromium.org>
+Submitted-by: ChromeOS Commit Bot <chromeos-commit-bot@chromium.org>
+Submitted-at: Tue, 24 Mar 2015 21:32:32 +0000
+Reviewed-on: https://chromium-review.googlesource.com/262013
+Project: chromiumos/repohooks
+Branch: refs/heads/master

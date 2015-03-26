@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "e30dfa2c_57ab6cd5",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 1191,
+      "author": {
+        "id": 1000039
+      },
+      "writtenOn": "2015-03-26T01:23:46Z",
+      "side": 1,
+      "message": "why do you check \u0027if enabled\u0027 twice?",
+      "revId": "9c4e232c2beb4aa07c14321d7459c5128ab2e824",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}

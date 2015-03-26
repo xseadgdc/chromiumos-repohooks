@@ -16,6 +16,24 @@
       "revId": "9c4e232c2beb4aa07c14321d7459c5128ab2e824",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "c352b622_865d3f82",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 1191,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2015-03-26T04:26:50Z",
+      "side": 1,
+      "message": "style-wise, i thought it cleaner to split -- first we process the hook itself, then we process the options",
+      "parentUuid": "e30dfa2c_57ab6cd5",
+      "revId": "9c4e232c2beb4aa07c14321d7459c5128ab2e824",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }

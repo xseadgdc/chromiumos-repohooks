@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "70f8f2fa_3bb9b72b",
+        "filename": "pre-upload.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 298,
+      "author": {
+        "id": 1000042
+      },
+      "writtenOn": "2015-04-29T20:34:32Z",
+      "side": 1,
+      "message": "kinda meta, but we should probably automatically ignore .presubmitignore files too, right? otherwise they\u0027re probably going to fail the license check, at the very least.",
+      "revId": "42b9c7c4651a128b415da239ec6736a39af762b2",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}

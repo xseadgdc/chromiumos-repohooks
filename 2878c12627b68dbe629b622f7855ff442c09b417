@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "d0f35e19_c131c41f",
+        "filename": "pre-upload.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 92,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2015-04-30T08:01:45Z",
+      "side": 1,
+      "message": "thinking some more, i think this global cache runs into problems.  repo runs the upload hooks on multiple commits at once.  so this cache ends up being the unified positive set of all files as they existed in all commits.\n\nif you declare the cache in _get_affected_files, then that is no longer a problem.  the downside is that the cache is rebuilt across multiple calls to that func (and there are).  can you see if the perf really matters here ?",
+      "revId": "2878c12627b68dbe629b622f7855ff442c09b417",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d0f35e19_81fe9c2f",
+        "filename": "pre-upload.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 270,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2015-04-30T08:01:45Z",
+      "side": 1,
+      "message": "there\u0027s a bit of a desync here in how the hook works.  normally it checks the git commits rather than the files as they exist on disk.  otherwise here you could load an ignore file that exists locally but hasn\u0027t been committed.\n\nthe pre-upload hook suffers from this problem in a couple of places actually :/.\n\nideally you\u0027d use _get_file_content to get the file as it existed for this specific commit.",
+      "revId": "2878c12627b68dbe629b622f7855ff442c09b417",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}

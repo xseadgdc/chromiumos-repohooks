@@ -2,6 +2,29 @@
   "comments": [
     {
       "key": {
+        "uuid": "90fd66eb_c3e42529",
+        "filename": "pre-upload.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 86,
+      "author": {
+        "id": 1000042
+      },
+      "writtenOn": "2015-04-30T15:36:12Z",
+      "side": 1,
+      "message": "think i forgot to ask this, but do you have a preference for .presubmitignore vs. .presubmit_ignore? there\u0027s .gitignore, but we also have .project_alias.",
+      "range": {
+        "startLine": 86,
+        "startChar": 16,
+        "endLine": 86,
+        "endChar": 32
+      },
+      "revId": "2878c12627b68dbe629b622f7855ff442c09b417",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "d0f35e19_c131c41f",
         "filename": "pre-upload.py",
         "patchSetId": 5
@@ -19,6 +42,24 @@
     },
     {
       "key": {
+        "uuid": "90fd66eb_83d4dd3b",
+        "filename": "pre-upload.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 92,
+      "author": {
+        "id": 1000042
+      },
+      "writtenOn": "2015-04-30T15:36:12Z",
+      "side": 1,
+      "message": "considering the other comment, i think that it might be okay to share this cache across all commits. all of the changes will be using the same versions of the ignore files, right?\n\nwith that said, i also have an updated version that moves the cache into _get_affected_files, and i\u0027m fine with that too. \"repo upload\" seems equally slow regardless of whether i use a local cache or just stick with the ToT version of the presubmit checks. :-/ happy to go with whichever version you prefer...",
+      "parentUuid": "d0f35e19_c131c41f",
+      "revId": "2878c12627b68dbe629b622f7855ff442c09b417",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "d0f35e19_81fe9c2f",
         "filename": "pre-upload.py",
         "patchSetId": 5
@@ -30,6 +71,24 @@
       "writtenOn": "2015-04-30T08:01:45Z",
       "side": 1,
       "message": "there\u0027s a bit of a desync here in how the hook works.  normally it checks the git commits rather than the files as they exist on disk.  otherwise here you could load an ignore file that exists locally but hasn\u0027t been committed.\n\nthe pre-upload hook suffers from this problem in a couple of places actually :/.\n\nideally you\u0027d use _get_file_content to get the file as it existed for this specific commit.",
+      "revId": "2878c12627b68dbe629b622f7855ff442c09b417",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "300cbaed_711513c1",
+        "filename": "pre-upload.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 270,
+      "author": {
+        "id": 1000042
+      },
+      "writtenOn": "2015-04-30T15:36:12Z",
+      "side": 1,
+      "message": "how convinced are you that it should work like this? i modeled this after .gitignore (minus its more-featureful wildcard language). as far as i can tell, git uses .gitignore files from the work tree rather than the index. any reason we need to be different here?",
+      "parentUuid": "d0f35e19_81fe9c2f",
       "revId": "2878c12627b68dbe629b622f7855ff442c09b417",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false

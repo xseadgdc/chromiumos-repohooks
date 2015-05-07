@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "8d338df4_b294f8bd",
+        "filename": "pre-upload.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 86,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2015-05-07T09:43:10Z",
+      "side": 1,
+      "message": "i\u0027d lean towards the former but not fight too hard :p",
+      "parentUuid": "90fd66eb_c3e42529",
+      "range": {
+        "startLine": 86,
+        "startChar": 16,
+        "endLine": 86,
+        "endChar": 32
+      },
+      "revId": "2878c12627b68dbe629b622f7855ff442c09b417",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "d0f35e19_c131c41f",
         "filename": "pre-upload.py",
         "patchSetId": 5
@@ -60,6 +84,24 @@
     },
     {
       "key": {
+        "uuid": "6d2e5992_541ee262",
+        "filename": "pre-upload.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 92,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2015-05-07T09:43:10Z",
+      "side": 1,
+      "message": "if you try to upload a set of CLs where one updates the ignores and another changes files (was ignore, now is not, or was not ignored, and now is), then the checks would be incorrectly bypassed.",
+      "parentUuid": "90fd66eb_83d4dd3b",
+      "revId": "2878c12627b68dbe629b622f7855ff442c09b417",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "d0f35e19_81fe9c2f",
         "filename": "pre-upload.py",
         "patchSetId": 5
@@ -89,6 +131,24 @@
       "side": 1,
       "message": "how convinced are you that it should work like this? i modeled this after .gitignore (minus its more-featureful wildcard language). as far as i can tell, git uses .gitignore files from the work tree rather than the index. any reason we need to be different here?",
       "parentUuid": "d0f35e19_81fe9c2f",
+      "revId": "2878c12627b68dbe629b622f7855ff442c09b417",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ed42494b_d829e183",
+        "filename": "pre-upload.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 270,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2015-05-07T09:43:10Z",
+      "side": 1,
+      "message": "i don\u0027t think they\u0027re serving the same purpose though.  .gitignore is not used as a per-commit linter :).",
+      "parentUuid": "300cbaed_711513c1",
       "revId": "2878c12627b68dbe629b622f7855ff442c09b417",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false

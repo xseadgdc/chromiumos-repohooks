@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "ed42494b_78c2f53a",
+        "filename": "pre-upload.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 282,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2015-05-07T09:44:44Z",
+      "side": 1,
+      "message": "should add a Note/TODO about the current fs-vs-commit issue",
+      "revId": "57769acdac005929c51ed9eddb71d9c80e22e016",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}

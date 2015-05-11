@@ -212,6 +212,24 @@
       "revId": "2878c12627b68dbe629b622f7855ff442c09b417",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "8d338df4_96eb29a8",
+        "filename": "pre-upload.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 270,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2015-05-11T16:21:26Z",
+      "side": 1,
+      "message": "performance is why i haven\u0027t pushed too hard :)",
+      "parentUuid": "4d6d15ec_a8335926",
+      "revId": "2878c12627b68dbe629b622f7855ff442c09b417",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }

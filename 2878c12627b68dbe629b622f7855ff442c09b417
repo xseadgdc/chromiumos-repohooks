@@ -49,6 +49,30 @@
     },
     {
       "key": {
+        "uuid": "2d70e1c2_f6d2994f",
+        "filename": "pre-upload.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 86,
+      "author": {
+        "id": 1000042
+      },
+      "writtenOn": "2015-05-11T15:01:14Z",
+      "side": 1,
+      "message": "cool, i\u0027ll leave it at .presubmitignore.",
+      "parentUuid": "8d338df4_b294f8bd",
+      "range": {
+        "startLine": 86,
+        "startChar": 16,
+        "endLine": 86,
+        "endChar": 32
+      },
+      "revId": "2878c12627b68dbe629b622f7855ff442c09b417",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "d0f35e19_c131c41f",
         "filename": "pre-upload.py",
         "patchSetId": 5
@@ -102,6 +126,24 @@
     },
     {
       "key": {
+        "uuid": "4d6d15ec_c80fad66",
+        "filename": "pre-upload.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 92,
+      "author": {
+        "id": 1000042
+      },
+      "writtenOn": "2015-05-11T15:01:14Z",
+      "side": 1,
+      "message": "okay, i\u0027ll upload the version that moves the cache to _get_affected_files.",
+      "parentUuid": "6d2e5992_541ee262",
+      "revId": "2878c12627b68dbe629b622f7855ff442c09b417",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "d0f35e19_81fe9c2f",
         "filename": "pre-upload.py",
         "patchSetId": 5
@@ -149,6 +191,24 @@
       "side": 1,
       "message": "i don\u0027t think they\u0027re serving the same purpose though.  .gitignore is not used as a per-commit linter :).",
       "parentUuid": "300cbaed_711513c1",
+      "revId": "2878c12627b68dbe629b622f7855ff442c09b417",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "4d6d15ec_a8335926",
+        "filename": "pre-upload.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 270,
+      "author": {
+        "id": 1000042
+      },
+      "writtenOn": "2015-05-11T15:01:14Z",
+      "side": 1,
+      "message": "i\u0027ve added a TODO here. i have some concerns about _get_file_content\u0027s speed, so i\u0027m hoping that using the on-disk versions will be okay (i don\u0027t expect .presubmitignore files to change frequently).",
+      "parentUuid": "ed42494b_d829e183",
       "revId": "2878c12627b68dbe629b622f7855ff442c09b417",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false

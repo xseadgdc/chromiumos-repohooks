@@ -1,0 +1,8 @@
+Verified+1: Vadim Bendebury <vbendeb@chromium.org>
+Commit-Queue+1: Vadim Bendebury <vbendeb@chromium.org>
+Code-Review+2: Mike Frysinger <vapier@chromium.org>
+Submitted-by: ChromeOS Commit Bot <chromeos-commit-bot@chromium.org>
+Submitted-at: Sat, 30 May 2015 05:39:45 +0000
+Reviewed-on: https://chromium-review.googlesource.com/274052
+Project: chromiumos/repohooks
+Branch: refs/heads/master

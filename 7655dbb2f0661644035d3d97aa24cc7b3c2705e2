@@ -34,6 +34,24 @@
       "revId": "7655dbb2f0661644035d3d97aa24cc7b3c2705e2",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "0ab228f6_d7163c7f",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 455,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2015-08-05T03:34:32Z",
+      "side": 1,
+      "message": "yes, if you want to convert all subprocess/_run_command to cros_build_lib.RunCommand, that\u0027d be appreciated",
+      "parentUuid": "6acc847d_d65f24ba",
+      "revId": "7655dbb2f0661644035d3d97aa24cc7b3c2705e2",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }

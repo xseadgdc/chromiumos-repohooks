@@ -52,6 +52,24 @@
       "revId": "7655dbb2f0661644035d3d97aa24cc7b3c2705e2",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "47141b33_82ad40f7",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 455,
+      "author": {
+        "id": 1119004
+      },
+      "writtenOn": "2015-08-07T19:12:09Z",
+      "side": 1,
+      "message": "Sent https://chromium-review.googlesource.com/#/c/291415",
+      "parentUuid": "0ab228f6_d7163c7f",
+      "revId": "7655dbb2f0661644035d3d97aa24cc7b3c2705e2",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }

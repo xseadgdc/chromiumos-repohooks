@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "27080763_30f9688f",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 100,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2015-08-08T05:40:29Z",
+      "side": 1,
+      "message": "this disables the warning for the entire module.  you have to re-enable it after the func.\n\nalternatively, delete all the keywords and change it to **kwargs and pass that to RunCommand.  then the func would look like:\n\n kwargs.setdefault(\u0027print_cmd\u0027, False)\n kwargs.setdefault(\u0027stdout_to_pipe\u0027, True)\n kwargs.setdefault(\u0027error_code_ok\u0027, True)\n return cros_build_lib.RunCommand(cmd, **kwargs)",
+      "revId": "eeab3197c961de01f43bd736636af2bdd852993f",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+Code-Review+1: Luis Lozano <llozano@chromium.org>
+Code-Review+2: Mike Frysinger <vapier@chromium.org>
+Reviewed-on: https://chromium-review.googlesource.com/290150
+Project: chromiumos/repohooks
+Branch: refs/heads/master

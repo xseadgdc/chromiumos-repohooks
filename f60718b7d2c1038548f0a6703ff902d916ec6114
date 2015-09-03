@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "e486eed4_2f2bc718",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 1427,
+      "author": {
+        "id": 1002279
+      },
+      "writtenOn": "2015-09-03T21:10:44Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "240f267a_86446c12",
+      "revId": "f60718b7d2c1038548f0a6703ff902d916ec6114",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "240f267a_c63e647e",
         "filename": "pre-upload.py",
         "patchSetId": 1
@@ -30,6 +48,30 @@
       "writtenOn": "2015-09-03T18:17:57Z",
       "side": 1,
       "message": "why not project.name ?",
+      "range": {
+        "startLine": 1439,
+        "startChar": 27,
+        "endLine": 1439,
+        "endChar": 39
+      },
+      "revId": "f60718b7d2c1038548f0a6703ff902d916ec6114",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "644d9e85_02c49b97",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 1439,
+      "author": {
+        "id": 1002279
+      },
+      "writtenOn": "2015-09-03T21:10:44Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "240f267a_c63e647e",
       "range": {
         "startLine": 1439,
         "startChar": 27,

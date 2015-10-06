@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "704d65ae_ff85fb45",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 37,
+      "author": {
+        "id": 1000047
+      },
+      "writtenOn": "2015-10-06T23:29:12Z",
+      "side": 1,
+      "message": "Hmm. I don\u0027t think we care for this warning. Checkpatch is used for some non-kernel projects too, and even for the kernel, we don\u0027t need MAINTAINERS updates (we\u0027d be better off not dealing with it).\n\nSo I wonder if we can stub this out from the script, or disable in some other way. We don\u0027t want to diverge too far from upstream though... No great option here really.",
+      "revId": "c426d716f8d35d52e6673b67531197954d1caf02",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}

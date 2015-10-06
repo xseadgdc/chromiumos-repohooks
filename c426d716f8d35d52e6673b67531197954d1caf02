@@ -16,6 +16,24 @@
       "revId": "c426d716f8d35d52e6673b67531197954d1caf02",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "105c2963_5c407117",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 37,
+      "author": {
+        "id": 1126336
+      },
+      "writtenOn": "2015-10-06T23:34:52Z",
+      "side": 1,
+      "message": "Sure, I understand.\n\nI\u0027ll take a look at the individual patches since our last update to see which ones are relevant...\n\nAnd then see whether it\u0027s doable to cherry-pick them one by one or if it\u0027s preferrable to just squash them, in which case I\u0027ll at least keep a list of the ones we included (and the ones we skipped) in the commit description.\n\nCheers!\nFilipe",
+      "parentUuid": "704d65ae_ff85fb45",
+      "revId": "c426d716f8d35d52e6673b67531197954d1caf02",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }

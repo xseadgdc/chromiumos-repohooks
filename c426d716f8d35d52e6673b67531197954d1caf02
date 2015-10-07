@@ -34,6 +34,24 @@
       "revId": "c426d716f8d35d52e6673b67531197954d1caf02",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b026fd9a_86ceca8c",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 37,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2015-10-07T16:24:35Z",
+      "side": 1,
+      "message": "you probably can add --ignore\u003dFILE_PATH_CHANGES to the command line.  see src/platform/ec/PRESUBMIT.cfg as an example.\n\nhand cherry picking patches into checkpatch.pl is not what we want at all.",
+      "parentUuid": "105c2963_5c407117",
+      "revId": "c426d716f8d35d52e6673b67531197954d1caf02",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }

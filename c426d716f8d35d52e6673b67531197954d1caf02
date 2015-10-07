@@ -70,6 +70,24 @@
       "revId": "c426d716f8d35d52e6673b67531197954d1caf02",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "c542d14b_4fd1ad2b",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 37,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2015-10-07T17:41:39Z",
+      "side": 1,
+      "message": "there\u0027s no need to update the kernel trees when you want that check.  that\u0027d be up to the kernel team though (Olof?) whether they want it for the kernel.\n\nfor the other projects, i think you might be overstating a bit ;).  there\u0027s only like 4 non-kernel projects that run checkpatch and they all already maintain their own list of checks.\n\nsee src/third_party/coreboot/.checkpatch.conf as another example.",
+      "parentUuid": "105c2963_7f9d67a9",
+      "revId": "c426d716f8d35d52e6673b67531197954d1caf02",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }

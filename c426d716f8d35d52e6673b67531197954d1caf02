@@ -52,6 +52,24 @@
       "revId": "c426d716f8d35d52e6673b67531197954d1caf02",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "105c2963_7f9d67a9",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 37,
+      "author": {
+        "id": 1126336
+      },
+      "writtenOn": "2015-10-07T16:57:13Z",
+      "side": 1,
+      "message": "Ok but that would require updating the PRESUBMIT.cfg\u0027s all over the tree, in particular for all the multiple kernel trees we have, and probably also platform/ec, etc.\n\nI went with a global override in pre-upload.py itself, take a look at Iaa7ba07e76788be75947eaa66e93e52dc471e1a7 and see if you think that\u0027s reasonable.\n\nOtherwise I also have Id18dfb566c11e75c0edc7482f3624598f7adbcdd with the revert of the \"maintainers\" check only to checkpatch.pl but I agree that using the command line option to ignore it is superior since then we\u0027re in sync with the upstream script.",
+      "parentUuid": "b026fd9a_86ceca8c",
+      "revId": "c426d716f8d35d52e6673b67531197954d1caf02",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }

@@ -88,6 +88,24 @@
       "revId": "c426d716f8d35d52e6673b67531197954d1caf02",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d00a915c_43a9c600",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 37,
+      "author": {
+        "id": 1126336
+      },
+      "writtenOn": "2015-10-07T17:46:34Z",
+      "side": 1,
+      "message": "So I think what you are proposing is that we keep the unmodified checkpatch.pl from v3.18 and let downstream projects deal with the ignores, right?\n\nConsidering Olof brought this up (for the kernel tree) I imagine we\u0027ll want this in the kernel tree(s)... I\u0027d be willing to send patches to include that in PRESUBMIT.cfg (or .checkpatch.conf) for our active kernels.\n\nI could also do this for the other projects that use checkpatch.pl, I really wouldn\u0027t mind doing that...\n\nDo you think that\u0027s better than disabling it globally through the pre-update.py script though? Considering I don\u0027t think any of the projects will have a relevant use for the MAINTAINERS file (considering the kernel tree seems to be the only one that ships that file)?\n\nThough I see you just +1\u0027d Iaa7ba07e76788be75947eaa66e93e52dc471e1a7, so if you\u0027re OK with that and Olof is too, we could just go that route and disable it everywhere...\n\nCheers!\nFilipe",
+      "parentUuid": "c542d14b_4fd1ad2b",
+      "revId": "c426d716f8d35d52e6673b67531197954d1caf02",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }

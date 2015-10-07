@@ -106,6 +106,24 @@
       "revId": "c426d716f8d35d52e6673b67531197954d1caf02",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b0435d80_b23ba806",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 37,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2015-10-07T17:56:00Z",
+      "side": 1,
+      "message": "my \"hard\" positions:\n\n* keep a copy of checkpatch.pl in this repo and do not rely on any external version\n* the copy in here should be unmodified from upstream\n\nbeyond that (such as how to disable this flag) i\u0027ll leave up to the kernel team.  looks like Olof is fine with globally disabling the flag.",
+      "parentUuid": "d00a915c_43a9c600",
+      "revId": "c426d716f8d35d52e6673b67531197954d1caf02",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }

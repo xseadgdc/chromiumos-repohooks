@@ -1,0 +1,5 @@
+Code-Review+1: Mike Frysinger <vapier@chromium.org>
+Code-Review+2: Olof Johansson <olofj@chromium.org>
+Reviewed-on: https://chromium-review.googlesource.com/304571
+Project: chromiumos/repohooks
+Branch: refs/heads/master

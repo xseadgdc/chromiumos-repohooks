@@ -124,6 +124,24 @@
       "revId": "c426d716f8d35d52e6673b67531197954d1caf02",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "1001893d_fa685d71",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 37,
+      "author": {
+        "id": 1126336
+      },
+      "writtenOn": "2015-10-07T17:58:12Z",
+      "side": 1,
+      "message": "Ok so I think these two patches together accomplish that, the version is still in this repo, it\u0027s the unmodified one from v3.18 and the global disable prevents any \"surprises\" to downstreams...\n\nWill proceed in merging these, thanks for the code reviews!",
+      "parentUuid": "b0435d80_b23ba806",
+      "revId": "c426d716f8d35d52e6673b67531197954d1caf02",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }

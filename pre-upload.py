@@ -1109,6 +1109,11 @@ def _run_checkpatch(_project, commit, options=()):
   # Upstream does not want those lines (since they do not use Gerrit), but
   # we always do, so disable the check globally.
   options.append('--ignore=GERRIT_CHANGE_ID')
+  # Ignore errors related to 'commit <hash> ("Description..")' formatting.
+  # 'commit <hash>' lines typically end up in commit messages through the
+  # gerrit cherry-pick tool or through `git cherry-pick -x`, neither of
+  # which will pass this check due to missing description.
+  options.append('--ignore=GIT_COMMIT_ID')
   cmd = ['%s/checkpatch.pl' % hooks_dir] + options + ['-']
   cmd_result = cros_build_lib.RunCommand(cmd=cmd,
                                          print_cmd=False,

@@ -2163,51 +2163,52 @@ sub process {
 # Check for improperly formed commit descriptions
 		if ($in_commit_log &&
 		    $line =~ /\bcommit\s+[0-9a-f]{5,}/i &&
-		    !($line =~ /\b[Cc]ommit [0-9a-f]{12,40} \("/ ||
-		      ($line =~ /\b[Cc]ommit [0-9a-f]{12,40}\s*$/ &&
-		       defined $rawlines[$linenr] &&
-		       $rawlines[$linenr] =~ /^\s*\("/))) {
-			$line =~ /\b(c)ommit\s+([0-9a-f]{5,})/i;
-			my $init_char = $1;
-			my $orig_commit = lc($2);
-			my $id = '01234567890ab';
-			my $desc = 'commit description';
-		        ($id, $desc) = git_commit_info($orig_commit, $id, $desc);
-			ERROR("GIT_COMMIT_ID",
-			      "Please use 12 or more chars for the git commit ID like: '${init_char}ommit $id (\"$desc\")'\n" . $herecurr);
-		}
+			    !($line =~ /\b[Cc]ommit [0-9a-f]{12,40} \("/ ||
+			      $line =~ /^\(cherry picked from commit [0-9a-f]{12,40}\)$/ ||
+			      ($line =~ /\b[Cc]ommit [0-9a-f]{12,40}\s*$/ &&
+			       defined $rawlines[$linenr] &&
+			       $rawlines[$linenr] =~ /^\s*\("/))) {
+				$line =~ /\b(c)ommit\s+([0-9a-f]{5,})/i;
+				my $init_char = $1;
+				my $orig_commit = lc($2);
+				my $id = '01234567890ab';
+				my $desc = 'commit description';
+				($id, $desc) = git_commit_info($orig_commit, $id, $desc);
+				ERROR("GIT_COMMIT_ID",
+				      "Please use 12 or more chars for the git commit ID like: '${init_char}ommit $id (\"$desc\")'\n" . $herecurr);
+			}
 
-# Check for added, moved or deleted files
-		if (!$reported_maintainer_file && !$in_commit_log &&
-		    ($line =~ /^(?:new|deleted) file mode\s*\d+\s*$/ ||
-		     $line =~ /^rename (?:from|to) [\w\/\.\-]+\s*$/ ||
-		     ($line =~ /\{\s*([\w\/\.\-]*)\s*\=\>\s*([\w\/\.\-]*)\s*\}/ &&
-		      (defined($1) || defined($2))))) {
-			$reported_maintainer_file = 1;
-			WARN("FILE_PATH_CHANGES",
-			     "added, moved or deleted file(s), does MAINTAINERS need updating?\n" . $herecurr);
-		}
+	# Check for added, moved or deleted files
+			if (!$reported_maintainer_file && !$in_commit_log &&
+			    ($line =~ /^(?:new|deleted) file mode\s*\d+\s*$/ ||
+			     $line =~ /^rename (?:from|to) [\w\/\.\-]+\s*$/ ||
+			     ($line =~ /\{\s*([\w\/\.\-]*)\s*\=\>\s*([\w\/\.\-]*)\s*\}/ &&
+			      (defined($1) || defined($2))))) {
+				$reported_maintainer_file = 1;
+				WARN("FILE_PATH_CHANGES",
+				     "added, moved or deleted file(s), does MAINTAINERS need updating?\n" . $herecurr);
+			}
 
-# Check for wrappage within a valid hunk of the file
-		if ($realcnt != 0 && $line !~ m{^(?:\+|-| |\\ No newline|$)}) {
-			ERROR("CORRUPTED_PATCH",
-			      "patch seems to be corrupt (line wrapped?)\n" .
-				$herecurr) if (!$emitted_corrupt++);
-		}
+	# Check for wrappage within a valid hunk of the file
+			if ($realcnt != 0 && $line !~ m{^(?:\+|-| |\\ No newline|$)}) {
+				ERROR("CORRUPTED_PATCH",
+				      "patch seems to be corrupt (line wrapped?)\n" .
+					$herecurr) if (!$emitted_corrupt++);
+			}
 
-# Check for absolute kernel paths.
-		if ($tree) {
-			while ($line =~ m{(?:^|\s)(/\S*)}g) {
-				my $file = $1;
+	# Check for absolute kernel paths.
+			if ($tree) {
+				while ($line =~ m{(?:^|\s)(/\S*)}g) {
+					my $file = $1;
 
-				if ($file =~ m{^(.*?)(?::\d+)+:?$} &&
-				    check_absolute_file($1, $herecurr)) {
-					#
-				} else {
-					check_absolute_file($file, $herecurr);
+					if ($file =~ m{^(.*?)(?::\d+)+:?$} &&
+					    check_absolute_file($1, $herecurr)) {
+						#
+					} else {
+						check_absolute_file($file, $herecurr);
+					}
 				}
 			}
-		}
 
 # UTF-8 regex found at http://www.w3.org/International/questions/qa-forms-utf-8.en.php
 		if (($realfile =~ /^$/ || $line =~ /^\+/) &&

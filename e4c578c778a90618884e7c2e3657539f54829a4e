@@ -1,0 +1,101 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "27b65e05_9f1757d6",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 496,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2016-01-15T01:16:50Z",
+      "side": 1,
+      "message": "two blank lines between module level funcs",
+      "revId": "e4c578c778a90618884e7c2e3657539f54829a4e",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "27fd7ec1_ea9fa326",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 499,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2016-01-15T01:16:50Z",
+      "side": 1,
+      "message": "it\u0027s not really a regex at this point.  it would be faster to do:\n\n CONTRIBUTION \u003d \u0027not a contribution\u0027\n if CONTRIBUTION in _get_commit_desc(commit).lower():",
+      "revId": "e4c578c778a90618884e7c2e3657539f54829a4e",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "87a54ac9_45d1fe25",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 503,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2016-01-15T01:16:50Z",
+      "side": 1,
+      "message": "would probably be better to use \"%s\" here (yes, include double quotes) and % the msg in.\n\n msg \u003d (\u0027...... \"%s\" .......\u0027) % CONTRIBUTION",
+      "range": {
+        "startLine": 503,
+        "startChar": 30,
+        "endLine": 503,
+        "endChar": 48
+      },
+      "revId": "e4c578c778a90618884e7c2e3657539f54829a4e",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "67acd6b5_84aeeaa0",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 1318,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2016-01-15T01:16:50Z",
+      "side": 1,
+      "message": "space after the colon",
+      "range": {
+        "startLine": 1318,
+        "startChar": 23,
+        "endLine": 1318,
+        "endChar": 25
+      },
+      "revId": "e4c578c778a90618884e7c2e3657539f54829a4e",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "a7bb2ef1_9bae4f52",
+        "filename": "pre-upload_unittest.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 773,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2016-01-15T01:16:50Z",
+      "side": 1,
+      "message": "two blank lines between module level classes",
+      "revId": "e4c578c778a90618884e7c2e3657539f54829a4e",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}

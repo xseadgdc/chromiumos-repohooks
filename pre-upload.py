@@ -780,6 +780,10 @@ def _check_ebuild_licenses(_project, commit):
     if ebuild.split('/')[-3] == 'virtual':
       continue
 
+    # Skip ebuilds that were deleted/moved
+    if not os.path.exists(ebuild):
+      continue
+
     try:
       license_types = licenses_lib.GetLicenseTypesFromEbuild(ebuild)
     except ValueError as e:

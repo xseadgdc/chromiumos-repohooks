@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "bc6b5330_8629ecd4",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 1005,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2016-05-26T14:18:29Z",
+      "side": 1,
+      "message": "seems like this would be better written like:\n\n (# |// | ?\\* )?Copyright ............\n\ni don\u0027t see a reason to allow spaces in many of the situations it does now.",
+      "range": {
+        "startLine": 1005,
+        "startChar": 0,
+        "endLine": 1005,
+        "endChar": 8
+      },
+      "revId": "f8fd4c3e3290bc90627c764bdb62ba1d88e7195d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}

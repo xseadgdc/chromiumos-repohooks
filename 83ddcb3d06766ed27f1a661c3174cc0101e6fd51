@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "3406a1d0_16748db9",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 964,
+      "author": {
+        "id": 1132414
+      },
+      "writtenOn": "2016-06-16T18:30:35Z",
+      "side": 1,
+      "message": "Doesn\u0027t this already handle the new year strictness properly? I\u0027m also not sure why 2017 is a special case that you\u0027re worried about. But my regex foo is not that strong, so I\u0027m probably missing something :(",
+      "range": {
+        "startLine": 960,
+        "startChar": 0,
+        "endLine": 964,
+        "endChar": 3
+      },
+      "revId": "83ddcb3d06766ed27f1a661c3174cc0101e6fd51",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}

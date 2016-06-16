@@ -22,6 +22,30 @@
       "revId": "83ddcb3d06766ed27f1a661c3174cc0101e6fd51",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "14799d73_3feeebbd",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 964,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2016-06-16T18:41:44Z",
+      "side": 1,
+      "message": "i picked 2017 to avoid rejecting bad code already written in 2016",
+      "parentUuid": "3406a1d0_16748db9",
+      "range": {
+        "startLine": 960,
+        "startChar": 0,
+        "endLine": 964,
+        "endChar": 3
+      },
+      "revId": "83ddcb3d06766ed27f1a661c3174cc0101e6fd51",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }

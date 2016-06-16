@@ -943,7 +943,12 @@ def _check_cros_license(_project, commit, options=()):
   """
   # For older years, be a bit more flexible as our policy says leave them be.
   LICENSE_HEADER = (
-      r'.* Copyright( \(c\))? 20[-0-9]{2,7} The Chromium OS Authors\. '
+      r'.* Copyright ('
+      # Allow (c) in older years only.
+      # Allow the date range style with older years only.
+      r'(\(c\) )?20(0[0-9]|1[0-6])(-(20)?(0[0-9]|1[0-6]))?|'
+      # Require newer years to be much stricter as we know it's new code.
+      r'20[1-9][0-9]) The Chromium OS Authors\. '
       r'All rights reserved\.' r'\n'
       r'.* Use of this source code is governed by a BSD-style license that can '
       r'be\n'

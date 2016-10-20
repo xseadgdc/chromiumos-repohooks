@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "bc6c4f82_deefe505",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1113814
+      },
+      "writtenOn": "2016-10-20T17:02:53Z",
+      "side": 1,
+      "message": "Will fix.",
+      "parentUuid": "bc6c4f82_be9231a0",
+      "range": {
+        "startLine": 9,
+        "startChar": 28,
+        "endLine": 9,
+        "endChar": 39
+      },
+      "revId": "e76fc1d36d10bdc478b15a4d0e85999a597aa0ab",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "bc6c4f82_de9365a7",
         "filename": "pre-upload.py",
         "patchSetId": 1
@@ -48,6 +72,30 @@
     },
     {
       "key": {
+        "uuid": "bc6c4f82_1ed9fd82",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 914,
+      "author": {
+        "id": 1113814
+      },
+      "writtenOn": "2016-10-20T17:02:53Z",
+      "side": 1,
+      "message": "Hmm, am would be on the original change, not cherry-pick from existing commit I think. Depends how you format your \"am\"s I guess.\n\nMy comments go like:\n\ngit filter-branch -f --msg-filter \"\n        sed -e \u00271s/^/FROMLIST: /\u0027 -e \u0027/^Change-Id: .*$/d\u0027 \u0026\u0026\n        echo \u0026\u0026\n        echo \\\"$BUG_TEXT\\\" \u0026\u0026\n        echo \\\"$TEST_TEXT\\\"\n        echo \u0026\u0026\n        echo \\\"(am from https://patchwork.kernel.org/patch/$PW_ID/)\\\" \u0026\u0026\n        echo \\\"Signed-off-by: $COMMITTER_NAME \u003c$COMMITTER_EMAIL\u003e\\\" \u0026\u0026\n        echo $CHANGE_ID",
+      "parentUuid": "bc6c4f82_de9365a7",
+      "range": {
+        "startLine": 914,
+        "startChar": 29,
+        "endLine": 914,
+        "endChar": 75
+      },
+      "revId": "e76fc1d36d10bdc478b15a4d0e85999a597aa0ab",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "bc6c4f82_fe98a9c5",
         "filename": "pre-upload.py",
         "patchSetId": 1
@@ -59,6 +107,30 @@
       "writtenOn": "2016-10-20T16:53:10Z",
       "side": 1,
       "message": "update to be more generic?",
+      "range": {
+        "startLine": 915,
+        "startChar": 29,
+        "endLine": 915,
+        "endChar": 45
+      },
+      "revId": "e76fc1d36d10bdc478b15a4d0e85999a597aa0ab",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "bc6c4f82_7eccb9c1",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 915,
+      "author": {
+        "id": 1113814
+      },
+      "writtenOn": "2016-10-20T17:02:53Z",
+      "side": 1,
+      "message": "I thought this message would mostly trigger for CLs composed by hand, where special tags will not be present. But I\u0027m open for better wording.",
+      "parentUuid": "bc6c4f82_fe98a9c5",
       "range": {
         "startLine": 915,
         "startChar": 29,

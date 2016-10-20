@@ -908,7 +908,10 @@ def _check_change_has_proper_changeid(_project, commit):
 
   # Allow s-o-b tags to follow it, but only those.
   end = desc[m.end():].strip().splitlines()
-  if [x for x in end if not x.startswith('Signed-off-by: ')]:
+  if [x for x in end if not (x.startswith('Signed-off-by: ') or
+                             x.startswith('Reviewed-on: ') or
+                             x.startswith('Reviewed-by: ') or
+                             x.startswith('(cherry picked from commit '))]:
     return HookFailure('Only "Signed-off-by:" tags may follow the Change-Id.')
 
 

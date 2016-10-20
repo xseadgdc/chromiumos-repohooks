@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "bc6c4f82_be9231a0",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1000107
+      },
+      "writtenOn": "2016-10-20T16:53:10Z",
+      "side": 1,
+      "message": "compatible",
+      "range": {
+        "startLine": 9,
+        "startChar": 28,
+        "endLine": 9,
+        "endChar": 39
+      },
+      "revId": "e76fc1d36d10bdc478b15a4d0e85999a597aa0ab",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "bc6c4f82_de9365a7",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 914,
+      "author": {
+        "id": 1000107
+      },
+      "writtenOn": "2016-10-20T16:53:10Z",
+      "side": 1,
+      "message": "Personally I\u0027d allow \"(am from \" since that\u0027s pretty parallel to \"(cherry picked from\"",
+      "range": {
+        "startLine": 914,
+        "startChar": 29,
+        "endLine": 914,
+        "endChar": 75
+      },
+      "revId": "e76fc1d36d10bdc478b15a4d0e85999a597aa0ab",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "bc6c4f82_fe98a9c5",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 915,
+      "author": {
+        "id": 1000107
+      },
+      "writtenOn": "2016-10-20T16:53:10Z",
+      "side": 1,
+      "message": "update to be more generic?",
+      "range": {
+        "startLine": 915,
+        "startChar": 29,
+        "endLine": 915,
+        "endChar": 45
+      },
+      "revId": "e76fc1d36d10bdc478b15a4d0e85999a597aa0ab",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}

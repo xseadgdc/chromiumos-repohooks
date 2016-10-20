@@ -908,9 +908,12 @@ def _check_change_has_proper_changeid(_project, commit):
 
   # Allow s-o-b tags to follow it, but only those.
   end = desc[m.end():].strip().splitlines()
-  if [x for x in end if not x.startswith('Signed-off-by: ')]:
+  allowed_tags = [ 'Signed-off-by: ', 'Reviewed-on: ', 'Reviewed-by: ',
+                   'Tested-by: ', 'Commit-Ready: ',
+                   '(cherry picked from commit ' ]
+  if any(x for x in end
+         if not any(tag for tag in allowed_tags if x.startswith(tag))):
     return HookFailure('Only "Signed-off-by:" tags may follow the Change-Id.')
-
 
 def _check_commit_message_style(_project, commit):
   """Verify that the commit message matches our style.

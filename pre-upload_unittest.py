@@ -1105,6 +1105,28 @@ class HelpersTest(cros_test_lib.MockTempDirTestCase):
     ])
     self.assertEquals(pre_upload._get_affected_files('HEAD', relative=True), [])
 
+
+class ExecFilesTest(cros_test_lib.MockTestCase):
+  """Tests for _check_exec_files."""
+
+  def setUp(self):
+    self.diff_mock = self.PatchObject(git, 'RawDiff')
+
+  def testNotExec(self):
+    """Do not flag files that are not executable."""
+    self.diff_mock.return_value = [
+        DiffEntry(src_file='make.conf', dst_mode='100644', status='A'),
+    ]
+    self.assertEqual(pre_upload._check_exec_files('proj', 'commit'), None)
+
+  def testExec(self):
+    """Flag files that are executable."""
+    self.diff_mock.return_value = [
+        DiffEntry(src_file='make.conf', dst_mode='100755', status='A'),
+    ]
+    self.assertNotEqual(pre_upload._check_exec_files('proj', 'commit'), None)
+
+
 class CheckForUprev(cros_test_lib.MockTempDirTestCase):
   """Tests for _check_for_uprev."""
 

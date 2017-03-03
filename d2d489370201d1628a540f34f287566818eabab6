@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "9e2f13bb_66aa0f6f",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 1383,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2017-03-03T20:48:14Z",
+      "side": 1,
+      "message": "it\u0027s base 8, but that\u0027s immaterial to your idea ;)\n\nthe reason i hardcoded 100755 was because of git\u0027s internal restrictions on modes ... it doesn\u0027t really allow arbitrary ones.  it\u0027s basically 100755 and 100644 and that\u0027s it.  you can\u0027t do 777 or 740 or anything weird.\n\nthat said, it\u0027s not a good reason to not be dynamic here, so i\u0027ll do that.",
+      "parentUuid": "691c9453_440b07d2",
+      "range": {
+        "startLine": 1383,
+        "startChar": 22,
+        "endLine": 1383,
+        "endChar": 28
+      },
+      "revId": "d2d489370201d1628a540f34f287566818eabab6",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "3a55ff6c_e4427129",
         "filename": "pre-upload_unittest.py",
         "patchSetId": 1

@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "02bb5707_8688b52a",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 439,
+      "author": {
+        "id": 1002639
+      },
+      "writtenOn": "2017-07-13T23:35:11Z",
+      "side": 1,
+      "message": "nit: parens are unnecessary",
+      "revId": "954e120386b4fb1b5c44b7828993a3f8f806ed93",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b0e71f5b_6d3ca4cf",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 461,
+      "author": {
+        "id": 1002639
+      },
+      "writtenOn": "2017-07-13T23:35:11Z",
+      "side": 1,
+      "message": "tangent: delete newline",
+      "revId": "954e120386b4fb1b5c44b7828993a3f8f806ed93",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}

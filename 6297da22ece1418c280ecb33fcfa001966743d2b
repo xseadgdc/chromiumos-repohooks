@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "a7fa2f1c_b2128a40",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2017-09-18T22:37:28Z",
+      "side": 1,
+      "message": "it seems like you\u0027re talking about files/, but this sentence (and the one below) are confusing because it\u0027s not clear if you\u0027re talking about actual files, or the files/ dir, or files in the files/ dir.",
+      "revId": "6297da22ece1418c280ecb33fcfa001966743d2b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}

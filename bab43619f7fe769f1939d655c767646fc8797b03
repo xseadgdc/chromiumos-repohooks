@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "a9537e28_496538a1",
+        "filename": "git-clang-format-wrapper.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 38,
+      "author": {
+        "id": 1000042
+      },
+      "writtenOn": "2017-09-22T14:15:11Z",
+      "side": 1,
+      "message": "i\u0027m having trouble parsing this sentence. what is this an abbreviation for?",
+      "range": {
+        "startLine": 38,
+        "startChar": 44,
+        "endLine": 38,
+        "endChar": 49
+      },
+      "revId": "bab43619f7fe769f1939d655c767646fc8797b03",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "6879efaf_83596544",
+        "filename": "git-clang-format-wrapper.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 49,
+      "author": {
+        "id": 1000042
+      },
+      "writtenOn": "2017-09-22T14:15:11Z",
+      "side": 1,
+      "message": "will this cause problems with branches? i believe that aosp projects also use a different remote, but maybe they won\u0027t be using this.",
+      "revId": "bab43619f7fe769f1939d655c767646fc8797b03",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}

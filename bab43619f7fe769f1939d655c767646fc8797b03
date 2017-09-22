@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "5cc07c15_38eeea6d",
+        "filename": "git-clang-format-wrapper.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 38,
+      "author": {
+        "id": 1161264
+      },
+      "writtenOn": "2017-09-22T15:50:33Z",
+      "side": 1,
+      "message": "respectively, but I may have used it wrong.",
+      "parentUuid": "a9537e28_496538a1",
+      "range": {
+        "startLine": 38,
+        "startChar": 44,
+        "endLine": 38,
+        "endChar": 49
+      },
+      "revId": "bab43619f7fe769f1939d655c767646fc8797b03",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "6879efaf_83596544",
         "filename": "git-clang-format-wrapper.py",
         "patchSetId": 1
@@ -36,6 +60,24 @@
       "writtenOn": "2017-09-22T14:15:11Z",
       "side": 1,
       "message": "will this cause problems with branches? i believe that aosp projects also use a different remote, but maybe they won\u0027t be using this.",
+      "revId": "bab43619f7fe769f1939d655c767646fc8797b03",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "39ede44b_9b4dfb4b",
+        "filename": "git-clang-format-wrapper.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 49,
+      "author": {
+        "id": 1161264
+      },
+      "writtenOn": "2017-09-22T15:50:33Z",
+      "side": 1,
+      "message": "Yes, aosp stuff is in aosp/master (except libchrome). This one could be fixed easily by introducing a command line arg if we run into it. Git can probably figure it out as well. I\u0027ll talk to a coworker when he\u0027s back.\n\nI\u0027m not sure about branches. Mike, do you know?",
+      "parentUuid": "6879efaf_83596544",
       "revId": "bab43619f7fe769f1939d655c767646fc8797b03",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true

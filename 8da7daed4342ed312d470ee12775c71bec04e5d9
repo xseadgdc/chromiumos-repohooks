@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "6f977b87_115484c8",
+        "filename": "git-clang-format-wrapper.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 39,
+      "author": {
+        "id": 1000042
+      },
+      "writtenOn": "2017-09-23T14:06:46Z",
+      "side": 1,
+      "message": "i think \"respectively\" is usually used to map clauses together. for example:\n\n  \"Returns \u0027A\u0027 or \u0027B\u0027 if an update is needed in the first or second directory, respectively.\"\n\n(to make \u0027A\u0027 correspond to the first and \u0027B\u0027 to the second)",
+      "range": {
+        "startLine": 39,
+        "startChar": 2,
+        "endLine": 39,
+        "endChar": 14
+      },
+      "revId": "8da7daed4342ed312d470ee12775c71bec04e5d9",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}

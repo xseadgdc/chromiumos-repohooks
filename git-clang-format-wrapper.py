@@ -28,7 +28,22 @@ sys.path.insert(
     0, os.path.join(os.path.dirname(os.path.realpath(__file__)), '..', '..'))
 
 from chromite.lib import cros_logging as logging
+from chromite.lib import constants
 from chromite.lib import commandline
+
+
+def _FindToolInChroot(name):
+  """Finds a tool in the chroot."""
+  path = os.path.join(constants.SOURCE_ROOT, 'chroot', 'usr', 'bin', name)
+  if not os.path.exists(path):
+    raise EnvironmentError('The %s tool could not be found in the chroot. '
+                           'Please run `cros_sdk` first.' % name)
+  return path
+
+
+CLANG_FORMAT_PATH = _FindToolInChroot('clang-format')
+GIT_CLANG_FORMAT_PATH = _FindToolInChroot('git-clang-format')
+
 
 def main(argv):
   '''Enforce formatting.
@@ -50,7 +65,8 @@ def main(argv):
   base_commit = subprocess.check_output(get_base_commit_cmd).rstrip()
 
   # Have git clang-format produce a diff for us with all formatting changes.
-  get_diff_cmd = ['git', 'clang-format', '--diff', '--style=file', base_commit]
+  get_diff_cmd = [GIT_CLANG_FORMAT_PATH, '--binary', CLANG_FORMAT_PATH,
+                  '--diff', '--style=file', base_commit]
   patch = subprocess.check_output(get_diff_cmd)
 
   # If no command line args were given, format the whole project.

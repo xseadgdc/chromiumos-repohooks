@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "644f6d6e_eb29c391",
+        "filename": "git-clang-format-wrapper.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 31,
+      "author": {
+        "id": 1003166
+      },
+      "writtenOn": "2017-09-26T22:57:07Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "0011af6a_21b001e8",
+      "revId": "a5a95ed1640b92de17e77d1f5090b762618408e9",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "3a7ee556_d3451dd2",
         "filename": "git-clang-format-wrapper.py",
         "patchSetId": 1
@@ -30,6 +48,24 @@
       "writtenOn": "2017-09-26T22:27:38Z",
       "side": 1,
       "message": "not sure what best practices are for doing stuff like this at the top level of a module, but it seems like it could make it hard to add unit tests in the future. any reason not to call this from main() instead?",
+      "revId": "a5a95ed1640b92de17e77d1f5090b762618408e9",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "6f0b3213_97d9f313",
+        "filename": "git-clang-format-wrapper.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 45,
+      "author": {
+        "id": 1003166
+      },
+      "writtenOn": "2017-09-26T22:57:07Z",
+      "side": 1,
+      "message": "No reason. Will update.",
+      "parentUuid": "3a7ee556_d3451dd2",
       "revId": "a5a95ed1640b92de17e77d1f5090b762618408e9",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true

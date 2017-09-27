@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "a104f913_04bd0cc2",
+        "filename": "clang-format.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 88,
+      "author": {
+        "id": 1000042
+      },
+      "writtenOn": "2017-09-27T03:36:17Z",
+      "side": 1,
+      "message": "nit: my python is rusty, but can this just be something like \u0027clang-format failed:\\n\u0027 + str(e)?",
+      "revId": "a0d4a67188f18ab6236f487cbd9e7713e4b6f15e",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}

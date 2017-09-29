@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "f99c4b79_732aea57",
+        "filename": "clang-format.py",
+        "patchSetId": 8
+      },
+      "lineNbr": 40,
+      "author": {
+        "id": 1003166
+      },
+      "writtenOn": "2017-09-29T19:41:56Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "49063c8d_751f9675",
+      "revId": "016669b0e92f0cfab6e51e72cd3734166d4cf7e5",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "04526290_aa5cffab",
         "filename": "clang-format.py",
         "patchSetId": 8
@@ -33,6 +51,24 @@
       "revId": "016669b0e92f0cfab6e51e72cd3734166d4cf7e5",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "10c7b2d5_2214089c",
+        "filename": "clang-format.py",
+        "patchSetId": 8
+      },
+      "lineNbr": 60,
+      "author": {
+        "id": 1003166
+      },
+      "writtenOn": "2017-09-29T19:41:56Z",
+      "side": 1,
+      "message": "It does! Let me add a comment for it.",
+      "parentUuid": "04526290_aa5cffab",
+      "revId": "016669b0e92f0cfab6e51e72cd3734166d4cf7e5",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }

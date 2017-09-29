@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "49063c8d_751f9675",
+        "filename": "clang-format.py",
+        "patchSetId": 8
+      },
+      "lineNbr": 40,
+      "author": {
+        "id": 1000042
+      },
+      "writtenOn": "2017-09-29T19:31:55Z",
+      "side": 1,
+      "message": "nit: maybe use io.DEFAULT_BUFFER_SIZE here? (i think it\u0027s 8192)",
+      "revId": "016669b0e92f0cfab6e51e72cd3734166d4cf7e5",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "04526290_aa5cffab",
+        "filename": "clang-format.py",
+        "patchSetId": 8
+      },
+      "lineNbr": 60,
+      "author": {
+        "id": 1000042
+      },
+      "writtenOn": "2017-09-29T19:31:55Z",
+      "side": 1,
+      "message": "note to self: this presumably matches what chromium does; see src/buildtools/README.txt for details.",
+      "revId": "016669b0e92f0cfab6e51e72cd3734166d4cf7e5",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}

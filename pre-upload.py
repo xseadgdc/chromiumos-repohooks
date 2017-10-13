@@ -884,6 +884,7 @@ def _check_ebuild_virtual_pv(project, commit):
 
   is_variant = lambda x: x.startswith('overlay-variant-')
   is_board = lambda x: x.startswith('overlay-')
+  is_project = lambda x: x.startswith('project-')
   is_private = lambda x: x.endswith('-private')
 
   get_pv = re.compile(r'(.*?)virtual/([^/]+)/\2-([^/]*)\.ebuild$')
@@ -907,9 +908,14 @@ def _check_ebuild_virtual_pv(project, commit):
       if float(pv) >= 4:
         want_pv = pv
       elif is_private(overlay):
-        want_pv = '3.5' if is_variant(overlay) else '3'
+        if is_project(overlay):
+          want_pv = '1.7'
+        else:
+          want_pv = '3.5' if is_variant(overlay) else '3'
       elif is_board(overlay):
         want_pv = '2.5' if is_variant(overlay) else '2'
+      elif is_project(overlay):
+        want_pv = '1.5'
       else:
         want_pv = '1'
 

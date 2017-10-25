@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "7718e9ae_22465837",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 595,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2017-10-25T19:07:53Z",
+      "side": 1,
+      "message": "this is also dead now",
+      "revId": "1a53df92abda8e39f8871e5273b2fc83952d2944",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}

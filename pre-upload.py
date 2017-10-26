@@ -487,8 +487,9 @@ def _check_no_stray_whitespace(_project, commit, options=()):
 def _check_no_tabs(_project, commit, options=()):
   """Checks there are no unexpanded tabs."""
   TAB_OK_PATHS = [
-      r"/src/third_party/u-boot/",
+      r"/src/third_party/adhd/",
       r"/src/third_party/bluez/",
+      r"/src/third_party/u-boot/",
       r".*\.ebuild$",
       r".*\.eclass$",
       r".*/[M|m]akefile$",

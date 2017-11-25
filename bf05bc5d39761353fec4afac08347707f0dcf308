@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "b83091c7_ad3ed421",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 1690,
+      "author": {
+        "id": 1000212
+      },
+      "writtenOn": "2017-11-25T01:30:40Z",
+      "side": 1,
+      "message": "PRESUBMIT?",
+      "range": {
+        "startLine": 1690,
+        "startChar": 17,
+        "endLine": 1690,
+        "endChar": 25
+      },
+      "revId": "bf05bc5d39761353fec4afac08347707f0dcf308",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "17ad9a97_3bde8a55",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 1695,
+      "author": {
+        "id": 1000212
+      },
+      "writtenOn": "2017-11-25T01:30:40Z",
+      "side": 1,
+      "message": "why end\u003d\u0027\\r\u0027 is needed?",
+      "range": {
+        "startLine": 1695,
+        "startChar": 35,
+        "endLine": 1695,
+        "endChar": 39
+      },
+      "revId": "bf05bc5d39761353fec4afac08347707f0dcf308",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}

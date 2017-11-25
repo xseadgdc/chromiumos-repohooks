@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "08ca61c5_fa643f2b",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 1690,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2017-11-25T01:47:59Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "b83091c7_ad3ed421",
+      "range": {
+        "startLine": 1690,
+        "startChar": 17,
+        "endLine": 1690,
+        "endChar": 25
+      },
+      "revId": "bf05bc5d39761353fec4afac08347707f0dcf308",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "17ad9a97_3bde8a55",
         "filename": "pre-upload.py",
         "patchSetId": 1
@@ -45,6 +69,30 @@
       "revId": "bf05bc5d39761353fec4afac08347707f0dcf308",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "014f59f5_2745c49e",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 1695,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2017-11-25T01:47:59Z",
+      "side": 1,
+      "message": "this is so we maintain progress on a single line rather than displaying one line per hook.  if everything passed, all the output is clobbered.  the \\r moves the cursor back to col 0 and doesn\u0027t advance the row.",
+      "parentUuid": "17ad9a97_3bde8a55",
+      "range": {
+        "startLine": 1695,
+        "startChar": 35,
+        "endLine": 1695,
+        "endChar": 39
+      },
+      "revId": "bf05bc5d39761353fec4afac08347707f0dcf308",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }

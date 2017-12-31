@@ -1225,6 +1225,18 @@ def _run_checkpatch(_project, commit, options=()):
   if cmd_result.returncode:
     return HookFailure('checkpatch.pl errors/warnings\n\n' + cmd_result.output)
 
+def _kernel_checksplitconfig(_project, commit):
+  """Makes sure kernel split config are normalized"""
+  cmd = ['./chromeos/scripts/checksplitconfig']
+  cmd_result = cros_build_lib.RunCommand(cmd=cmd,
+                                         print_cmd=False,
+                                         input=_get_patch(commit),
+                                         stdout_to_pipe=True,
+                                         combine_stdout_stderr=True,
+                                         error_code_ok=True)
+  if cmd_result.returncode:
+    return HookFailure('checksplitconfig errors/warnings\n\n' +
+                       cmd_result.output)
 
 def _kernel_configcheck(_project, commit):
   """Makes sure kernel config changes are not mixed with code changes"""
@@ -1499,6 +1511,7 @@ _PROJECT_SPECIFIC_HOOKS = {
 _HOOK_FLAGS = {
     'clang_format_check': _check_clang_format,
     'checkpatch_check': _run_checkpatch,
+    'checksplitconfig': _kernel_checksplitconfig,
     'stray_whitespace_check': _check_no_stray_whitespace,
     'json_check': _run_json_check,
     'long_line_check': _check_no_long_lines,

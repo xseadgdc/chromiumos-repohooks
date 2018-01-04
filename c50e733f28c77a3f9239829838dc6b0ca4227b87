@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "f66ad9d5_2b6fb70b",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 1257,
+      "author": {
+        "id": 1000212
+      },
+      "writtenOn": "2018-01-04T20:24:22Z",
+      "side": 1,
+      "message": "file?",
+      "range": {
+        "startLine": 1257,
+        "startChar": 35,
+        "endLine": 1257,
+        "endChar": 40
+      },
+      "revId": "c50e733f28c77a3f9239829838dc6b0ca4227b87",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b4bcb79a_dd8b12ca",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 1269,
+      "author": {
+        "id": 1000212
+      },
+      "writtenOn": "2018-01-04T20:24:22Z",
+      "side": 1,
+      "message": "I guess we want to disallow any leading / trailing blank lines, not just the first / last blank line?  Also, a non-empty line with only whitespaces may escape.\n\nhaven\u0027t really tested it, but this may work:\n\n  if lines:\n    if next(line for line in lines if line.strip()) !\u003d lines[0]:\n      ret.append(\u0027%s: delete leading blank lines\u0027 % (path,))\n\n    if next(line for line in lines if line.strip()) !\u003d lines[-1]:\n      ret.append(\u0027%s: delete trailing blank lines\u0027 % (path,))",
+      "range": {
+        "startLine": 1266,
+        "startChar": 0,
+        "endLine": 1269,
+        "endChar": 61
+      },
+      "revId": "c50e733f28c77a3f9239829838dc6b0ca4227b87",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "603f021b_644a622c",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 1272,
+      "author": {
+        "id": 1000212
+      },
+      "writtenOn": "2018-01-04T20:24:22Z",
+      "side": 1,
+      "message": "should we disallow a non-empty line with only whitespaces?",
+      "range": {
+        "startLine": 1272,
+        "startChar": 6,
+        "endLine": 1272,
+        "endChar": 37
+      },
+      "revId": "c50e733f28c77a3f9239829838dc6b0ca4227b87",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}

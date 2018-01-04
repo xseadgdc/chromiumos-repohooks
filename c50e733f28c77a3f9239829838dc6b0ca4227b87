@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "0fbfa503_55428589",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 1257,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2018-01-04T22:51:41Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "f66ad9d5_2b6fb70b",
+      "range": {
+        "startLine": 1257,
+        "startChar": 35,
+        "endLine": 1257,
+        "endChar": 40
+      },
+      "revId": "c50e733f28c77a3f9239829838dc6b0ca4227b87",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "b4bcb79a_dd8b12ca",
         "filename": "pre-upload.py",
         "patchSetId": 1
@@ -36,6 +60,30 @@
       "writtenOn": "2018-01-04T20:24:22Z",
       "side": 1,
       "message": "I guess we want to disallow any leading / trailing blank lines, not just the first / last blank line?  Also, a non-empty line with only whitespaces may escape.\n\nhaven\u0027t really tested it, but this may work:\n\n  if lines:\n    if next(line for line in lines if line.strip()) !\u003d lines[0]:\n      ret.append(\u0027%s: delete leading blank lines\u0027 % (path,))\n\n    if next(line for line in lines if line.strip()) !\u003d lines[-1]:\n      ret.append(\u0027%s: delete trailing blank lines\u0027 % (path,))",
+      "range": {
+        "startLine": 1266,
+        "startChar": 0,
+        "endLine": 1269,
+        "endChar": 61
+      },
+      "revId": "c50e733f28c77a3f9239829838dc6b0ca4227b87",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "2879500f_1fbfa531",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 1269,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2018-01-04T22:51:41Z",
+      "side": 1,
+      "message": "this only checks the first/last line, but the way the test is written, it\u0027s not needed to check any further.  the error message says \"delete all of them\", so if they only deleted the last blank line (out of like 3), this would continue to reject them.\n\nwrt whitespace only files, we handle that already above -- look at the \"not data.strip()\" check.  the comment is \"blank files\" meaning not just 0 byte files but files with just whitespace.  there\u0027s a unittest for this input too to make sure it\u0027s rejected.",
+      "parentUuid": "b4bcb79a_dd8b12ca",
       "range": {
         "startLine": 1266,
         "startChar": 0,
@@ -68,6 +116,30 @@
       "revId": "c50e733f28c77a3f9239829838dc6b0ca4227b87",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "6fa57934_f5e8f8cb",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 1272,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2018-01-04T22:51:41Z",
+      "side": 1,
+      "message": "i\u0027ll add a check to disallow trailing whitespace on any line",
+      "parentUuid": "603f021b_644a622c",
+      "range": {
+        "startLine": 1272,
+        "startChar": 6,
+        "endLine": 1272,
+        "endChar": 37
+      },
+      "revId": "c50e733f28c77a3f9239829838dc6b0ca4227b87",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }

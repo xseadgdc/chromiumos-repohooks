@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "644d0dc3_327f2d53",
+        "filename": "pre-upload.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 1814,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2018-01-12T07:31:24Z",
+      "side": 1,
+      "message": "why do you need this check at all anymore ?  are you trying to make sure it\u0027s not an uncommon git sha1 ?  that could use a comment.",
+      "range": {
+        "startLine": 1814,
+        "startChar": 7,
+        "endLine": 1814,
+        "endChar": 32
+      },
+      "revId": "966514174a9eb85b8a568112c5281af5e35cbb40",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}

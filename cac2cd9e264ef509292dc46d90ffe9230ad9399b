@@ -233,6 +233,24 @@
       "revId": "cac2cd9e264ef509292dc46d90ffe9230ad9399b",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "c9a3179a_d80241ff",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 1820,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2018-01-12T07:31:24Z",
+      "side": 1,
+      "message": "delete the quotes.  you\u0027re passing them to git (rather than the shell consuming them).  e.g. `git log --since\u003d\u0027\"1 week ago\"\u0027`.\n\nit seems like git itself might consume them for you, but it\u0027s still conceptually wrong.  just delete the double quotes around the %s.",
+      "parentUuid": "6d808082_247771fc",
+      "revId": "cac2cd9e264ef509292dc46d90ffe9230ad9399b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
     }
   ]
 }

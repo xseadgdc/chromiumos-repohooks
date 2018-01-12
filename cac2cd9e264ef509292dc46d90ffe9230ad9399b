@@ -269,6 +269,24 @@
       "revId": "cac2cd9e264ef509292dc46d90ffe9230ad9399b",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "39fd907c_9cf8a581",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 1820,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2018-01-12T18:29:52Z",
+      "side": 1,
+      "message": "because it\u0027s an argv, not a shell command as i mentioned before",
+      "parentUuid": "c76887a5_ccaf4766",
+      "revId": "cac2cd9e264ef509292dc46d90ffe9230ad9399b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
     }
   ]
 }

@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "ab1956cd_45f283cd",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 1795,
+      "author": {
+        "id": 1000039
+      },
+      "writtenOn": "2018-01-12T00:17:08Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "59e7205a_fac1b4b2",
+      "range": {
+        "startLine": 1795,
+        "startChar": 61,
+        "endLine": 1795,
+        "endChar": 64
+      },
+      "revId": "cac2cd9e264ef509292dc46d90ffe9230ad9399b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "2317b987_0972b0a4",
         "filename": "pre-upload.py",
         "patchSetId": 2
@@ -48,6 +72,30 @@
     },
     {
       "key": {
+        "uuid": "6d3319ad_54e11c89",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 1798,
+      "author": {
+        "id": 1000039
+      },
+      "writtenOn": "2018-01-12T00:17:08Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "2317b987_0972b0a4",
+      "range": {
+        "startLine": 1798,
+        "startChar": 54,
+        "endLine": 1798,
+        "endChar": 61
+      },
+      "revId": "cac2cd9e264ef509292dc46d90ffe9230ad9399b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "392c0f61_ab45dc41",
         "filename": "pre-upload.py",
         "patchSetId": 2
@@ -65,6 +113,24 @@
     },
     {
       "key": {
+        "uuid": "0c06a077_0e477934",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 1815,
+      "author": {
+        "id": 1000039
+      },
+      "writtenOn": "2018-01-12T00:17:08Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "392c0f61_ab45dc41",
+      "revId": "cac2cd9e264ef509292dc46d90ffe9230ad9399b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "d5807859_d7be017a",
         "filename": "pre-upload.py",
         "patchSetId": 2
@@ -76,6 +142,24 @@
       "writtenOn": "2018-01-11T23:48:20Z",
       "side": 1,
       "message": "you sure this works ?  you\u0027d be passing a space into the -n argument.  i think you want to omit the space entirely here.",
+      "revId": "cac2cd9e264ef509292dc46d90ffe9230ad9399b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "68379d4a_f034492c",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 1817,
+      "author": {
+        "id": 1000039
+      },
+      "writtenOn": "2018-01-12T00:17:08Z",
+      "side": 1,
+      "message": "yes, it works, git allows a space after -n\n\nI removed the space nevertheless",
+      "parentUuid": "d5807859_d7be017a",
       "revId": "cac2cd9e264ef509292dc46d90ffe9230ad9399b",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
@@ -99,6 +183,24 @@
     },
     {
       "key": {
+        "uuid": "c4ad05e1_dbc0f8ff",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 1818,
+      "author": {
+        "id": 1000039
+      },
+      "writtenOn": "2018-01-12T00:17:08Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "720df9f1_d1f94cfe",
+      "revId": "cac2cd9e264ef509292dc46d90ffe9230ad9399b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "9ffc1cd1_5c5a3cd7",
         "filename": "pre-upload.py",
         "patchSetId": 2
@@ -110,6 +212,24 @@
       "writtenOn": "2018-01-11T23:48:20Z",
       "side": 1,
       "message": "pretty sure these quotes are incorrect too for the same reason as above ... this is an argv, not a shell",
+      "revId": "cac2cd9e264ef509292dc46d90ffe9230ad9399b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "6d808082_247771fc",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 1820,
+      "author": {
+        "id": 1000039
+      },
+      "writtenOn": "2018-01-12T00:17:08Z",
+      "side": 1,
+      "message": "this works just fine and reproduces the exact syntax used before this change.\n\nhow do you suggest it needs to be changed?",
+      "parentUuid": "9ffc1cd1_5c5a3cd7",
       "revId": "cac2cd9e264ef509292dc46d90ffe9230ad9399b",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true

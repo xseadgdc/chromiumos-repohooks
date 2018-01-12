@@ -22,6 +22,30 @@
       "revId": "966514174a9eb85b8a568112c5281af5e35cbb40",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "742ec669_24c85a20",
+        "filename": "pre-upload.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 1814,
+      "author": {
+        "id": 1000039
+      },
+      "writtenOn": "2018-01-12T14:27:07Z",
+      "side": 1,
+      "message": "the help message mentions that this number is expected to be in 1..99 range. I don\u0027t think it is practical to pass number exceeding 99 here.",
+      "parentUuid": "644d0dc3_327f2d53",
+      "range": {
+        "startLine": 1814,
+        "startChar": 7,
+        "endLine": 1814,
+        "endChar": 32
+      },
+      "revId": "966514174a9eb85b8a568112c5281af5e35cbb40",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
     }
   ]
 }

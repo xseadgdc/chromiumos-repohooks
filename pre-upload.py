@@ -988,7 +988,10 @@ def _check_change_has_proper_changeid(_project, commit):
   # Note that descriptions could have multiple cherry pick markers.
   tag_search = r'^(%s:|\(%s) ' % (':|'.join(allowed_tags), cherry_pick_marker)
 
-  if [x for x in end if not re.search(tag_search, x)]:
+  # Some git versions on 'git cherry-pick -x' add the '(cherry picked from..'
+  # line *after a newline* in the end of the patch description. To account for
+  # that let's allow empty lines after the last Change-ID in the description.
+  if [x for x in end if x and not re.search(tag_search, x)]:
     return HookFailure('Only "%s:" tag(s) may follow the Change-Id.' %
                        ':", "'.join(allowed_tags))
 

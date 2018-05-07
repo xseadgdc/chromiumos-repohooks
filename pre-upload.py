@@ -1486,6 +1486,19 @@ def _check_exec_files(_project, commit):
                        'Please `chmod -x` them.', bad_files)
 
 
+def _check_leading_space_in_comments(_project, commit, options=()):
+  """Checks that comments are started with a space."""
+  included, excluded = _parse_common_inclusion_options(options)
+  files = _filter_files(_get_affected_files(commit),
+                        included + COMMON_INCLUDED_PATHS,
+                        excluded + COMMON_EXCLUDED_PATHS)
+  return _check_lines_in_diff(
+      commit,
+      files,
+      lambda line: re.search('#[^ ]', line),
+      'Found comment without leading space in:')
+
+
 # Base
 
 # A list of hooks which are not project specific and check patch description
@@ -1512,6 +1525,7 @@ _COMMON_HOOKS = [
     _check_for_uprev,
     _check_gofmt,
     _check_layout_conf,
+    _check_leading_space_in_comments,
     _check_no_long_lines,
     _check_no_stray_whitespace,
     _check_no_tabs,
@@ -1547,6 +1561,7 @@ _HOOK_FLAGS = {
     'test_field_check': _check_change_has_test_field,
     'manifest_check': _check_manifests,
     'contribution_check': _check_change_is_contribution,
+    'comment_space_check': _check_leading_space_in_comments,
 }
 
 

@@ -22,6 +22,30 @@
       "revId": "bb06fc9c260c32080f29cf6146cc3ab4f815e68e",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "837099f2_30e89912",
+        "filename": "checkpatch.pl",
+        "patchSetId": 3
+      },
+      "lineNbr": 2941,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2018-06-12T22:02:39Z",
+      "side": 1,
+      "message": "disable it like any other checkpatch setting: update PRESUBMIT.cfg and the --ignore list to checkpatch.  looks like this new check is named \"SPDX_LICENSE_TAG\" going by the WARN line below.",
+      "parentUuid": "7c04d992_62a37f15",
+      "range": {
+        "startLine": 2941,
+        "startChar": 0,
+        "endLine": 2941,
+        "endChar": 56
+      },
+      "revId": "bb06fc9c260c32080f29cf6146cc3ab4f815e68e",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }

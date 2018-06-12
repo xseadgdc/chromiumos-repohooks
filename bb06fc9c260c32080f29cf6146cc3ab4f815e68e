@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "7c04d992_62a37f15",
+        "filename": "checkpatch.pl",
+        "patchSetId": 3
+      },
+      "lineNbr": 2941,
+      "author": {
+        "id": 1259838
+      },
+      "writtenOn": "2018-06-12T21:57:20Z",
+      "side": 1,
+      "message": "This SPDX check is applying to the platform/ec repo. Is there anyway to disable this check?",
+      "range": {
+        "startLine": 2941,
+        "startChar": 0,
+        "endLine": 2941,
+        "endChar": 56
+      },
+      "revId": "bb06fc9c260c32080f29cf6146cc3ab4f815e68e",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}

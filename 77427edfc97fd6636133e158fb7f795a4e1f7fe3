@@ -105,6 +105,24 @@
     },
     {
       "key": {
+        "uuid": "AAAAB3///gM\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 260,
+      "author": {
+        "id": 1000239
+      },
+      "writtenOn": "2018-09-07T04:42:46Z",
+      "side": 1,
+      "message": "\\b means \"break of a word\" for regex.\n\\d*\\b means you can have numbers as postfix.\nThat\u0027s why this is a \"keyword match\" instead of \"regex match\".\n\nKeywords may be very short, that\u0027s why I want to enforce the match to only a word; but for hardware names, we may get partner names with numbers.\n\nFor example, if IBM is a keyword:\n - \"IBM something\" \u003d\u003e match\n - \"IIBM something\" \u003d\u003e won\u0027t match\n - \"IBMI something\" \u003d\u003e won\u0027t match\n - \"IBM123\" \u003d\u003e match\n\nI think we should keep only a strict list of keywords that we really want to prevent, and to simplify the syntax of the list, I thought not allowing regex is better... But I\u0027m Ok to enable regex if that\u0027s more helpful.",
+      "parentUuid": "AAAAB3///54\u003d",
+      "revId": "77427edfc97fd6636133e158fb7f795a4e1f7fe3",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAAB3///6c\u003d",
         "filename": "pre-upload.py",
         "patchSetId": 2

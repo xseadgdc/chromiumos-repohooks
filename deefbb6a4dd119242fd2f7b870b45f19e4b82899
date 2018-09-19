@@ -16,6 +16,24 @@
       "revId": "deefbb6a4dd119242fd2f7b870b45f19e4b82899",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAABn//+d8\u003d",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 360,
+      "author": {
+        "id": 1000325
+      },
+      "writtenOn": "2018-09-19T19:48:56Z",
+      "side": 1,
+      "message": "That\u0027s happening inside _run_project_hooks now. Is that not enough?\n\nI guess it is weird that the error is being displayed in two places like this.",
+      "parentUuid": "AAAABn//+fg\u003d",
+      "revId": "deefbb6a4dd119242fd2f7b870b45f19e4b82899",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }

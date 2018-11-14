@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "3700bc7f_84882c1c",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1000212
+      },
+      "writtenOn": "2018-11-14T21:39:34Z",
+      "side": 1,
+      "message": "How stable is this script? and how do we anticipate it will be updated in the future?",
+      "range": {
+        "startLine": 9,
+        "startChar": 0,
+        "endLine": 9,
+        "endChar": 48
+      },
+      "revId": "a92a87e90c3941aa5e8047c42d9f1976b54947eb",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "3a5e2818_17953267",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 1274,
+      "author": {
+        "id": 1000212
+      },
+      "writtenOn": "2018-11-14T21:39:34Z",
+      "side": 1,
+      "message": "umm... with _run_command(), we pretty much assume kernel-doc never prints anything stdout/stderr on success. is that a fair assumption with -none or is it more future proof to rely on exit code?",
+      "range": {
+        "startLine": 1274,
+        "startChar": 13,
+        "endLine": 1274,
+        "endChar": 25
+      },
+      "revId": "a92a87e90c3941aa5e8047c42d9f1976b54947eb",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}

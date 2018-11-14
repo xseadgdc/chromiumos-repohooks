@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "4fa57dcc_5f7c81ce",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1132414
+      },
+      "writtenOn": "2018-11-14T22:11:03Z",
+      "side": 1,
+      "message": "$ git log --oneline --no-merges  v4.4..v4.19 scripts/kernel-doc | wc -l\n93\n\nThat\u0027s over 2 years of development. Doesn\u0027t seem too bad.\n\nThe changes tend to look mostly like bugfixes (parsing corner cases, etc.) and incremental changes (e.g., getting rid of unused output formats, updating the latest and greatest kernel-y macros). I don\u0027t expect that straightforward header definitions should trip over those sorts of things, but if we ran it on, e.g., every kernel we maintain, it\u0027s possible stuff would rot a bit when upgrades happen.\n\nThis is basically the same story as checkpatch.pl anyway, and that seems to work out OK. And actually, checkpatch is much less accurate, full of all kinds of unsound parsing.\n\nIs that what you were asking?\n\nBTW, I believe a few people out there who run a bot on all Linux commits to complain if there are new errors/warnings found by kernel-doc. It doesn\u0027t quite tell you about compatibility, but at least it means some people pay attention to essentially this.",
+      "parentUuid": "3700bc7f_84882c1c",
+      "range": {
+        "startLine": 9,
+        "startChar": 0,
+        "endLine": 9,
+        "endChar": 48
+      },
+      "revId": "a92a87e90c3941aa5e8047c42d9f1976b54947eb",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "3a5e2818_17953267",
         "filename": "pre-upload.py",
         "patchSetId": 1
@@ -36,6 +60,30 @@
       "writtenOn": "2018-11-14T21:39:34Z",
       "side": 1,
       "message": "umm... with _run_command(), we pretty much assume kernel-doc never prints anything stdout/stderr on success. is that a fair assumption with -none or is it more future proof to rely on exit code?",
+      "range": {
+        "startLine": 1274,
+        "startChar": 13,
+        "endLine": 1274,
+        "endChar": 25
+      },
+      "revId": "a92a87e90c3941aa5e8047c42d9f1976b54947eb",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "fbdf71d2_aca260a0",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 1274,
+      "author": {
+        "id": 1132414
+      },
+      "writtenOn": "2018-11-14T22:11:03Z",
+      "side": 1,
+      "message": "kernel-doc doesn\u0027t use exit codes with \u0027-none\u0027. \u0027-none\u0027 is explicitly only printing errors/warnings (documented as such).\n\nIf I instead ran without \u0027-none\u0027 and dropped stdout, I\u0027d get errors/warnings on stderr, but (important change) exit code would only be non-zero for *errors*.\n\nIn other words, I\u0027m intentionally failing on errors and warnings. Do we want a comment to that effect?",
+      "parentUuid": "3a5e2818_17953267",
       "range": {
         "startLine": 1274,
         "startChar": 13,

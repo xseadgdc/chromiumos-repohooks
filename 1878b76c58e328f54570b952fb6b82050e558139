@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "9ce70e89_ae69af91",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 1234,
+      "author": {
+        "id": 1002983
+      },
+      "writtenOn": "2018-11-28T00:28:37Z",
+      "side": 1,
+      "message": "should probably use os.path.join instead of doing it manually here",
+      "range": {
+        "startLine": 1234,
+        "startChar": 13,
+        "endLine": 1234,
+        "endChar": 29
+      },
+      "revId": "1878b76c58e328f54570b952fb6b82050e558139",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "32d83086_d79dca6d",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 1245,
+      "author": {
+        "id": 1002983
+      },
+      "writtenOn": "2018-11-28T00:28:37Z",
+      "side": 1,
+      "message": "python converts empty strings to false?",
+      "range": {
+        "startLine": 1245,
+        "startChar": 5,
+        "endLine": 1245,
+        "endChar": 12
+      },
+      "revId": "1878b76c58e328f54570b952fb6b82050e558139",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}

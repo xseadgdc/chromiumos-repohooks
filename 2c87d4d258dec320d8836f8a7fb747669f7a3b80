@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "8af87470_86ac91df",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 1231,
+      "author": {
+        "id": 1002983
+      },
+      "writtenOn": "2018-12-03T23:35:37Z",
+      "side": 1,
+      "message": "Should this be `options \u003d (\u0027.\u0027)`?",
+      "revId": "2c87d4d258dec320d8836f8a7fb747669f7a3b80",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}

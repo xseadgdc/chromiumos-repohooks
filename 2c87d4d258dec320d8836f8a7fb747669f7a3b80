@@ -16,6 +16,24 @@
       "revId": "2c87d4d258dec320d8836f8a7fb747669f7a3b80",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "1c7b91ad_58b0f585",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 1231,
+      "author": {
+        "id": 1297374
+      },
+      "writtenOn": "2018-12-03T23:38:31Z",
+      "side": 1,
+      "message": "Good point, that would be more consistent with its usage in the iterator below.\nDone.",
+      "parentUuid": "8af87470_86ac91df",
+      "revId": "2c87d4d258dec320d8836f8a7fb747669f7a3b80",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }

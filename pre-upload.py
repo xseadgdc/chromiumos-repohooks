@@ -1216,7 +1216,7 @@ def _check_layout_conf(_project, commit):
 # Project-specific hooks
 
 
-def _check_cargo_fmt(_project, _commit, options=()):
+def _check_cargo_fmt(_project, commit, options=()):
   """Runs cargo fmt on the given project.
 
   If specified, options is a list of directories to run cargo fmt in
@@ -1232,6 +1232,13 @@ def _check_cargo_fmt(_project, _commit, options=()):
 
   for path in options:
     os.chdir(os.path.join(pwd, path))
+
+    # Only run cargo fmt if the subproject was modified.
+    files_changed = _run_command(['git', 'diff', '--name-only',
+                                  commit + '^', commit, '.'])
+    if not files_changed:
+      continue
+
     cmd_result = cros_build_lib.RunCommand(cmd=cmd,
                                            print_cmd=False,
                                            stdout_to_pipe=True,

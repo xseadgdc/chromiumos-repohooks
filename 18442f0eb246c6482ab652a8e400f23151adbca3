@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "06662ab3_886c97e0",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 1242,
+      "author": {
+        "id": 1002983
+      },
+      "writtenOn": "2018-12-07T20:37:23Z",
+      "side": 1,
+      "message": "How about this:\n\n    if not any(f.startswith(fullpath) for f in files):",
+      "revId": "18442f0eb246c6482ab652a8e400f23151adbca3",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}

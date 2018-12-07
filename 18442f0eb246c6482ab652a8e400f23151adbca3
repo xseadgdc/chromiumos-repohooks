@@ -16,6 +16,24 @@
       "revId": "18442f0eb246c6482ab652a8e400f23151adbca3",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "07ce8fcd_f3d1578d",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 1242,
+      "author": {
+        "id": 1297374
+      },
+      "writtenOn": "2018-12-07T20:52:05Z",
+      "side": 1,
+      "message": "I agree, that reads better.  I\u0027ve also tweaked the variable names to hopefully aid in understanding what is going on.",
+      "parentUuid": "06662ab3_886c97e0",
+      "revId": "18442f0eb246c6482ab652a8e400f23151adbca3",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }

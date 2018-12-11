@@ -66,6 +66,24 @@
     },
     {
       "key": {
+        "uuid": "a87652dd_8ca5d30e",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 1273,
+      "author": {
+        "id": 1132414
+      },
+      "writtenOn": "2018-12-11T21:24:25Z",
+      "side": 1,
+      "message": "OK. I guess I\u0027ll fix all the uses of _get_hooks_dir() then.",
+      "parentUuid": "425ac6ae_b1c7ea12",
+      "revId": "a92a87e90c3941aa5e8047c42d9f1976b54947eb",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "3a5e2818_17953267",
         "filename": "pre-upload.py",
         "patchSetId": 1
@@ -127,6 +145,24 @@
       "revId": "a92a87e90c3941aa5e8047c42d9f1976b54947eb",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "0e6b9db0_88d69c37",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 1276,
+      "author": {
+        "id": 1132414
+      },
+      "writtenOn": "2018-12-11T21:24:25Z",
+      "side": 1,
+      "message": "yes, output.splitlines() is intended to be an items\u003d. The HookFailure formatting looked OK that way, and it\u0027s of a similar idea to _check_no_long_lines(), where each line of output from kernel-doc should be a single line of complaint.\n\nI can make the arg name explicit if that helps, although I\u0027d be the only one doing that.",
+      "parentUuid": "4a1a8d21_d25ce149",
+      "revId": "a92a87e90c3941aa5e8047c42d9f1976b54947eb",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }

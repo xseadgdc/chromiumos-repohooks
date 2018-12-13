@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "4305d6cd_2b28eb5c",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 552,
+      "author": {
+        "id": 1297374
+      },
+      "writtenOn": "2018-12-13T23:28:43Z",
+      "side": 1,
+      "message": "I added an exclude pattern that should catch the existing renderscript files.  Hopefully this is specific enough to not catch any future Rust code.",
+      "revId": "533406cd762128531ec73370d6d3f77315d734cb",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}

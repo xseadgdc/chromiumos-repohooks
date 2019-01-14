@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "d9da7bab_35a9ed82",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 3
+      },
+      "lineNbr": 16,
+      "author": {
+        "id": 1000107
+      },
+      "writtenOn": "2019-01-14T17:25:55Z",
+      "side": 1,
+      "message": "I would have written \"Acked on the list\" since it\u0027s not actually \"accepted\" till it lands somewhere.",
+      "range": {
+        "startLine": 15,
+        "startChar": 56,
+        "endLine": 16,
+        "endChar": 8
+      },
+      "revId": "31ae87bb6eec72a145fc4b4ffd850e6ca8ece740",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}

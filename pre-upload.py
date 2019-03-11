@@ -1251,13 +1251,20 @@ def _check_cargo_fmt(_project, _commit, options=()):
 
 def _check_clang_format(_project, commit, options=()):
   """Runs clang-format on the given project"""
+  files = _get_affected_files(commit, relative=True)
+  if options:
+    files = _filter_files(files, ['^' + re.escape(o) for o in options])
+
+  if not files:
+    return
+
   hooks_dir = _get_hooks_dir()
-  options = list(options)
+  cmd = [os.path.join(hooks_dir, 'clang-format.py')]
   if commit == PRE_SUBMIT:
-    options.append('--commit=HEAD')
+    cmd.append('--commit=HEAD')
   else:
-    options.extend(['--commit', commit])
-  cmd = [os.path.join(hooks_dir, 'clang-format.py')] + options
+    cmd.extend(['--commit', commit])
+  cmd.extend(['--'] + files)
   cmd_result = cros_build_lib.RunCommand(cmd=cmd,
                                          print_cmd=False,
                                          stdout_to_pipe=True,

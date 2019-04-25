@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "19bbc443_b3494bc3",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 92,
+      "author": {
+        "id": 1308774
+      },
+      "writtenOn": "2019-04-25T17:09:18Z",
+      "side": 1,
+      "message": "This matches a file named \u0027FOOOWNERS\u0027 in the directory.  I suspect you want [r\".*/OWNERS$\", r\"^OWNERS$\"]",
+      "revId": "346e2d71da47fe34ce2c52404bafeae13668c86e",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}

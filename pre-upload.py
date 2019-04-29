@@ -1686,14 +1686,13 @@ def _get_project_hook_scripts(config):
   return config.items(SECTION)
 
 
-def _get_project_hooks(project, presubmit):
+def _get_project_hooks(project):
   """Returns a list of hooks that need to be run for a project.
 
   Expects to be called from within the project root.
 
   Args:
     project: A string, name of the project.
-    presubmit: A Boolean, True if the check is run as a git pre-submit script.
   """
   config = ConfigParser.RawConfigParser()
   try:
@@ -1702,10 +1701,7 @@ def _get_project_hooks(project, presubmit):
     # Just use an empty config file
     config = ConfigParser.RawConfigParser()
 
-  if presubmit:
-    hooks = _COMMON_HOOKS
-  else:
-    hooks = _PATCH_DESCRIPTION_HOOKS + _COMMON_HOOKS
+  hooks = _PATCH_DESCRIPTION_HOOKS + _COMMON_HOOKS
 
   enabled_hooks, disabled_hooks = _get_override_hooks(config)
   hooks = [hook for hook in hooks if hook not in disabled_hooks]
@@ -1732,7 +1728,7 @@ def _get_project_hooks(project, presubmit):
 
 
 def _run_project_hooks(project_name, proj_dir=None,
-                       commit_list=None, presubmit=False):
+                       commit_list=None):
   """For each project run its project specific hook from the hooks dictionary.
 
   Args:
@@ -1741,7 +1737,6 @@ def _run_project_hooks(project_name, proj_dir=None,
         we'll ask repo.
     commit_list: A list of commits to run hooks against.  If None or empty list
         then we'll automatically get the list of commits that would be uploaded.
-    presubmit: A Boolean, True if the check is run as a git pre-submit script.
 
   Returns:
     Boolean value of whether any errors were ecountered while running the hooks.
@@ -1791,7 +1786,7 @@ def _run_project_hooks(project_name, proj_dir=None,
       os.chdir(pwd)
       return True
 
-  hooks = _get_project_hooks(project.name, presubmit)
+  hooks = _get_project_hooks(project.name)
   error_found = False
   commit_count = len(commit_list)
   for i, commit in enumerate(commit_list):
@@ -1949,8 +1944,7 @@ def direct_main(argv):
       raise BadInvocation("Repo couldn't identify the project of %s" % opts.dir)
 
   found_error = _run_project_hooks(opts.project, proj_dir=opts.dir,
-                                   commit_list=opts.commits,
-                                   presubmit=opts.pre_submit)
+                                   commit_list=opts.commits)
   if found_error:
     return 1
   return 0

@@ -1455,7 +1455,7 @@ class DirectMainTest(cros_test_lib.MockTempDirTestCase):
     ret = pre_upload.direct_main([])
     self.assertEqual(ret, 0)
     self.hooks_mock.assert_called_once_with(
-        mock.ANY, proj_dir=os.getcwd(), commit_list=[], presubmit=mock.ANY)
+        mock.ANY, proj_dir=os.getcwd(), commit_list=[])
 
   def testExplicitDir(self):
     """Verify we can run on a diff dir."""
@@ -1463,8 +1463,7 @@ class DirectMainTest(cros_test_lib.MockTempDirTestCase):
     ret = pre_upload.direct_main(['--dir', constants.CHROMITE_DIR])
     self.assertEqual(ret, 0)
     self.hooks_mock.assert_called_once_with(
-        mock.ANY, proj_dir=constants.CHROMITE_DIR, commit_list=[],
-        presubmit=mock.ANY)
+        mock.ANY, proj_dir=constants.CHROMITE_DIR, commit_list=[])
 
   def testBogusProject(self):
     """A bogus project name should be fine (use default settings)."""
@@ -1473,16 +1472,14 @@ class DirectMainTest(cros_test_lib.MockTempDirTestCase):
                                   '--project', 'foooooooooo'])
     self.assertEqual(ret, 0)
     self.hooks_mock.assert_called_once_with(
-        'foooooooooo', proj_dir=constants.CHROMITE_DIR, commit_list=[],
-        presubmit=mock.ANY)
+        'foooooooooo', proj_dir=constants.CHROMITE_DIR, commit_list=[])
 
   def testBogustProjectNoDir(self):
     """Make sure --dir is detected even with --project."""
     ret = pre_upload.direct_main(['--project', 'foooooooooo'])
     self.assertEqual(ret, 0)
     self.hooks_mock.assert_called_once_with(
-        'foooooooooo', proj_dir=os.getcwd(), commit_list=[],
-        presubmit=mock.ANY)
+        'foooooooooo', proj_dir=os.getcwd(), commit_list=[])
 
   def testNoGitDir(self):
     """We should die when run on a non-git dir."""
@@ -1500,7 +1497,7 @@ class DirectMainTest(cros_test_lib.MockTempDirTestCase):
     ret = pre_upload.direct_main(commits)
     self.assertEqual(ret, 0)
     self.hooks_mock.assert_called_once_with(
-        mock.ANY, proj_dir=mock.ANY, commit_list=commits, presubmit=mock.ANY)
+        mock.ANY, proj_dir=mock.ANY, commit_list=commits)
 
 
 if __name__ == '__main__':

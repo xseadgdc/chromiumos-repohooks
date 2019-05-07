@@ -11,7 +11,7 @@ You can add new checks by adding a functions to the HOOKS constants.
 
 from __future__ import print_function
 
-import argparse
+import argparse # pylint: disable=import-error
 import collections
 import ConfigParser
 import fnmatch
@@ -1216,6 +1216,16 @@ def _check_layout_conf(_project, commit):
     return HookFailure(lines)
 
 
+def _check_no_new_gyp(_project, commit):
+  """Verifies no new GYP files are created."""
+  gypfiles = _filter_files(
+      _get_affected_files(commit, include_symlinks=True, relative=True),
+      [r'\.gyp$'])
+
+  if gypfiles:
+    return HookFailure('GYP is deprecated:', gypfiles)
+
+
 # Project-specific hooks
 
 
@@ -1591,6 +1601,7 @@ _COMMON_HOOKS = [
     _check_no_tabs,
     _check_portage_make_use_var,
     _check_tabbed_indents,
+    _check_no_new_gyp,
 ]
 
 

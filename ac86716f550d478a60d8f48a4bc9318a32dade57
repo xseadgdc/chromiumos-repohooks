@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "dde410c7_229c614a",
+        "filename": "pre-upload.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 14,
+      "author": {
+        "id": 1150179
+      },
+      "writtenOn": "2019-05-08T03:37:08Z",
+      "side": 1,
+      "message": "I\u0027m not sure why but cros lint shows import-error for argparse.\nFiled http://crbug.com/960636 .",
+      "parentUuid": "8aabdabf_cb8f1093",
+      "range": {
+        "startLine": 14,
+        "startChar": 15,
+        "endLine": 14,
+        "endChar": 46
+      },
+      "revId": "ac86716f550d478a60d8f48a4bc9318a32dade57",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "8675fde7_cc5d2b7f",
         "filename": "pre-upload.py",
         "patchSetId": 3
@@ -45,6 +69,30 @@
       "revId": "ac86716f550d478a60d8f48a4bc9318a32dade57",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "904b075b_48313d64",
+        "filename": "pre-upload.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 1629,
+      "author": {
+        "id": 1150179
+      },
+      "writtenOn": "2019-05-08T03:37:08Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "8675fde7_cc5d2b7f",
+      "range": {
+        "startLine": 1628,
+        "startChar": 26,
+        "endLine": 1629,
+        "endChar": 22
+      },
+      "revId": "ac86716f550d478a60d8f48a4bc9318a32dade57",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }

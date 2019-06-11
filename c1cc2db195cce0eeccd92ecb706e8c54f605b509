@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "9178a7e7_e1e37581",
+        "filename": "OWNERS",
+        "patchSetId": 1
+      },
+      "lineNbr": 6,
+      "author": {
+        "id": 1128435
+      },
+      "writtenOn": "2019-06-11T19:01:28Z",
+      "side": 1,
+      "message": "Can you also add mmortensen@google.com?",
+      "revId": "c1cc2db195cce0eeccd92ecb706e8c54f605b509",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}

@@ -1081,6 +1081,53 @@ class CheckCommitMessageContribution(CommitMessageTestCase):
     self.assertMessageRejected('\nNOT A CONTRIBUTION\n')
 
 
+class CheckBugCommentFormatTest(cros_test_lib.MockTestCase):
+  """Tests for _check_bug_comment_format."""
+
+  def setUp(self):
+    self.diff_mock = self.PatchObject(pre_upload, '_get_file_diff')
+
+  def testCheck(self):
+    self.PatchObject(pre_upload, '_get_affected_files', return_value=['x.c'])
+    self.diff_mock.return_value = [
+        (1, u"See crbug.com/1234 for details"),            # OK
+        (2, u"TODO(crbug.com/1234)"),                      # OK
+        (3, u"See crosbug.com/p/1234 for details"),        # OK
+        (4, u"prefab:1234"),                               # OK
+        (5, u"See b/1234 for details"),                    # OK
+        (6, u"See chromium:1234 for details"),             # WRONG FORMAT
+        (7, u"TODO(chromium:1234)"),                       # WRONG FORMAT
+        (8, u"See chrome-os-partner:1234 for details"),    # WRONG FORMAT
+        (9, u"See b:1234 for details"),                    # WRONG FORMAT
+    ]
+    failure = \
+      pre_upload._check_bug_comment_format(ProjectNamed('PROJECT'), 'COMMIT')
+    self.assertTrue(failure)
+    self.assertEquals(['x.c, line %d' % line
+                       for line in [6, 7, 8, 9]],
+                      failure.items)
+
+  def testIncludeOptions(self):
+    self.PatchObject(pre_upload,
+                     '_get_affected_files',
+                     return_value=['foo.txt'])
+    self.diff_mock.return_value = [(1, u"chromium:1234")]
+    self.assertFalse(pre_upload._check_bug_comment_format(
+        ProjectNamed('PROJECT'), 'COMMIT'))
+    self.assertTrue(pre_upload._check_bug_comment_format(
+        ProjectNamed('PROJECT'), 'COMMIT', options=['--include_regex=foo']))
+
+  def testExcludeOptions(self):
+    self.PatchObject(pre_upload,
+                     '_get_affected_files',
+                     return_value=['foo.py'])
+    self.diff_mock.return_value = [(1, u"chromium:1234")]
+    self.assertTrue(pre_upload._check_bug_comment_format(
+        ProjectNamed('PROJECT'), 'COMMIT'))
+    self.assertFalse(pre_upload._check_bug_comment_format(
+        ProjectNamed('PROJECT'), 'COMMIT', options=['--exclude_regex=foo']))
+
+
 class CheckCommitMessageTest(CommitMessageTestCase):
   """Tests for _check_change_has_test_field."""
 

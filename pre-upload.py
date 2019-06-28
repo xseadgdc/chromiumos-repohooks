@@ -577,6 +577,32 @@ def _check_change_is_contribution(_project, commit):
     return HookFailure(msg)
 
 
+def _check_bug_comment_format(_project, commit, options=()):
+  """Check for crbug.com/1234 bug format instead of chromium:1234 in files."""
+  INCORRECT_BUG_FORMAT_RE = \
+    re.compile(r'(\b)(chromium|chrome-os-partner|b):(\d+)')
+
+  included, excluded = _parse_common_inclusion_options(options)
+  files = _filter_files(_get_affected_files(commit),
+                        included + COMMON_INCLUDED_PATHS,
+                        excluded + COMMON_EXCLUDED_PATHS)
+
+  errors = []
+  for afile in files:
+    for line_num, line in _get_file_diff(afile, commit):
+      if INCORRECT_BUG_FORMAT_RE.search(line):
+        errors.append('%s, line %s' % (afile, line_num))
+        if len(errors) == 5:  # Just show the first 5 errors.
+          break
+
+  if errors:
+    msg = ('Use crbug.com/1234, crosbug.com/p/1234, or b/1234 instead of \n'
+           'chromium:1234, chrome-os-partner:1234, or b:1234 to refer to \n'
+           'bugs in comments.\n')
+    msg += 'First 5 errors shown:'
+    return HookFailure(msg, errors)
+
+
 def _check_change_has_bug_field(project, commit):
   """Check for a correctly formatted 'BUG=' field in the commit message."""
   OLD_BUG_RE = r'\nBUG=.*chromium-os'
@@ -1634,6 +1660,13 @@ _COMMON_HOOKS = [
 # A dictionary of project-specific hooks(callbacks), indexed by project name.
 # dict[project] = [callback1, callback2]
 _PROJECT_SPECIFIC_HOOKS = {
+    "chromeos/platform/ec-private": [_check_bug_comment_format],
+    "chromeos/platform/ec-private-cr51": [_check_bug_comment_format],
+    "chromeos/platform/ec-private-cr52": [_check_bug_comment_format],
+    "chromeos/platform/ec-private-cr53": [_check_bug_comment_format],
+    "chromeos/platform/ec-private-wov": [_check_bug_comment_format],
+    "chromeos/vendor/fingerprint/fpc": [_check_bug_comment_format],
+    "chromiumos/platform/ec": [_check_bug_comment_format],
     "chromiumos/third_party/kernel": [_kernel_configcheck],
     "chromiumos/third_party/kernel-next": [_kernel_configcheck],
 }

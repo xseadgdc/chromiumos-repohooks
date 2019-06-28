@@ -1086,7 +1086,7 @@ def _check_cros_license(_project, commit, options=()):
   bad_copyright_files = []
   files = _filter_files(
       _get_affected_files(commit, relative=True),
-      included + COMMON_INCLUDED_PATHS,
+      included + COMMON_INCLUDED_PATHS + [r".*\.go$"],
       excluded + COMMON_EXCLUDED_PATHS + LICENSE_EXCLUDED_PATHS)
 
   for f in files:

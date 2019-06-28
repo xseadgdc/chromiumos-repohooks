@@ -576,6 +576,28 @@ def _check_change_is_contribution(_project, commit):
            'Please remove the "%s" text from the commit message.') % NO_CONTRIB
     return HookFailure(msg)
 
+def _check_bug_comment_format(_project, commit, options=()):
+  """Check for crbug.com/1234 bug format instead of chromium:1234 in files."""
+  INCORRECT_BUG_FORMAT_RE = re.compile(r'(chromium|chrome-os-partner):(\d+)')
+
+  included, excluded = _parse_common_inclusion_options(options)
+  files = _filter_files(_get_affected_files(commit),
+                        included + COMMON_INCLUDED_PATHS,
+                        excluded + COMMON_EXCLUDED_PATHS)
+
+  errors = []
+  for afile in files:
+    for line_num, line in _get_file_diff(afile, commit):
+      if INCORRECT_BUG_FORMAT_RE.search(line):
+        errors.append('%s, line %s' % (afile, line_num))
+        if len(errors) == 5:  # Just show the first 5 errors.
+          break
+
+  if errors:
+    msg = ('Use crbug.com/1234 or crosbug.com/p/1234 instead of chromium:1234 '
+           'or chrome-os-partner:1234 to refer to bugs in comments.\n')
+    msg += 'First 5 errors shown:'
+    return HookFailure(msg, errors)
 
 def _check_change_has_bug_field(project, commit):
   """Check for a correctly formatted 'BUG=' field in the commit message."""
@@ -1628,6 +1650,7 @@ _COMMON_HOOKS = [
     _check_no_tabs,
     _check_portage_make_use_var,
     _check_tabbed_indents,
+    _check_bug_comment_format,
 ]
 
 

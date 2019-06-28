@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "2eb2ab57_a821049a",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 1089,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2019-06-28T18:22:37Z",
+      "side": 1,
+      "message": "should add .go to COMMON_INCLUDED_PATHS instead.  that\u0027s intended for general source files.",
+      "revId": "3cca85ebb251a004a7c463ef2ab3fad6d22c4249",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}

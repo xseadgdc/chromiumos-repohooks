@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "edd0d236_a2e31b5e",
+        "filename": "pre-upload.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 582,
+      "author": {
+        "id": 1330845
+      },
+      "writtenOn": "2019-07-01T18:56:26Z",
+      "side": 1,
+      "message": "Can we enforce a word boundary before? Seems unlikely that we would have a false positive, but prevents something like this from going wrong: prefab:1234",
+      "range": {
+        "startLine": 582,
+        "startChar": 40,
+        "endLine": 582,
+        "endChar": 41
+      },
+      "revId": "5adfc57030c9061a97b7871491e8391435b7d06e",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}

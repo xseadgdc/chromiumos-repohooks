@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "72f79f1a_c767c44a",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 5
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1150179
+      },
+      "writtenOn": "2019-07-03T06:54:08Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "427f7eec_1b4dbec4",
+      "revId": "8e404b0cde7367870a12557798e99ce5d99d1a59",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "e5bd363c_6f9f0c1c",
         "filename": "pre-upload.py",
         "patchSetId": 5
@@ -42,6 +60,30 @@
     },
     {
       "key": {
+        "uuid": "bf2142fc_5bd693e1",
+        "filename": "pre-upload.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 1074,
+      "author": {
+        "id": 1150179
+      },
+      "writtenOn": "2019-07-03T06:54:08Z",
+      "side": 1,
+      "message": "Done.\nThere\u0027s a unit test having\n2010-13\nHowever I found only one instance of headers having this style: src/third_party/u-boot/files/drivers/spi/ich.c\nhttps://cs.corp.google.com/search/?q\u003dCopyright(%5Cs%5C(c%5C))?%5Cs20%5Cd%5Cd-%5Cd%5Cd%5CD.*The%5CsChromium\u0026m\u003d100\u0026sq\u003dpackage:%5Echromeos_public$%7C%5Echromeos_internal$\u0026type\u003dcs\n\nSo I adopted your proposal and fixed the unittest.",
+      "parentUuid": "e5bd363c_6f9f0c1c",
+      "range": {
+        "startLine": 1074,
+        "startChar": 43,
+        "endLine": 1074,
+        "endChar": 53
+      },
+      "revId": "8e404b0cde7367870a12557798e99ce5d99d1a59",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "0847865c_622f7979",
         "filename": "pre-upload.py",
         "patchSetId": 5
@@ -56,6 +98,24 @@
       "revId": "8e404b0cde7367870a12557798e99ce5d99d1a59",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "e9783995_f13f1cc6",
+        "filename": "pre-upload.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 1116,
+      "author": {
+        "id": 1150179
+      },
+      "writtenOn": "2019-07-03T06:54:08Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "0847865c_622f7979",
+      "revId": "8e404b0cde7367870a12557798e99ce5d99d1a59",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     },
     {
       "key": {
@@ -76,6 +136,24 @@
     },
     {
       "key": {
+        "uuid": "1e591694_3b3d983d",
+        "filename": "pre-upload.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 1118,
+      "author": {
+        "id": 1150179
+      },
+      "writtenOn": "2019-07-03T06:54:08Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "1484eee3_f3c9a78f",
+      "revId": "8e404b0cde7367870a12557798e99ce5d99d1a59",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "df10a53c_0c1137de",
         "filename": "pre-upload_unittest.py",
         "patchSetId": 5
@@ -90,6 +168,24 @@
       "revId": "8e404b0cde7367870a12557798e99ce5d99d1a59",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "1b03ef44_0f0bc231",
+        "filename": "pre-upload_unittest.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 770,
+      "author": {
+        "id": 1150179
+      },
+      "writtenOn": "2019-07-03T06:54:08Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "df10a53c_0c1137de",
+      "revId": "8e404b0cde7367870a12557798e99ce5d99d1a59",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }

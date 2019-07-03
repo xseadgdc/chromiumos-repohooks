@@ -1,0 +1,95 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "427f7eec_1b4dbec4",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 5
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2019-07-03T06:32:38Z",
+      "side": 1,
+      "message": "\"Made hooks can\" -\u003e \"Changed hooks to\"",
+      "revId": "8e404b0cde7367870a12557798e99ce5d99d1a59",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "e5bd363c_6f9f0c1c",
+        "filename": "pre-upload.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 1074,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2019-07-03T06:32:38Z",
+      "side": 1,
+      "message": "if we\u0027re going to improve this, it would prob be better written:\n\n (?:-20[0-9]{2})?",
+      "range": {
+        "startLine": 1074,
+        "startChar": 43,
+        "endLine": 1074,
+        "endChar": 53
+      },
+      "revId": "8e404b0cde7367870a12557798e99ce5d99d1a59",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "0847865c_622f7979",
+        "filename": "pre-upload.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 1116,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2019-07-03T06:32:38Z",
+      "side": 1,
+      "message": "parens aren\u0027t needed",
+      "revId": "8e404b0cde7367870a12557798e99ce5d99d1a59",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "1484eee3_f3c9a78f",
+        "filename": "pre-upload.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 1118,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2019-07-03T06:32:38Z",
+      "side": 1,
+      "message": "hoist the str to the top where current_year is assigned ?",
+      "revId": "8e404b0cde7367870a12557798e99ce5d99d1a59",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "df10a53c_0c1137de",
+        "filename": "pre-upload_unittest.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 770,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2019-07-03T06:32:38Z",
+      "side": 1,
+      "message": "only one blank line between class members",
+      "revId": "8e404b0cde7367870a12557798e99ce5d99d1a59",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}

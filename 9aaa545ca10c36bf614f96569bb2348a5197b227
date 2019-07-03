@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "5819d8c4_554ffcb3",
+        "filename": "pre-upload_unittest.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 1082,
+      "author": {
+        "id": 1330845
+      },
+      "writtenOn": "2019-07-03T17:13:40Z",
+      "side": 1,
+      "message": "2 blank lines here",
+      "revId": "9aaa545ca10c36bf614f96569bb2348a5197b227",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a37ba347_41fbb9ae",
+        "filename": "pre-upload_unittest.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 1127,
+      "author": {
+        "id": 1330845
+      },
+      "writtenOn": "2019-07-03T17:13:40Z",
+      "side": 1,
+      "message": "2 blank lines here",
+      "revId": "9aaa545ca10c36bf614f96569bb2348a5197b227",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}

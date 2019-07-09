@@ -453,7 +453,6 @@ def _parse_common_inclusion_options(options):
 
 # Common Hooks
 
-
 def _check_no_long_lines(_project, commit, options=()):
   """Checks there are no lines longer than MAX_LEN in any of the text files."""
   LONG_LINE_OK_PATHS = [
@@ -621,6 +620,45 @@ def _check_change_has_bug_field(project, commit):
              'BUG=None')
       return HookFailure(msg)
 
+def _check_change_no_include_oem(project, commit):
+  """Check that the change does not reference OEMs."""
+  whitelist = {
+      'chromiumos/platform/ec',
+      'project' # Used by unit tests
+  }
+  if project.name not in whitelist:
+    return None
+
+  PSEUDO_HEADERS = [
+      'Reviewed-on',
+      'Reviewed-by',
+      'Signed-off-by',
+      'Commit-Ready',
+      'Tested-by',
+      'Commit-Queue',
+      'Legacy-Commit-Queue',
+  ]
+
+  # Ignore psuedo-headers, which could reasonably contain OEM names
+  # (e.g. foo@oem.corp-partner.google.com)
+  pseudo_header_filter = (
+      lambda line: not any([line.startswith(h) for h in PSEUDO_HEADERS]))
+  commit_message = ' '.join(
+      filter(pseudo_header_filter, _get_commit_desc(commit).splitlines()))
+
+  # Exercise caution when expanding this regex. Adding a name
+  # could indicate a new relationship with a company!
+  OEM_RE = r'\b(?P<oem>(hp|hewlett packard|dell|lenovo|acer|asus|samsung))\b'
+
+  match = re.search(OEM_RE, commit_message, re.IGNORECASE)
+  if match:
+    # If there's a match, warn the user and prompt them.
+    error_msg = ('Changelist description contains the name of an'
+                 ' OEM ("%s").' % match.group('oem').strip())
+    msg = (('\nWarning: %s\nDid you mean to include this (y/N)? ') %
+           error_msg)
+    if raw_input(msg).lower() not in ["yes", "y"]:
+      return HookFailure(error_msg)
 
 def _check_for_uprev(project, commit, project_top=None):
   """Check that we're not missing a revbump of an ebuild in the given commit.
@@ -1628,6 +1666,7 @@ _PATCH_DESCRIPTION_HOOKS = [
     _check_change_has_proper_changeid,
     _check_commit_message_style,
     _check_change_is_contribution,
+    _check_change_no_include_oem
 ]
 
 

@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "1e752e7f_5e3482b8",
+        "filename": "pre-upload.py",
+        "patchSetId": 7
+      },
+      "lineNbr": 640,
+      "author": {
+        "id": 1330845
+      },
+      "writtenOn": "2019-07-09T20:39:40Z",
+      "side": 1,
+      "message": "A few more:\n\n  \"Acked-by\" \"Modified-by\" \"Cc\" \"Suggested-by\" \"Reported-by\"\n\n(often see these in Linux kernel commits, etc)",
+      "revId": "42f24566d495abccc965f0f1a842222002f13e0e",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}

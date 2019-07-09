@@ -2,6 +2,75 @@
   "comments": [
     {
       "key": {
+        "uuid": "16f31793_0dff1936",
+        "filename": "pre-upload.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 627,
+      "author": {
+        "id": 1318707
+      },
+      "writtenOn": "2019-07-09T19:40:30Z",
+      "side": 1,
+      "message": "Change comment to something like \"Used by unit tests\" to make it clear that this wasn\u0027t just a dev testing line that slipped through into the code base",
+      "range": {
+        "startLine": 626,
+        "startChar": 31,
+        "endLine": 627,
+        "endChar": 29
+      },
+      "revId": "89f4676157b12b51cb0efcad62ae7f0ae2a4383b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "61c33c99_7fe55d26",
+        "filename": "pre-upload.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 628,
+      "author": {
+        "id": 1318707
+      },
+      "writtenOn": "2019-07-09T19:40:30Z",
+      "side": 1,
+      "message": "probably makes more sense as a set than as a tuple",
+      "range": {
+        "startLine": 625,
+        "startChar": 2,
+        "endLine": 628,
+        "endChar": 3
+      },
+      "revId": "89f4676157b12b51cb0efcad62ae7f0ae2a4383b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "4494a493_446655d7",
+        "filename": "pre-upload.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 641,
+      "author": {
+        "id": 1318707
+      },
+      "writtenOn": "2019-07-09T19:40:30Z",
+      "side": 1,
+      "message": "PSUEDO should be PSEUDO\n\nAlso, if this approach stays in here (see Jack R\u0027s comment anyway), consider using things like \"starts with\" or \"substring\" rather than regexs whenever possible. The intent tends to be clearer and there\u0027s less room for error.",
+      "range": {
+        "startLine": 641,
+        "startChar": 2,
+        "endLine": 641,
+        "endChar": 18
+      },
+      "revId": "89f4676157b12b51cb0efcad62ae7f0ae2a4383b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "251a77eb_3952dc5a",
         "filename": "pre-upload.py",
         "patchSetId": 3
@@ -18,6 +87,29 @@
         "startChar": 30,
         "endLine": 645,
         "endChar": 31
+      },
+      "revId": "89f4676157b12b51cb0efcad62ae7f0ae2a4383b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "77db81f6_c47b5384",
+        "filename": "pre-upload.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 645,
+      "author": {
+        "id": 1318707
+      },
+      "writtenOn": "2019-07-09T19:40:30Z",
+      "side": 1,
+      "message": "why not \\b?",
+      "range": {
+        "startLine": 645,
+        "startChar": 13,
+        "endLine": 645,
+        "endChar": 19
       },
       "revId": "89f4676157b12b51cb0efcad62ae7f0ae2a4383b",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",

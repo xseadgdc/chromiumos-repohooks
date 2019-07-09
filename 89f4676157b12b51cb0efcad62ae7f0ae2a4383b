@@ -1,0 +1,96 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "251a77eb_3952dc5a",
+        "filename": "pre-upload.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 645,
+      "author": {
+        "id": 1330845
+      },
+      "writtenOn": "2019-07-09T19:35:42Z",
+      "side": 1,
+      "message": "what if this is broken across lines? perhaps \\s* is a better choice",
+      "range": {
+        "startLine": 645,
+        "startChar": 30,
+        "endLine": 645,
+        "endChar": 31
+      },
+      "revId": "89f4676157b12b51cb0efcad62ae7f0ae2a4383b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b30c04de_41aeac36",
+        "filename": "pre-upload.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 650,
+      "author": {
+        "id": 1330845
+      },
+      "writtenOn": "2019-07-09T19:35:42Z",
+      "side": 1,
+      "message": "perhaps a better way to handle this is to remove pseudo-headers from the message first, then search the message for oem names, as the line breaking won\u0027t be a problem then",
+      "range": {
+        "startLine": 646,
+        "startChar": 6,
+        "endLine": 650,
+        "endChar": 14
+      },
+      "revId": "89f4676157b12b51cb0efcad62ae7f0ae2a4383b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "73fdc1cd_d68d0e72",
+        "filename": "pre-upload.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 656,
+      "author": {
+        "id": 1330845
+      },
+      "writtenOn": "2019-07-09T19:35:42Z",
+      "side": 1,
+      "message": "Using a named capture group may make this more readable.",
+      "range": {
+        "startLine": 656,
+        "startChar": 48,
+        "endLine": 656,
+        "endChar": 49
+      },
+      "revId": "89f4676157b12b51cb0efcad62ae7f0ae2a4383b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "5c6f8025_0a17aa6d",
+        "filename": "pre-upload_unittest.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 1219,
+      "author": {
+        "id": 1330845
+      },
+      "writtenOn": "2019-07-09T19:35:42Z",
+      "side": 1,
+      "message": "can you add \u0027Hewlett \\nPackard\\n\\n\\n\u0027 as a test case as well?",
+      "range": {
+        "startLine": 1219,
+        "startChar": 0,
+        "endLine": 1219,
+        "endChar": 55
+      },
+      "revId": "89f4676157b12b51cb0efcad62ae7f0ae2a4383b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}

@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "576c56ed_336acd4c",
+        "filename": "pre-upload.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 645,
+      "author": {
+        "id": 1350839
+      },
+      "writtenOn": "2019-07-09T20:13:31Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "5ffddc57_7b1303bd",
+      "range": {
+        "startLine": 644,
+        "startChar": 0,
+        "endLine": 645,
+        "endChar": 73
+      },
+      "revId": "33430c634edbacc4835b83099aa840b8d8986428",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "8979c3be_99a638a3",
         "filename": "pre-upload.py",
         "patchSetId": 4
@@ -48,6 +72,30 @@
     },
     {
       "key": {
+        "uuid": "58ba9cbe_6afd4d76",
+        "filename": "pre-upload.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 647,
+      "author": {
+        "id": 1350839
+      },
+      "writtenOn": "2019-07-09T20:13:31Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "8979c3be_99a638a3",
+      "range": {
+        "startLine": 647,
+        "startChar": 6,
+        "endLine": 647,
+        "endChar": 34
+      },
+      "revId": "33430c634edbacc4835b83099aa840b8d8986428",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "fa5f2e06_c73b8a23",
         "filename": "pre-upload.py",
         "patchSetId": 4
@@ -59,6 +107,30 @@
       "writtenOn": "2019-07-09T20:10:04Z",
       "side": 1,
       "message": "why the extra group?",
+      "range": {
+        "startLine": 651,
+        "startChar": 15,
+        "endLine": 651,
+        "endChar": 16
+      },
+      "revId": "33430c634edbacc4835b83099aa840b8d8986428",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "2a36e1e9_b536c5db",
+        "filename": "pre-upload.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 651,
+      "author": {
+        "id": 1350839
+      },
+      "writtenOn": "2019-07-09T20:13:31Z",
+      "side": 1,
+      "message": "The alternative is (?P\u003coem\u003ehp|?P\u003coem\u003ehewlett packard|?P\u003coem\u003edell|...)",
+      "parentUuid": "fa5f2e06_c73b8a23",
       "range": {
         "startLine": 651,
         "startChar": 15,

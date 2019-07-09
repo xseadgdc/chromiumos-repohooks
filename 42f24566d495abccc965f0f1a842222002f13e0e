@@ -25,6 +25,57 @@
     },
     {
       "key": {
+        "uuid": "ab6f94e0_adcfa09d",
+        "filename": "pre-upload.py",
+        "patchSetId": 7
+      },
+      "lineNbr": 626,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2019-07-09T23:50:41Z",
+      "side": 1,
+      "message": "if it\u0027s a constant, use uppercase\n\nalso, please never use \"whitelist\" in new code.  use \"allowlist\" or \"permitlist\" or something along those lines.",
+      "revId": "42f24566d495abccc965f0f1a842222002f13e0e",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "52fe0198_aeea73ae",
+        "filename": "pre-upload.py",
+        "patchSetId": 7
+      },
+      "lineNbr": 628,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2019-07-09T23:50:41Z",
+      "side": 1,
+      "message": "please don\u0027t use inline comments\n\nalso period at the end of sentences\n\nalso add a dangling comma on elements",
+      "revId": "42f24566d495abccc965f0f1a842222002f13e0e",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "380e0a0f_5e6c6f28",
+        "filename": "pre-upload.py",
+        "patchSetId": 7
+      },
+      "lineNbr": 633,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2019-07-09T23:50:41Z",
+      "side": 1,
+      "message": "use a tuple instead of a list since it\u0027s immutable",
+      "revId": "42f24566d495abccc965f0f1a842222002f13e0e",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "1e752e7f_5e3482b8",
         "filename": "pre-upload.py",
         "patchSetId": 7
@@ -54,6 +105,108 @@
       "side": 1,
       "message": "also Tested-by: and many others that aren\u0027t even official (once saw Acked-for-chrome-by:), I would even say maybe match on\n\n\\w+(-\\w+)*:",
       "parentUuid": "1e752e7f_5e3482b8",
+      "revId": "42f24566d495abccc965f0f1a842222002f13e0e",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b3ad9839_f628a427",
+        "filename": "pre-upload.py",
+        "patchSetId": 7
+      },
+      "lineNbr": 644,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2019-07-09T23:50:41Z",
+      "side": 1,
+      "message": "period at the end",
+      "revId": "42f24566d495abccc965f0f1a842222002f13e0e",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "34d7fa63_b645bfdf",
+        "filename": "pre-upload.py",
+        "patchSetId": 7
+      },
+      "lineNbr": 646,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2019-07-09T23:50:41Z",
+      "side": 1,
+      "message": "you don\u0027t need the [] as it\u0027s a generator consumed by any()\n\nprefer to use |x| for throwaway iterators",
+      "revId": "42f24566d495abccc965f0f1a842222002f13e0e",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "be27450b_61973a02",
+        "filename": "pre-upload.py",
+        "patchSetId": 7
+      },
+      "lineNbr": 658,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2019-07-09T23:50:41Z",
+      "side": 1,
+      "message": "prefer prefixes on messages\n\n ... OEM: %s\u0027 % ...",
+      "revId": "42f24566d495abccc965f0f1a842222002f13e0e",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "0ef554a0_7db4e1d2",
+        "filename": "pre-upload.py",
+        "patchSetId": 7
+      },
+      "lineNbr": 659,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2019-07-09T23:50:41Z",
+      "side": 1,
+      "message": "inner parens here are not needed",
+      "revId": "42f24566d495abccc965f0f1a842222002f13e0e",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "72c95e75_c09d8ca9",
+        "filename": "pre-upload.py",
+        "patchSetId": 7
+      },
+      "lineNbr": 661,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2019-07-09T23:50:41Z",
+      "side": 1,
+      "message": "hooks should not be interactive.  if the user wants it, they can pass --no-verify after reviewing the output.",
+      "revId": "42f24566d495abccc965f0f1a842222002f13e0e",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "53271a25_ba2165c4",
+        "filename": "pre-upload.py",
+        "patchSetId": 7
+      },
+      "lineNbr": 1671,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2019-07-09T23:50:41Z",
+      "side": 1,
+      "message": "add a dangling comma",
       "revId": "42f24566d495abccc965f0f1a842222002f13e0e",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true

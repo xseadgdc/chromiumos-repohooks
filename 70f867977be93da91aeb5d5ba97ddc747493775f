@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "c2277e4c_743583e5",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 626,
+      "author": {
+        "id": 1330845
+      },
+      "writtenOn": "2019-07-09T16:15:36Z",
+      "side": 1,
+      "message": "can you please enforce word boundaries on the side of the OEM names, for example so that oheahpohea is not caught as an oem name",
+      "range": {
+        "startLine": 626,
+        "startChar": 13,
+        "endLine": 626,
+        "endChar": 53
+      },
+      "revId": "70f867977be93da91aeb5d5ba97ddc747493775f",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "54e099cb_df0cb2b2",
+        "filename": "pre-upload_unittest.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 1212,
+      "author": {
+        "id": 1330845
+      },
+      "writtenOn": "2019-07-09T16:15:36Z",
+      "side": 1,
+      "message": "Can you also add a test that things like oheahpohea are not caught?",
+      "range": {
+        "startLine": 1210,
+        "startChar": 0,
+        "endLine": 1212,
+        "endChar": 39
+      },
+      "revId": "70f867977be93da91aeb5d5ba97ddc747493775f",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}

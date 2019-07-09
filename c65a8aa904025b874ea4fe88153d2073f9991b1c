@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "01477305_bdb753ce",
+        "filename": "pre-upload.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 622,
+      "author": {
+        "id": 1330845
+      },
+      "writtenOn": "2019-07-09T20:27:36Z",
+      "side": 1,
+      "message": "there should be two blank lines between top-level function definitions",
+      "revId": "c65a8aa904025b874ea4fe88153d2073f9991b1c",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "cbc50881_104f497f",
+        "filename": "pre-upload.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 662,
+      "author": {
+        "id": 1330845
+      },
+      "writtenOn": "2019-07-09T20:27:36Z",
+      "side": 1,
+      "message": "same here",
+      "revId": "c65a8aa904025b874ea4fe88153d2073f9991b1c",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}

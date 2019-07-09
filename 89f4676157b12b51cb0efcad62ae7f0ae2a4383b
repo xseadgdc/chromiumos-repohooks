@@ -140,6 +140,30 @@
     },
     {
       "key": {
+        "uuid": "948e674a_a4148aae",
+        "filename": "pre-upload.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 650,
+      "author": {
+        "id": 1311094
+      },
+      "writtenOn": "2019-07-09T20:01:21Z",
+      "side": 1,
+      "message": "how about \n-split lines\n-remove pseudo-headers\n-rejoin lines with spaces\n-search for OEM terms\nthen you don\u0027t have to worry about OEM terms across lines",
+      "parentUuid": "b30c04de_41aeac36",
+      "range": {
+        "startLine": 646,
+        "startChar": 6,
+        "endLine": 650,
+        "endChar": 14
+      },
+      "revId": "89f4676157b12b51cb0efcad62ae7f0ae2a4383b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "73fdc1cd_d68d0e72",
         "filename": "pre-upload.py",
         "patchSetId": 3

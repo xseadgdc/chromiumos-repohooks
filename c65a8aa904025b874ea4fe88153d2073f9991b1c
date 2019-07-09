@@ -33,6 +33,40 @@
       "revId": "c65a8aa904025b874ea4fe88153d2073f9991b1c",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "0b2c0205_961f16de",
+        "filename": "pre-upload_unittest.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 1202,
+      "author": {
+        "id": 1330845
+      },
+      "writtenOn": "2019-07-09T20:29:00Z",
+      "side": 1,
+      "message": "same here",
+      "revId": "c65a8aa904025b874ea4fe88153d2073f9991b1c",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "69a3b6ab_369fe971",
+        "filename": "pre-upload_unittest.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 1249,
+      "author": {
+        "id": 1330845
+      },
+      "writtenOn": "2019-07-09T20:29:00Z",
+      "side": 1,
+      "message": "and here",
+      "revId": "c65a8aa904025b874ea4fe88153d2073f9991b1c",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
     }
   ]
 }

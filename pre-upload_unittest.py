@@ -1200,6 +1200,52 @@ class CheckCommitMessageChangeId(CommitMessageTestCase):
     """Permit s-o-b tags to follow the Change-Id."""
     self.assertMessageAccepted('foo\n\nChange-Id: I1234\nSigned-off-by: Hi\n')
 
+class CheckCommitMessageNoOEM(CommitMessageTestCase):
+  """Tests for _check_change_no_include_oem."""
+
+  @staticmethod
+  def CheckMessage(project, commit):
+    return pre_upload._check_change_no_include_oem(project, commit)
+
+  def testNormal(self):
+    """Accept a commit message w/o reference to an OEM."""
+    self.assertMessageAccepted('foo\n')
+
+  @mock.patch('__builtin__.raw_input')
+  def testHasOEM(self, raw_input_mock):
+    """Catch commit messages referencing OEMs."""
+    raw_input_mock.side_effect = ['N', 'n', '', 'No', 'no', 'n', 'no']
+    self.assertMessageRejected('HP Project\n\n\n')
+    self.assertMessageRejected('Hewlett Packard\n\n\n')
+    self.assertMessageRejected('Hewlett\nPackard\n\n\n')
+    self.assertMessageRejected('Dell Chromebook\n\n\n')
+    self.assertMessageRejected('product@acer.com\n\n\n')
+    self.assertMessageRejected('This is related to Asus\n\n\n')
+    self.assertMessageRejected('lenovo machine\n\n\n')
+    raw_input_mock.side_effect = ['Yes', 'y', 'YeS']
+    self.assertMessageAccepted('Samsung chip (not OEM).')
+    self.assertMessageAccepted('HP')
+    self.assertMessageAccepted('Acer project')
+
+  def testContainsOEM(self):
+    """Check that the check handles word boundaries properly."""
+    self.assertMessageAccepted('oheahpohea')
+    self.assertMessageAccepted('Play an Asus7 guitar chord.\n\n\n')
+
+  @mock.patch('__builtin__.raw_input')
+  def testPseudoHeader(self, raw_input_mock):
+    """Check that the check ignores psuedo headers."""
+    self.assertMessageAccepted(
+        'Harmless project\n'
+        'Reviewed-by: partner@asus.corp-partner.google.com\n'
+        'Tested-by: partner@hp.corp-partner.google.com\n'
+        'Signed-off-by: partner@dell.corp-partner.google.com\n'
+        'Commit-Queue: partner@lenovo.corp-partner.google.com\n'
+        'Legacy-Commit-Queue: partner@acer.corp-partner.google.com\n')
+    raw_input_mock.side_effect = ['N']
+    self.assertMessageRejected(
+        'Asus project\n'
+        'Reviewed-by: partner@asus.corp-partner.google.com')
 
 class CheckCommitMessageStyle(CommitMessageTestCase):
   """Tests for _check_commit_message_style."""

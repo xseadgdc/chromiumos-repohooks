@@ -1200,6 +1200,24 @@ class CheckCommitMessageChangeId(CommitMessageTestCase):
     """Permit s-o-b tags to follow the Change-Id."""
     self.assertMessageAccepted('foo\n\nChange-Id: I1234\nSigned-off-by: Hi\n')
 
+class CheckCommitMessageNoOEM(CommitMessageTestCase):
+  """Tests for _check_change_no_include_oem."""
+
+  @staticmethod
+  def CheckMessage(project, commit):
+    return pre_upload._check_change_no_include_oem(project, commit)
+
+  def testNormal(self):
+    """Accept a commit message w/o reference to an OEM."""
+    self.assertMessageAccepted('foo\n')
+
+  def testHasOEM(self):
+    """Reject commit messages referencing OEMs."""
+    self.assertMessageRejected('HP Project\n\n\n')
+    self.assertMessageRejected('Hewlett Packard\n\n\n')
+    self.assertMessageRejected('Dell Chromebook\n\n\n')
+    self.assertMessageRejected('Acer Product\n\n\n')
+    self.assertMessageRejected('This is related to Asus\n\n\n')
 
 class CheckCommitMessageStyle(CommitMessageTestCase):
   """Tests for _check_commit_message_style."""

@@ -621,6 +621,17 @@ def _check_change_has_bug_field(project, commit):
              'BUG=None')
       return HookFailure(msg)
 
+def _check_change_no_include_oem(_project, commit):
+  """Check that the change does not reference OEMs."""
+  OEM_RE = r'hp|hewlett packard|dell|lenovo|acer|asus'
+  # Samsung not included because they also make chips -- it could
+  # be legit to have their name (e.g. "AVL for Samsung LPDDR3")
+  match = re.search(OEM_RE, _get_commit_desc(commit), re.IGNORECASE)
+  if match:
+    msg = (('Changelist description contains the name of an OEM.\n'
+            'Please remove the "%s" text from the commit message.') %
+           match.group(0))
+    return HookFailure(msg)
 
 def _check_for_uprev(project, commit, project_top=None):
   """Check that we're not missing a revbump of an ebuild in the given commit.
@@ -1628,6 +1639,7 @@ _PATCH_DESCRIPTION_HOOKS = [
     _check_change_has_proper_changeid,
     _check_commit_message_style,
     _check_change_is_contribution,
+    _check_change_no_include_oem
 ]
 
 

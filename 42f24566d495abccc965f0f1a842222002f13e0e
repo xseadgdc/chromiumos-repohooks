@@ -2,6 +2,29 @@
   "comments": [
     {
       "key": {
+        "uuid": "cc9a0d10_c5018d24",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 7
+      },
+      "lineNbr": 12,
+      "author": {
+        "id": 1311094
+      },
+      "writtenOn": "2019-07-09T20:49:27Z",
+      "side": 1,
+      "message": "Make a bug to track peoples\u0027 reactions to this, and so we can in the future expand this to all projects if it\u0027s well-received.",
+      "range": {
+        "startLine": 12,
+        "startChar": 4,
+        "endLine": 12,
+        "endChar": 8
+      },
+      "revId": "42f24566d495abccc965f0f1a842222002f13e0e",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "1e752e7f_5e3482b8",
         "filename": "pre-upload.py",
         "patchSetId": 7
@@ -13,6 +36,29 @@
       "writtenOn": "2019-07-09T20:39:40Z",
       "side": 1,
       "message": "A few more:\n\n  \"Acked-by\" \"Modified-by\" \"Cc\" \"Suggested-by\" \"Reported-by\"\n\n(often see these in Linux kernel commits, etc)",
+      "revId": "42f24566d495abccc965f0f1a842222002f13e0e",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "f0c50bef_68014c9e",
+        "filename": "pre-upload_unittest.py",
+        "patchSetId": 7
+      },
+      "lineNbr": 1219,
+      "author": {
+        "id": 1311094
+      },
+      "writtenOn": "2019-07-09T20:49:27Z",
+      "side": 1,
+      "message": "Just curious why there are three of these?",
+      "range": {
+        "startLine": 1219,
+        "startChar": 42,
+        "endLine": 1219,
+        "endChar": 48
+      },
       "revId": "42f24566d495abccc965f0f1a842222002f13e0e",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true

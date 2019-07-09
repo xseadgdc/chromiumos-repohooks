@@ -140,6 +140,30 @@
       "revId": "33430c634edbacc4835b83099aa840b8d8986428",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "2b944188_f3324622",
+        "filename": "pre-upload.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 651,
+      "author": {
+        "id": 1330845
+      },
+      "writtenOn": "2019-07-09T20:16:55Z",
+      "side": 1,
+      "message": "No?\n\n    \u003e\u003e\u003e re.match(r\u0027\\b(?P\u003cfoo\u003ea|b|c)\\b\u0027, \u0027a\u0027).group(\u0027foo\u0027)\n    \u0027a\u0027\n    \u003e\u003e\u003e re.match(r\u0027\\b(?P\u003cfoo\u003ea|b|c)\\b\u0027, \u0027b\u0027).group(\u0027foo\u0027)\n    \u0027b\u0027\n    \u003e\u003e\u003e re.match(r\u0027\\b(?P\u003cfoo\u003ea|b|c)\\b\u0027, \u0027c\u0027).group(\u0027foo\u0027)\n    \u0027c\u0027",
+      "parentUuid": "2a36e1e9_b536c5db",
+      "range": {
+        "startLine": 651,
+        "startChar": 15,
+        "endLine": 651,
+        "endChar": 16
+      },
+      "revId": "33430c634edbacc4835b83099aa840b8d8986428",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
     }
   ]
 }

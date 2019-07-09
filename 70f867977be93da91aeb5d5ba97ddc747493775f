@@ -25,6 +25,29 @@
     },
     {
       "key": {
+        "uuid": "a4158103_dfc5d505",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 629,
+      "author": {
+        "id": 1311094
+      },
+      "writtenOn": "2019-07-09T16:23:10Z",
+      "side": 1,
+      "message": "Check for these in the content of the CL too, not just the commit description?",
+      "range": {
+        "startLine": 629,
+        "startChar": 28,
+        "endLine": 629,
+        "endChar": 52
+      },
+      "revId": "70f867977be93da91aeb5d5ba97ddc747493775f",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "54e099cb_df0cb2b2",
         "filename": "pre-upload_unittest.py",
         "patchSetId": 2

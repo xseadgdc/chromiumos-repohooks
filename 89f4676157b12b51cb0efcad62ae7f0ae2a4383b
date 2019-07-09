@@ -183,6 +183,23 @@
       "revId": "89f4676157b12b51cb0efcad62ae7f0ae2a4383b",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "ba357404_5bf8f524",
+        "filename": "pre-upload_unittest.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 1228,
+      "author": {
+        "id": 1331721
+      },
+      "writtenOn": "2019-07-09T19:40:58Z",
+      "side": 1,
+      "message": "self.assertMessageAccepted(\u0027Play an Asus7 guitar chord.\\n\\n\\n\u0027)\n/* Should pass because of word boundary matching. */",
+      "revId": "89f4676157b12b51cb0efcad62ae7f0ae2a4383b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
     }
   ]
 }

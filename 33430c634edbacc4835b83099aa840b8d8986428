@@ -164,6 +164,30 @@
       "revId": "33430c634edbacc4835b83099aa840b8d8986428",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "7f052ac2_0ccd55b5",
+        "filename": "pre-upload.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 651,
+      "author": {
+        "id": 1350839
+      },
+      "writtenOn": "2019-07-09T20:26:02Z",
+      "side": 1,
+      "message": "weird, I thought I had tried that. thanks!",
+      "parentUuid": "2b944188_f3324622",
+      "range": {
+        "startLine": 651,
+        "startChar": 15,
+        "endLine": 651,
+        "endChar": 16
+      },
+      "revId": "33430c634edbacc4835b83099aa840b8d8986428",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }

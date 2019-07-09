@@ -22,6 +22,30 @@
       "revId": "5adfc57030c9061a97b7871491e8391435b7d06e",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "d49fddbb_84269723",
+        "filename": "pre-upload.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 582,
+      "author": {
+        "id": 1330845
+      },
+      "writtenOn": "2019-07-09T18:31:45Z",
+      "side": 1,
+      "message": "Please address this comment before submitting",
+      "parentUuid": "edd0d236_a2e31b5e",
+      "range": {
+        "startLine": 582,
+        "startChar": 40,
+        "endLine": 582,
+        "endChar": 41
+      },
+      "revId": "5adfc57030c9061a97b7871491e8391435b7d06e",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
     }
   ]
 }

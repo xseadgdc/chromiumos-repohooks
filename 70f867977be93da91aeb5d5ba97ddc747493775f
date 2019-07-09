@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "90488fb5_273469fc",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 626,
+      "author": {
+        "id": 1350839
+      },
+      "writtenOn": "2019-07-09T19:29:52Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "c2277e4c_743583e5",
+      "range": {
+        "startLine": 626,
+        "startChar": 13,
+        "endLine": 626,
+        "endChar": 53
+      },
+      "revId": "70f867977be93da91aeb5d5ba97ddc747493775f",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "a4158103_dfc5d505",
         "filename": "pre-upload.py",
         "patchSetId": 2
@@ -45,6 +69,30 @@
       "revId": "70f867977be93da91aeb5d5ba97ddc747493775f",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "8a5048b6_ee7687b6",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 629,
+      "author": {
+        "id": 1350839
+      },
+      "writtenOn": "2019-07-09T19:29:52Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a4158103_dfc5d505",
+      "range": {
+        "startLine": 629,
+        "startChar": 28,
+        "endLine": 629,
+        "endChar": 52
+      },
+      "revId": "70f867977be93da91aeb5d5ba97ddc747493775f",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     },
     {
       "key": {

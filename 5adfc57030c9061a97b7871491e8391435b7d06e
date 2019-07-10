@@ -46,6 +46,30 @@
       "revId": "5adfc57030c9061a97b7871491e8391435b7d06e",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "8580aea3_b9a08c12",
+        "filename": "pre-upload.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 582,
+      "author": {
+        "id": 1314845
+      },
+      "writtenOn": "2019-07-10T17:16:17Z",
+      "side": 1,
+      "message": "I\u0027m not sure I understand. Can you give an example string that fails in the unit test?",
+      "parentUuid": "d49fddbb_84269723",
+      "range": {
+        "startLine": 582,
+        "startChar": 40,
+        "endLine": 582,
+        "endChar": 41
+      },
+      "revId": "5adfc57030c9061a97b7871491e8391435b7d06e",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
     }
   ]
 }

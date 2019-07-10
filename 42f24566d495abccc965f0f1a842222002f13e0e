@@ -42,6 +42,24 @@
     },
     {
       "key": {
+        "uuid": "bc335550_5f6f22b9",
+        "filename": "pre-upload.py",
+        "patchSetId": 7
+      },
+      "lineNbr": 626,
+      "author": {
+        "id": 1350839
+      },
+      "writtenOn": "2019-07-10T14:43:23Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "ab6f94e0_adcfa09d",
+      "revId": "42f24566d495abccc965f0f1a842222002f13e0e",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "52fe0198_aeea73ae",
         "filename": "pre-upload.py",
         "patchSetId": 7
@@ -59,6 +77,24 @@
     },
     {
       "key": {
+        "uuid": "311d06cb_6f4c4e39",
+        "filename": "pre-upload.py",
+        "patchSetId": 7
+      },
+      "lineNbr": 628,
+      "author": {
+        "id": 1350839
+      },
+      "writtenOn": "2019-07-10T14:43:23Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "52fe0198_aeea73ae",
+      "revId": "42f24566d495abccc965f0f1a842222002f13e0e",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "380e0a0f_5e6c6f28",
         "filename": "pre-upload.py",
         "patchSetId": 7
@@ -73,6 +109,24 @@
       "revId": "42f24566d495abccc965f0f1a842222002f13e0e",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "85c6ab81_a96c0a9a",
+        "filename": "pre-upload.py",
+        "patchSetId": 7
+      },
+      "lineNbr": 633,
+      "author": {
+        "id": 1350839
+      },
+      "writtenOn": "2019-07-10T14:43:23Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "380e0a0f_5e6c6f28",
+      "revId": "42f24566d495abccc965f0f1a842222002f13e0e",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     },
     {
       "key": {
@@ -111,6 +165,24 @@
     },
     {
       "key": {
+        "uuid": "13c9218e_2e547c0f",
+        "filename": "pre-upload.py",
+        "patchSetId": 7
+      },
+      "lineNbr": 640,
+      "author": {
+        "id": 1350839
+      },
+      "writtenOn": "2019-07-10T14:43:23Z",
+      "side": 1,
+      "message": "Added these. I\u0027ll leave out the regex for now -- if there is a sufficiently common case that keeps getting caught, we can add it.",
+      "parentUuid": "4155e8ef_595adbba",
+      "revId": "42f24566d495abccc965f0f1a842222002f13e0e",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "b3ad9839_f628a427",
         "filename": "pre-upload.py",
         "patchSetId": 7
@@ -125,6 +197,24 @@
       "revId": "42f24566d495abccc965f0f1a842222002f13e0e",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "ebdeb8e7_dd8392f6",
+        "filename": "pre-upload.py",
+        "patchSetId": 7
+      },
+      "lineNbr": 644,
+      "author": {
+        "id": 1350839
+      },
+      "writtenOn": "2019-07-10T14:43:23Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "b3ad9839_f628a427",
+      "revId": "42f24566d495abccc965f0f1a842222002f13e0e",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     },
     {
       "key": {
@@ -145,6 +235,24 @@
     },
     {
       "key": {
+        "uuid": "269a29dc_214dd301",
+        "filename": "pre-upload.py",
+        "patchSetId": 7
+      },
+      "lineNbr": 646,
+      "author": {
+        "id": 1350839
+      },
+      "writtenOn": "2019-07-10T14:43:23Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "34d7fa63_b645bfdf",
+      "revId": "42f24566d495abccc965f0f1a842222002f13e0e",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "be27450b_61973a02",
         "filename": "pre-upload.py",
         "patchSetId": 7
@@ -159,6 +267,24 @@
       "revId": "42f24566d495abccc965f0f1a842222002f13e0e",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "cf5fbf5e_9d8e68e9",
+        "filename": "pre-upload.py",
+        "patchSetId": 7
+      },
+      "lineNbr": 658,
+      "author": {
+        "id": 1350839
+      },
+      "writtenOn": "2019-07-10T14:43:23Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "be27450b_61973a02",
+      "revId": "42f24566d495abccc965f0f1a842222002f13e0e",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     },
     {
       "key": {
@@ -179,6 +305,24 @@
     },
     {
       "key": {
+        "uuid": "f562acc5_4402e62a",
+        "filename": "pre-upload.py",
+        "patchSetId": 7
+      },
+      "lineNbr": 659,
+      "author": {
+        "id": 1350839
+      },
+      "writtenOn": "2019-07-10T14:43:23Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "0ef554a0_7db4e1d2",
+      "revId": "42f24566d495abccc965f0f1a842222002f13e0e",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "72c95e75_c09d8ca9",
         "filename": "pre-upload.py",
         "patchSetId": 7
@@ -190,6 +334,24 @@
       "writtenOn": "2019-07-09T23:50:41Z",
       "side": 1,
       "message": "hooks should not be interactive.  if the user wants it, they can pass --no-verify after reviewing the output.",
+      "revId": "42f24566d495abccc965f0f1a842222002f13e0e",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "6907c191_1bc75dcb",
+        "filename": "pre-upload.py",
+        "patchSetId": 7
+      },
+      "lineNbr": 661,
+      "author": {
+        "id": 1350839
+      },
+      "writtenOn": "2019-07-10T14:43:23Z",
+      "side": 1,
+      "message": "We discussed this in the BLD tech chat, and decided that we would rather have it as a warning (like the unstaged changes warning) than something bypassed with --no-verify. We\u0027re only enabling this for now for chromiumos/platform/ec, which is worked on by a lot of BLD folks, to see if it is annoying.",
+      "parentUuid": "72c95e75_c09d8ca9",
       "revId": "42f24566d495abccc965f0f1a842222002f13e0e",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
@@ -213,6 +375,24 @@
     },
     {
       "key": {
+        "uuid": "829f1618_82366426",
+        "filename": "pre-upload.py",
+        "patchSetId": 7
+      },
+      "lineNbr": 1671,
+      "author": {
+        "id": 1350839
+      },
+      "writtenOn": "2019-07-10T14:43:23Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "53271a25_ba2165c4",
+      "revId": "42f24566d495abccc965f0f1a842222002f13e0e",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "f0c50bef_68014c9e",
         "filename": "pre-upload_unittest.py",
         "patchSetId": 7
@@ -233,6 +413,30 @@
       "revId": "42f24566d495abccc965f0f1a842222002f13e0e",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "690c4231_dea05c21",
+        "filename": "pre-upload_unittest.py",
+        "patchSetId": 7
+      },
+      "lineNbr": 1219,
+      "author": {
+        "id": 1350839
+      },
+      "writtenOn": "2019-07-10T14:43:23Z",
+      "side": 1,
+      "message": "I had copied over the initial tests from another test, which used them. I can simplify.",
+      "parentUuid": "f0c50bef_68014c9e",
+      "range": {
+        "startLine": 1219,
+        "startChar": 42,
+        "endLine": 1219,
+        "endChar": 48
+      },
+      "revId": "42f24566d495abccc965f0f1a842222002f13e0e",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }

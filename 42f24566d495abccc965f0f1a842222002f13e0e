@@ -376,6 +376,24 @@
     },
     {
       "key": {
+        "uuid": "cd7d01fa_e63ee23b",
+        "filename": "pre-upload.py",
+        "patchSetId": 7
+      },
+      "lineNbr": 661,
+      "author": {
+        "id": 1311094
+      },
+      "writtenOn": "2019-07-10T21:34:08Z",
+      "side": 1,
+      "message": "+1 I think keeping this as a hard fail and allowing people to bypass with --no-verify is just fine, I think that\u0027s better than making the hooks inconsistent.",
+      "parentUuid": "eac67b30_aaec31ee",
+      "revId": "42f24566d495abccc965f0f1a842222002f13e0e",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "53271a25_ba2165c4",
         "filename": "pre-upload.py",
         "patchSetId": 7

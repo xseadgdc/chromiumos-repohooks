@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "029a9683_e276ec95",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 8
+      },
+      "lineNbr": 12,
+      "author": {
+        "id": 1311094
+      },
+      "writtenOn": "2019-07-10T21:34:08Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "eeefb6c8_4698cd7d",
+      "range": {
+        "startLine": 12,
+        "startChar": 4,
+        "endLine": 12,
+        "endChar": 8
+      },
+      "revId": "d683d1b1131583b6b54b9dd4480a184bc41d4535",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "c7df343e_4d0e0bf8",
         "filename": "pre-upload.py",
         "patchSetId": 8
@@ -36,6 +60,24 @@
       "writtenOn": "2019-07-10T19:08:23Z",
       "side": 1,
       "message": "these are \"tags\", not \"headers\"",
+      "revId": "d683d1b1131583b6b54b9dd4480a184bc41d4535",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "5b384391_777d5118",
+        "filename": "pre-upload.py",
+        "patchSetId": 8
+      },
+      "lineNbr": 635,
+      "author": {
+        "id": 1311094
+      },
+      "writtenOn": "2019-07-10T21:34:08Z",
+      "side": 1,
+      "message": "+1",
+      "parentUuid": "c7df343e_4d0e0bf8",
       "revId": "d683d1b1131583b6b54b9dd4480a184bc41d4535",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true

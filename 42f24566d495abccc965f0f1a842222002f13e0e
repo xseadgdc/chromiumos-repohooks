@@ -358,6 +358,24 @@
     },
     {
       "key": {
+        "uuid": "eac67b30_aaec31ee",
+        "filename": "pre-upload.py",
+        "patchSetId": 7
+      },
+      "lineNbr": 661,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2019-07-10T19:08:23Z",
+      "side": 1,
+      "message": "we don\u0027t allow any hooks to be interactive currently\n\nyou can write output to stderr and it\u0027ll be shown as a warning",
+      "parentUuid": "6907c191_1bc75dcb",
+      "revId": "42f24566d495abccc965f0f1a842222002f13e0e",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "53271a25_ba2165c4",
         "filename": "pre-upload.py",
         "patchSetId": 7

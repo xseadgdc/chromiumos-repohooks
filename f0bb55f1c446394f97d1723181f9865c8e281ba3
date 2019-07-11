@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "7f7773ad_dfe937bc",
+        "filename": "pre-upload.py",
+        "patchSetId": 10
+      },
+      "lineNbr": 635,
+      "author": {
+        "id": 1350839
+      },
+      "writtenOn": "2019-07-11T19:54:27Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "4f0f8db2_aae0046d",
+      "range": {
+        "startLine": 635,
+        "startChar": 2,
+        "endLine": 635,
+        "endChar": 13
+      },
+      "revId": "f0bb55f1c446394f97d1723181f9865c8e281ba3",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "b5e1d13b_4ef88b3a",
         "filename": "pre-upload.py",
         "patchSetId": 10
@@ -48,6 +72,30 @@
     },
     {
       "key": {
+        "uuid": "e39732d1_345f3c71",
+        "filename": "pre-upload.py",
+        "patchSetId": 10
+      },
+      "lineNbr": 665,
+      "author": {
+        "id": 1350839
+      },
+      "writtenOn": "2019-07-11T19:54:27Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "b5e1d13b_4ef88b3a",
+      "range": {
+        "startLine": 665,
+        "startChar": 15,
+        "endLine": 665,
+        "endChar": 20
+      },
+      "revId": "f0bb55f1c446394f97d1723181f9865c8e281ba3",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "8c26767f_0ee1b920",
         "filename": "pre-upload.py",
         "patchSetId": 10
@@ -59,6 +107,30 @@
       "writtenOn": "2019-07-11T15:59:17Z",
       "side": 1,
       "message": "something is funky here... the args to re.sub are pattern, replacement, string. it does not make sense to have regex syntax in the replacement beyond group backreferences, right?",
+      "range": {
+        "startLine": 671,
+        "startChar": 24,
+        "endLine": 671,
+        "endChar": 45
+      },
+      "revId": "f0bb55f1c446394f97d1723181f9865c8e281ba3",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "eaf54b0f_c91d0f84",
+        "filename": "pre-upload.py",
+        "patchSetId": 10
+      },
+      "lineNbr": 671,
+      "author": {
+        "id": 1350839
+      },
+      "writtenOn": "2019-07-11T19:54:27Z",
+      "side": 1,
+      "message": "you\u0027re right that it\u0027s funky, but I\u0027m not sure that it\u0027s wrong. I\u0027m constructing a small regex pattern for each name. The pattern parameter is used as a regex in the re.sub call. It matches multiple spaces. The second regex literal (the replacement) gets dropped in wherever the first regex matches. It doesn\u0027t necessarily need to be a regex literal (any string will do) -- I just include the \u0027r\u0027 prefix so that the charsets (\\s) are highlighted properly in my editor.\n\nEx: \"Hewlett Packard\" --\u003e the \" \" matches \"\\s+\" and is replaced with \"(\\s*|[-_])\" --\u003e \"Hewlett(\\s*|[-_])Packard\". \nThen in the next line, I OR together all these small regexes to create the large one.\n\nSemi-related, I realized I can drop the parens, so slight difference in the next PS.",
+      "parentUuid": "8c26767f_0ee1b920",
       "range": {
         "startLine": 671,
         "startChar": 24,

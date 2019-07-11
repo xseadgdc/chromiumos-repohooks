@@ -144,6 +144,30 @@
     },
     {
       "key": {
+        "uuid": "9ead1836_b5c69167",
+        "filename": "pre-upload.py",
+        "patchSetId": 10
+      },
+      "lineNbr": 665,
+      "author": {
+        "id": 1330845
+      },
+      "writtenOn": "2019-07-11T21:37:04Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "b433bd82_d5783719",
+      "range": {
+        "startLine": 665,
+        "startChar": 15,
+        "endLine": 665,
+        "endChar": 20
+      },
+      "revId": "f0bb55f1c446394f97d1723181f9865c8e281ba3",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "8c26767f_0ee1b920",
         "filename": "pre-upload.py",
         "patchSetId": 10
@@ -203,6 +227,30 @@
       "side": 1,
       "message": "Alternatively just split \"hewlett packard\" into \"hewlett\" and \"packard\" and then don\u0027t worry about this. Not as complete but it should work?",
       "parentUuid": "eaf54b0f_c91d0f84",
+      "range": {
+        "startLine": 671,
+        "startChar": 24,
+        "endLine": 671,
+        "endChar": 45
+      },
+      "revId": "f0bb55f1c446394f97d1723181f9865c8e281ba3",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "e4c98361_45cd5edf",
+        "filename": "pre-upload.py",
+        "patchSetId": 10
+      },
+      "lineNbr": 671,
+      "author": {
+        "id": 1330845
+      },
+      "writtenOn": "2019-07-11T21:37:04Z",
+      "side": 1,
+      "message": "I see here... you are trying to edit the regular expression in it\u0027s textual format... :O\n\nIt would be much better to instead do the replacement of [\\s_-]+ with a single space (\u0027 \u0027), then the existing expressions work out. Much cleaner, imo",
+      "parentUuid": "6b6fe88e_677da288",
       "range": {
         "startLine": 671,
         "startChar": 24,

@@ -96,6 +96,30 @@
     },
     {
       "key": {
+        "uuid": "0179bad4_5094f69d",
+        "filename": "pre-upload.py",
+        "patchSetId": 10
+      },
+      "lineNbr": 665,
+      "author": {
+        "id": 1311094
+      },
+      "writtenOn": "2019-07-11T20:23:16Z",
+      "side": 1,
+      "message": "Nothing changed in the new PS?",
+      "parentUuid": "e39732d1_345f3c71",
+      "range": {
+        "startLine": 665,
+        "startChar": 15,
+        "endLine": 665,
+        "endChar": 20
+      },
+      "revId": "f0bb55f1c446394f97d1723181f9865c8e281ba3",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "8c26767f_0ee1b920",
         "filename": "pre-upload.py",
         "patchSetId": 10
@@ -131,6 +155,30 @@
       "side": 1,
       "message": "you\u0027re right that it\u0027s funky, but I\u0027m not sure that it\u0027s wrong. I\u0027m constructing a small regex pattern for each name. The pattern parameter is used as a regex in the re.sub call. It matches multiple spaces. The second regex literal (the replacement) gets dropped in wherever the first regex matches. It doesn\u0027t necessarily need to be a regex literal (any string will do) -- I just include the \u0027r\u0027 prefix so that the charsets (\\s) are highlighted properly in my editor.\n\nEx: \"Hewlett Packard\" --\u003e the \" \" matches \"\\s+\" and is replaced with \"(\\s*|[-_])\" --\u003e \"Hewlett(\\s*|[-_])Packard\". \nThen in the next line, I OR together all these small regexes to create the large one.\n\nSemi-related, I realized I can drop the parens, so slight difference in the next PS.",
       "parentUuid": "8c26767f_0ee1b920",
+      "range": {
+        "startLine": 671,
+        "startChar": 24,
+        "endLine": 671,
+        "endChar": 45
+      },
+      "revId": "f0bb55f1c446394f97d1723181f9865c8e281ba3",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "6b6fe88e_677da288",
+        "filename": "pre-upload.py",
+        "patchSetId": 10
+      },
+      "lineNbr": 671,
+      "author": {
+        "id": 1311094
+      },
+      "writtenOn": "2019-07-11T20:23:16Z",
+      "side": 1,
+      "message": "Alternatively just split \"hewlett packard\" into \"hewlett\" and \"packard\" and then don\u0027t worry about this. Not as complete but it should work?",
+      "parentUuid": "eaf54b0f_c91d0f84",
       "range": {
         "startLine": 671,
         "startChar": 24,

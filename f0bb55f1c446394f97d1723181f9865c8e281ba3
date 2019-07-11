@@ -2,6 +2,29 @@
   "comments": [
     {
       "key": {
+        "uuid": "4f0f8db2_aae0046d",
+        "filename": "pre-upload.py",
+        "patchSetId": 10
+      },
+      "lineNbr": 635,
+      "author": {
+        "id": 1311094
+      },
+      "writtenOn": "2019-07-11T16:07:33Z",
+      "side": 1,
+      "message": "shoot, should have been more clear, these are just \"tags\" not \"pseudo tags\"",
+      "range": {
+        "startLine": 635,
+        "startChar": 2,
+        "endLine": 635,
+        "endChar": 13
+      },
+      "revId": "f0bb55f1c446394f97d1723181f9865c8e281ba3",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "b5e1d13b_4ef88b3a",
         "filename": "pre-upload.py",
         "patchSetId": 10

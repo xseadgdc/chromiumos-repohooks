@@ -260,6 +260,30 @@
       "revId": "f0bb55f1c446394f97d1723181f9865c8e281ba3",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "9537ef40_805cd4e0",
+        "filename": "pre-upload.py",
+        "patchSetId": 10
+      },
+      "lineNbr": 671,
+      "author": {
+        "id": 1350839
+      },
+      "writtenOn": "2019-07-11T22:26:42Z",
+      "side": 1,
+      "message": "I see what you mean, but I\u0027m a bit reluctant to modify the contents of the commit message before checking them. What if in the future we wanted to filter \"oem_name\"? We would end up replacing any instance of \"oem_name\" in the commit message with \"oem name\" before trying to match on \"oem_name\". I feel like the current approach, though more cluttered, is a bit more flexible because we are simply expanding the range of the regex, rather than modifying the text itself.",
+      "parentUuid": "e4c98361_45cd5edf",
+      "range": {
+        "startLine": 671,
+        "startChar": 24,
+        "endLine": 671,
+        "endChar": 45
+      },
+      "revId": "f0bb55f1c446394f97d1723181f9865c8e281ba3",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
     }
   ]
 }

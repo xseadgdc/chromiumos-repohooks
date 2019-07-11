@@ -308,6 +308,30 @@
       "revId": "f0bb55f1c446394f97d1723181f9865c8e281ba3",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b462cc0d_391955ec",
+        "filename": "pre-upload.py",
+        "patchSetId": 10
+      },
+      "lineNbr": 671,
+      "author": {
+        "id": 1350839
+      },
+      "writtenOn": "2019-07-11T22:47:00Z",
+      "side": 1,
+      "message": "point taken. Made the change!",
+      "parentUuid": "cbe4aaf3_c6ed78ee",
+      "range": {
+        "startLine": 671,
+        "startChar": 24,
+        "endLine": 671,
+        "endChar": 45
+      },
+      "revId": "f0bb55f1c446394f97d1723181f9865c8e281ba3",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }

@@ -284,6 +284,30 @@
       "revId": "f0bb55f1c446394f97d1723181f9865c8e281ba3",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "cbe4aaf3_c6ed78ee",
+        "filename": "pre-upload.py",
+        "patchSetId": 10
+      },
+      "lineNbr": 671,
+      "author": {
+        "id": 1330845
+      },
+      "writtenOn": "2019-07-11T22:33:35Z",
+      "side": 1,
+      "message": "Replacing all spaces and _, - with just a single space is no less sinful than doing case-insensitive matching. if we had an OEM named ACME-company, I think it\u0027s perfectly reasonable to nag about someone writing \"acme company\".\n\nMy 2c. Much better than editing the expression itself.",
+      "parentUuid": "9537ef40_805cd4e0",
+      "range": {
+        "startLine": 671,
+        "startChar": 24,
+        "endLine": 671,
+        "endChar": 45
+      },
+      "revId": "f0bb55f1c446394f97d1723181f9865c8e281ba3",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
     }
   ]
 }

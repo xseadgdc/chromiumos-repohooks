@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "b5e1d13b_4ef88b3a",
+        "filename": "pre-upload.py",
+        "patchSetId": 10
+      },
+      "lineNbr": 665,
+      "author": {
+        "id": 1330845
+      },
+      "writtenOn": "2019-07-11T15:59:17Z",
+      "side": 1,
+      "message": "careful, this creates a group in the regular expression below. it\u0027s probably safe to just not include this (as pegatron already matches). but you should also use re.escape when generating the expression for name_re",
+      "range": {
+        "startLine": 665,
+        "startChar": 15,
+        "endLine": 665,
+        "endChar": 20
+      },
+      "revId": "f0bb55f1c446394f97d1723181f9865c8e281ba3",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "8c26767f_0ee1b920",
+        "filename": "pre-upload.py",
+        "patchSetId": 10
+      },
+      "lineNbr": 671,
+      "author": {
+        "id": 1330845
+      },
+      "writtenOn": "2019-07-11T15:59:17Z",
+      "side": 1,
+      "message": "something is funky here... the args to re.sub are pattern, replacement, string. it does not make sense to have regex syntax in the replacement beyond group backreferences, right?",
+      "range": {
+        "startLine": 671,
+        "startChar": 24,
+        "endLine": 671,
+        "endChar": 45
+      },
+      "revId": "f0bb55f1c446394f97d1723181f9865c8e281ba3",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}

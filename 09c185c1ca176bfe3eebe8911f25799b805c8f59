@@ -69,6 +69,30 @@
       "revId": "09c185c1ca176bfe3eebe8911f25799b805c8f59",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "c908ef51_f6c387f4",
+        "filename": "pre-upload.py",
+        "patchSetId": 8
+      },
+      "lineNbr": 592,
+      "author": {
+        "id": 1314845
+      },
+      "writtenOn": "2019-07-12T22:42:41Z",
+      "side": 1,
+      "message": "I think it\u0027s only returning new lines?\n\nhttps://chromium.googlesource.com/chromiumos/repohooks/+/refs/heads/master/pre-upload.py#278",
+      "parentUuid": "ad06a643_1a36863b",
+      "range": {
+        "startLine": 592,
+        "startChar": 26,
+        "endLine": 592,
+        "endChar": 40
+      },
+      "revId": "09c185c1ca176bfe3eebe8911f25799b805c8f59",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
     }
   ]
 }

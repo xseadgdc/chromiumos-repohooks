@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "f6530fce_4875558f",
+        "filename": "pre-upload.py",
+        "patchSetId": 8
+      },
+      "lineNbr": 583,
+      "author": {
+        "id": 1128435
+      },
+      "writtenOn": "2019-07-12T21:31:19Z",
+      "side": 1,
+      "message": "nits python style:\nINCORRECT_BUG_FORMAT_RE \u003d (\n   ...)\n\nhttp://google.github.io/styleguide/pyguide.html#32-line-length",
+      "range": {
+        "startLine": 582,
+        "startChar": 28,
+        "endLine": 583,
+        "endChar": 59
+      },
+      "revId": "09c185c1ca176bfe3eebe8911f25799b805c8f59",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "ad06a643_1a36863b",
+        "filename": "pre-upload.py",
+        "patchSetId": 8
+      },
+      "lineNbr": 592,
+      "author": {
+        "id": 1128435
+      },
+      "writtenOn": "2019-07-12T21:31:19Z",
+      "side": 1,
+      "message": "Wouldn\u0027t this fails a change that remove a code comment with \"chrome-os-partner:1234\" in it?\n\nI think you may want to make sure that this only catch new code introduced",
+      "range": {
+        "startLine": 592,
+        "startChar": 26,
+        "endLine": 592,
+        "endChar": 40
+      },
+      "revId": "09c185c1ca176bfe3eebe8911f25799b805c8f59",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}

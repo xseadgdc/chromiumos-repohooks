@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "3da6df5d_90f1b6d7",
+        "filename": "pre-upload.py",
+        "patchSetId": 8
+      },
+      "lineNbr": 583,
+      "author": {
+        "id": 1314845
+      },
+      "writtenOn": "2019-07-12T22:38:29Z",
+      "side": 1,
+      "message": "Done. Should the variable also be lower case?\nhttp://google.github.io/styleguide/pyguide.html#3162-naming-convention\n\nPEP-8 in my editor (go/clion-for-chromeos#integrated-pep-8) is complaining and I think that\u0027s what the google style guide says above, but that\u0027s not how any other methods are written in the file.",
+      "parentUuid": "f6530fce_4875558f",
+      "range": {
+        "startLine": 582,
+        "startChar": 28,
+        "endLine": 583,
+        "endChar": 59
+      },
+      "revId": "09c185c1ca176bfe3eebe8911f25799b805c8f59",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "ad06a643_1a36863b",
         "filename": "pre-upload.py",
         "patchSetId": 8

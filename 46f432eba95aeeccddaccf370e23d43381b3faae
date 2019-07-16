@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "17506ff0_9aedaf96",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 9
+      },
+      "lineNbr": 20,
+      "author": {
+        "id": 1106949
+      },
+      "writtenOn": "2019-07-16T21:57:54Z",
+      "side": 1,
+      "message": "It doesn\u0027t look this has been discussed (as suggested by Mike):\n\n\u003e this needs public discussion as you\u0027re changing an extremely\n\u003e common workflow for all developers.  please start a thread on \n\u003e chromium-os-dev@.\n\nMike, who do you think should be pinged?",
+      "range": {
+        "startLine": 19,
+        "startChar": 0,
+        "endLine": 20,
+        "endChar": 82
+      },
+      "revId": "46f432eba95aeeccddaccf370e23d43381b3faae",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}

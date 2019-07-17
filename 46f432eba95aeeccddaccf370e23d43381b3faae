@@ -22,6 +22,30 @@
       "revId": "46f432eba95aeeccddaccf370e23d43381b3faae",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "5ecc1e4a_4a308eee",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 9
+      },
+      "lineNbr": 20,
+      "author": {
+        "id": 1314845
+      },
+      "writtenOn": "2019-07-17T00:31:04Z",
+      "side": 1,
+      "message": "I sent out an RFC on chatty-eng and chromium-os-dev about two and a half weeks ago. There was no response, so that seemed like a long enough time to wait for objections.\n\nNote that right now this will only apply to the EC repos due to the filter in this CL: https://crrev.com/c/1682407/9/pre-upload.py#1677",
+      "parentUuid": "17506ff0_9aedaf96",
+      "range": {
+        "startLine": 19,
+        "startChar": 0,
+        "endLine": 20,
+        "endChar": 82
+      },
+      "revId": "46f432eba95aeeccddaccf370e23d43381b3faae",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
     }
   ]
 }

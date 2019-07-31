@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "ebcd8c10_5076343f",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 667,
+      "author": {
+        "id": 1350839
+      },
+      "writtenOn": "2019-07-31T19:21:38Z",
+      "side": 1,
+      "message": "To keep case-insensitivity, we could add a line after the TAGS definition along the lines of\nTAGS \u003d {x.lower() for x in TAGS}\nand then in this line, we can say x.split(\u0027:\u0027, 1)[0].lower()\n\nI think it would be nice to keep case-insensitivity because the capitalization of the tags is fairly inconsistent (e.g. Reviewed-on vs. Commit-Ready)",
+      "revId": "8f5d64443f9b647f35b5d9a5f847b68b84471411",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}

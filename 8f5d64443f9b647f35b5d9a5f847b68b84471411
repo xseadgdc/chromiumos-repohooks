@@ -16,6 +16,24 @@
       "revId": "8f5d64443f9b647f35b5d9a5f847b68b84471411",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "74e7bce0_2fb45d69",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 667,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2019-07-31T19:30:20Z",
+      "side": 1,
+      "message": "i\u0027d rather enforce consistency when there\u0027s no reason for them to diverge.  if you want to add another hook to check for case mismatch, i\u0027m amenable to that.",
+      "parentUuid": "ebcd8c10_5076343f",
+      "revId": "8f5d64443f9b647f35b5d9a5f847b68b84471411",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
     }
   ]
 }

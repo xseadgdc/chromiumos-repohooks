@@ -34,6 +34,24 @@
       "revId": "8f5d64443f9b647f35b5d9a5f847b68b84471411",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "670bfad8_c125654c",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 667,
+      "author": {
+        "id": 1350839
+      },
+      "writtenOn": "2019-07-31T19:32:13Z",
+      "side": 1,
+      "message": "ah, yeah. I had it backwards. Case-sensitivity decreases the number of lines that this hook ignores. SGTM",
+      "parentUuid": "74e7bce0_2fb45d69",
+      "revId": "8f5d64443f9b647f35b5d9a5f847b68b84471411",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }

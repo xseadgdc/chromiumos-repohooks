@@ -1,0 +1,106 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "f6d7402e_679fb3e2",
+        "filename": "pre-upload_unittest.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 1634,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2019-08-16T23:01:11Z",
+      "side": 1,
+      "message": "\"Bad\" and period at the end of sentences",
+      "revId": "f845a9095c2e9485275a4dd599eeb89b9e1e48fd",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "2a1aeafa_27159a11",
+        "filename": "pre-upload_unittest.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 1635,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2019-08-16T23:01:11Z",
+      "side": 1,
+      "message": "parens aren\u0027t needed here\n\ncomes up below too",
+      "revId": "f845a9095c2e9485275a4dd599eeb89b9e1e48fd",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "5bf97d8f_39e1e06b",
+        "filename": "pre-upload_unittest.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 1637,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2019-08-16T23:01:11Z",
+      "side": 1,
+      "message": "you want assertIsNotNone to assert that some failures are returned",
+      "revId": "f845a9095c2e9485275a4dd599eeb89b9e1e48fd",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "df40f3fd_2049512b",
+        "filename": "pre-upload_unittest.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 1642,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2019-08-16T23:01:11Z",
+      "side": 1,
+      "message": "this line doesn\u0027t need wrapping",
+      "revId": "f845a9095c2e9485275a4dd599eeb89b9e1e48fd",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "ba4061e1_1ca4114b",
+        "filename": "pre-upload_unittest.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 1648,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2019-08-16T23:01:11Z",
+      "side": 1,
+      "message": "you want assertIsNone to assert that no failures are returned\n\ncomes up below too",
+      "revId": "f845a9095c2e9485275a4dd599eeb89b9e1e48fd",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "81bb76d5_794410bd",
+        "filename": "pre-upload_unittest.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 1656,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2019-08-16T23:01:11Z",
+      "side": 1,
+      "message": "two blank lines",
+      "revId": "f845a9095c2e9485275a4dd599eeb89b9e1e48fd",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}

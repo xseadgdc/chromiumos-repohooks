@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "735ccf58_274b1b85",
+        "filename": "test.rs",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2019-08-17T01:37:21Z",
+      "side": 1,
+      "message": "don\u0027t need this file ?",
+      "revId": "79e5a0c9d3a4e45533e251b97cebf4e8600af176",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}

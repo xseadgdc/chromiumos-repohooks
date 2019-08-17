@@ -45,6 +45,7 @@ from chromite.lib import constants
 from chromite.lib import cros_build_lib
 from chromite.lib import git
 from chromite.lib import osutils
+from chromite.lib import parallel
 from chromite.lib import patch
 from chromite.licensing import licenses_lib
 
@@ -1918,23 +1919,41 @@ def _run_project_hooks(project_name, proj_dir=None,
   hooks = _get_project_hooks(project.name, presubmit)
   error_found = False
   commit_count = len(commit_list)
+  hook_count = len(hooks)
   for i, commit in enumerate(commit_list):
     error_list = []
-    for hook in hooks:
-      output = ('PRESUBMIT.cfg: [%i/%i]: %s: Running %s' %
-                (i + 1, commit_count, commit, hook.__name__))
+
+    if True:
+      output = ('PRESUBMIT.cfg: [%i/%i]: %s: Running %i hooks' %
+                (i + 1, commit_count, commit, hook_count))
       print(output, end='\r')
       sys.stdout.flush()
-      hook_error = hook(project, commit)
-      print(' ' * len(output), end='\r')
-      sys.stdout.flush()
-      if hook_error:
-        if isinstance(hook_error, list):
-          error_list.extend(hook_error)
-        else:
-          error_list.append(hook_error)
-        error_found = True
+      hook_funcs = [functools.partial(x, project, commit) for x in hooks]
+      for hook_error in parallel.RunParallelSteps(
+          hook_funcs, return_values=True):
+        if hook_error:
+          if isinstance(hook_error, list):
+            error_list.extend(hook_error)
+          else:
+            error_list.append(hook_error)
+
+    else:
+      for j, hook in enumerate(hooks):
+        output = ('PRESUBMIT.cfg: [%i/%i]: %s: Running [%i/%i] %s' %
+                  (i + 1, commit_count, commit, j, hook_count, hook.__name__))
+        print(output, end='\r')
+        sys.stdout.flush()
+        hook_error = hook(project, commit)
+        print(' ' * len(output), end='\r')
+        sys.stdout.flush()
+        if hook_error:
+          if isinstance(hook_error, list):
+            error_list.extend(hook_error)
+          else:
+            error_list.append(hook_error)
+
     if error_list:
+      error_found = True
       PrintErrorsForCommit(project.name, commit, _get_commit_desc(commit),
                            error_list)
 

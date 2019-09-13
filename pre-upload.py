@@ -1,4 +1,4 @@
-#!/usr/bin/env python2
+#!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 # Copyright (c) 2012 The Chromium OS Authors. All rights reserved.
 # Use of this source code is governed by a BSD-style license that can be
@@ -1622,6 +1622,8 @@ def _run_project_hook_script(script, project, commit):
                                          input=os.devnull,
                                          redirect_stdout=True,
                                          combine_stdout_stderr=True,
+                                         encoding='utf-8',
+                                         errors='replace',
                                          error_code_ok=True)
   if cmd_result.returncode:
     stdout = cmd_result.output

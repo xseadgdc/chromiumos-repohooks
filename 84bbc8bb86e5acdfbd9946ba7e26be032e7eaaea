@@ -16,6 +16,24 @@
       "revId": "84bbc8bb86e5acdfbd9946ba7e26be032e7eaaea",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "0dc8f590_66783ec3",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 42,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2019-09-19T16:44:54Z",
+      "side": 1,
+      "message": "we\u0027ve been treating these blocks as somewhat independent because they have large comments attached \u0026 they\u0027re in module scope\n\ni guess we could push the comments under the if statements so it\u0027d be clearer that the two chunks are together.  or we could create a function to get isolated scope and then execute it directly.",
+      "parentUuid": "04731a01_f72c57e6",
+      "revId": "84bbc8bb86e5acdfbd9946ba7e26be032e7eaaea",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
     }
   ]
 }

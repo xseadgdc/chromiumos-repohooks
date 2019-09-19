@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "8d810a90_75adca2d",
+        "filename": "pre-upload_unittest.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 703,
+      "author": {
+        "id": 1327553
+      },
+      "writtenOn": "2019-09-19T16:42:40Z",
+      "side": 1,
+      "message": "Should we have a test of high-bit characters? for example: ⅔",
+      "revId": "aa77b0b4715741464f5ac11fc4305d400cb0a54f",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}

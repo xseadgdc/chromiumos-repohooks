@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "04731a01_f72c57e6",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 42,
+      "author": {
+        "id": 1327553
+      },
+      "writtenOn": "2019-09-19T16:35:53Z",
+      "side": 1,
+      "message": "nit: should be \u0027elif\u0027",
+      "revId": "84bbc8bb86e5acdfbd9946ba7e26be032e7eaaea",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}

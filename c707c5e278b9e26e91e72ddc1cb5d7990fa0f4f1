@@ -16,6 +16,24 @@
       "revId": "c707c5e278b9e26e91e72ddc1cb5d7990fa0f4f1",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "5980a0f8_e4442ed1",
+        "filename": "pre-upload_unittest.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 16,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2019-09-19T16:36:54Z",
+      "side": 1,
+      "message": "mock is a 3rd party import.  errors is a local import.  PEP8 says they should be kept separate:\nhttps://www.python.org/dev/peps/pep-0008/#imports\n\nsince errors only exists in this directory, it is fully qualified :).\nhttps://chromium.googlesource.com/chromiumos/repohooks/+/master/errors.py",
+      "parentUuid": "2644f8c7_871f0093",
+      "revId": "c707c5e278b9e26e91e72ddc1cb5d7990fa0f4f1",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }

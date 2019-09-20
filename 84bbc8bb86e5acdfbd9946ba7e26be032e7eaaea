@@ -34,6 +34,24 @@
       "revId": "84bbc8bb86e5acdfbd9946ba7e26be032e7eaaea",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "3d5ae846_e3f11949",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 42,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2019-09-20T18:06:49Z",
+      "side": 1,
+      "message": "crrev.com/c/1816124 handles this now",
+      "parentUuid": "0dc8f590_66783ec3",
+      "revId": "84bbc8bb86e5acdfbd9946ba7e26be032e7eaaea",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }

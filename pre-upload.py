@@ -1038,7 +1038,8 @@ def _check_ebuild_virtual_pv(project, commit):
   is_board = lambda x: x.startswith('overlay-')
   is_baseboard = lambda x: x.startswith('baseboard-')
   is_chipset = lambda x: x.startswith('chipset-')
-  is_project = lambda x: x.startswith('project-')
+  is_project = lambda x: (x.startswith('project-') or
+                          x == 'chromeos-partner-overlay')
   is_private = lambda x: x.endswith('-private')
 
   is_special_overlay = lambda x: (is_board(x) or is_chipset(x) or
@@ -1351,7 +1352,7 @@ def _check_layout_conf(_project, commit):
     # Require people to set specific values all the time.
     settings = (
         # TODO: Enable this for everyone.  http://crbug.com/408038
-        #('fast caching', 'cache-format = md5-dict'),
+        # ('fast caching', 'cache-format = md5-dict'),
         ('fast manifests', 'thin-manifests = true'),
         ('extra features', 'profile-formats = portage-2 profile-default-eapi'),
         ('newer eapi', 'profile_eapi_when_unspecified = 5-progress'),

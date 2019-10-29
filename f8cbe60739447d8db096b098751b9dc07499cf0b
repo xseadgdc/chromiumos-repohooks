@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "a5be83dd_f82e7702",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 1354,
+      "author": {
+        "id": 1118346
+      },
+      "writtenOn": "2019-10-29T03:45:13Z",
+      "side": 1,
+      "message": "Fixed a lint error.",
+      "range": {
+        "startLine": 1354,
+        "startChar": 8,
+        "endLine": 1354,
+        "endChar": 16
+      },
+      "revId": "f8cbe60739447d8db096b098751b9dc07499cf0b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "274fd52e_9e12b6b2",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1349310
+      },
+      "writtenOn": "2019-11-06T22:47:01Z",
+      "side": 1,
+      "message": "Nit: typo, change \u0027theme\u0027 to \u0027them\u0027",
+      "revId": "27418f4116d6e74f91e5e38a25ab12bdc9fbf6cb",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}

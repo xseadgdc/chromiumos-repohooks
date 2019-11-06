@@ -16,6 +16,24 @@
       "revId": "83deb2acca5ab1f54b8a517e7edf9fde1260acc8",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "6037fdaf_50c4e167",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 434,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2019-11-06T23:04:35Z",
+      "side": 1,
+      "message": "%B is the same as %s/%b in that regard afaik.  this shouldn\u0027t change that behavior.",
+      "parentUuid": "fcab9c45_ff92db8f",
+      "revId": "83deb2acca5ab1f54b8a517e7edf9fde1260acc8",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
     }
   ]
 }

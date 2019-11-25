@@ -22,6 +22,30 @@
       "revId": "a42c0ebe5c0a05f5c2a339af3ca521dcd4f10cc7",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "fd409258_2a75e538",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 647,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2019-11-25T18:47:05Z",
+      "side": 1,
+      "message": "force of habit / muscle memory",
+      "parentUuid": "2edc8d43_5b7dbd82",
+      "range": {
+        "startLine": 645,
+        "startChar": 0,
+        "endLine": 647,
+        "endChar": 27
+      },
+      "revId": "a42c0ebe5c0a05f5c2a339af3ca521dcd4f10cc7",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }

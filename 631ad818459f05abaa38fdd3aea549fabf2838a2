@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "386dcc29_4acde7c2",
+        "filename": "checkpatch.pl",
+        "patchSetId": 1
+      },
+      "lineNbr": 3045,
+      "author": {
+        "id": 1112825
+      },
+      "writtenOn": "2019-12-10T21:11:02Z",
+      "side": 1,
+      "message": "Actually this solves the issue for 5.4, but it now will cause spam for older kernels 😞\n\nIt\u0027s probably not a super-common situation since new platforms will use 5.4, but it can still be annoying. Shouldn\u0027t be too much work to support both. I\u0027ll do that in a separate patch to make the CrOS changes easier to track.",
+      "revId": "631ad818459f05abaa38fdd3aea549fabf2838a2",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}

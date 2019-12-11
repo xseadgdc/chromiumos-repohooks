@@ -97,6 +97,9 @@ COMMON_EXCLUDED_PATHS = [
 
 LICENSE_EXCLUDED_PATHS = [
     r'^(.*/)?OWNERS$',
+
+    # Ignore generated chromeos-config C files.
+    r'.*/chromeos-config-bsp-.*/files/generated/.*\.[ch]$'
 ]
 
 _CONFIG_FILE = 'PRESUBMIT.cfg'

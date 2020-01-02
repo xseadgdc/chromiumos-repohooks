@@ -1132,6 +1132,13 @@ class CheckCommitMessageBug(CommitMessageTestCase):
     """Reject bug lines that are not BUG."""
     self.assertMessageRejected('\nbug=none\n')
 
+  def testNotAfterTest(self):
+    """Reject any TEST line before any BUG line."""
+    self.assertMessageRejected(
+        '\nTEST=i did not do it\nBUG=None\n', self.CROS_PROJECT)
+    self.assertMessageRejected(
+        '\nTEST=i did not do it\nBug:none\n', self.AOSP_PROJECT)
+
 
 class CheckCommitMessageCqDepend(CommitMessageTestCase):
   """Tests for _check_change_has_valid_cq_depend."""

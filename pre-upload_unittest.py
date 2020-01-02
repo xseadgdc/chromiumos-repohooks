@@ -1190,6 +1190,11 @@ class CheckCommitMessageTest(CommitMessageTestCase):
     """Reject bug lines that are not TEST."""
     self.assertMessageRejected('\ntest=none\n')
 
+  def testBeforeBug(self):
+    """Reject any TEST line before any BUG line."""
+    self.assertMessageRejected('\nTEST=i did not it\nBUG=None\n')
+    self.assertMessageAccepted('\nTEST=i did it\nBUG=Not a BUG line\n')
+
 
 class CheckCommitMessageChangeId(CommitMessageTestCase):
   """Tests for _check_change_has_proper_changeid."""

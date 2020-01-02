@@ -484,6 +484,19 @@ def _parse_common_inclusion_options(options):
   return included, excluded
 
 
+def _get_bug_field_re(_project):
+  # Android internal and external projects use "Bug: " to track bugs in
+  # buganizer.
+  BUG_COLON_REMOTES = (
+      'aosp',
+      'goog',
+  )
+  if _project.remote in BUG_COLON_REMOTES:
+    return r'\nBug: ?([Nn]one|\d+)'
+  else:
+    return r'\nBUG=([Nn]one|(chromium|b):\d+)'
+
+
 # Common Hooks
 
 
@@ -627,6 +640,13 @@ def _check_change_has_test_field(_project, commit):
     msg = ('Changelist description needs TEST field (after first line)\n%s' %
            (SEE_ALSO,))
     return HookFailure(msg)
+
+  TEST_BEFORE_BUG_RE = TEST_RE + r'.*' + _get_bug_field_re(_project)
+
+  if re.search(TEST_BEFORE_BUG_RE, _get_commit_desc(commit)):
+    msg = ('Changelist description needs BUG field before TEST field\n%s' %
+           (SEE_ALSO,))
+    return HookFailure(msg)
   return None
 
 
@@ -683,23 +703,20 @@ def _check_change_has_bug_field(project, commit):
       'aosp',
       'goog',
   )
-  if project.remote in BUG_COLON_REMOTES:
-    BUG_RE = r'\nBug: ?([Nn]one|\d+)'
-    if not re.search(BUG_RE, _get_commit_desc(commit)):
+  BUG_RE = _get_bug_field_re(project)
+  if not re.search(BUG_RE, _get_commit_desc(commit)):
+    if project.remote in BUG_COLON_REMOTES:
       msg = ('Changelist description needs BUG field (after first line):\n'
              'Examples:\n'
              'Bug: 9999 (for buganizer)\n'
              'BUG=None\n%s' % (SEE_ALSO,))
-      return HookFailure(msg)
-  else:
-    BUG_RE = r'\nBUG=([Nn]one|(chromium|b):\d+)'
-    if not re.search(BUG_RE, _get_commit_desc(commit)):
+    else:
       msg = ('Changelist description needs BUG field (after first line):\n'
              'Examples:\n'
              'BUG=chromium:9999 (for public tracker)\n'
              'BUG=b:9999 (for buganizer)\n'
              'BUG=None\n%s' % (SEE_ALSO,))
-      return HookFailure(msg)
+    return HookFailure(msg)
 
   return None
 

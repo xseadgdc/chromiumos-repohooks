@@ -1850,6 +1850,7 @@ _HOOK_FLAGS = {
     'tabbed_indent_required_check': _check_tabbed_indents,
     'branch_check': _check_change_has_branch_field,
     'signoff_check': _check_change_has_signoff_field,
+    'no_signoff_check': _check_change_has_no_signoff_field,
     'bug_field_check': _check_change_has_bug_field,
     'test_field_check': _check_change_has_test_field,
     'manifest_check': _check_manifests,
@@ -1905,7 +1906,8 @@ def _get_override_hooks(config):
   disabled_hooks = set(hooks[x] for x in disable_flags)
 
   if _check_change_has_signoff_field not in enabled_hooks:
-    enabled_hooks.add(_check_change_has_no_signoff_field)
+    if _check_change_has_no_signoff_field not in disabled_hooks:
+      enabled_hooks.add(_check_change_has_no_signoff_field)
   if _check_change_has_branch_field not in enabled_hooks:
     enabled_hooks.add(_check_change_has_no_branch_field)
 

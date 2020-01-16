@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "49d77063_b0e4fb7f",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 499,
+      "author": {
+        "id": 1115919
+      },
+      "writtenOn": "2020-01-16T08:58:22Z",
+      "side": 1,
+      "message": "Could you add references of 100 chars?",
+      "revId": "b8883de5f70c5c3f42f64a23c1d7268db86ff9c5",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}

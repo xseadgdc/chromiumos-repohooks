@@ -16,6 +16,29 @@
       "revId": "b8883de5f70c5c3f42f64a23c1d7268db86ff9c5",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "7d0e7d1c_749e55e9",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 542,
+      "author": {
+        "id": 1166720
+      },
+      "writtenOn": "2020-01-16T09:02:19Z",
+      "side": 1,
+      "message": "nit:\nhow about \"longer than the limits\"?",
+      "range": {
+        "startLine": 542,
+        "startChar": 35,
+        "endLine": 542,
+        "endChar": 52
+      },
+      "revId": "b8883de5f70c5c3f42f64a23c1d7268db86ff9c5",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }

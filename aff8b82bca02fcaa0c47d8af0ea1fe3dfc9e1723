@@ -1,0 +1,55 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "b86f99ab_e5fe0aae",
+        "filename": "pre-upload.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 498,
+      "author": {
+        "id": 1327553
+      },
+      "writtenOn": "2020-01-16T14:23:52Z",
+      "side": 1,
+      "message": "nit: Maybe give this list a name with a plural noun, like DEFAULT_MAX_LENGTHS. Also, since the key is not really used for hash-lookup, you might as well make it a list of tuples.",
+      "revId": "aff8b82bca02fcaa0c47d8af0ea1fe3dfc9e1723",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "0bf9ce5d_745fd00e",
+        "filename": "pre-upload.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 520,
+      "author": {
+        "id": 1327553
+      },
+      "writtenOn": "2020-01-16T14:23:52Z",
+      "side": 1,
+      "message": "If it\u0027s a list of tuples, then you don\u0027t need to call .items().",
+      "revId": "aff8b82bca02fcaa0c47d8af0ea1fe3dfc9e1723",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "e2528ba5_4cbc3288",
+        "filename": "pre-upload.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 522,
+      "author": {
+        "id": 1327553
+      },
+      "writtenOn": "2020-01-16T14:23:52Z",
+      "side": 1,
+      "message": "You might want to check that there is only one line that matches, just to bulletproof this loop. Or, break out of the loop when you find a match.",
+      "revId": "aff8b82bca02fcaa0c47d8af0ea1fe3dfc9e1723",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}

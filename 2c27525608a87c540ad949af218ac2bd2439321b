@@ -1,0 +1,89 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "6f69a725_9dc5830b",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2020-01-25T14:28:06Z",
+      "side": 1,
+      "message": "looks like your ~/.gitconfig settings are incorrect/missing.  you\u0027ll want to fix your name and amend this commit once you do.",
+      "revId": "2c27525608a87c540ad949af218ac2bd2439321b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "34eed984_ad0855f7",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 487,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2020-01-25T14:28:06Z",
+      "side": 1,
+      "message": "all funcs should have a docstring",
+      "revId": "2c27525608a87c540ad949af218ac2bd2439321b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "3742cd37_cbb4d8ff",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 490,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2020-01-25T14:28:06Z",
+      "side": 1,
+      "message": "should hoist this to module scope since it\u0027s used more than once",
+      "revId": "2c27525608a87c540ad949af218ac2bd2439321b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a8039ee3_d1113003",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 494,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2020-01-25T14:28:06Z",
+      "side": 1,
+      "message": "we use _ on func args only when they aren\u0027t used.  you\u0027re using project, so drop the _.",
+      "revId": "2c27525608a87c540ad949af218ac2bd2439321b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "7123ca1e_68f197e0",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 647,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2020-01-25T14:28:06Z",
+      "side": 1,
+      "message": "how about:\n\n The BUG field must come before the TEST field",
+      "revId": "2c27525608a87c540ad949af218ac2bd2439321b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}

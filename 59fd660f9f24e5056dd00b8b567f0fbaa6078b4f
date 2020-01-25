@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "8c5535e2_9f1e19c7",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 1853,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2020-01-25T15:37:09Z",
+      "side": 1,
+      "message": "using negative setting names is confusing and we want to avoid them\n\ni don\u0027t think we need a new option though",
+      "revId": "59fd660f9f24e5056dd00b8b567f0fbaa6078b4f",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "ba5ca684_ab0a3131",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 1909,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2020-01-25T15:37:09Z",
+      "side": 1,
+      "message": "you could look for _check_change_has_signoff_field in disabled_hooks.  it\u0027d make the option into a tristate (not specified, force on, force off).\n\nso if you use \"signoff_check: false\" it\u0027ll get ignored.",
+      "revId": "59fd660f9f24e5056dd00b8b567f0fbaa6078b4f",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}

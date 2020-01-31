@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "fa314bb1_6acfee3f",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 1350966
+      },
+      "writtenOn": "2020-01-31T05:22:04Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "6f69a725_9dc5830b",
+      "revId": "2c27525608a87c540ad949af218ac2bd2439321b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "34eed984_ad0855f7",
         "filename": "pre-upload.py",
         "patchSetId": 2
@@ -33,6 +51,24 @@
       "revId": "2c27525608a87c540ad949af218ac2bd2439321b",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "2ac34961_017b63a2",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 487,
+      "author": {
+        "id": 1350966
+      },
+      "writtenOn": "2020-01-31T05:22:04Z",
+      "side": 1,
+      "message": "Move the check to _check_change_has_bug_field so we do not need to expose this function.",
+      "parentUuid": "34eed984_ad0855f7",
+      "revId": "2c27525608a87c540ad949af218ac2bd2439321b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     },
     {
       "key": {
@@ -53,6 +89,24 @@
     },
     {
       "key": {
+        "uuid": "97428ee7_7e185d44",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 490,
+      "author": {
+        "id": 1350966
+      },
+      "writtenOn": "2020-01-31T05:22:04Z",
+      "side": 1,
+      "message": "Same as above.",
+      "parentUuid": "3742cd37_cbb4d8ff",
+      "revId": "2c27525608a87c540ad949af218ac2bd2439321b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "a8039ee3_d1113003",
         "filename": "pre-upload.py",
         "patchSetId": 2
@@ -70,6 +124,24 @@
     },
     {
       "key": {
+        "uuid": "5c2e6587_897558e7",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 494,
+      "author": {
+        "id": 1350966
+      },
+      "writtenOn": "2020-01-31T05:22:04Z",
+      "side": 1,
+      "message": "Same as above.",
+      "parentUuid": "a8039ee3_d1113003",
+      "revId": "2c27525608a87c540ad949af218ac2bd2439321b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "7123ca1e_68f197e0",
         "filename": "pre-upload.py",
         "patchSetId": 2
@@ -84,6 +156,24 @@
       "revId": "2c27525608a87c540ad949af218ac2bd2439321b",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "416eb07f_74bbc4c9",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 647,
+      "author": {
+        "id": 1350966
+      },
+      "writtenOn": "2020-01-31T05:22:04Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "7123ca1e_68f197e0",
+      "revId": "2c27525608a87c540ad949af218ac2bd2439321b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }

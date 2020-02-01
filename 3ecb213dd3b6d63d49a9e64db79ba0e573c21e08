@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "3a3b54f2_9110238c",
+        "filename": "pre-upload.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 115,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2020-02-01T14:40:12Z",
+      "side": 1,
+      "message": "when it\u0027s in module scope, it should have a more specific name.  how about TEST_FIELD_RE ?",
+      "revId": "3ecb213dd3b6d63d49a9e64db79ba0e573c21e08",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}

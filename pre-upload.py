@@ -1880,6 +1880,7 @@ _HOOK_FLAGS = {
     'contribution_check': _check_change_is_contribution,
     'project_prefix_check': _check_project_prefix,
     'filepath_chartype_check': _check_filepath_chartype,
+    'gofmt_check': _check_gofmt,
 }
 
 

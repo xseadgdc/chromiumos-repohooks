@@ -46,6 +46,30 @@
       "revId": "53b5256f886df232124fa87f206b9892d7b42809",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ffa48e17_9fcecb07",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 633,
+      "author": {
+        "id": 1000018
+      },
+      "writtenOn": "2020-03-06T07:07:16Z",
+      "side": 1,
+      "message": "I am really sorry if I missed it, but where are the planned priorities documented?\n\nAlso, on second thought, a few more comments:\n\n(1) I think \"UPSTREAM\" itself probably isn\u0027t sufficient.  Wouldn\u0027t we want to leverage what the kernel team has already established and support the full range of possibilities: \nhttps://chromium.googlesource.com/chromiumos/docs/+/master/kernel_faq.md#UPSTREAM_BACKPORT_FROMLIST_and-you\n\nIn particular, since our flashrom fork has diverged significantly, wouldn\u0027t we at least need \"BACKPORT\" for those cases where the upstream patch needs significant reworking?\n\n(2) UPSTREAM-first probably can\u0027t be 100% rigid, considering the nature of our fork.  We must still allow some local patches, for example for critical fixes of already forked stuff (ie like some recent reverts) that is not upstream.  For kernel, this kind of patch is \"CHROMIUM\".\n\n(3) pre-upload scripts are notoriously easy to bypass; and there is no way to catch it after uploading (ie on gerrit).   Can your goal here be better met by extending sean-paul bot to cover flashrom repo?",
+      "parentUuid": "0ba1507a_37b16ea8",
+      "range": {
+        "startLine": 633,
+        "startChar": 19,
+        "endLine": 633,
+        "endChar": 30
+      },
+      "revId": "53b5256f886df232124fa87f206b9892d7b42809",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }

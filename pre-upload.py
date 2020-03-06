@@ -618,6 +618,26 @@ def _check_rustfmt(_project, commit):
   return None
 
 
+def _check_change_has_upstream_short_msg(_project, commit, options=()):
+  """Check for a 'UPSTREAM:' prefix in the commit short message."""
+  included, excluded = _parse_common_inclusion_options(options)
+  files = _filter_files(_get_affected_files(commit, relative=True),
+                        included + COMMON_INCLUDED_PATHS,
+                        excluded + COMMON_EXCLUDED_PATHS)
+
+  SEE_ALSO = 'Please review the documentation:\n%s' % (DOC_COMMIT_MSG_URL,)
+  UPSTREAM_RE = r'^UPSTREAM:\s'
+
+  if files:
+    return None
+
+  if not re.search(UPSTREAM_RE, _get_commit_desc(commit)):
+    msg = ('Changeset must be merged upstream first and be prefixed'
+           ' as such\n%s' % (SEE_ALSO,))
+    return HookFailure(msg)
+  return None
+
+
 def _check_change_has_test_field(_project, commit):
   """Check for a non-empty 'TEST=' field in the commit message."""
   SEE_ALSO = 'Please review the documentation:\n%s' % (DOC_COMMIT_MSG_URL,)
@@ -1851,6 +1871,7 @@ _HOOK_FLAGS = {
     'branch_check': _check_change_has_branch_field,
     'signoff_check': _check_change_has_signoff_field,
     'bug_field_check': _check_change_has_bug_field,
+    'short_msg_upstream_prefix': _check_change_has_upstream_short_msg,
     'test_field_check': _check_change_has_test_field,
     'manifest_check': _check_manifests,
     'contribution_check': _check_change_is_contribution,

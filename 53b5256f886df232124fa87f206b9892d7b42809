@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "40ceff93_2a3e98ce",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 633,
+      "author": {
+        "id": 1000018
+      },
+      "writtenOn": "2020-03-06T05:16:33Z",
+      "side": 1,
+      "message": "can you go two steps further and:\n (1) look for a \"cherry-picked from commit \u003csha\u003e message (git cherry-pick -x)\n (2) actually check that the upstream commit is present in the upstream repo?  (ie by including the auto-synced upstream tracking branch in our local tree?)",
+      "range": {
+        "startLine": 633,
+        "startChar": 19,
+        "endLine": 633,
+        "endChar": 30
+      },
+      "revId": "53b5256f886df232124fa87f206b9892d7b42809",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}

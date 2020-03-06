@@ -22,6 +22,30 @@
       "revId": "53b5256f886df232124fa87f206b9892d7b42809",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "0ba1507a_37b16ea8",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 633,
+      "author": {
+        "id": 1314079
+      },
+      "writtenOn": "2020-03-06T06:49:33Z",
+      "side": 1,
+      "message": "In regards to (2), I have already made those infrastructure changes - it is called `upstream_testing`.\n\nThat said, those requests are significant scope creep from what is trying to be archived here. Let\u0027s get this wired up and iterate on it as per planned priorities.",
+      "parentUuid": "40ceff93_2a3e98ce",
+      "range": {
+        "startLine": 633,
+        "startChar": 19,
+        "endLine": 633,
+        "endChar": 30
+      },
+      "revId": "53b5256f886df232124fa87f206b9892d7b42809",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }

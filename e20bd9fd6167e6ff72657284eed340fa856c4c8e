@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "b878c2c9_15171d20",
+        "filename": "pre-upload.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 625,
+      "author": {
+        "id": 1116026
+      },
+      "writtenOn": "2020-03-06T08:46:44Z",
+      "side": 1,
+      "message": "I don\u0027t think you want this - just explicitly configured |included| and |excluded|.",
+      "range": {
+        "startLine": 625,
+        "startChar": 35,
+        "endLine": 625,
+        "endChar": 56
+      },
+      "revId": "e20bd9fd6167e6ff72657284eed340fa856c4c8e",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}

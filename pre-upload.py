@@ -2070,7 +2070,8 @@ def _run_project_hooks(project_name, proj_dir=None,
   for i, commit in enumerate(commit_list):
     CACHE.clear()
 
-    desc = _get_commit_desc(commit)
+    # If run with --pre-submit, then commit is "pre-submit", and not a commit.
+    desc = _get_commit_desc(commit) or commit
     print('[%s %i/%i %s] %s' %
           (color.Color(color.CYAN, 'COMMIT'), i + 1, commit_count, commit[0:12],
            desc.splitlines()[0]))

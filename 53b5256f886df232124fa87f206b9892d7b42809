@@ -2,6 +2,29 @@
   "comments": [
     {
       "key": {
+        "uuid": "25bd7629_a03613b6",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 624,
+      "author": {
+        "id": 1000018
+      },
+      "writtenOn": "2020-03-12T23:06:48Z",
+      "side": 1,
+      "message": "I would still recommend allowing BACKPORT \u0026 CHROMIUM as well for now to be consistent with kernel tagging.",
+      "range": {
+        "startLine": 624,
+        "startChar": 19,
+        "endLine": 624,
+        "endChar": 27
+      },
+      "revId": "53b5256f886df232124fa87f206b9892d7b42809",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "40ceff93_2a3e98ce",
         "filename": "pre-upload.py",
         "patchSetId": 2

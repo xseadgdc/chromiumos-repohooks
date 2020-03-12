@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "32374bd0_868d2342",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 2074,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2020-03-12T03:29:05Z",
+      "side": 1,
+      "message": "this is a bit too magical.  better to check PRE_SUBMIT directly instead.",
+      "revId": "bf92d4b23b4131c4e6de2e6dfd392fe580c794e2",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}

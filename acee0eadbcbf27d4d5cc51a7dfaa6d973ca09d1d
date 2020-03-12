@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "a006333e_860d48ee",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 2075,
+      "author": {
+        "id": 1301133
+      },
+      "writtenOn": "2020-03-12T15:44:18Z",
+      "side": 1,
+      "message": "doesn\u0027t the \"presubmit\" arg to this function indicate this state? Seems like we have redundant information being passed around if so :thinking:",
+      "range": {
+        "startLine": 2075,
+        "startChar": 21,
+        "endLine": 2075,
+        "endChar": 41
+      },
+      "revId": "acee0eadbcbf27d4d5cc51a7dfaa6d973ca09d1d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}

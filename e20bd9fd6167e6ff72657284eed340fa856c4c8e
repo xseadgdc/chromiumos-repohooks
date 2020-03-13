@@ -22,6 +22,47 @@
       "revId": "e20bd9fd6167e6ff72657284eed340fa856c4c8e",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a9aaa5c4_bc577c4f",
+        "filename": "pre-upload.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 625,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2020-03-13T02:56:33Z",
+      "side": 1,
+      "message": "agreed",
+      "parentUuid": "b878c2c9_15171d20",
+      "range": {
+        "startLine": 625,
+        "startChar": 35,
+        "endLine": 625,
+        "endChar": 56
+      },
+      "revId": "e20bd9fd6167e6ff72657284eed340fa856c4c8e",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "5602300e_3a549331",
+        "filename": "pre-upload.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 634,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2020-03-13T02:56:33Z",
+      "side": 1,
+      "message": "search will check the entire commit message when you only want the subject.  so you should use .startswith instead to only check the start of it.",
+      "revId": "e20bd9fd6167e6ff72657284eed340fa856c4c8e",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
     }
   ]
 }

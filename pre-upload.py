@@ -1747,6 +1747,18 @@ def _check_filepath_chartype(_project, commit):
   return None
 
 
+def _check_build_phase(_project, commit):
+  """Verify build phases are not used in the commit message."""
+  if commit == PRE_SUBMIT:
+    return None
+  BUILDPHASE_RE = r'\b(EVT|DVT|PVT)[0-9]*\b'
+
+  if re.search(BUILDPHASE_RE, _get_commit_desc(commit)):
+    msg = 'This commit description contains EVT|DVT|PVT. Delete them.'
+    return HookFailure(msg)
+  return None
+
+
 def _check_exec_files(_project, commit):
   """Make +x bits on files."""
   # List of files that should never be +x.
@@ -1888,6 +1900,7 @@ _HOOK_FLAGS = {
     'contribution_check': _check_change_is_contribution,
     'project_prefix_check': _check_project_prefix,
     'filepath_chartype_check': _check_filepath_chartype,
+    'build_phase_check': _check_build_phase,
 }
 
 

@@ -63,6 +63,9 @@ DOC_COMMIT_MSG_URL = ('https://chromium.googlesource.com/chromiumos/docs/+/HEAD'
                       '/contributing.md#commit-messages')
 
 
+GENERAL_DOC_COMMIT_MSG_URL = 'https://chris.beams.io/posts/git-commit/'
+
+
 COMMON_INCLUDED_PATHS = [
     # C++ and friends
     r'.*\.c$', r'.*\.cc$', r'.*\.cpp$', r'.*\.h$', r'.*\.m$', r'.*\.mm$',
@@ -1224,7 +1227,9 @@ def _check_commit_message_style(_project, commit):
   We do not check for BUG=/TEST=/etc... lines here as that is handled by other
   commit hooks.
   """
-  SEE_ALSO = 'Please review the documentation:\n%s' % (DOC_COMMIT_MSG_URL,)
+  SEE_ALSO_PREFIX = 'Please review the documentation:\n%s'
+  SEE_ALSO = SEE_ALSO_PREFIX % (DOC_COMMIT_MSG_URL,)
+  GENERAL_SEE_ALSO = SEE_ALSO_PREFIX % (GENERAL_DOC_COMMIT_MSG_URL,)
 
   desc = _get_commit_desc(commit)
 
@@ -1244,6 +1249,11 @@ def _check_commit_message_style(_project, commit):
   if len(lines[0]) > MAX_FIRST_LINE_LEN:
     return HookFailure('The first line must be less than %i chars.\n%s' %
                        (MAX_FIRST_LINE_LEN, SEE_ALSO))
+
+  # The first line should not end with a period.
+  if lines[0].endswith('.'):
+    return HookFailure('The first line cannot end with a period.\n%s' %
+                       (GENERAL_SEE_ALSO,))
 
   return None
 

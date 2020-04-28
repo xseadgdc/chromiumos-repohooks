@@ -1459,13 +1459,13 @@ class CheckCommitMessageStyle(CommitMessageTestCase):
 
   def testNormal(self):
     """Accept valid commit messages."""
-    self.assertMessageAccepted('one sentence.\n')
+    self.assertMessageAccepted('one sentence\n')
     self.assertMessageAccepted('some.module: do it!\n')
     self.assertMessageAccepted('one line\n\nmore stuff here.')
 
   def testNoBlankSecondLine(self):
     """Reject messages that have stuff on the second line."""
-    self.assertMessageRejected('one sentence.\nbad fish!\n')
+    self.assertMessageRejected('one sentence\nbad fish!\n')
 
   def testFirstLineMultipleSentences(self):
     """Reject messages that have more than one sentence in the summary."""
@@ -1474,6 +1474,10 @@ class CheckCommitMessageStyle(CommitMessageTestCase):
   def testFirstLineTooLone(self):
     """Reject first lines that are too long."""
     self.assertMessageRejected('o' * 200)
+
+  def testEndWithPeriod(self):
+    """Reject first lines that end with period."""
+    self.assertMessageRejected('one sentence.\n')
 
 
 def DiffEntry(src_file=None, dst_file=None, src_mode=None, dst_mode='100644',

@@ -1492,9 +1492,15 @@ def _check_clang_format(_project, commit, options=()):
   return None
 
 
-def _run_checkpatch(_project, commit, options=()):
+def _run_checkpatch(project, commit, options=()):
   """Runs checkpatch.pl on the given project"""
-  hooks_dir = _get_hooks_dir()
+  checkpatch_paths = [
+      os.path.join(project.dir, 'scripts', 'checkpatch.pl'),
+      os.path.join(project.dir, 'util', 'lint', 'checkpatch.pl'),
+      os.path.join(_get_hooks_dir(), 'checkpatch.pl'),
+  ]
+  checkpatch_path = [p for p in checkpatch_paths if os.path.exists(p)][0]
+
   options = list(options)
   if commit == PRE_SUBMIT:
     # The --ignore option must be present and include 'MISSING_SIGN_OFF' in
@@ -1508,13 +1514,14 @@ def _run_checkpatch(_project, commit, options=()):
   # Upstream does not want those lines (since they do not use Gerrit), but
   # we always do, so disable the check globally.
   options.append('--ignore=GERRIT_CHANGE_ID')
-  cmd = [os.path.join(hooks_dir, 'checkpatch.pl')] + options + ['-']
+  cmd = [checkpatch_path] + options + ['-']
   cmd_result = cros_build_lib.run(
       cmd, print_cmd=False, input=_get_patch(commit).encode('utf-8'),
       stdout=True, stderr=subprocess.STDOUT, check=False, encoding='utf-8',
       errors='replace')
   if cmd_result.returncode:
-    return HookFailure('checkpatch.pl errors/warnings\n\n' + cmd_result.stdout)
+    return HookFailure('%s errors/warnings\n\n%s' % \
+            (checkpatch_path, cmd_result.stdout))
   return None
 
 

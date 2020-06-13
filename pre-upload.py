@@ -1492,9 +1492,13 @@ def _check_clang_format(_project, commit, options=()):
   return None
 
 
-def _run_checkpatch(_project, commit, options=()):
+def _run_checkpatch(_project, commit, path=None, options=()):
   """Runs checkpatch.pl on the given project"""
   hooks_dir = _get_hooks_dir()
+  if path:
+    cmdpath = path
+  else:
+    cmdpath = os.path.join(hooks_dir, 'checkpatch.pl')
   options = list(options)
   if commit == PRE_SUBMIT:
     # The --ignore option must be present and include 'MISSING_SIGN_OFF' in
@@ -1508,13 +1512,14 @@ def _run_checkpatch(_project, commit, options=()):
   # Upstream does not want those lines (since they do not use Gerrit), but
   # we always do, so disable the check globally.
   options.append('--ignore=GERRIT_CHANGE_ID')
-  cmd = [os.path.join(hooks_dir, 'checkpatch.pl')] + options + ['-']
+  cmd = [cmdpath] + options + ['-']
   cmd_result = cros_build_lib.run(
       cmd, print_cmd=False, input=_get_patch(commit).encode('utf-8'),
       stdout=True, stderr=subprocess.STDOUT, check=False, encoding='utf-8',
       errors='replace')
   if cmd_result.returncode:
-    return HookFailure('checkpatch.pl errors/warnings\n\n' + cmd_result.stdout)
+    return HookFailure('%s errors/warnings\n\n%s' %
+                       (cmdpath, cmd_result.stdout))
   return None
 
 
@@ -1917,11 +1922,17 @@ def _get_override_hooks(config):
       raise ValueError('Error: unknown key "%s" in hook section of "%s"' %
                        (flag, _CONFIG_FILE))
 
-    try:
-      enabled = config.getboolean(SECTION, flag)
-    except ValueError as e:
-      raise ValueError('Error: parsing flag "%s" in "%s" failed: %s' %
-                       (flag, _CONFIG_FILE, e))
+    flag_path = config.get(SECTION, flag)
+    # Accept relative paths instead of booleans.
+    if flag_path and not os.path.isabs(flag_path) and os.path.exists(flag_path):
+      enabled = True
+    else:
+      flag_path = None
+      try:
+        enabled = config.getboolean(SECTION, flag)
+      except ValueError as e:
+        raise ValueError('Error: parsing flag "%s" in "%s" failed: %s' %
+                         (flag, _CONFIG_FILE, e))
     if enabled:
       enable_flags.append(flag)
     else:
@@ -1930,6 +1941,10 @@ def _get_override_hooks(config):
     # See if this hook has custom options.
     if enabled:
       try:
+        if flag_path:
+          hooks[flag] = functools.partial(hooks[flag], path=flag_path)
+          hooks[flag].__name__ = flag
+
         options = config.get(SECTION_OPTIONS, flag)
         hooks[flag] = functools.partial(hooks[flag], options=options.split())
         hooks[flag].__name__ = flag

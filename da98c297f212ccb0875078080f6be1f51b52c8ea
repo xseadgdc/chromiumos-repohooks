@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "d44e7f00_dbafa318",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1002983
+      },
+      "writtenOn": "2020-07-13T08:52:37Z",
+      "side": 1,
+      "message": "I couldn\u0027t run the unit tests due to crbug.com/1104812 but I assume this should be fine.",
+      "revId": "da98c297f212ccb0875078080f6be1f51b52c8ea",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}

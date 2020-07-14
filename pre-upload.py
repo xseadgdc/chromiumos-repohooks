@@ -645,6 +645,28 @@ def _check_rustfmt(_project, commit):
   return None
 
 
+def _crosvm_clippy(project, _commit):
+  """Checks that a change doesn't produce disallowed cargo-clippy warnings."""
+  cmd = [os.path.join(project.dir, 'bin/clippy')]
+
+  # Since bin/clippy checks the whole crosvm code and takes a long time, we use
+  # cache when a user is trying to upload multiple commits at once.
+  if _crosvm_clippy.first_time:
+    _crosvm_clippy.use_cache = False
+  else:
+    cmd.append('--use-cache')
+
+  output = _run_command(cmd, stderr=subprocess.STDOUT)
+  error = re.search(r'^error: ', output, flags=re.MULTILINE)
+  if error:
+    msg = output[error.start():]
+    return HookFailure(msg)
+
+  return None
+
+_crosvm_clippy.first_time = True
+
+
 def _check_change_has_test_field(_project, commit):
   """Check for a non-empty 'TEST=' field in the commit message."""
   SEE_ALSO = 'Please review the documentation:\n%s' % (DOC_COMMIT_MSG_URL,)
@@ -1857,6 +1879,7 @@ _COMMON_HOOKS = [
 _PROJECT_SPECIFIC_HOOKS = {
     'chromiumos/third_party/kernel': [_kernel_configcheck],
     'chromiumos/third_party/kernel-next': [_kernel_configcheck],
+    'chromiumos/platform/crosvm': [_crosvm_clippy],
 }
 
 

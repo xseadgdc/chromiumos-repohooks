@@ -1702,6 +1702,8 @@ class CheckRustfmtTest(PreUploadTestCase):
     failure = pre_upload._check_rustfmt(ProjectNamed('PROJECT'), 'COMMIT')
     self.assertIsNone(failure)
 
+class CheckCrosvmClippy(PreUploadTestCase):
+  """Tests for _crosvm_clippy"""
 
 if __name__ == '__main__':
   cros_test_lib.main(module=__name__)

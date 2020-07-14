@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "d5d30104_fbc0d5fa",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2020-07-14T15:08:35Z",
+      "side": 1,
+      "message": "if we can add a hook as a generic \"run Rust\u0027s clippy\", that\u0027s fine, but we def do not want anything tightly coupled to a project like this.  look at how the _HOOK_FLAGS checks are implemented as an example.\n\nif you want to keep this just in crosvm, you can do that already by adding a PRESUBMIT.cfg to crosvm itself.",
+      "revId": "c798bb3917ba0eaf19300b2b3ba764e62f5f346e",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}

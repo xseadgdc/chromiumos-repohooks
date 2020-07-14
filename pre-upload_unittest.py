@@ -1702,6 +1702,69 @@ class CheckRustfmtTest(PreUploadTestCase):
     failure = pre_upload._check_rustfmt(ProjectNamed('PROJECT'), 'COMMIT')
     self.assertIsNone(failure)
 
+class CheckCargoClippyTest(PreUploadTestCase, cros_test_lib.TempDirTestCase):
+  """Tests for _check_cargo_clippy."""
+
+  def setUp(self):
+    self.project = pre_upload.Project(name='PROJECT', dir=self.tempdir,
+                                      remote=None)
+
+  def testClippy(self):
+    """Verify clippy is called when a monitored file was changed."""
+    rc_mock = self.PatchObject(pre_upload, '_run_command', return_value='')
+
+    self.PatchObject(pre_upload, '_get_affected_files',
+                     return_value=['{}/repo_a/a.rs'.format(self.project.dir)])
+
+    ret = pre_upload._check_cargo_clippy(self.project, 'COMMIT',
+                                         options=['repo_a', 'repo_b'])
+    self.assertIsNone(ret)
+
+    # Check if `cargo clippy` ran.
+    called = False
+    for (args, _) in  rc_mock.call_args_list:
+      cmd = args[0]
+      if len(cmd) > 1 and cmd[0] == 'cargo' and cmd[1] == 'clippy':
+        called = True
+        break
+
+    self.assertTrue(called)
+
+  def testDontRun(self):
+    """Skip checks when no monitored files are modified."""
+    rc_mock = self.PatchObject(pre_upload, '_run_command', return_value='')
+
+    # A file under `repo_a` was monitored.
+    self.PatchObject(pre_upload, '_get_affected_files',
+                     return_value=['{}/repo_a/a.rs'.format(self.project.dir)])
+    # But, we only care about files under `repo_b`.
+    ret = pre_upload._check_cargo_clippy(self.project, 'COMMIT',
+                                         options=['repo_b'])
+    self.assertIsNone(ret)
+
+    rc_mock.assert_not_called()
+
+
+  def testCustomScript(self):
+    """Verify project-specific script is used."""
+    rc_mock = self.PatchObject(pre_upload, '_run_command', return_value='')
+
+    self.PatchObject(pre_upload, '_get_affected_files',
+                     return_value=['{}/repo_a/a.rs'.format(self.project.dir)])
+
+    ret = pre_upload._check_cargo_clippy(self.project, 'COMMIT',
+                                         options=['repo_a,script', 'repo_b'])
+    self.assertIsNone(ret)
+
+    # Check if `script` ran.
+    called = False
+    for (args, _) in  rc_mock.call_args_list:
+      cmd = args[0]
+      if len(cmd) > 0 and cmd[0] == os.path.join(self.project.dir, 'script'):
+        called = True
+        break
+
+    self.assertTrue(called)
 
 if __name__ == '__main__':
   cros_test_lib.main(module=__name__)

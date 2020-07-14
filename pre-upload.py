@@ -645,6 +645,66 @@ def _check_rustfmt(_project, commit):
   return None
 
 
+def _check_cargo_clippy(project, commit, options=()):
+  """Checks that a change doesn't produce cargo-clippy errors.
+
+  Args:
+    project: Project in which hook runs.
+    commit: Commit to be checked.
+    options: List of strings which are in the form of `ROOT[,SCRIPT]`.
+      `ROOT` is a path to a cargo project to run clippy in.
+      `SCRIPT` is a project-specific wrapper script of clippy if exists.
+  """
+
+  options = list(options)
+  if not options:
+    return None
+
+  files = _get_affected_files(commit)
+
+  for opt in options:
+    # opt is in the form of `ROOT[,SCRIPT]`.
+    args = opt.split(',')
+
+    root = os.path.normpath(os.path.join(project.dir, args[0]))
+
+    # Check if any file under `root` was modified.
+    modified = False
+    for f in files:
+      if f.startswith(root):
+        modified = True
+        break
+    if not modified:
+      continue
+
+    # Clean cargo's cache when we run clippy for this `root` for the first time.
+    # We don't want to clean the cache between commits to save time when
+    # multiple commits are checked.
+    if root not in _check_cargo_clippy.cleaned_root:
+      _run_command(['cargo', 'clean',
+                    '--manifest-path={}/Cargo.toml'.format(root)],
+                   stderr=subprocess.STDOUT)
+      _check_cargo_clippy.cleaned_root.add(root)
+
+    cmd = ['cargo', 'clippy', '--all-features', '--all-targets',
+           '--manifest-path={}/Cargo.toml'.format(root),
+           '--', '-D', 'warnings']
+    # Overwrite the clippy command if a project-specific script is specified.
+    if len(args) > 1:
+      cmd = [os.path.join(project.dir, args[1])]
+
+    output = _run_command(cmd, stderr=subprocess.STDOUT)
+    error = re.search(r'^error: ', output, flags=re.MULTILINE)
+    if error:
+      msg = output[error.start():]
+      return HookFailure(msg)
+
+  return None
+
+# Stores cargo projects which
+_check_cargo_clippy.cleaned_root = set()
+
+
 def _check_change_has_test_field(_project, commit):
   """Check for a non-empty 'TEST=' field in the commit message."""
   SEE_ALSO = 'Please review the documentation:\n%s' % (DOC_COMMIT_MSG_URL,)
@@ -1848,6 +1908,7 @@ _COMMON_HOOKS = [
     _check_no_tabs,
     _check_portage_make_use_var,
     _check_rustfmt,
+    _check_cargo_clippy,
     _check_tabbed_indents,
 ]
 
@@ -1882,6 +1943,7 @@ _HOOK_FLAGS = {
     'contribution_check': _check_change_is_contribution,
     'project_prefix_check': _check_project_prefix,
     'filepath_chartype_check': _check_filepath_chartype,
+    'cargo_clippy_check': _check_cargo_clippy,
 }
 
 

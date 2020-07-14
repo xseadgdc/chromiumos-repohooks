@@ -645,6 +645,86 @@ def _check_rustfmt(_project, commit):
   return None
 
 
+class CargoClippyArgumentParserError(Exception):
+  """An exception indicating an invalid check_cargo_clippy option."""
+
+
+class CargoClippyArgumentParser(argparse.ArgumentParser):
+  """A argument parser for check_cargo_clippy."""
+
+  def error(self, message):
+    raise CargoClippyArgumentParserError(message)
+
+def _get_cargo_clippy_parser():
+  """Creates a parser for check_cargo_clippy options."""
+
+  # The parser accepts a list like [ 'KEY=VALUE', ...].
+  # To define optional arguments which don't start with '-', set `prefix_chars`
+  # to a string which consists of the first characters of each argument.
+  parser = CargoClippyArgumentParser(prefix_chars='rs')
+
+  parser.add_argument('root', dest='root', type=str, nargs=1, required=True,
+                      help='The directory where Cargo.toml exists.')
+  parser.add_argument('script', dest='script', type=str, nargs=1,
+                      help='The project-specific wrapper of clippy.')
+
+  return parser
+
+def _check_cargo_clippy(project, commit, options=()):
+  """Checks that a change doesn't produce cargo-clippy errors."""
+
+  options = list(options)
+  if not options:
+    return None
+
+  files = _get_affected_files(commit)
+  parser = _get_cargo_clippy_parser()
+  for opt in options:
+    try:
+      args = parser.parse_args(opt.split(','))
+    except CargoClippyArgumentParserError as e:
+      return HookFailure('invalid check_cargo_clippy option is given.'
+                         f' Please check PRESUBMIT.cfg is correct: {e}')
+
+    root = os.path.normpath(os.path.join(project.dir, args.root[0]))
+
+    # Check if any file under `root` was modified.
+    modified = False
+    for f in files:
+      if f.startswith(root):
+        modified = True
+        break
+    if not modified:
+      continue
+
+    # Clean cargo's cache when we run clippy for this `root` for the first time.
+    # We don't want to clean the cache between commits to save time when
+    # multiple commits are checked.
+    if root not in _check_cargo_clippy.cleaned_root:
+      _run_command(['cargo', 'clean',
+                    f'--manifest-path={root}/Cargo.toml'],
+                   stderr=subprocess.STDOUT)
+      _check_cargo_clippy.cleaned_root.add(root)
+
+    cmd = ['cargo', 'clippy', '--all-features', '--all-targets',
+           f'--manifest-path={root}/Cargo.toml',
+           '--', '-D', 'warnings']
+    # Overwrite the clippy command if a project-specific script is specified.
+    if args.script:
+      cmd = [os.path.join(project.dir, args.script[0])]
+
+    output = _run_command(cmd, stderr=subprocess.STDOUT)
+    error = re.search(r'^error: ', output, flags=re.MULTILINE)
+    if error:
+      msg = output[error.start():]
+      return HookFailure(msg)
+
+  return None
+
+# Stores cargo projects in which `cargo clean` ran.
+_check_cargo_clippy.cleaned_root = set()
+
+
 def _check_change_has_test_field(_project, commit):
   """Check for a non-empty 'TEST=' field in the commit message."""
   SEE_ALSO = 'Please review the documentation:\n%s' % (DOC_COMMIT_MSG_URL,)
@@ -1848,6 +1928,7 @@ _COMMON_HOOKS = [
     _check_no_tabs,
     _check_portage_make_use_var,
     _check_rustfmt,
+    _check_cargo_clippy,
     _check_tabbed_indents,
 ]
 
@@ -1882,6 +1963,7 @@ _HOOK_FLAGS = {
     'contribution_check': _check_change_is_contribution,
     'project_prefix_check': _check_project_prefix,
     'filepath_chartype_check': _check_filepath_chartype,
+    'cargo_clippy_check': _check_cargo_clippy,
 }
 
 

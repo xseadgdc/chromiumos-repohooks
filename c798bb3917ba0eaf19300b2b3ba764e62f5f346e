@@ -16,6 +16,24 @@
       "revId": "c798bb3917ba0eaf19300b2b3ba764e62f5f346e",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "c7295af2_4cf8295f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1273836
+      },
+      "writtenOn": "2020-07-14T15:16:18Z",
+      "side": 1,
+      "message": "Thanks. My plan was\n* Adding a custom clippy for crosvm (this CL), and\n* adding a general Rust clippy (in the next CL once I come up with the right way).\n\nBut, probably, I guess I should\n* add a general Rust clippy here\n* add PRESUBMIT.cfg in crosvm to use custom clippy script.\nright?",
+      "parentUuid": "d5d30104_fbc0d5fa",
+      "revId": "c798bb3917ba0eaf19300b2b3ba764e62f5f346e",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
     }
   ]
 }

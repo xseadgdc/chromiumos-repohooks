@@ -34,6 +34,24 @@
       "revId": "c798bb3917ba0eaf19300b2b3ba764e62f5f346e",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "954d8e5d_3dee79ae",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2020-07-14T15:21:28Z",
+      "side": 1,
+      "message": "check out the checkpatch logic.  that allows people to specify custom paths to clippy on a per-repo basis if they want.  i think that should get you both things.",
+      "parentUuid": "c7295af2_4cf8295f",
+      "revId": "c798bb3917ba0eaf19300b2b3ba764e62f5f346e",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
     }
   ]
 }

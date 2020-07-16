@@ -16,6 +16,23 @@
       "revId": "c20a2a7b0283bee1e70cbc6735a6725741f5e494",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "a949d34a_6190e7bf",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1132414
+      },
+      "writtenOn": "2020-07-16T23:51:10Z",
+      "side": 1,
+      "message": "Oh, haha, didn\u0027t know the history here. I just knew I got copied on evgreen\u0027s first attempt at supporting a per-repo checkpatch.\n\nI\u0027m not quite sure I grasped all the implications in here yet -- do we need to land crrev.com/c/2255698 for every kernel branch (in case the repohooks version gets updated eventually, regardless of the current vote), or only the latest ones? I wasn\u0027t planning to port it further than 4.14, arbitrarily.",
+      "revId": "c20a2a7b0283bee1e70cbc6735a6725741f5e494",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }

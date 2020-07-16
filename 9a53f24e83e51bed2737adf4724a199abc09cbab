@@ -1,0 +1,123 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "e214da4f_6cf5bfb1",
+        "filename": "pre-upload.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 657,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2020-07-16T22:12:58Z",
+      "side": 1,
+      "message": "two blank lines between module level funcs/classes",
+      "revId": "9a53f24e83e51bed2737adf4724a199abc09cbab",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "d774e175_5d2cb84e",
+        "filename": "pre-upload.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 664,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2020-07-16T22:12:58Z",
+      "side": 1,
+      "message": "i think you should use standard --options rather than roll your own stuff\n\nsomething like:\n\n cargo_clippy_check:\n   --project\u003dfoo/bar\n   --project\u003danother/dir:some/script\n   ...\n\nthen you could write:\n\n class _AppendClippyProject(argparse.Action):\n   \"\"\"...\"\"\"\n\n   def __call__(self, parser, namespace, values, option_string\u003dNone):\n     if getattr(namespace, self.dest, None) is None:\n       setattr(namespace, self.dest, [])\n\n     spec \u003d value.split(\u0027:\u0027, 1)\n     if len(spec) \u003d\u003d 1:\n       spec +\u003d [None]\n     getattr(namespace, self.dest).append(*spec)\n\n ...\n   parser.add_argument(\u0027--project\u0027, type\u003d_AppendClippyProject, default\u003d[])\n ...\n\n   opts \u003d parse.parse_args(options)\n\n   for (root, script) in opts.projects:\n     ...",
+      "revId": "9a53f24e83e51bed2737adf4724a199abc09cbab",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "2fc1bfdb_92530d34",
+        "filename": "pre-upload.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 666,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2020-07-16T22:12:58Z",
+      "side": 1,
+      "message": "the dest/nargs settings are redundant, so you can just delete them",
+      "revId": "9a53f24e83e51bed2737adf4724a199abc09cbab",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b1160d18_24f940e5",
+        "filename": "pre-upload.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 1931,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2020-07-16T22:12:58Z",
+      "side": 1,
+      "message": "we keep this list sorted",
+      "revId": "9a53f24e83e51bed2737adf4724a199abc09cbab",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "cd875f00_2f562d13",
+        "filename": "pre-upload_unittest.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 1743,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2020-07-16T22:12:58Z",
+      "side": 1,
+      "message": "don\u0027t use .format() anywhere",
+      "revId": "9a53f24e83e51bed2737adf4724a199abc09cbab",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "974dabd4_97f5d984",
+        "filename": "pre-upload_unittest.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 1789,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2020-07-16T22:12:58Z",
+      "side": 1,
+      "message": "no parens",
+      "revId": "9a53f24e83e51bed2737adf4724a199abc09cbab",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "dc8efbb3_6f568734",
+        "filename": "pre-upload_unittest.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 1796,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2020-07-16T22:12:58Z",
+      "side": 1,
+      "message": "two blank lines",
+      "revId": "9a53f24e83e51bed2737adf4724a199abc09cbab",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}

@@ -16,6 +16,91 @@
       "revId": "e603121fe5e8800c470b36ac767e40751af82e17",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "2abe79b5_643cad86",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 654,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2020-07-16T17:15:12Z",
+      "side": 1,
+      "message": "rather than doing ad-hoc parsing that will only get more complicated when we want to add more features, you can just use a real parser\n\n def _get_cargo_clippy_parser():\n   parser \u003d argparse.ArgumentParser()\n   parser.add_argument(....)\n   return parser\n\nthen you can do:\n\n parser \u003d _get_cargo_clippy_parser()\n opts \u003d parser.parse_args(options)\n\nand now your |opts| object has the structured fields",
+      "revId": "e603121fe5e8800c470b36ac767e40751af82e17",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a02ff759_e7e03068",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 704,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2020-07-16T17:15:12Z",
+      "side": 1,
+      "message": "i\u0027m on the edge of my seat to find out more !",
+      "revId": "e603121fe5e8800c470b36ac767e40751af82e17",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "aac0a449_50b110d7",
+        "filename": "pre-upload_unittest.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 1717,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2020-07-16T17:15:12Z",
+      "side": 1,
+      "message": "never use .format() in CrOS\n\nthis is python3.6 code, so you can use f-strings now",
+      "revId": "e603121fe5e8800c470b36ac767e40751af82e17",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "9fdf0a76_7c527024",
+        "filename": "pre-upload_unittest.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 1725,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2020-07-16T17:15:12Z",
+      "side": 1,
+      "message": "no need for parents",
+      "revId": "e603121fe5e8800c470b36ac767e40751af82e17",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a30e206b_10e9dd01",
+        "filename": "pre-upload_unittest.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 1747,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2020-07-16T17:15:12Z",
+      "side": 1,
+      "message": "only one blank line between class methods",
+      "revId": "e603121fe5e8800c470b36ac767e40751af82e17",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
     }
   ]
 }

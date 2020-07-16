@@ -36,6 +36,24 @@
     },
     {
       "key": {
+        "uuid": "955dea37_35fd1251",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 654,
+      "author": {
+        "id": 1273836
+      },
+      "writtenOn": "2020-07-16T20:37:23Z",
+      "side": 1,
+      "message": "Nice idea!\nI changed the argument format to `root\u003dpath,script\u003dclippy-wrapper`.\nAlso, I added unittests for the parser.",
+      "parentUuid": "2abe79b5_643cad86",
+      "revId": "e603121fe5e8800c470b36ac767e40751af82e17",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "a02ff759_e7e03068",
         "filename": "pre-upload.py",
         "patchSetId": 2
@@ -50,6 +68,24 @@
       "revId": "e603121fe5e8800c470b36ac767e40751af82e17",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "d06987d0_4d4b887e",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 704,
+      "author": {
+        "id": 1273836
+      },
+      "writtenOn": "2020-07-16T20:37:23Z",
+      "side": 1,
+      "message": "Oops!",
+      "parentUuid": "a02ff759_e7e03068",
+      "revId": "e603121fe5e8800c470b36ac767e40751af82e17",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     },
     {
       "key": {
@@ -70,6 +106,24 @@
     },
     {
       "key": {
+        "uuid": "b652e38a_80120fbc",
+        "filename": "pre-upload_unittest.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 1717,
+      "author": {
+        "id": 1273836
+      },
+      "writtenOn": "2020-07-16T20:37:23Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "aac0a449_50b110d7",
+      "revId": "e603121fe5e8800c470b36ac767e40751af82e17",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "9fdf0a76_7c527024",
         "filename": "pre-upload_unittest.py",
         "patchSetId": 2
@@ -87,6 +141,24 @@
     },
     {
       "key": {
+        "uuid": "0425d50d_ecc42366",
+        "filename": "pre-upload_unittest.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 1725,
+      "author": {
+        "id": 1273836
+      },
+      "writtenOn": "2020-07-16T20:37:23Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "9fdf0a76_7c527024",
+      "revId": "e603121fe5e8800c470b36ac767e40751af82e17",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "a30e206b_10e9dd01",
         "filename": "pre-upload_unittest.py",
         "patchSetId": 2
@@ -101,6 +173,24 @@
       "revId": "e603121fe5e8800c470b36ac767e40751af82e17",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "fb2b9de5_9950b5e5",
+        "filename": "pre-upload_unittest.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 1747,
+      "author": {
+        "id": 1273836
+      },
+      "writtenOn": "2020-07-16T20:37:23Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a30e206b_10e9dd01",
+      "revId": "e603121fe5e8800c470b36ac767e40751af82e17",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }

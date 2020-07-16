@@ -52,6 +52,24 @@
       "revId": "c798bb3917ba0eaf19300b2b3ba764e62f5f346e",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "0c91d650_9a154f49",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1273836
+      },
+      "writtenOn": "2020-07-16T17:09:03Z",
+      "side": 1,
+      "message": "I realized we need to allow PRESUBMIT.cfg to specify (1) a path to clippy wrapper and (2) paths to Cargo.toml.\n(1) is needed for crosvm and (2) is needed for repository which have multiple cargo projects such as platform2.\n\nSo, I updated the implementation so that we\u0027ll be able to specify paths and scripts like this.\n\ncargo_clippy_check:\n  crosh,presubmit-wrapper-for-crosh.sh\n  vm_tools/crostini_client",
+      "parentUuid": "954d8e5d_3dee79ae",
+      "revId": "c798bb3917ba0eaf19300b2b3ba764e62f5f346e",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }

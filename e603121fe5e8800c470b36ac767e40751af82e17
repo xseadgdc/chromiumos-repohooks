@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "3c1758ab_205b1d1f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1273836
+      },
+      "writtenOn": "2020-07-16T17:09:03Z",
+      "side": 1,
+      "message": "I implemented a hook for cargo clippy which can specify (1) pathes to cargo projects and (2) wrapper script of clippy in PRESUBMIT.cfg.\nSince this hook is opt-in (i.e. it won\u0027t run without PRESUBMIT.cfg), this change itself shouldn\u0027t enable any clippy tests yet.\n\nI\u0027d like to enable this hook for crosvm and libvda experimentally in the following CLs\n* crosvm: CL:2303129\n* libvda: CL:2303149\n\nPTAL",
+      "revId": "e603121fe5e8800c470b36ac767e40751af82e17",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}

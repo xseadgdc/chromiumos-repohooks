@@ -33,6 +33,23 @@
       "revId": "5f264f1b193550d01e178d8d6b1546448bb2dfcf",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "dfe56da4_a6f729d3",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000107
+      },
+      "writtenOn": "2020-07-17T20:51:32Z",
+      "side": 1,
+      "message": "I\u0027m OK w/ still landing this.  I guess it\u0027s useful for non-kernel repos that use checkpatch?\n\n...presumably we\u0027d want to get rid of the Cq-Depend, though?",
+      "revId": "5f264f1b193550d01e178d8d6b1546448bb2dfcf",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }

@@ -16,6 +16,23 @@
       "revId": "5f264f1b193550d01e178d8d6b1546448bb2dfcf",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "e8fc55f4_eeff1d2f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2020-07-17T02:09:26Z",
+      "side": 1,
+      "message": "i think we want this still.  CL:2255698 would unblock this so we can roll forward to the latest.",
+      "revId": "5f264f1b193550d01e178d8d6b1546448bb2dfcf",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }

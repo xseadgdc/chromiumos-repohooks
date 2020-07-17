@@ -69,6 +69,23 @@
       "revId": "c20a2a7b0283bee1e70cbc6735a6725741f5e494",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "3d48095f_80ce0dca",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000107
+      },
+      "writtenOn": "2020-07-17T20:50:53Z",
+      "side": 1,
+      "message": "So I think the answer is to abandon this patch and old kernels will just use local checkpatch, is that right?  If there\u0027s some important new feature of checkpatch that old kernels need we can cherry-pick it to old kernels.",
+      "revId": "c20a2a7b0283bee1e70cbc6735a6725741f5e494",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }

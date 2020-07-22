@@ -33,6 +33,24 @@
       "revId": "b2f4df12afaff0927e13e58cf879b570e018e27a",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "e95899a9_901e88dd",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2020-07-22T20:01:00Z",
+      "side": 1,
+      "message": "if you get the patch merged into our kernel/v5.4 tree, that should be OK too.  that\u0027ll keep it on the radar for merging it upstream and our kernel devs can help you with that flow.",
+      "parentUuid": "e61e2391_b48fb54d",
+      "revId": "b2f4df12afaff0927e13e58cf879b570e018e27a",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }

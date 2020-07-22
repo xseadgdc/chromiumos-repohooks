@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "9b0909b5_a32010d6",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1305927
+      },
+      "writtenOn": "2020-07-22T18:24:12Z",
+      "side": 1,
+      "message": "I don\u0027t know whether this is the right way to do this, and I\u0027m hesitant to edit a third-party file. It\u0027s hard to imagine that this issue has never come up upstream.\n\nNote that check_patch.pl --no-tree -f ~/trunk/src/platform/ec/test/usb_pe_drp_noextended.c passes even without this patch. (See CL:2304263.) Maybe a realpath call happens somewhere in this case that does not happen when EC presubmits run.",
+      "revId": "b2f4df12afaff0927e13e58cf879b570e018e27a",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}

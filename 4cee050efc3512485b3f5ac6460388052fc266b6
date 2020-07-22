@@ -2,6 +2,23 @@
   "comments": [
     {
       "key": {
+        "uuid": "0eda96b6_01094ae3",
+        "filename": "pre-upload.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 646,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2020-07-22T22:38:48Z",
+      "side": 0,
+      "message": "two blank lines",
+      "revId": "4cee050efc3512485b3f5ac6460388052fc266b6",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "980e21f3_5323d15f",
         "filename": "pre-upload_unittest.py",
         "patchSetId": 2

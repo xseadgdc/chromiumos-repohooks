@@ -16,6 +16,23 @@
       "revId": "b2f4df12afaff0927e13e58cf879b570e018e27a",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "e61e2391_b48fb54d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2020-07-22T18:55:45Z",
+      "side": 1,
+      "message": "you want to send these fixes to the upstream kernel.  this is just a copy of that latest version.",
+      "revId": "b2f4df12afaff0927e13e58cf879b570e018e27a",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }

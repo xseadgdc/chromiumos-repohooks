@@ -590,6 +590,43 @@ def _check_no_tabs(_project, commit, options=()):
                               'Found a tab character in:')
 
 
+def _check_keywords(_project, commit, options=()):
+  """Checks there are no blocked keywords in commit content."""
+  blocked_terms_file = os.path.join(_get_hooks_dir(), 'blocked_terms.txt')
+  common_keywords = set(osutils.ReadFile(blocked_terms_file).splitlines())
+  parser = argparse.ArgumentParser()
+  parser.add_argument('--exclude_regex', action='append', default=[])
+  parser.add_argument('--include_regex', action='append', default=[])
+  parser.add_argument('--block', action='append', default=[])
+  parser.add_argument('--unblock', action='append', default=[])
+  opts = parser.parse_args(options)
+
+  keywords = set(common_keywords | set(opts.block))
+  keywords = sorted(keywords - set(opts.unblock))
+  files = _filter_files(_get_affected_files(commit),
+                        opts.include_regex + COMMON_INCLUDED_PATHS,
+                        opts.exclude_regex + COMMON_EXCLUDED_PATHS)
+  errors = []
+  for afile in files:
+    for line_num, line in _get_file_diff(afile, commit):
+      for word in keywords:
+        m = re.search(word, line, flags=re.I)
+        if m:
+          if opts.unblock:
+            # Even though we remove the unblocked values from the keywords list
+            # we walk through them here as well in the case that they are a
+            # sub-regex of one of the common keyword values and not a direct
+            # match.
+            for unblocked in opts.unblock:
+              if not re.search(unblocked, m.group(0)):
+                errors.append(HookFailure('Found blocked keyword %s in %s, '
+                                          'line %s' % (word, afile, line_num)))
+          else:
+            errors.append(HookFailure('Found blocked keyword %s in %s, line %s'
+                                      % (word, afile, line_num)))
+  return errors
+
+
 def _check_tabbed_indents(_project, commit, options=()):
   """Checks that indents use tabs only."""
   TABS_REQUIRED_PATHS = [
@@ -1945,6 +1982,7 @@ _COMMON_HOOKS = [
     _check_exec_files,
     _check_for_uprev,
     _check_gofmt,
+    _check_keywords,
     _check_layout_conf,
     _check_no_long_lines,
     _check_no_new_gyp,
@@ -1976,6 +2014,7 @@ _HOOK_FLAGS = {
     'cros_license_check': _check_cros_license,
     'aosp_license_check': _check_aosp_license,
     'gofmt_check': _check_gofmt,
+    'keyword_check': _check_keywords,
     'tab_check': _check_no_tabs,
     'tabbed_indent_required_check': _check_tabbed_indents,
     'branch_check': _check_change_has_branch_field,

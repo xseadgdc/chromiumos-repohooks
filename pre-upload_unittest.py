@@ -92,6 +92,79 @@ class TryUTF8DecodeTest(PreUploadTestCase):
     self.assertEqual(u'hi \ufffd there', ret)
 
 
+class CheckNoKeywordsTest(PreUploadTestCase):
+  """Tests for _check_no_keywords."""
+
+  def setUp(self):
+    self.PatchObject(pre_upload,
+                     '_get_affected_files',
+                     return_value=['x.ebuild'])
+    self.PatchObject(pre_upload,
+                     '_filter_files',
+                     return_value=['x.ebuild'])
+    self.diff_mock = self.PatchObject(pre_upload, '_get_file_diff')
+
+  def test_good_cases(self):
+    self.diff_mock.return_value = [
+        (1, 'Some text without keywords.'),
+        (2, 'The dog is black has a partial keyword that does not count.'),
+    ]
+    failures = pre_upload._check_no_keywords(ProjectNamed('PROJECT'),
+                                             'COMMIT')
+    self.assertTrue(len(failures) == 0)
+
+  def test_bad_cases(self):
+    self.diff_mock.return_value = [
+        (1, u'blacklist plain catch'),
+        (2, u'white-list hyphenated catch'),
+        (3, u'black_list underscored catch'),
+        (4, u'white list space catch'),
+        (5, u'blacklisted substring catch'),
+        (6, u'master in slave out multiple in a line catch'),
+    ]
+    failures = pre_upload._check_no_keywords(ProjectNamed('PROJECT'),
+                                             'COMMIT')
+    self.assertFalse(len(failures) == 0)
+    self.assertEqual('Found blocked keyword black.?list in:',
+                     failures[0].msg)
+    self.assertEqual(['x.ebuild, line %d' % x for x in [1, 3, 5]],
+                     failures[0].items)
+    self.assertEqual('Found blocked keyword master in:',
+                     failures[1].msg)
+    self.assertEqual(['x.ebuild, line %d' % x for x in [6]],
+                     failures[1].items)
+    self.assertEqual('Found blocked keyword slave in:',
+                     failures[2].msg)
+    self.assertEqual(['x.ebuild, line %d' % x for x in [6]],
+                     failures[2].items)
+    self.assertEqual('Found blocked keyword white.?list in:',
+                     failures[3].msg)
+    self.assertEqual(['x.ebuild, line %d' % x for x in [2, 4]],
+                     failures[3].items)
+
+  def test_block_option_cases(self):
+    self.diff_mock.return_value = [
+        (1, 'Line with a new term voldemort.'),
+        (2, 'Line with only they who shall not be named.'),
+    ]
+    failures = pre_upload._check_no_keywords(ProjectNamed('PROJECT'),
+                                             'COMMIT', ['--block', 'voldemort'])
+    self.assertFalse(len(failures) == 0)
+    self.assertEqual('Found blocked keyword voldemort in:',
+                     failures[0].msg)
+    self.assertEqual(['x.ebuild, line %d' % x for x in [1]],
+                     failures[0].items)
+
+  def test_unblock_option_cases(self):
+    self.diff_mock.return_value = [
+        (1, 'Line with a now unblocked term master'),
+        (2, 'Line with without any blocked terms'),
+    ]
+    failures = pre_upload._check_no_keywords(ProjectNamed('PROJECT'),
+                                             'COMMIT', ['--unblock', 'master'])
+    self.assertTrue(len(failures) == 0)
+
+
 class CheckNoLongLinesTest(PreUploadTestCase):
   """Tests for _check_no_long_lines."""
 

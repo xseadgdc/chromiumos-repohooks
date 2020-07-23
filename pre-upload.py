@@ -590,6 +590,21 @@ def _check_no_tabs(_project, commit, options=()):
                               'Found a tab character in:')
 
 
+def _check_no_terms(_project, commit, options=()):
+  """Checks there are no oppressive terms."""
+  TERMS = ['whitelist', 'blacklist', 'master', 'slave']
+  included, excluded = _parse_common_inclusion_options(options)
+  files = _filter_files(_get_affected_files(commit),
+                        included + COMMON_INCLUDED_PATHS,
+                        excluded + COMMON_EXCLUDED_PATHS)
+  for term in TERMS:
+    retval = _check_lines_in_diff(commit, files,
+                                  lambda line, term=term: term in line,
+                                  'Found an oppressive term %s in:' % term)
+    if retval is not None:
+      return retval
+
+
 def _check_tabbed_indents(_project, commit, options=()):
   """Checks that indents use tabs only."""
   TABS_REQUIRED_PATHS = [
@@ -1847,6 +1862,7 @@ _COMMON_HOOKS = [
     _check_no_new_gyp,
     _check_no_stray_whitespace,
     _check_no_tabs,
+    _check_no_terms,
     _check_portage_make_use_var,
     _check_rustfmt,
     _check_tabbed_indents,
@@ -1874,6 +1890,7 @@ _HOOK_FLAGS = {
     'aosp_license_check': _check_aosp_license,
     'gofmt_check': _check_gofmt,
     'tab_check': _check_no_tabs,
+    'term_check': _check_no_terms,
     'tabbed_indent_required_check': _check_tabbed_indents,
     'branch_check': _check_change_has_branch_field,
     'signoff_check': _check_change_has_signoff_field,

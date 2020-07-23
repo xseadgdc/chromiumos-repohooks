@@ -590,6 +590,28 @@ def _check_no_tabs(_project, commit, options=()):
                               'Found a tab character in:')
 
 
+def _check_no_keywords(_project, commit, options=()):
+  """Checks there are no blocked keywords."""
+  COMMON_KEYWORDS = {'whitelist', 'blacklist', 'master', 'slave'}
+  parser = argparse.ArgumentParser()
+  parser.add_argument('--exclude_regex', action='append', default=[])
+  parser.add_argument('--include_regex', action='append', default=[])
+  parser.add_argument('--block', action='append', default=[])
+  opts = parser.parse_args(options)
+  keywords = sorted(COMMON_KEYWORDS | set(opts.block))
+  files = _filter_files(_get_affected_files(commit),
+                        opts.include_regex + COMMON_INCLUDED_PATHS,
+                        opts.exclude_regex + COMMON_EXCLUDED_PATHS)
+  errors = []
+  for word in keywords:
+    retval = _check_lines_in_diff(commit, files,
+                                  lambda line, word=word: word in line.lower(),
+                                  'Found blocked keyword %s in:' % word)
+    if retval:
+      errors.append(retval)
+  return errors
+
+
 def _check_tabbed_indents(_project, commit, options=()):
   """Checks that indents use tabs only."""
   TABS_REQUIRED_PATHS = [
@@ -1946,6 +1968,7 @@ _COMMON_HOOKS = [
     _check_for_uprev,
     _check_gofmt,
     _check_layout_conf,
+    _check_no_keywords,
     _check_no_long_lines,
     _check_no_new_gyp,
     _check_no_stray_whitespace,
@@ -1976,6 +1999,7 @@ _HOOK_FLAGS = {
     'cros_license_check': _check_cros_license,
     'aosp_license_check': _check_aosp_license,
     'gofmt_check': _check_gofmt,
+    'keyword_check': _check_no_keywords,
     'tab_check': _check_no_tabs,
     'tabbed_indent_required_check': _check_tabbed_indents,
     'branch_check': _check_change_has_branch_field,

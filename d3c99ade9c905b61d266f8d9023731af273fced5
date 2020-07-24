@@ -89,6 +89,24 @@
     },
     {
       "key": {
+        "uuid": "73ca2241_ff35873b",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 593,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2020-07-24T19:06:37Z",
+      "side": 1,
+      "message": "right, if we want to do more, a parser is the right way to go",
+      "parentUuid": "1da1ee94_45586d10",
+      "revId": "d3c99ade9c905b61d266f8d9023731af273fced5",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "2bdf7105_cf88f084",
         "filename": "pre-upload.py",
         "patchSetId": 1
@@ -188,6 +206,24 @@
       "side": 1,
       "message": "I think we can defer to those teams, I believe at least the kernel folks were looking to have something like this to try to better stop the bleeding here. \n\n\nI suspect most of our engineers are familiar with --no-verify and are likely to treat this as a warning if the keywords must be present for some reason, but we could argue that this is weakening the pre-upload checks by making --no-verify more commonly used. I am thinking we should give it a try like this though.",
       "parentUuid": "711f0ab7_7878fa78",
+      "revId": "d3c99ade9c905b61d266f8d9023731af273fced5",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "be5fc199_6441da0d",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 1865,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2020-07-24T19:06:37Z",
+      "side": 1,
+      "message": "--ignore-hooks at least shows the failing hooks but still uploads\n\nneeds a PSA before landing though :)",
+      "parentUuid": "3f8769f7_ff8df7c8",
       "revId": "d3c99ade9c905b61d266f8d9023731af273fced5",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false

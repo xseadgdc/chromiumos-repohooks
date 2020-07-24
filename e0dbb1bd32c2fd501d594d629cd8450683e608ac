@@ -1,0 +1,112 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "e9662915_21bbac96",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 593,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2020-07-24T19:06:37Z",
+      "side": 1,
+      "message": "i think we can drop \"no\" from the name without losing clarity",
+      "revId": "e0dbb1bd32c2fd501d594d629cd8450683e608ac",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "6f27f084_b38ca34c",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 595,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2020-07-24T19:06:37Z",
+      "side": 1,
+      "message": "use a set -- change [] to {}",
+      "revId": "e0dbb1bd32c2fd501d594d629cd8450683e608ac",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "5543cb82_111c5c54",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 597,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2020-07-24T19:06:37Z",
+      "side": 1,
+      "message": "use dashes with CLI options rather than _",
+      "revId": "e0dbb1bd32c2fd501d594d629cd8450683e608ac",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "1bf3ce5c_e39ad0ec",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 599,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2020-07-24T19:06:37Z",
+      "side": 1,
+      "message": "i think this can just be --block since the hook is already \"keywords\" ?",
+      "revId": "e0dbb1bd32c2fd501d594d629cd8450683e608ac",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a759a5f3_b9f03f21",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 603,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2020-07-24T19:06:37Z",
+      "side": 1,
+      "message": "move these to the parser defaults\n\n parser.add_argument(..., default\u003d[])",
+      "range": {
+        "startLine": 601,
+        "startChar": 0,
+        "endLine": 603,
+        "endChar": 48
+      },
+      "revId": "e0dbb1bd32c2fd501d594d629cd8450683e608ac",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "9875d0d9_4e62ff4f",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 611,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2020-07-24T19:06:37Z",
+      "side": 1,
+      "message": "this is a case sensitive test.  guessing you want line.lower().",
+      "revId": "e0dbb1bd32c2fd501d594d629cd8450683e608ac",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}

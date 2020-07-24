@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "bacdf5b3_b172123f",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 593,
+      "author": {
+        "id": 1000868
+      },
+      "writtenOn": "2020-07-24T22:20:59Z",
+      "side": 1,
+      "message": "Maybe so, but this aligns better with the other similar functions around it to have the no. This never confirms existence of keywords, only that they don\u0027t exist, just like looking for tabs or white-space. So, if we want to change this, I think the same would apply to _check_tabs, and _check_stray_whitespace, WDYT?",
+      "parentUuid": "e9662915_21bbac96",
+      "revId": "e0dbb1bd32c2fd501d594d629cd8450683e608ac",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "6f27f084_b38ca34c",
         "filename": "pre-upload.py",
         "patchSetId": 2
@@ -33,6 +51,24 @@
       "revId": "e0dbb1bd32c2fd501d594d629cd8450683e608ac",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "28ee290b_cf8e2149",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 595,
+      "author": {
+        "id": 1000868
+      },
+      "writtenOn": "2020-07-24T22:20:59Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "6f27f084_b38ca34c",
+      "revId": "e0dbb1bd32c2fd501d594d629cd8450683e608ac",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     },
     {
       "key": {
@@ -53,6 +89,24 @@
     },
     {
       "key": {
+        "uuid": "018d1ad9_5b98eef1",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 597,
+      "author": {
+        "id": 1000868
+      },
+      "writtenOn": "2020-07-24T22:20:59Z",
+      "side": 1,
+      "message": "These are what the existing hooks use, it seems strange to s/_/-/ for just this function.\n\nChanging the other hooks would require changing all of their existing PRESUBMIT.cfg files, and I would rather not tie this CL to that.\n\nI think it would be worse to have this function inconsistent with the others than to have the _ in it, but I am open to thoughts here.",
+      "parentUuid": "5543cb82_111c5c54",
+      "revId": "e0dbb1bd32c2fd501d594d629cd8450683e608ac",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "1bf3ce5c_e39ad0ec",
         "filename": "pre-upload.py",
         "patchSetId": 2
@@ -67,6 +121,24 @@
       "revId": "e0dbb1bd32c2fd501d594d629cd8450683e608ac",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "dab55b47_12d04634",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 599,
+      "author": {
+        "id": 1000868
+      },
+      "writtenOn": "2020-07-24T22:20:59Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "1bf3ce5c_e39ad0ec",
+      "revId": "e0dbb1bd32c2fd501d594d629cd8450683e608ac",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     },
     {
       "key": {
@@ -93,6 +165,30 @@
     },
     {
       "key": {
+        "uuid": "27783be7_4ba4f1a8",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 603,
+      "author": {
+        "id": 1000868
+      },
+      "writtenOn": "2020-07-24T22:20:59Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a759a5f3_b9f03f21",
+      "range": {
+        "startLine": 601,
+        "startChar": 0,
+        "endLine": 603,
+        "endChar": 48
+      },
+      "revId": "e0dbb1bd32c2fd501d594d629cd8450683e608ac",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "9875d0d9_4e62ff4f",
         "filename": "pre-upload.py",
         "patchSetId": 2
@@ -107,6 +203,24 @@
       "revId": "e0dbb1bd32c2fd501d594d629cd8450683e608ac",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "016beba7_79a9584d",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 611,
+      "author": {
+        "id": 1000868
+      },
+      "writtenOn": "2020-07-24T22:20:59Z",
+      "side": 1,
+      "message": "Good point, done.",
+      "parentUuid": "9875d0d9_4e62ff4f",
+      "revId": "e0dbb1bd32c2fd501d594d629cd8450683e608ac",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }

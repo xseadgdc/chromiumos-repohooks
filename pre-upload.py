@@ -108,6 +108,7 @@ LICENSE_EXCLUDED_PATHS = [
     r'^(.*/)?OWNERS(\..*)?$',
 ]
 
+_PREDEFINED_CONFIGS_DIR = 'predefined-configs'
 _CONFIG_FILE = 'PRESUBMIT.cfg'
 
 
@@ -1962,11 +1963,16 @@ def _get_project_hooks(project, presubmit):
     presubmit: A Boolean, True if the check is run as a git pre-submit script.
   """
   config = configparser.RawConfigParser()
-  if not os.path.exists(_CONFIG_FILE):
+  predefined_config_file = os.path.join(os.path.dirname(__file__),
+                                        _PREDEFINED_CONFIGS_DIR, project,
+                                        _CONFIG_FILE)
+  if os.path.exists(_CONFIG_FILE):
+    config.read(_CONFIG_FILE)
+  elif os.path.exists(predefined_config_file):
+    config.read(predefined_config_file)
+  else:
     # Just use an empty config file
     config = configparser.RawConfigParser()
-  else:
-    config.read(_CONFIG_FILE)
 
   if presubmit:
     hooks = _COMMON_HOOKS

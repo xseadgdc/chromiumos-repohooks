@@ -1,0 +1,106 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "e1dc9f33_26f02520",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2020-07-24T08:59:09Z",
+      "side": 1,
+      "message": "best to avoid \"oppressive\" in general.  it comes across a bit as judgmental.\n\nwe can write this as a general check to block arbitrary set of keywords.  that\u0027s the check Android has long used to avoid leaking codenames -- \"blocked keywords\".",
+      "revId": "d3c99ade9c905b61d266f8d9023731af273fced5",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "0875d415_93ca808b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2020-07-24T08:59:09Z",
+      "side": 1,
+      "message": "this will be problematic as long as we have code actively using these terms (and we do)",
+      "revId": "d3c99ade9c905b61d266f8d9023731af273fced5",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "8edce5f3_ade75ce2",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 593,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2020-07-24T08:59:09Z",
+      "side": 1,
+      "message": "we can take in options here, so how about including that ?  then PRESUBMIT.cfg can easily list whatever additional terms it wants.\n\n keywords \u003d sorted((\u0027whitelist\u0027, \u0027blacklist\u0027, \u0027master\u0027, \u0027slave\u0027) + options)",
+      "revId": "d3c99ade9c905b61d266f8d9023731af273fced5",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "2bdf7105_cf88f084",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 603,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2020-07-24T08:59:09Z",
+      "side": 1,
+      "message": "\"Found blocked keyword\"",
+      "revId": "d3c99ade9c905b61d266f8d9023731af273fced5",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a1f39c47_e718340d",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 605,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2020-07-24T08:59:09Z",
+      "side": 1,
+      "message": "we can return multiple errors.  that will allow us to flag multiple keywords in a single run rather than only showing the first hit.\n\n errors \u003d []\n for ...\n   errors.append(retval)\n return errors",
+      "revId": "d3c99ade9c905b61d266f8d9023731af273fced5",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "711f0ab7_7878fa78",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 1865,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2020-07-24T08:59:09Z",
+      "side": 1,
+      "message": "this enables it by default.  i\u0027m on the fence whether we should make sure to update the kernel repos (and a few other 3rd party ones) to disable since they handle so many external commits out of our control.",
+      "revId": "d3c99ade9c905b61d266f8d9023731af273fced5",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}

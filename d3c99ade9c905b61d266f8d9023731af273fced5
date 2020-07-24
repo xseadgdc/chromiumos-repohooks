@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "8b067354_dbe82c8e",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1000868
+      },
+      "writtenOn": "2020-07-24T18:56:57Z",
+      "side": 1,
+      "message": "I was debating this as I wrote it, oppressive is just what these were being called in various go/coil docs, I think using Android terminology here is reasonable and will swap over to keywords.",
+      "parentUuid": "e1dc9f33_26f02520",
+      "revId": "d3c99ade9c905b61d266f8d9023731af273fced5",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "0875d415_93ca808b",
         "filename": "/PATCHSET_LEVEL",
         "patchSetId": 1
@@ -53,6 +71,24 @@
     },
     {
       "key": {
+        "uuid": "1da1ee94_45586d10",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 593,
+      "author": {
+        "id": 1000868
+      },
+      "writtenOn": "2020-07-24T18:56:57Z",
+      "side": 1,
+      "message": "Good idea, but I think it might be more complex than this line if we intend to keep the ability to include/exclude files/paths from this check by argument.\n\nTo keep _parse_common_inclusion_options truly common, I ended up duplicating that here, if you think it is better to just extend _parse_common_inclusion_options (or forego the ability to include/exclude files/paths) let me know.",
+      "parentUuid": "8edce5f3_ade75ce2",
+      "revId": "d3c99ade9c905b61d266f8d9023731af273fced5",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "2bdf7105_cf88f084",
         "filename": "pre-upload.py",
         "patchSetId": 1
@@ -67,6 +103,24 @@
       "revId": "d3c99ade9c905b61d266f8d9023731af273fced5",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "e1c0b02b_2490c07f",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 603,
+      "author": {
+        "id": 1000868
+      },
+      "writtenOn": "2020-07-24T18:56:57Z",
+      "side": 1,
+      "message": "Done, also swapped out the variable names.",
+      "parentUuid": "2bdf7105_cf88f084",
+      "revId": "d3c99ade9c905b61d266f8d9023731af273fced5",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     },
     {
       "key": {
@@ -87,6 +141,24 @@
     },
     {
       "key": {
+        "uuid": "524c693b_c5959ad7",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 605,
+      "author": {
+        "id": 1000868
+      },
+      "writtenOn": "2020-07-24T18:56:57Z",
+      "side": 1,
+      "message": "SGTM, I did not trace back all that calls this stuff and was hesitant to change the the return value format so I was trying to make it act as much like the tabs and whitespaces tests.",
+      "parentUuid": "a1f39c47_e718340d",
+      "revId": "d3c99ade9c905b61d266f8d9023731af273fced5",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "711f0ab7_7878fa78",
         "filename": "pre-upload.py",
         "patchSetId": 1
@@ -101,6 +173,24 @@
       "revId": "d3c99ade9c905b61d266f8d9023731af273fced5",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "3f8769f7_ff8df7c8",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 1865,
+      "author": {
+        "id": 1000868
+      },
+      "writtenOn": "2020-07-24T18:56:57Z",
+      "side": 1,
+      "message": "I think we can defer to those teams, I believe at least the kernel folks were looking to have something like this to try to better stop the bleeding here. \n\n\nI suspect most of our engineers are familiar with --no-verify and are likely to treat this as a warning if the keywords must be present for some reason, but we could argue that this is weakening the pre-upload checks by making --no-verify more commonly used. I am thinking we should give it a try like this though.",
+      "parentUuid": "711f0ab7_7878fa78",
+      "revId": "d3c99ade9c905b61d266f8d9023731af273fced5",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }

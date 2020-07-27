@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "23ef4d5d_3c38578e",
+        "filename": "pre-upload.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 646,
+      "author": {
+        "id": 1273836
+      },
+      "writtenOn": "2020-07-27T05:12:42Z",
+      "side": 0,
+      "message": "Done.\nI wonder if we can\u0027t catch this with python linter.",
+      "parentUuid": "0eda96b6_01094ae3",
+      "revId": "4cee050efc3512485b3f5ac6460388052fc266b6",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "980e21f3_5323d15f",
         "filename": "pre-upload_unittest.py",
         "patchSetId": 2

@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "44fa1d5c_d5942451",
+        "filename": "pre-upload.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 659,
+      "author": {
+        "id": 1273836
+      },
+      "writtenOn": "2020-07-27T05:12:42Z",
+      "side": 1,
+      "message": "Done although I\u0027m not sure why tuple is preferred here.\nSample codes in the doc always uses list here.\nhttps://docs.python.org/3/library/collections.html#collections.namedtuple",
+      "parentUuid": "acbdd0b5_b3ab322c",
+      "revId": "92fba5ebff5ca93c8829bfbc47e6de29990ba90d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "c349868d_4d1b7415",
         "filename": "pre-upload.py",
         "patchSetId": 4
@@ -33,6 +51,24 @@
       "revId": "92fba5ebff5ca93c8829bfbc47e6de29990ba90d",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "4189fb70_c51fefd6",
+        "filename": "pre-upload.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 675,
+      "author": {
+        "id": 1273836
+      },
+      "writtenOn": "2020-07-27T05:12:42Z",
+      "side": 1,
+      "message": "It\u0027s a good idea to catch this case as using \u0027/\u0027 instead of \u0027.\u0027 may be a common mistake.\nAdded an error.",
+      "parentUuid": "c349868d_4d1b7415",
+      "revId": "92fba5ebff5ca93c8829bfbc47e6de29990ba90d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     },
     {
       "key": {
@@ -53,6 +89,24 @@
     },
     {
       "key": {
+        "uuid": "a836daa4_962636f4",
+        "filename": "pre-upload.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 724,
+      "author": {
+        "id": 1273836
+      },
+      "writtenOn": "2020-07-27T05:12:42Z",
+      "side": 1,
+      "message": "It\u0027s okay as it\u0027s reported as a cargo\u0027s error like the followings:\n\n\u0027error: manifest path `\u003cproject path\u003e/Cargo.toml` does not exist\u0027",
+      "parentUuid": "a446f12b_15315709",
+      "revId": "92fba5ebff5ca93c8829bfbc47e6de29990ba90d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "f90ed18d_8570de61",
         "filename": "pre-upload.py",
         "patchSetId": 4
@@ -67,6 +121,24 @@
       "revId": "92fba5ebff5ca93c8829bfbc47e6de29990ba90d",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "bd2a4239_ce5dbbc0",
+        "filename": "pre-upload.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 735,
+      "author": {
+        "id": 1273836
+      },
+      "writtenOn": "2020-07-27T05:12:42Z",
+      "side": 1,
+      "message": "Good to know. Done",
+      "parentUuid": "f90ed18d_8570de61",
+      "revId": "92fba5ebff5ca93c8829bfbc47e6de29990ba90d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }

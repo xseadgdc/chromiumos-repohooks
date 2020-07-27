@@ -16,6 +16,24 @@
       "revId": "936f43ff12ce809ad1dee3431fdea893d41beeb0",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "90dd95dd_1b2432c8",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1181214
+      },
+      "writtenOn": "2020-07-27T17:06:45Z",
+      "side": 1,
+      "message": "Thanks for the input, Mike. What do you think about letting the script user specify a custom PRESUBMIT.cfg? Like --presubmit-config\u003d/path/to/PRESUBMIT.cfg. I can implement that if you are okay with the idea.",
+      "parentUuid": "9f577d89_0c4719a4",
+      "revId": "936f43ff12ce809ad1dee3431fdea893d41beeb0",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }

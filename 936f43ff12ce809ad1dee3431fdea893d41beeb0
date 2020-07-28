@@ -34,6 +34,24 @@
       "revId": "936f43ff12ce809ad1dee3431fdea893d41beeb0",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ba4a3cff_79198a0e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2020-07-28T06:57:39Z",
+      "side": 1,
+      "message": "i\u0027m not sure how that would help.  where would that --presubmit-config\u003dxxx option live so that pre-upload.py knows to process it ?",
+      "parentUuid": "90dd95dd_1b2432c8",
+      "revId": "936f43ff12ce809ad1dee3431fdea893d41beeb0",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }

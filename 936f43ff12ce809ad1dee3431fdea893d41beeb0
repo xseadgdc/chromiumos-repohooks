@@ -52,6 +52,24 @@
       "revId": "936f43ff12ce809ad1dee3431fdea893d41beeb0",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d4165c5f_b4678e1f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1181214
+      },
+      "writtenOn": "2020-07-28T22:17:24Z",
+      "side": 1,
+      "message": "To clarify, my idea is to add --presubmit-config flag to pre-upload.py. Even without being integrated with repo script, it would help if we can call pre-upload.py and manually choose a specific PRESUBMIT.cfg file.\n\nI updated the CL. PTAL. Let me know if this is okay. Thanks!",
+      "parentUuid": "ba4a3cff_79198a0e",
+      "revId": "936f43ff12ce809ad1dee3431fdea893d41beeb0",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }

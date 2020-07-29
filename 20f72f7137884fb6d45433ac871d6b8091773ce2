@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "95ece0c2_62ab8582",
+        "filename": "pre-upload.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 1966,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2020-07-29T07:48:31Z",
+      "side": 1,
+      "message": "you can delete this line by moving the default to the func signature:\n\n def _get_project_hooks(project, presubmit, config_file\u003d_CONFIG_FILE):",
+      "revId": "20f72f7137884fb6d45433ac871d6b8091773ce2",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "ec94c380_80883e42",
+        "filename": "pre-upload.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 2186,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2020-07-29T07:48:31Z",
+      "side": 1,
+      "message": "default\u003dNone is redundant, so you can delete it",
+      "revId": "20f72f7137884fb6d45433ac871d6b8091773ce2",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}

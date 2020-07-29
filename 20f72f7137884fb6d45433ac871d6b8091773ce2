@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "8a49c510_92073572",
+        "filename": "pre-upload.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 1966,
+      "author": {
+        "id": 1181214
+      },
+      "writtenOn": "2020-07-29T17:48:21Z",
+      "side": 1,
+      "message": "Don\u0027t we still need this conditional processing even with config_file\u003d_CONFIG_FILE? Because config_file could be assigned None if opts.presubmit_config is None.",
+      "parentUuid": "95ece0c2_62ab8582",
+      "revId": "20f72f7137884fb6d45433ac871d6b8091773ce2",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "ec94c380_80883e42",
         "filename": "pre-upload.py",
         "patchSetId": 3
@@ -33,6 +51,24 @@
       "revId": "20f72f7137884fb6d45433ac871d6b8091773ce2",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "48b4cf73_b947c15f",
+        "filename": "pre-upload.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 2186,
+      "author": {
+        "id": 1181214
+      },
+      "writtenOn": "2020-07-29T17:48:21Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "ec94c380_80883e42",
+      "revId": "20f72f7137884fb6d45433ac871d6b8091773ce2",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }

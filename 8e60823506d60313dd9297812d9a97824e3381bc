@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "2c8cce20_34f77b10",
+        "filename": "pre-upload.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 2005,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2020-07-31T20:33:55Z",
+      "side": 1,
+      "message": "these should all be |config_file| too",
+      "revId": "8e60823506d60313dd9297812d9a97824e3381bc",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}

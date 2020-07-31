@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "83c643d3_0ac32eaa",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000868
+      },
+      "writtenOn": "2020-07-31T18:16:08Z",
+      "side": 1,
+      "message": "PTAL, I modified this to use re.search instead of just raw words to allow for longer term expansion, and in the short term it makes the query for white/black list function for variations like \u0027white list\u0027, \u0027black_list\u0027, \u0027white-list, \u0027blacklisted\u0027, etc.\n\nI would like to get this in as soon as possible, I can send a PSA out with it as well, but I would like to get confirmation this is at least code wise good to go.",
+      "revId": "3cba2a50c39b189a1b09c0a6ffd6cd985a8022cf",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "9faa8039_8071b3d3",
+        "filename": "pre-upload.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 595,
+      "author": {
+        "id": 1000868
+      },
+      "writtenOn": "2020-07-31T18:16:08Z",
+      "side": 1,
+      "message": "Is \u0027keywords\u0027 still valid here or should we change this to regexes?",
+      "range": {
+        "startLine": 595,
+        "startChar": 2,
+        "endLine": 595,
+        "endChar": 17
+      },
+      "revId": "3cba2a50c39b189a1b09c0a6ffd6cd985a8022cf",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}

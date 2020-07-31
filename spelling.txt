@@ -201,6 +201,12 @@ beter||better
 betweeen||between
 bianries||binaries
 bitmast||bitmask
+black list||deny list, block list, exclusion list
+black-listed||denied, blocked, excluded
+black-list||deny-list, block-list, exclusion list
+black_list||deny_list, block_list, exclusion_list
+blacklisted||denied, blocked, excluded
+blacklist||denylist, blocklist, exclusion list
 boardcast||broadcast
 borad||board
 boundry||boundary
@@ -622,6 +628,7 @@ initialzed||initialized
 initilization||initialization
 initilize||initialize
 inofficial||unofficial
+insane||invalid
 insititute||institute
 instal||install
 instanciated||instantiated
@@ -1005,6 +1012,8 @@ runtine||runtime
 sacrifying||sacrificing
 safly||safely
 safty||safety
+sane||valid
+sanity||validity
 savable||saveable
 scaned||scanned
 scaning||scanning
@@ -1242,6 +1251,12 @@ whcih||which
 whenver||whenever
 wheter||whether
 whe||when
+white list||allow list, inclusion list, safe list, exemption list
+white-listed||allowed, permitted, included, safe, exempted
+white-list||allow-list, inclusion list, safe-list, exemption list
+white_list||allow_list, inclusion_list, safe_list, exemption_list
+whitelisted||allowed, permitted, included, safe, exempted
+whitelist||allowlist, inclusion list, safe-list, exemption list
 wierd||weird
 wiil||will
 wirte||write

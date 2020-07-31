@@ -37,6 +37,24 @@
     },
     {
       "key": {
+        "uuid": "7a976ac2_eba76d65",
+        "filename": "pre-upload.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 1966,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2020-07-31T19:58:43Z",
+      "side": 1,
+      "message": "you could hoist the default to the parser.  but having the func handle None is OK too.\n\nat least you can still simplify by using the same variable name.\n\n def _get_project_hooks(project, presubmit, config_file\u003dNone):\n   if config_file is None:\n     config_file \u003d _CONFIG_FILE",
+      "parentUuid": "8a49c510_92073572",
+      "revId": "20f72f7137884fb6d45433ac871d6b8091773ce2",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "ec94c380_80883e42",
         "filename": "pre-upload.py",
         "patchSetId": 3

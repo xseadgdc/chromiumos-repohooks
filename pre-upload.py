@@ -1226,9 +1226,9 @@ def _check_ebuild_virtual_pv(project, commit):
         elif is_board(overlay):
           want_pv = '2.5' if is_variant(overlay) else '2'
       elif is_baseboard(overlay):
-        want_pv = '1.9'
+        want_pv = '2.9' if is_private(overlay) else '1.9'
       elif is_chipset(overlay):
-        want_pv = '1.8'
+        want_pv = '2.8' if is_private(overlay) else '1.8'
       elif is_project(overlay):
         want_pv = '1.7' if is_private(overlay) else '1.5'
       else:

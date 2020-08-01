@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "3a74acf0_94ea8ffd",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2020-08-01T18:22:42Z",
+      "side": 1,
+      "message": "this file is a mirror of the kernel one.  can you get it merged there first ?\n\nthat also highlights the fact that the tool is used by more projects than ec.  have you synced with the kernel \u0026 coreboot teams first ?  if their codebases aren\u0027t ready for this, then they\u0027ll start breaking existing code.",
+      "revId": "0afe5974251be3c428f2b79c9dfb8017c3d02c76",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "f7027086_0cc857ae",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 7
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1301133
+      },
+      "writtenOn": "2020-08-03T17:11:36Z",
+      "side": 1,
+      "message": "I am very +1 on this concept but defer to vapier@ on the code review for this system.",
+      "revId": "59521b9fa70906a14cd213f564868ecf5c5675ad",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}

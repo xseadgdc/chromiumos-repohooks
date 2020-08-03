@@ -16,6 +16,23 @@
       "revId": "0afe5974251be3c428f2b79c9dfb8017c3d02c76",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "27c69074_ae80834f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1331721
+      },
+      "writtenOn": "2020-08-03T15:59:08Z",
+      "side": 1,
+      "message": "Thanks Mike for the details; I didn\u0027t know this came from the linux kernel. That\u0027s a much larger scope than I had intended, so I\u0027ve set this as a WIP while we discuss on the linked bug.",
+      "revId": "0afe5974251be3c428f2b79c9dfb8017c3d02c76",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }

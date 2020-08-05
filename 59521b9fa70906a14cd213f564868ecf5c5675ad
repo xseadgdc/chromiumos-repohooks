@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "365335fb_32e4eee7",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 7
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1000868
+      },
+      "writtenOn": "2020-08-05T23:58:31Z",
+      "side": 1,
+      "message": "Filed b/162982485",
+      "parentUuid": "87f56eea_b2ec9d3f",
+      "revId": "59521b9fa70906a14cd213f564868ecf5c5675ad",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "f7027086_0cc857ae",
         "filename": "/PATCHSET_LEVEL",
         "patchSetId": 7
@@ -84,6 +102,24 @@
       "revId": "59521b9fa70906a14cd213f564868ecf5c5675ad",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "21cd0124_81e548df",
+        "filename": "pre-upload.py",
+        "patchSetId": 7
+      },
+      "lineNbr": 595,
+      "author": {
+        "id": 1000868
+      },
+      "writtenOn": "2020-08-05T23:58:31Z",
+      "side": 1,
+      "message": "Indeed it will, I have a larger list of term regexes ready, but I was thinking we would want to land a shorter list to start, as I think we want to see what the dev reaction is to this before we expand it, but I am open to thoughts here.\n\nSeparate file list is added in the next patch.",
+      "parentUuid": "11e471d7_1919eefa",
+      "revId": "59521b9fa70906a14cd213f564868ecf5c5675ad",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }

@@ -50,6 +50,23 @@
       "revId": "59521b9fa70906a14cd213f564868ecf5c5675ad",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "11e471d7_1919eefa",
+        "filename": "pre-upload.py",
+        "patchSetId": 7
+      },
+      "lineNbr": 595,
+      "author": {
+        "id": 1331721
+      },
+      "writtenOn": "2020-08-05T19:18:42Z",
+      "side": 1,
+      "message": "Can we put these in a separate file? The list will grow (for example, it\u0027s missing \"sanity\" and related terms) and it would be better to have that data separate from the code.",
+      "revId": "59521b9fa70906a14cd213f564868ecf5c5675ad",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
     }
   ]
 }

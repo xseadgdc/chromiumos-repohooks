@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "b2c298a9_7808dd70",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 8
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1331721
+      },
+      "writtenOn": "2020-08-06T00:01:53Z",
+      "side": 1,
+      "message": "Would CR+2, but deferring to vapier@ because of unaddressed comments",
+      "revId": "710ba7a4b49344444b05f34df902113a7a48e97d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}

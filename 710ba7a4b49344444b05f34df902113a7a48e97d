@@ -33,6 +33,24 @@
       "revId": "710ba7a4b49344444b05f34df902113a7a48e97d",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "db5184ed_6970d89b",
+        "filename": "blocked_terms.txt",
+        "patchSetId": 8
+      },
+      "lineNbr": 5,
+      "author": {
+        "id": 1000868
+      },
+      "writtenOn": "2020-08-06T17:34:51Z",
+      "side": 1,
+      "message": "When we are ready to do so, this will get all the regexes listed in the TERMS variable from https://chrome-internal-review.googlesource.com/c/chromeos/manifest-internal/+/3125689 (and will likely expand from there).\n\nFor now, I want to get this landed and running for a while before we grow the list too much (like a couple weeks or something), as this was the list we originally committed to at the beginning of COIL.",
+      "parentUuid": "a7e3b24a_e635c489",
+      "revId": "710ba7a4b49344444b05f34df902113a7a48e97d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }

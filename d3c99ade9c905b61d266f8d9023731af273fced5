@@ -299,6 +299,24 @@
       "revId": "d3c99ade9c905b61d266f8d9023731af273fced5",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "df1993b3_38f604f1",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 1865,
+      "author": {
+        "id": 1331721
+      },
+      "writtenOn": "2020-08-11T20:10:53Z",
+      "side": 1,
+      "message": "Some of the terms like master and slave, are used all over the place (think SPI and I2C terminology, for example), and we may not be ready to remove those yet, so the list might need to be temporarily scaled back. Other terms have been removed (e.g. whitelist/blacklist and sane/insane/sanity from the EC code base) and we\u0027d like to prevent them from creeping back in.\n\nAlso, we should not have this error out on any code that\u0027s outside of our control. Make it report warnings/gentle reminders at most.",
+      "parentUuid": "50c8d2a6_979d96ea",
+      "revId": "d3c99ade9c905b61d266f8d9023731af273fced5",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
     }
   ]
 }

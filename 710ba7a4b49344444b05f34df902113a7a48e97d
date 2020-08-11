@@ -123,6 +123,24 @@
     },
     {
       "key": {
+        "uuid": "b1085908_108bad8a",
+        "filename": "pre-upload.py",
+        "patchSetId": 8
+      },
+      "lineNbr": 594,
+      "author": {
+        "id": 1000868
+      },
+      "writtenOn": "2020-08-11T19:09:22Z",
+      "side": 1,
+      "message": "I can change this comment to reflect that this only covers the content/diff.\n\nAt the moment we are not measuring commit messages at a high level (commit messages are implicitly history), if there is an easy way to check the commit message as well we can put that in later, for now I am ok with just checking the code change itself.",
+      "parentUuid": "b8c9d005_78f4dd8c",
+      "revId": "710ba7a4b49344444b05f34df902113a7a48e97d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "f5e8e344_ef6cfd91",
         "filename": "pre-upload.py",
         "patchSetId": 8
@@ -146,6 +164,30 @@
     },
     {
       "key": {
+        "uuid": "45768a7a_494616c7",
+        "filename": "pre-upload.py",
+        "patchSetId": 8
+      },
+      "lineNbr": 595,
+      "author": {
+        "id": 1000868
+      },
+      "writtenOn": "2020-08-11T19:09:22Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "f5e8e344_ef6cfd91",
+      "range": {
+        "startLine": 595,
+        "startChar": 12,
+        "endLine": 595,
+        "endChar": 51
+      },
+      "revId": "710ba7a4b49344444b05f34df902113a7a48e97d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "bef5210b_c9b06493",
         "filename": "pre-upload.py",
         "patchSetId": 8
@@ -160,6 +202,24 @@
       "revId": "710ba7a4b49344444b05f34df902113a7a48e97d",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "98649875_9abcb704",
+        "filename": "pre-upload.py",
+        "patchSetId": 8
+      },
+      "lineNbr": 596,
+      "author": {
+        "id": 1000868
+      },
+      "writtenOn": "2020-08-11T19:09:22Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "bef5210b_c9b06493",
+      "revId": "710ba7a4b49344444b05f34df902113a7a48e97d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     },
     {
       "key": {
@@ -180,6 +240,24 @@
     },
     {
       "key": {
+        "uuid": "1e25d556_81994be3",
+        "filename": "pre-upload.py",
+        "patchSetId": 8
+      },
+      "lineNbr": 602,
+      "author": {
+        "id": 1000868
+      },
+      "writtenOn": "2020-08-11T19:09:22Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "5aa86c27_1e898668",
+      "revId": "710ba7a4b49344444b05f34df902113a7a48e97d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "8a75e908_b3f6fe0f",
         "filename": "pre-upload.py",
         "patchSetId": 8
@@ -194,6 +272,24 @@
       "revId": "710ba7a4b49344444b05f34df902113a7a48e97d",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b50c1ba1_57412383",
+        "filename": "pre-upload.py",
+        "patchSetId": 8
+      },
+      "lineNbr": 603,
+      "author": {
+        "id": 1000868
+      },
+      "writtenOn": "2020-08-11T19:09:22Z",
+      "side": 1,
+      "message": "I like the idea, but walking m.group(0) is somewhat limiting still, searching the entire line again could allow for unblock values beyond a single string, but that opens up the possibility of an unrelated string in the line causing the test to pass. \n\nSay we have a repo that had a bunch of stuff related to colleges so we want to --unblock \u0027masters degree\u0027. This does not actually work in this implementation because when we find master in a line, we only search \u0027master\u0027. So in this implementation the college repo would need to unblock master entirely for this to work.\n\nIf we searched by line instead of m.group(0), this would then no longer block lines with \u0027masters degree\u0027, but this would also no longer block any line with blocked keywords that happens to also have \u0027masters degree\u0027 in it.\n\nPerhaps using m.group(0) is the best we can do for now, having some level of conflict between the blocked_terms.txt list and individual git repo --unblock arguments is likely to crop up at some point with most any implementation I fear.",
+      "parentUuid": "8a75e908_b3f6fe0f",
+      "revId": "710ba7a4b49344444b05f34df902113a7a48e97d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     },
     {
       "key": {
@@ -220,6 +316,30 @@
     },
     {
       "key": {
+        "uuid": "267d3c52_6b854928",
+        "filename": "pre-upload.py",
+        "patchSetId": 8
+      },
+      "lineNbr": 606,
+      "author": {
+        "id": 1000868
+      },
+      "writtenOn": "2020-08-11T19:09:22Z",
+      "side": 1,
+      "message": "Also needs sorted to maintain consistency... but this is much more compact, done!",
+      "parentUuid": "ce7ffe9b_ac4a8d71",
+      "range": {
+        "startLine": 604,
+        "startChar": 0,
+        "endLine": 606,
+        "endChar": 27
+      },
+      "revId": "710ba7a4b49344444b05f34df902113a7a48e97d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "1b18c39f_359a231b",
         "filename": "pre-upload.py",
         "patchSetId": 8
@@ -234,6 +354,24 @@
       "revId": "710ba7a4b49344444b05f34df902113a7a48e97d",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "50a86477_793df574",
+        "filename": "pre-upload.py",
+        "patchSetId": 8
+      },
+      "lineNbr": 613,
+      "author": {
+        "id": 1000868
+      },
+      "writtenOn": "2020-08-11T19:09:22Z",
+      "side": 1,
+      "message": "I can change the nesting, but that will change the error output format, at least without messing around with more structures to hold the errors to allow them to unroll into the existing common format (seems that would make it unnecessarily complex?).\n\nI am not sure that _check_lines_in_diff will be better here, we still must iterate over the words, and if we don\u0027t modify _check_lines_in_diff to take additional arguments, making it semi customized for this use case, we will have to call it for every word. This is how I ended up with this relatively inefficient implementation, I ended up recreating the _check_lines_in_diff functionality to allow iteration over multiple elements (I could not find a way to make a lambda work, or to otherwise pass additional values to the check_callable).\n\nSo, I am assuming we don\u0027t want to modify _check_lines_in_diff to cater to this use case, and so we end up with what I am about to upload. \n\nI think this addresses your concern, and it has the same end functionality, just there are more errors rather than errors with lists of failures.",
+      "parentUuid": "1b18c39f_359a231b",
+      "revId": "710ba7a4b49344444b05f34df902113a7a48e97d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     },
     {
       "key": {
@@ -254,6 +392,24 @@
     },
     {
       "key": {
+        "uuid": "f15f8f45_6dd1b663",
+        "filename": "pre-upload.py",
+        "patchSetId": 8
+      },
+      "lineNbr": 615,
+      "author": {
+        "id": 1000868
+      },
+      "writtenOn": "2020-08-11T19:09:22Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "ca23fc97_b42d6a0f",
+      "revId": "710ba7a4b49344444b05f34df902113a7a48e97d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "751c3ac2_f60187e3",
         "filename": "pre-upload_unittest.py",
         "patchSetId": 8
@@ -268,6 +424,24 @@
       "revId": "710ba7a4b49344444b05f34df902113a7a48e97d",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "447ea8e3_c61acb6f",
+        "filename": "pre-upload_unittest.py",
+        "patchSetId": 8
+      },
+      "lineNbr": 114,
+      "author": {
+        "id": 1000868
+      },
+      "writtenOn": "2020-08-11T19:09:22Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "751c3ac2_f60187e3",
+      "revId": "710ba7a4b49344444b05f34df902113a7a48e97d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     },
     {
       "key": {
@@ -288,6 +462,24 @@
     },
     {
       "key": {
+        "uuid": "7be31816_ac6ac121",
+        "filename": "pre-upload_unittest.py",
+        "patchSetId": 8
+      },
+      "lineNbr": 118,
+      "author": {
+        "id": 1000868
+      },
+      "writtenOn": "2020-08-11T19:09:22Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "62a9e562_ca2ac538",
+      "revId": "710ba7a4b49344444b05f34df902113a7a48e97d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "684bd782_5f6f7149",
         "filename": "pre-upload_unittest.py",
         "patchSetId": 8
@@ -302,6 +494,24 @@
       "revId": "710ba7a4b49344444b05f34df902113a7a48e97d",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a118044f_9dea5d9a",
+        "filename": "pre-upload_unittest.py",
+        "patchSetId": 8
+      },
+      "lineNbr": 127,
+      "author": {
+        "id": 1000868
+      },
+      "writtenOn": "2020-08-11T19:09:22Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "684bd782_5f6f7149",
+      "revId": "710ba7a4b49344444b05f34df902113a7a48e97d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     },
     {
       "key": {
@@ -322,6 +532,24 @@
     },
     {
       "key": {
+        "uuid": "52d33f1f_6ab74568",
+        "filename": "pre-upload_unittest.py",
+        "patchSetId": 8
+      },
+      "lineNbr": 152,
+      "author": {
+        "id": 1000868
+      },
+      "writtenOn": "2020-08-11T19:09:22Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "7f1e2fda_8708bfcf",
+      "revId": "710ba7a4b49344444b05f34df902113a7a48e97d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "ed97c992_3290fbac",
         "filename": "pre-upload_unittest.py",
         "patchSetId": 8
@@ -336,6 +564,24 @@
       "revId": "710ba7a4b49344444b05f34df902113a7a48e97d",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "8ab7270d_915e5b1c",
+        "filename": "pre-upload_unittest.py",
+        "patchSetId": 8
+      },
+      "lineNbr": 165,
+      "author": {
+        "id": 1000868
+      },
+      "writtenOn": "2020-08-11T19:09:22Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "ed97c992_3290fbac",
+      "revId": "710ba7a4b49344444b05f34df902113a7a48e97d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }

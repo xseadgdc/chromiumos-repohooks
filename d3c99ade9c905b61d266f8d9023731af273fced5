@@ -317,6 +317,24 @@
       "revId": "d3c99ade9c905b61d266f8d9023731af273fced5",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "e4c30dc4_1bb94caa",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 1865,
+      "author": {
+        "id": 1000868
+      },
+      "writtenOn": "2020-08-11T20:31:44Z",
+      "side": 1,
+      "message": "Right, this is going to take years to actually clean up, but I don\u0027t think we can leave out terms here, we have high level OKRs we were given to remove these and we need to be able to show we have taken steps to do so. As much as these terms exist everywhere in our vocublary, code and specifications we don\u0027t own, we still need to have a way to be aware and actively push against their presence, if a warning message is not sufficient, then an error seems like the best option? We need something here engineers actually see and will pay attention to, I am open to alternatives but we need something here and these four terms are the vanguard decided on by leadership well beyond me.\n\nOnce this lands, the EC codebase can have any additional words needed added directly there through presubmit configuration flags, so if we want to go ahead there or any other repo we can.\n\nAs I said previously the list is going to be huge once we prove out this works with just these four terms, but we do need to start somewhere.",
+      "parentUuid": "df1993b3_38f604f1",
+      "revId": "d3c99ade9c905b61d266f8d9023731af273fced5",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
     }
   ]
 }

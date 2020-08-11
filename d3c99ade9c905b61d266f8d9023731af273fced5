@@ -245,6 +245,24 @@
       "revId": "d3c99ade9c905b61d266f8d9023731af273fced5",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "e91b2d74_c4d11e08",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 1865,
+      "author": {
+        "id": 1000868
+      },
+      "writtenOn": "2020-08-11T19:13:23Z",
+      "side": 1,
+      "message": "This should only fail on the landing of new code, it should not break on existing content directly (unless touched).\n\nIs there some way to make this a warning instead of an error perhaps?\n\nWe are going to have known failures in here for a while until the name of the branch is changed from master to main or similar... so we need to get used to the idea of this failing.",
+      "parentUuid": "8b10310f_590d24f9",
+      "revId": "d3c99ade9c905b61d266f8d9023731af273fced5",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
     }
   ]
 }

@@ -103,6 +103,239 @@
       "revId": "710ba7a4b49344444b05f34df902113a7a48e97d",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b8c9d005_78f4dd8c",
+        "filename": "pre-upload.py",
+        "patchSetId": 8
+      },
+      "lineNbr": 594,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2020-08-11T08:25:20Z",
+      "side": 1,
+      "message": "this checks file content/diffs, but what about the commit message ?",
+      "revId": "710ba7a4b49344444b05f34df902113a7a48e97d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "f5e8e344_ef6cfd91",
+        "filename": "pre-upload.py",
+        "patchSetId": 8
+      },
+      "lineNbr": 595,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2020-08-11T08:25:20Z",
+      "side": 1,
+      "message": "use os.path.join to construct this path",
+      "range": {
+        "startLine": 595,
+        "startChar": 12,
+        "endLine": 595,
+        "endChar": 51
+      },
+      "revId": "710ba7a4b49344444b05f34df902113a7a48e97d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "bef5210b_c9b06493",
+        "filename": "pre-upload.py",
+        "patchSetId": 8
+      },
+      "lineNbr": 596,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2020-08-11T08:25:20Z",
+      "side": 1,
+      "message": "use osutils.ReadFile to ingest this -- it handles encoding better by default\n\n common_keywords \u003d set(osutils.ReadFile(...).splitlines())",
+      "revId": "710ba7a4b49344444b05f34df902113a7a48e97d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "5aa86c27_1e898668",
+        "filename": "pre-upload.py",
+        "patchSetId": 8
+      },
+      "lineNbr": 602,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2020-08-11T08:25:20Z",
+      "side": 1,
+      "message": "should be a blank line after this to help break up the flow of this func.  there\u0027s a bunch of independent logical chunks that could benefit from visual chunking.",
+      "revId": "710ba7a4b49344444b05f34df902113a7a48e97d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "8a75e908_b3f6fe0f",
+        "filename": "pre-upload.py",
+        "patchSetId": 8
+      },
+      "lineNbr": 603,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2020-08-11T08:25:20Z",
+      "side": 1,
+      "message": "you seem to be treating block/unblock as plain words, but the default terms is a regex, and the code below uses re.search.  that makes it very difficult to update the default term list with different expressions without breaking presubmit\u0027s that unblock words.\n\ni think you need to maintain two sets that you search independently:\n* scan files using the blocked words set\n* filter out all matches using the unblock set\n\nre.search returns a match, so you already have that part done:\n\n m \u003d re.search(...)\n if m:\n   ... walk unblock and re.search using m.group(0) as the input ...",
+      "revId": "710ba7a4b49344444b05f34df902113a7a48e97d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "ce7ffe9b_ac4a8d71",
+        "filename": "pre-upload.py",
+        "patchSetId": 8
+      },
+      "lineNbr": 606,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2020-08-11T08:25:20Z",
+      "side": 1,
+      "message": "this is just one line isn\u0027t it ?\n\n keywords -\u003d set(opts.unblock)",
+      "range": {
+        "startLine": 604,
+        "startChar": 0,
+        "endLine": 606,
+        "endChar": 27
+      },
+      "revId": "710ba7a4b49344444b05f34df902113a7a48e97d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "1b18c39f_359a231b",
+        "filename": "pre-upload.py",
+        "patchSetId": 8
+      },
+      "lineNbr": 613,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2020-08-11T08:25:20Z",
+      "side": 1,
+      "message": "the nesting here is inefficient -- _get_file_diff is expensive, but walking over keywords is cheap.  flip it so you iterate over all the files first, and then over the blocked words inside of that.\n\neven better, use _check_lines_in_diff and pass it a func that does just the block/unblock logic.",
+      "revId": "710ba7a4b49344444b05f34df902113a7a48e97d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "ca23fc97_b42d6a0f",
+        "filename": "pre-upload.py",
+        "patchSetId": 8
+      },
+      "lineNbr": 615,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2020-08-11T08:25:20Z",
+      "side": 1,
+      "message": "instead of line.lower() you can use flags\u003dre.I to get case insensitive matching",
+      "revId": "710ba7a4b49344444b05f34df902113a7a48e97d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "751c3ac2_f60187e3",
+        "filename": "pre-upload_unittest.py",
+        "patchSetId": 8
+      },
+      "lineNbr": 114,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2020-08-11T08:25:20Z",
+      "side": 1,
+      "message": "self.assertEqual(failures, [])",
+      "revId": "710ba7a4b49344444b05f34df902113a7a48e97d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "62a9e562_ca2ac538",
+        "filename": "pre-upload_unittest.py",
+        "patchSetId": 8
+      },
+      "lineNbr": 118,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2020-08-11T08:25:20Z",
+      "side": 1,
+      "message": "drop the u\u0027\u0027 prefix everywhere.  that\u0027s python2-only and this codebase is python3-only now.",
+      "revId": "710ba7a4b49344444b05f34df902113a7a48e97d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "684bd782_5f6f7149",
+        "filename": "pre-upload_unittest.py",
+        "patchSetId": 8
+      },
+      "lineNbr": 127,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2020-08-11T08:25:20Z",
+      "side": 1,
+      "message": "self.assertNotEqual(failures, [])",
+      "revId": "710ba7a4b49344444b05f34df902113a7a48e97d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "7f1e2fda_8708bfcf",
+        "filename": "pre-upload_unittest.py",
+        "patchSetId": 8
+      },
+      "lineNbr": 152,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2020-08-11T08:25:20Z",
+      "side": 1,
+      "message": "self.assertNotEqual(failures, [])",
+      "revId": "710ba7a4b49344444b05f34df902113a7a48e97d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "ed97c992_3290fbac",
+        "filename": "pre-upload_unittest.py",
+        "patchSetId": 8
+      },
+      "lineNbr": 165,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2020-08-11T08:25:20Z",
+      "side": 1,
+      "message": "self.assertEqual(failures, [])",
+      "revId": "710ba7a4b49344444b05f34df902113a7a48e97d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
     }
   ]
 }

@@ -37,6 +37,24 @@
     },
     {
       "key": {
+        "uuid": "250bfb79_c436ba23",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 593,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2020-08-11T08:25:20Z",
+      "side": 1,
+      "message": "yes, we want to move away from using negative names when possible.  so we might as well avoid it in new code so we don\u0027t have to clean it up later.\n\nif you want to be proactive and clean up existing bad code, i won\u0027t say no ;).",
+      "parentUuid": "bacdf5b3_b172123f",
+      "revId": "e0dbb1bd32c2fd501d594d629cd8450683e608ac",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "6f27f084_b38ca34c",
         "filename": "pre-upload.py",
         "patchSetId": 2
@@ -104,6 +122,24 @@
       "revId": "e0dbb1bd32c2fd501d594d629cd8450683e608ac",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "5d239964_7eecee94",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 597,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2020-08-11T08:25:20Z",
+      "side": 1,
+      "message": "fair enough",
+      "parentUuid": "018d1ad9_5b98eef1",
+      "revId": "e0dbb1bd32c2fd501d594d629cd8450683e608ac",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     },
     {
       "key": {

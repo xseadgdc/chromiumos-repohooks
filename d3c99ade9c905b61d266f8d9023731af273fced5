@@ -263,6 +263,24 @@
       "revId": "d3c99ade9c905b61d266f8d9023731af273fced5",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "25bc72a2_8ac84ad5",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 1865,
+      "author": {
+        "id": 1331721
+      },
+      "writtenOn": "2020-08-11T19:33:32Z",
+      "side": 1,
+      "message": "\u003e we need to get used to the idea of this failing.\nThis seems like a bad idea.\nMany coding standards have a \"0 errors, 0 warnings\" guideline. The example is that if your code compiles with 1000 warnings, you won\u0027t notice when you get a new warning (now at 1001), no matter how significant the warning is. It\u0027s lost in the noise, and you probably don\u0027t even notice the change from 1000 to 1001. The change from 0 to 1 warning is always noticeable.\nIf we expect this check to fail, then the warnings are just noise that everyone will ignore, even when we have it working properly and the warnings should be heeded.\n\nMy $0.02.",
+      "parentUuid": "e91b2d74_c4d11e08",
+      "revId": "d3c99ade9c905b61d266f8d9023731af273fced5",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
     }
   ]
 }

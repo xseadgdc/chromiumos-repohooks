@@ -353,6 +353,24 @@
       "revId": "d3c99ade9c905b61d266f8d9023731af273fced5",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "90d3f5bb_2aca9289",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 1865,
+      "author": {
+        "id": 1331721
+      },
+      "writtenOn": "2020-08-12T21:01:52Z",
+      "side": 1,
+      "message": "+1 to using Tricium, but I think it can only run on external gerrit right now, not the internal instance.",
+      "parentUuid": "8cb96d9b_bad1e7bb",
+      "revId": "d3c99ade9c905b61d266f8d9023731af273fced5",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }

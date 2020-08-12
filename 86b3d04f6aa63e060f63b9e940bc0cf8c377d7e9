@@ -52,6 +52,41 @@
       "revId": "86b3d04f6aa63e060f63b9e940bc0cf8c377d7e9",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "c4372e32_2f77adb7",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 10
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000868
+      },
+      "writtenOn": "2020-08-12T21:55:59Z",
+      "side": 1,
+      "message": "I think everything is mostly addressed now, I still don\u0027t use _check_lines_in_diff() and I can do so if it is ok to modify that function to customize it for this case (or I may need guidance on passing arguments into functions passed into other functions without modifying the function receiving the function), otherwise I think as it is might be ok.\n\nIf we think this is ok to go, we can put up a CL for the EC codebase as a trial run, and I will continue to dig into what terms we can add to the common/global list.",
+      "revId": "86b3d04f6aa63e060f63b9e940bc0cf8c377d7e9",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "01964ad7_4bc58b9e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 10
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000868
+      },
+      "writtenOn": "2020-08-12T21:55:59Z",
+      "side": 1,
+      "message": "I had not posted it yet, you were correct to highlight it at the time :).",
+      "parentUuid": "a03b5302_2001c0dc",
+      "revId": "86b3d04f6aa63e060f63b9e940bc0cf8c377d7e9",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }

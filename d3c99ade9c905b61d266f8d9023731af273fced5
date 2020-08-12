@@ -389,6 +389,24 @@
       "revId": "d3c99ade9c905b61d266f8d9023731af273fced5",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "77e06522_cd84f230",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 1865,
+      "author": {
+        "id": 1331721
+      },
+      "writtenOn": "2020-08-12T22:04:43Z",
+      "side": 1,
+      "message": "There are some technical issues to be worked through, but infra is aware of it and has a bug to track the work.",
+      "parentUuid": "e3323ca7_af318dbc",
+      "revId": "d3c99ade9c905b61d266f8d9023731af273fced5",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }

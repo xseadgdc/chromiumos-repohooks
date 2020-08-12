@@ -335,6 +335,24 @@
       "revId": "d3c99ade9c905b61d266f8d9023731af273fced5",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "8cb96d9b_bad1e7bb",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 1865,
+      "author": {
+        "id": 1000868
+      },
+      "writtenOn": "2020-08-12T20:58:57Z",
+      "side": 1,
+      "message": "After further discussion, we can land this without any common blocked terms, and we can phase them in as we get closer to not having a need to have them in changes. Moreover once landed we can start putting in the configuration for such checks on a repo by repo basis, for example we can seal off the EC codebase from terms that have already been cleaned out and are not likely to need to be used in the foreseeable future.\n\nIn parallel we will look into putting this same sort of functionality into a Tricium analyzer configuration, pushing the check from upload time, to code review time (e.g. Tricium will comment on CLs which have these terms). This should avoid having folks bypassing presubmit checks on a regular basis, while still having the problematic code well highlighted in the process.\n\nI need to look at some metrics over time to determine if we can reliably put any terms in the common list at this time, I suspect there are a few that we should be ok with, though terms like master probably need to wait until such time as we can rename the branch.",
+      "parentUuid": "e4c30dc4_1bb94caa",
+      "revId": "d3c99ade9c905b61d266f8d9023731af273fced5",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }

@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "a328ea8a_9dcc216e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1002133
+      },
+      "writtenOn": "2020-08-13T22:57:05Z",
+      "side": 1,
+      "message": "Oh, sorry Jack... I thought you were an owner for this because you\u0027re in chromite/OWNERS, but I see it only looks at chromite/OWNERS.build. :/ (Too much indirection to follow if you ask me...)\n\nGuess I\u0027ll have to keep looking...",
+      "revId": "e838ab11fc361ca63795288b8650254df697faed",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}

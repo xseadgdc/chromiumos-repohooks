@@ -33,6 +33,24 @@
       "revId": "e30cc3f03a33f218dacbcab005bf5d8487eba98c",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ce2d78b8_d436b083",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1002133
+      },
+      "writtenOn": "2020-08-13T22:11:28Z",
+      "side": 1,
+      "message": "Already uploaded: CL:2333443\n\n\u003e Are there many virtual packages which are using 1.8 and 1.9 in private overlays right now?\n\nThere are a few existing private chipset/baseboard virtuals but the numbers are all over the place. For example, chipset-mt8183-private/virtual/coreboot-private-files uses 1.8 and baseboard-reef-private/virtual/lpe-support uses 3. Could probably use some fixing up.",
+      "parentUuid": "3ef20643_f19840f5",
+      "revId": "e30cc3f03a33f218dacbcab005bf5d8487eba98c",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }

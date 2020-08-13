@@ -16,6 +16,23 @@
       "revId": "e30cc3f03a33f218dacbcab005bf5d8487eba98c",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "3ef20643_f19840f5",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1330845
+      },
+      "writtenOn": "2020-08-13T02:19:20Z",
+      "side": 1,
+      "message": "Ooh, I needed this just the other day.\n\nWe\u0027ll have to fix-up some md docs as well: https://chromium.googlesource.com/chromiumos/docs/+/refs/heads/master/portage/ebuild_faq.md#overriding-virtual-policies\n\nAre there many virtual packages which are using 1.8 and 1.9 in private overlays right now?",
+      "revId": "e30cc3f03a33f218dacbcab005bf5d8487eba98c",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }

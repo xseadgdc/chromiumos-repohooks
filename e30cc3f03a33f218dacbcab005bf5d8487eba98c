@@ -86,6 +86,24 @@
       "revId": "e30cc3f03a33f218dacbcab005bf5d8487eba98c",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "c624fc0b_661baebc",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1002133
+      },
+      "writtenOn": "2020-08-14T23:14:52Z",
+      "side": 1,
+      "message": "(However, note that this goes against existing precedence on variants... public variant overlay 2.5 is overridden by private board overlay 3.)",
+      "parentUuid": "0466e393_7fdbc8a1",
+      "revId": "e30cc3f03a33f218dacbcab005bf5d8487eba98c",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }

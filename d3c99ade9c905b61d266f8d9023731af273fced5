@@ -407,6 +407,24 @@
       "revId": "d3c99ade9c905b61d266f8d9023731af273fced5",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b0e40db0_3b55ff29",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 1865,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2020-08-14T08:01:44Z",
+      "side": 1,
+      "message": "i was thinking more in terms of running the check against all repos in the tree now and see what fails.  for repos that fail, update their PRESUBMIT.cfg to unblock the specific failing terms and file a bug for the issue.  that would effectively grandfather in all existing misuse while not allowing any new ones to seep in.  so we stopped the bleeding and we can start the slow healing.",
+      "parentUuid": "77e06522_cd84f230",
+      "revId": "d3c99ade9c905b61d266f8d9023731af273fced5",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }

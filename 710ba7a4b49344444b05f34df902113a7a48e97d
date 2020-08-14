@@ -141,6 +141,24 @@
     },
     {
       "key": {
+        "uuid": "e6e33172_971757ed",
+        "filename": "pre-upload.py",
+        "patchSetId": 8
+      },
+      "lineNbr": 594,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2020-08-14T08:01:44Z",
+      "side": 1,
+      "message": "i\u0027m fine with considering them separately or as a follow up, but it seems like we should be covering both.  i vaguely recall seeing people use these terms in commit messages even if the actual code doesn\u0027t use the words (maybe they\u0027re adding a config file fragment to block something).",
+      "parentUuid": "b1085908_108bad8a",
+      "revId": "710ba7a4b49344444b05f34df902113a7a48e97d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "f5e8e344_ef6cfd91",
         "filename": "pre-upload.py",
         "patchSetId": 8
@@ -293,6 +311,24 @@
     },
     {
       "key": {
+        "uuid": "748002fe_203c3ab6",
+        "filename": "pre-upload.py",
+        "patchSetId": 8
+      },
+      "lineNbr": 603,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2020-08-14T08:01:44Z",
+      "side": 1,
+      "message": "you\u0027re right that my suggestion is reductive ... it would only allow unblocking of equiv lengths, not of higher matches.  supporting that would require more effort:\n\n* run the block regexes and mark each matched character\n* run the unblok regexes and unmark each matched character\n* if the line has any marked characters left, throw an error\n\ni\u0027m OK with going with the simpler approach for now (just running unblocks against the blocked match) and waiting for feedback from devs that they need something more comprehensive.",
+      "parentUuid": "b50c1ba1_57412383",
+      "revId": "710ba7a4b49344444b05f34df902113a7a48e97d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "ce7ffe9b_ac4a8d71",
         "filename": "pre-upload.py",
         "patchSetId": 8
@@ -369,6 +405,24 @@
       "side": 1,
       "message": "I can change the nesting, but that will change the error output format, at least without messing around with more structures to hold the errors to allow them to unroll into the existing common format (seems that would make it unnecessarily complex?).\n\nI am not sure that _check_lines_in_diff will be better here, we still must iterate over the words, and if we don\u0027t modify _check_lines_in_diff to take additional arguments, making it semi customized for this use case, we will have to call it for every word. This is how I ended up with this relatively inefficient implementation, I ended up recreating the _check_lines_in_diff functionality to allow iteration over multiple elements (I could not find a way to make a lambda work, or to otherwise pass additional values to the check_callable).\n\nSo, I am assuming we don\u0027t want to modify _check_lines_in_diff to cater to this use case, and so we end up with what I am about to upload. \n\nI think this addresses your concern, and it has the same end functionality, just there are more errors rather than errors with lists of failures.",
       "parentUuid": "1b18c39f_359a231b",
+      "revId": "710ba7a4b49344444b05f34df902113a7a48e97d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "3e28b42e_8eed5429",
+        "filename": "pre-upload.py",
+        "patchSetId": 8
+      },
+      "lineNbr": 613,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2020-08-14T08:01:44Z",
+      "side": 1,
+      "message": "_check_lines_in_diff takes a callback.  that can be a nested func which is defined in the closure of the func that it\u0027s defined in so it can access the local vars fine, or you could use something like functools.partial to build a callable with arbitrary arguments.  neither should require mucking with _check_lines_in_diff.\n\n def _check_no_keywords(_project, commit, options\u003d()):\n   ...setup code...\n\n   def _my_hot_func(line):\n     ... use |opts| or |keywords| or whatever else you want ...\n     ... just return True/False ...\n\n   return _check_lines_in_diff(..., _my_hot_func, ...)\n\nor with functools.partial:\n\n def _check_no_keywords(_project, commit, options\u003d()):\n   ...setup code...\n\n   def _my_hot_func(somearg, anotherarg, line):\n     ... return True/False ...\n\n   return _check_lines_in_diff(..., functools.partial(_my_hot_func, opts, keywords), ...)\n\nyou\u0027re right that the error message would be a bit generic.  we could expand the return value of the callable func to allow for returning of a string and not just a bool (with the implication that a string \u003d\u003d failure).\n\n-      if check_callable(line):\n-        errors.append(\u0027%s, line %s\u0027 % (afile, line_num))\n+      result \u003d check_callable(line)\n+      if result:\n+        msg \u003d f\u0027{afile}, line {line_num}\u0027\n+        if isinstance(result, str):\n+          msg +\u003d f\u0027: {result}\u0027\n+        errors.append(msg)\n\nthen your callable could return the string like \"matched \u0027black.?list\u0027\".",
+      "parentUuid": "50a86477_793df574",
       "revId": "710ba7a4b49344444b05f34df902113a7a48e97d",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false

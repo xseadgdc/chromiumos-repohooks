@@ -51,6 +51,23 @@
       "revId": "e30cc3f03a33f218dacbcab005bf5d8487eba98c",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "4442e058_b6ea1c25",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2020-08-14T08:09:19Z",
+      "side": 1,
+      "message": "i don\u0027t think this policy stacks correctly.  chipsets/baseboards should not override boards.  i think it needs to go a level deeper to maintain relationships.\n\n want_pv \u003d \u00271.9.5\u0027 if is_private(overlay) else \u00271.9\u0027",
+      "revId": "e30cc3f03a33f218dacbcab005bf5d8487eba98c",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }

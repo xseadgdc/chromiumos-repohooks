@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "d3755c74_a9764293",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1002133
+      },
+      "writtenOn": "2020-08-15T00:34:19Z",
+      "side": 1,
+      "message": "ValueError: could not convert string to float: \u00271.9.5\u0027 :/",
+      "revId": "59ad6f36779ab0bd7c64acf2044c73b0233c8259",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}

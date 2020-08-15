@@ -159,6 +159,24 @@
     },
     {
       "key": {
+        "uuid": "8a0a1fac_1404fac0",
+        "filename": "pre-upload.py",
+        "patchSetId": 8
+      },
+      "lineNbr": 594,
+      "author": {
+        "id": 1000868
+      },
+      "writtenOn": "2020-08-15T00:06:20Z",
+      "side": 1,
+      "message": "I went ahead and added this, though it could probably use improvement, currently it only looks at the commit message as one block of text and not lines... so it is functional but not beautiful. \n\nI defer to you if we want to change that behavior before landing this or if that is worthy of a follow up.",
+      "parentUuid": "e6e33172_971757ed",
+      "revId": "710ba7a4b49344444b05f34df902113a7a48e97d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "f5e8e344_ef6cfd91",
         "filename": "pre-upload.py",
         "patchSetId": 8
@@ -423,6 +441,24 @@
       "side": 1,
       "message": "_check_lines_in_diff takes a callback.  that can be a nested func which is defined in the closure of the func that it\u0027s defined in so it can access the local vars fine, or you could use something like functools.partial to build a callable with arbitrary arguments.  neither should require mucking with _check_lines_in_diff.\n\n def _check_no_keywords(_project, commit, options\u003d()):\n   ...setup code...\n\n   def _my_hot_func(line):\n     ... use |opts| or |keywords| or whatever else you want ...\n     ... just return True/False ...\n\n   return _check_lines_in_diff(..., _my_hot_func, ...)\n\nor with functools.partial:\n\n def _check_no_keywords(_project, commit, options\u003d()):\n   ...setup code...\n\n   def _my_hot_func(somearg, anotherarg, line):\n     ... return True/False ...\n\n   return _check_lines_in_diff(..., functools.partial(_my_hot_func, opts, keywords), ...)\n\nyou\u0027re right that the error message would be a bit generic.  we could expand the return value of the callable func to allow for returning of a string and not just a bool (with the implication that a string \u003d\u003d failure).\n\n-      if check_callable(line):\n-        errors.append(\u0027%s, line %s\u0027 % (afile, line_num))\n+      result \u003d check_callable(line)\n+      if result:\n+        msg \u003d f\u0027{afile}, line {line_num}\u0027\n+        if isinstance(result, str):\n+          msg +\u003d f\u0027: {result}\u0027\n+        errors.append(msg)\n\nthen your callable could return the string like \"matched \u0027black.?list\u0027\".",
       "parentUuid": "50a86477_793df574",
+      "revId": "710ba7a4b49344444b05f34df902113a7a48e97d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "6470ca30_0d443ea3",
+        "filename": "pre-upload.py",
+        "patchSetId": 8
+      },
+      "lineNbr": 613,
+      "author": {
+        "id": 1000868
+      },
+      "writtenOn": "2020-08-15T00:06:20Z",
+      "side": 1,
+      "message": "Ah, I did not realize a function defined in a function kept the variable scope of the function! I went ahead and extended _check_lines_in_diff() as you suggested as well. \n\nIncidentally (I suspect you intended this), this organization makes searching the commit message part also trivial (well, less duplication).",
+      "parentUuid": "3e28b42e_8eed5429",
       "revId": "710ba7a4b49344444b05f34df902113a7a48e97d",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false

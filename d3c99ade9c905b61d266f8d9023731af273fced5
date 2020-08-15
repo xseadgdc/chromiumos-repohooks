@@ -425,6 +425,24 @@
       "revId": "d3c99ade9c905b61d266f8d9023731af273fced5",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "20e1c2bd_ce71d03c",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 1865,
+      "author": {
+        "id": 1000868
+      },
+      "writtenOn": "2020-08-15T00:06:20Z",
+      "side": 1,
+      "message": "We kind of have this data collected, checkout the latest state tab of https://docs.google.com/spreadsheets/d/1Pjmx2lA9usqWDKRIE6pQ28RtzhvQecyia-mlHTDWraM/edit#gid\u003d319971462 this has a word by word breakdown of all repos in the manifest. However turning this into a bunch of PRESUBMIT.cfg entries and landing them is substantial (probably semi-automatable, but for my skill level it might be easier to do by hand), but I agree we could do this for some of the more active.\n\nI am not sure if it is easier to default block and put in waiver lists in repos, vs default enable and put in block lists in repos overall, but we can probably do one or the other for any given term (e.g. rarely used terms may be default block, commonly used terms might be default allow for now).\n\nEither way, I think the first step is to have something in place to allow for this, so landing this even with no global terms yet is a step forward IMO.",
+      "parentUuid": "b0e40db0_3b55ff29",
+      "revId": "d3c99ade9c905b61d266f8d9023731af273fced5",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }

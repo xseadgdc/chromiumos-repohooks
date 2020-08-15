@@ -122,6 +122,24 @@
       "revId": "e30cc3f03a33f218dacbcab005bf5d8487eba98c",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "773a9f9e_0669687c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2020-08-15T00:01:23Z",
+      "side": 1,
+      "message": "correct ... variants are dead.  as soon as auron/nyan/veyron goes EOL, we\u0027re going to start nuking all that code.  any other variants will either swept away or replaced with a non-variant name.\n\nall but one should be EOL by mid-2021.  so we can start the process of seriously deleting things at that point.",
+      "parentUuid": "847de766_da1bd543",
+      "revId": "e30cc3f03a33f218dacbcab005bf5d8487eba98c",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }

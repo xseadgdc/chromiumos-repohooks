@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "a89a44d4_381f0a46",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 13
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000868
+      },
+      "writtenOn": "2020-08-17T17:18:39Z",
+      "side": 1,
+      "message": "Just one last fix for line number offset for commit message checking.",
+      "revId": "5e8cc941eddd24a23a65d03063f2b07dfd108597",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}

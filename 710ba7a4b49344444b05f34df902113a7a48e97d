@@ -177,6 +177,24 @@
     },
     {
       "key": {
+        "uuid": "7721acbf_85e08e17",
+        "filename": "pre-upload.py",
+        "patchSetId": 8
+      },
+      "lineNbr": 594,
+      "author": {
+        "id": 1000868
+      },
+      "writtenOn": "2020-08-17T00:32:18Z",
+      "side": 1,
+      "message": "Now it does line numbers for the commit message so the output looks similar to the diff output.",
+      "parentUuid": "8a0a1fac_1404fac0",
+      "revId": "710ba7a4b49344444b05f34df902113a7a48e97d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "f5e8e344_ef6cfd91",
         "filename": "pre-upload.py",
         "patchSetId": 8

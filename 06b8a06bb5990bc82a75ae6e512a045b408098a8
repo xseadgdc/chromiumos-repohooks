@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "6f606489_9d9bb5f7",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 12
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000868
+      },
+      "writtenOn": "2020-08-17T00:32:18Z",
+      "side": 1,
+      "message": "Also removed terms from the unittests, so this now will pass itself if we enable the terms in the blocked_terms.txt file.",
+      "revId": "06b8a06bb5990bc82a75ae6e512a045b408098a8",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}

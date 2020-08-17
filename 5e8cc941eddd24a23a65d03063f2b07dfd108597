@@ -16,6 +16,23 @@
       "revId": "5e8cc941eddd24a23a65d03063f2b07dfd108597",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ea0701c4_325b8379",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 13
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1331721
+      },
+      "writtenOn": "2020-08-17T17:31:31Z",
+      "side": 1,
+      "message": "Removing my CR+2 vote and re-applying it so CQ doesn\u0027t complain about my vote being on an old patchset.",
+      "revId": "5e8cc941eddd24a23a65d03063f2b07dfd108597",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }

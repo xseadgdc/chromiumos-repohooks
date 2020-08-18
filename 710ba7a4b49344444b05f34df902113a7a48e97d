@@ -483,6 +483,24 @@
     },
     {
       "key": {
+        "uuid": "c6e8ec54_03f9ed68",
+        "filename": "pre-upload.py",
+        "patchSetId": 8
+      },
+      "lineNbr": 613,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2020-08-18T21:26:29Z",
+      "side": 1,
+      "message": "lets both pretend i intended that side-effect ...",
+      "parentUuid": "6470ca30_0d443ea3",
+      "revId": "710ba7a4b49344444b05f34df902113a7a48e97d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "ca23fc97_b42d6a0f",
         "filename": "pre-upload.py",
         "patchSetId": 8

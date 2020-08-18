@@ -443,6 +443,24 @@
       "revId": "d3c99ade9c905b61d266f8d9023731af273fced5",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "76a95ce0_82a8d6a5",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 1865,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2020-08-18T21:26:29Z",
+      "side": 1,
+      "message": "landing w/out any blocked terms sounds fine\n\ni think for some of the terms, we need to make progress in cleaning things up (or allowing them in repos) before we can start blocking globally.  when core code relies on a term (e.g. chromite\u0027s cros-workon has CROS_WORKON_BLACKLIST baked in), blocking developers writing ebuilds that must use that word only wastes their time.",
+      "parentUuid": "20e1c2bd_ce71d03c",
+      "revId": "d3c99ade9c905b61d266f8d9023731af273fced5",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }

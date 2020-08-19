@@ -16,6 +16,47 @@
       "revId": "04e1fc535837213fbe7b96ad8d6e7dfe54112aa8",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "a8d4c742_0626a319",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000868
+      },
+      "writtenOn": "2020-08-19T23:22:54Z",
+      "side": 1,
+      "message": "That is interesting, it seems to want to run stuff from the EC and the kernel repo... though you don\u0027t appear to be in those, and the PRESUBMIT.cfg does not reference them...\n\nI can reproduce this as well, even if I just make a CL that removes the local PRESUBMIT.cfg and PRESUBMIT.py files in that dirinboz repo.",
+      "parentUuid": "a20c591b_cbe3e690",
+      "revId": "04e1fc535837213fbe7b96ad8d6e7dfe54112aa8",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "f56d9176_8cdda8c8",
+        "filename": "pre-upload.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 2083,
+      "author": {
+        "id": 1000868
+      },
+      "writtenOn": "2020-08-19T23:22:54Z",
+      "side": 1,
+      "message": "I think this might need to be \u0027elif flag in _COMMON_HOOKS:\u0027 or similar...\n\nPresuming that we correctly enable project specific hooks defined in PRESUBMIT.cfg files elsewhere.",
+      "range": {
+        "startLine": 2083,
+        "startChar": 4,
+        "endLine": 2083,
+        "endChar": 9
+      },
+      "revId": "04e1fc535837213fbe7b96ad8d6e7dfe54112aa8",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
     }
   ]
 }

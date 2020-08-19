@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "aa8cdbcc_ec0e7614",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000868
+      },
+      "writtenOn": "2020-08-19T17:37:32Z",
+      "side": 1,
+      "message": "Seems reasonable to me, not sure if my +2 is sufficient here as a non OWNER given you are an OWNER.",
+      "revId": "f42bd0fff4ca6d420ebc403fc28768ccb9d5b2a6",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}

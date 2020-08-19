@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "a20c591b_cbe3e690",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1297361
+      },
+      "writtenOn": "2020-08-19T22:50:48Z",
+      "side": 1,
+      "message": "This seems to be effecting other uploads in unexpected ways:\n\ndburger@wildcat$ pwd\n/usr/local/google/home/dburger/chromiumos/src/project/zork/dirinboz\ndburger@wildcat$ repo upload .\n[COMMIT 1/1 450e96b93a75] Testing repo stuff.\n[FAILED] chromeos/project/zork/dirinboz: _check_change_has_branch_field\n    Changelist description needs BRANCH field (after first line)\n    E.g. BRANCH\u003dnone or BRANCH\u003dlink,snow\n\n[FAILED] chromeos/project/zork/dirinboz: _check_change_has_signoff_field\n    Changelist description needs Signed-off-by: field\n    E.g. Signed-off-by: My Name \u003cme@chromium.org\u003e\n\n[FAILED] chromeos/project/zork/dirinboz: _run_checkpatch              \n    /usr/local/google/home/dburger/chromiumos/src/repohooks/checkpatch.pl errors/warnings\n    \n    Must be run from the top-level dir. of a kernel tree\n\nFATAL: Preupload failed due to above error(s).                            \n- To disable some source style checks, and for other hints, see \u003ccheckout_dir\u003e/src/repohooks/README.md\n- To upload only current project, run \u0027repo upload .\u0027",
+      "revId": "04e1fc535837213fbe7b96ad8d6e7dfe54112aa8",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}

@@ -596,7 +596,9 @@ def _check_no_tabs(_project, commit, options=()):
 
 def _check_keywords(_project, commit, options=()):
   """Checks there are no blocked keywords in commit content."""
-  blocked_terms_file = os.path.join(_get_hooks_dir(), 'blocked_terms.txt')
+  blocked_terms_file = 'blocked_terms.txt'
+  if not os.path.isfile(blocked_terms_file):
+    blocked_terms_file = os.path.join(_get_hooks_dir(), blocked_terms_file)
   common_keywords = set(osutils.ReadFile(blocked_terms_file).splitlines())
   parser = argparse.ArgumentParser()
   parser.add_argument('--exclude_regex', action='append', default=[])

@@ -92,17 +92,21 @@ class TryUTF8DecodeTest(PreUploadTestCase):
     self.assertEqual(u'hi \ufffd there', ret)
 
 
-class CheckKeywordsTest(PreUploadTestCase):
+class CheckKeywordsTest(PreUploadTestCase, cros_test_lib.TempDirTestCase):
   """Tests for _check_keywords."""
 
   def setUp(self):
     self.PatchObject(pre_upload, '_get_affected_files',
                      return_value=['x.ebuild'])
     self.PatchObject(pre_upload, '_filter_files', return_value=['x.ebuild'])
-    self.PatchObject(osutils, 'ReadFile',
-                     return_value='scruffy\nmangy\ndog.?pile\ncat.?circle')
+    # First call for project's blocked words and second call for common words.
+    self.rf_mock = self.PatchObject(
+        osutils, 'ReadFile',
+        side_effect=['scruffy\nmangy\ndog.?pile\ncat.?circle', 'fox'])
     self.diff_mock = self.PatchObject(pre_upload, '_get_file_diff')
     self.desc_mock = self.PatchObject(pre_upload, '_get_commit_desc')
+    self.project = pre_upload.Project(name='PROJECT', dir=self.tempdir,
+                                      remote=None)
 
   def test_good_cases(self):
     self.desc_mock.return_value = 'Commit Message.\nLine 2'
@@ -110,8 +114,15 @@ class CheckKeywordsTest(PreUploadTestCase):
         (1, 'Some text without keywords.'),
         (2, 'The dog is black has a partial keyword that does not count.'),
     ]
-    failures = pre_upload._check_keywords(ProjectNamed('PROJECT'), 'COMMIT')
+    failures = pre_upload._check_keywords(self.project, 'COMMIT')
     self.assertEqual(failures, [])
+
+    self.rf_mock.assert_has_calls([
+        mock.call(os.path.join(pre_upload._get_hooks_dir(),
+                               pre_upload.BLOCKED_TERMS_FILE)),
+        mock.call(os.path.join(pre_upload._get_hooks_dir(),
+                               pre_upload.UNBLOCKED_TERMS_FILE)),
+    ])
 
   def test_bad_cases(self):
     self.desc_mock.return_value = 'Commit Message.\nLine 2\nLine 3 scruffy'
@@ -123,8 +134,7 @@ class CheckKeywordsTest(PreUploadTestCase):
         (5, 'dogpiled substring catch'),
         (6, 'scruffy mangy dog, multiple in a line catch'),
     ]
-    failures = pre_upload._check_keywords(ProjectNamed('PROJECT'),
-                                          'COMMIT')
+    failures = pre_upload._check_keywords(self.project, 'COMMIT')
     self.assertNotEqual(failures, [])
     self.assertEqual('Found a blocked keyword in:', failures[0].msg)
     self.assertEqual(['x.ebuild, line 1: Matched scruffy',
@@ -144,7 +154,7 @@ class CheckKeywordsTest(PreUploadTestCase):
         (1, 'Line with a new term voldemort.'),
         (2, 'Line with only they who shall not be named.'),
     ]
-    failures = pre_upload._check_keywords(ProjectNamed('PROJECT'),
+    failures = pre_upload._check_keywords(self.project,
                                           'COMMIT', ['--block', 'voldemort'])
     self.assertNotEqual(failures, [])
     self.assertEqual('Found a blocked keyword in:', failures[0].msg)
@@ -159,7 +169,7 @@ class CheckKeywordsTest(PreUploadTestCase):
         (1, 'Line with a now unblocked term scruffy'),
         (2, 'Line with without any blocked terms'),
     ]
-    failures = pre_upload._check_keywords(ProjectNamed('PROJECT'),
+    failures = pre_upload._check_keywords(self.project,
                                           'COMMIT', ['--unblock', 'scru.?fy'])
     self.assertEqual(failures, [])
 

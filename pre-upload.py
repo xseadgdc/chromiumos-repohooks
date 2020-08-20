@@ -118,6 +118,9 @@ _IGNORE_FILE = '.presubmitignore'
 
 TEST_FIELD_RE = r'\nTEST=\S+'
 
+BLOCKED_TERMS_FILE = 'blocked_terms.txt'
+UNBLOCKED_TERMS_FILE = 'unblocked_terms.txt'
+
 # Exceptions
 
 
@@ -596,8 +599,14 @@ def _check_no_tabs(_project, commit, options=()):
 
 def _check_keywords(_project, commit, options=()):
   """Checks there are no blocked keywords in commit content."""
-  blocked_terms_file = os.path.join(_get_hooks_dir(), 'blocked_terms.txt')
+  blocked_terms_file = os.path.join(_get_hooks_dir(), BLOCKED_TERMS_FILE)
   common_keywords = set(osutils.ReadFile(blocked_terms_file).splitlines())
+
+  unblocked_terms_file = os.path.join(_get_hooks_dir(), UNBLOCKED_TERMS_FILE)
+  if os.path.isfile(os.path.join(_project.dir, UNBLOCKED_TERMS_FILE)):
+    unblocked_terms_file = os.path.join(_project.dir, UNBLOCKED_TERMS_FILE)
+  unblocked_words = set(osutils.ReadFile(unblocked_terms_file).splitlines())
+
   parser = argparse.ArgumentParser()
   parser.add_argument('--exclude_regex', action='append', default=[])
   parser.add_argument('--include_regex', action='append', default=[])
@@ -606,7 +615,7 @@ def _check_keywords(_project, commit, options=()):
   opts = parser.parse_args(options)
 
   keywords = set(common_keywords | set(opts.block))
-  keywords = sorted(keywords - set(opts.unblock))
+  keywords = sorted(keywords - unblocked_words - set(opts.unblock))
   files = _filter_files(_get_affected_files(commit),
                         opts.include_regex + COMMON_INCLUDED_PATHS,
                         opts.exclude_regex + COMMON_EXCLUDED_PATHS)

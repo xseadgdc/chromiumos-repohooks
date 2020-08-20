@@ -118,6 +118,9 @@ _IGNORE_FILE = '.presubmitignore'
 
 TEST_FIELD_RE = r'\nTEST=\S+'
 
+BLOCKED_TERMS_FILE = 'blocked_terms.txt'
+UNBLOCKED_TERMS_FILE = 'unblocked_terms.txt'
+
 # Exceptions
 
 
@@ -594,19 +597,37 @@ def _check_no_tabs(_project, commit, options=()):
                               'Found a tab character in:')
 
 
+def _read_terms_file(terms_file):
+  file_terms = set()
+  for line in osutils.ReadFile(terms_file).splitlines():
+    # Allow comment and blank lines.
+    line = line.split('#', 1)[0]
+    if not line:
+      continue
+    file_terms.add(line)
+  return file_terms
+
+
 def _check_keywords(_project, commit, options=()):
   """Checks there are no blocked keywords in commit content."""
-  blocked_terms_file = os.path.join(_get_hooks_dir(), 'blocked_terms.txt')
-  common_keywords = set(osutils.ReadFile(blocked_terms_file).splitlines())
+  # Read blocked word list.
+  blocked_terms_file = os.path.join(_get_hooks_dir(), BLOCKED_TERMS_FILE)
+  common_keywords = _read_terms_file(blocked_terms_file)
+
+  # Read unblocked word list.
+  unblocked_terms_file = os.path.join(_get_hooks_dir(), UNBLOCKED_TERMS_FILE)
+  if os.path.isfile(os.path.join(_project.dir, UNBLOCKED_TERMS_FILE)):
+    unblocked_terms_file = os.path.join(_project.dir, UNBLOCKED_TERMS_FILE)
+  unblocked_words = _read_terms_file(unblocked_terms_file)
+
   parser = argparse.ArgumentParser()
   parser.add_argument('--exclude_regex', action='append', default=[])
   parser.add_argument('--include_regex', action='append', default=[])
   parser.add_argument('--block', action='append', default=[])
-  parser.add_argument('--unblock', action='append', default=[])
   opts = parser.parse_args(options)
 
   keywords = set(common_keywords | set(opts.block))
-  keywords = sorted(keywords - set(opts.unblock))
+  keywords = sorted(keywords - unblocked_words)
   files = _filter_files(_get_affected_files(commit),
                         opts.include_regex + COMMON_INCLUDED_PATHS,
                         opts.exclude_regex + COMMON_EXCLUDED_PATHS)
@@ -614,18 +635,9 @@ def _check_keywords(_project, commit, options=()):
 
   def _check_line(line):
     for word in keywords:
-      m = re.search(word, line, flags=re.I)
+      m = re.findall(word, line, flags=re.I)
       if m:
-        if opts.unblock:
-          # Even though we remove the unblocked values from the keywords list
-          # we walk through them here as well in the case that they are a
-          # sub-regex of one of the common keyword values and not a direct
-          # match.
-          for unblocked in opts.unblock:
-            if not re.search(unblocked, m.group(0)):
-              return 'Matched ' + word
-        else:
-          return 'Matched ' + word
+        return 'Matched "' + m[0] + '" with a regex of "' + word + '"'
     return False
 
   diff_errors = _check_lines_in_diff(commit, files, _check_line,

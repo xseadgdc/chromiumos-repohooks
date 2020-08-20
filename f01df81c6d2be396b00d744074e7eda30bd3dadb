@@ -1,0 +1,67 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "c65ab555_7ed764f2",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000868
+      },
+      "writtenOn": "2020-08-20T22:55:36Z",
+      "side": 1,
+      "message": "This is an interesting way to include a list of terms.\n\nI like that this would include the terms in an easy to modify way... but I am not sure if this is problematic for other scaling/stylistic reasons. It seems like it might encourage uncommon argument passing behaviors, but for that I defer to vapier@.\n\nI am guessing you have seen https://chromium-review.googlesource.com/c/chromiumos/platform/ec/+/2363344 ?",
+      "revId": "f01df81c6d2be396b00d744074e7eda30bd3dadb",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "c311b8a1_7b21e5b7",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 599,
+      "author": {
+        "id": 1000868
+      },
+      "writtenOn": "2020-08-20T22:55:36Z",
+      "side": 1,
+      "message": "If this file name is going to be used in various git repos, maybe we should have a more specific name, like PRESUBMIT_blocked_terms.txt or similar?",
+      "range": {
+        "startLine": 599,
+        "startChar": 24,
+        "endLine": 599,
+        "endChar": 41
+      },
+      "revId": "f01df81c6d2be396b00d744074e7eda30bd3dadb",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "7ee283f8_ad62c670",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 602,
+      "author": {
+        "id": 1000868
+      },
+      "writtenOn": "2020-08-20T22:55:36Z",
+      "side": 1,
+      "message": "I think we want to include both files in this case, so if the local repo\u0027s file exists, we would want to load it and the file from this repo.\n\n...\n  if os.path.isfile(blocked_terms_file):\n    repo_keywords \u003d osutils.ReadFile(os.path.join(_get_hooks_dir(), blocked_terms_file).splitlines)\n...\n  keywords \u003d  set(common_keywords | repo_keywords | set(opts.block))\n...\n\nThis allows us to have a global set of keywords without changing them in ever git repo we have one of these local files in.",
+      "range": {
+        "startLine": 602,
+        "startChar": 2,
+        "endLine": 602,
+        "endChar": 74
+      },
+      "revId": "f01df81c6d2be396b00d744074e7eda30bd3dadb",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}

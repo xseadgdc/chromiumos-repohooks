@@ -1,0 +1,55 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "d31724ae_2a98de49",
+        "filename": "pre-upload.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 599,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2020-08-21T06:55:07Z",
+      "side": 1,
+      "message": "make it a constant by using uppercase var name",
+      "revId": "6982925300612c109402e1e6ba535446f4f27ed8",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "023123a3_2a4866ef",
+        "filename": "pre-upload.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 600,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2020-08-21T06:55:07Z",
+      "side": 1,
+      "message": "this needs to use |project| to construct an absolute path, not sniff whatever is in the cwd",
+      "revId": "6982925300612c109402e1e6ba535446f4f27ed8",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b77e210e_1d0442fb",
+        "filename": "pre-upload.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 601,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2020-08-21T06:55:07Z",
+      "side": 1,
+      "message": "repo-\u003eproject",
+      "revId": "6982925300612c109402e1e6ba535446f4f27ed8",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}

@@ -1,0 +1,146 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "d70dff2a_bf7959b9",
+        "filename": "pre-upload.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 601,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2020-08-21T09:15:12Z",
+      "side": 1,
+      "message": "this is still testing cwd.  you need to construct the full path \u0026 test it.",
+      "revId": "7f4b437211b59f8973fb601feaf2d912db000bd9",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "ef670d60_101dcc9f",
+        "filename": "pre-upload.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 603,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2020-08-21T09:15:12Z",
+      "side": 1,
+      "message": "project has a leading _ because it isn\u0027t used.  if you\u0027re using it, you need to remove the _.",
+      "range": {
+        "startLine": 603,
+        "startChar": 21,
+        "endLine": 603,
+        "endChar": 29
+      },
+      "revId": "7f4b437211b59f8973fb601feaf2d912db000bd9",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "7527f8f5_ecec700d",
+        "filename": "pre-upload.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 605,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2020-08-21T09:15:12Z",
+      "side": 1,
+      "message": "so thinking about this interface ... we don\u0027t allow projects to specify comments or blank lines.  we prob want to allow both which means adding a helper func.\n\nuntested:\n\n def load(path):\n   return set(\n      x for x in osutils.ReadFile(\n          os.path.join(_get_hooks_dir(), BLOCKED_TERMS_FILE)).splitlines()\n      if x and not x.startswith(\u0027#\u0027))",
+      "revId": "7f4b437211b59f8973fb601feaf2d912db000bd9",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a7f15dfb_d5d522f7",
+        "filename": "pre-upload_unittest.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 15,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2020-08-21T09:15:12Z",
+      "side": 1,
+      "message": "the style guide says to never import funcs/classes\n\nalso, we already imported mock.  so just use mock.call below.",
+      "revId": "7f4b437211b59f8973fb601feaf2d912db000bd9",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "4f44ae52_8d02ae62",
+        "filename": "pre-upload_unittest.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 104,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2020-08-21T09:15:12Z",
+      "side": 1,
+      "message": "period at the end",
+      "revId": "7f4b437211b59f8973fb601feaf2d912db000bd9",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "938bfba2_f6bc53d6",
+        "filename": "pre-upload_unittest.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 105,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2020-08-21T09:15:12Z",
+      "side": 1,
+      "message": "you can inline this with the PatchObject call above",
+      "revId": "7f4b437211b59f8973fb601feaf2d912db000bd9",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b1477b57_65461fe9",
+        "filename": "pre-upload_unittest.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 123,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2020-08-21T09:15:12Z",
+      "side": 1,
+      "message": "add a dangling comma",
+      "revId": "7f4b437211b59f8973fb601feaf2d912db000bd9",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "7bb30f0f_7d269196",
+        "filename": "pre-upload_unittest.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 124,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2020-08-21T09:15:12Z",
+      "side": 1,
+      "message": "unindent by one level",
+      "revId": "7f4b437211b59f8973fb601feaf2d912db000bd9",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}

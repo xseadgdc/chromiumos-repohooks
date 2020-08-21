@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "a9857d48_a258ae4f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1106949
+      },
+      "writtenOn": "2020-08-21T09:40:01Z",
+      "side": 1,
+      "message": "I prefer this way. blocked_terms.txt can be referenced by other files (e.g. README.md) and we don\u0027t have to repeat \u0027--block\u0027.",
+      "parentUuid": "42577ee0_cdf3a4a5",
+      "revId": "7f4b437211b59f8973fb601feaf2d912db000bd9",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "d70dff2a_bf7959b9",
         "filename": "pre-upload.py",
         "patchSetId": 5
@@ -93,6 +111,24 @@
     },
     {
       "key": {
+        "uuid": "b46868e7_be758b30",
+        "filename": "pre-upload_unittest.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 15,
+      "author": {
+        "id": 1106949
+      },
+      "writtenOn": "2020-08-21T09:40:01Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a7f15dfb_d5d522f7",
+      "revId": "7f4b437211b59f8973fb601feaf2d912db000bd9",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "4f44ae52_8d02ae62",
         "filename": "pre-upload_unittest.py",
         "patchSetId": 5
@@ -107,6 +143,24 @@
       "revId": "7f4b437211b59f8973fb601feaf2d912db000bd9",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "2f088194_0713c1ee",
+        "filename": "pre-upload_unittest.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 104,
+      "author": {
+        "id": 1106949
+      },
+      "writtenOn": "2020-08-21T09:40:01Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "4f44ae52_8d02ae62",
+      "revId": "7f4b437211b59f8973fb601feaf2d912db000bd9",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     },
     {
       "key": {
@@ -127,6 +181,24 @@
     },
     {
       "key": {
+        "uuid": "96689488_8e7e01d1",
+        "filename": "pre-upload_unittest.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 105,
+      "author": {
+        "id": 1106949
+      },
+      "writtenOn": "2020-08-21T09:40:01Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "938bfba2_f6bc53d6",
+      "revId": "7f4b437211b59f8973fb601feaf2d912db000bd9",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "b1477b57_65461fe9",
         "filename": "pre-upload_unittest.py",
         "patchSetId": 5
@@ -144,6 +216,24 @@
     },
     {
       "key": {
+        "uuid": "4e5df6da_fda4f6be",
+        "filename": "pre-upload_unittest.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 123,
+      "author": {
+        "id": 1106949
+      },
+      "writtenOn": "2020-08-21T09:40:01Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "b1477b57_65461fe9",
+      "revId": "7f4b437211b59f8973fb601feaf2d912db000bd9",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "7bb30f0f_7d269196",
         "filename": "pre-upload_unittest.py",
         "patchSetId": 5
@@ -158,6 +248,24 @@
       "revId": "7f4b437211b59f8973fb601feaf2d912db000bd9",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "60e893b7_e53bb2c0",
+        "filename": "pre-upload_unittest.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 124,
+      "author": {
+        "id": 1106949
+      },
+      "writtenOn": "2020-08-21T09:40:01Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "7bb30f0f_7d269196",
+      "revId": "7f4b437211b59f8973fb601feaf2d912db000bd9",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }

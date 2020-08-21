@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "20570563_d0ed0848",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 3
+      },
+      "lineNbr": 30,
+      "author": {
+        "id": 1106949
+      },
+      "writtenOn": "2020-08-21T19:17:38Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "226d6b96_0e81e055",
+      "range": {
+        "startLine": 19,
+        "startChar": 0,
+        "endLine": 30,
+        "endChar": 20
+      },
+      "revId": "d9043adbc3bd7592ef2f9972debae045068801ce",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "40b8ff0d_7b5c21f1",
         "filename": "pre-upload.py",
         "patchSetId": 3
@@ -45,6 +69,30 @@
       "revId": "d9043adbc3bd7592ef2f9972debae045068801ce",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "d11a5f75_e21041cc",
+        "filename": "pre-upload.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 614,
+      "author": {
+        "id": 1106949
+      },
+      "writtenOn": "2020-08-21T19:17:38Z",
+      "side": 1,
+      "message": "\u0027--unblock\u0027 won\u0027t be needed. So, I removed it. I haven\u0027t put thoughts into --block yet. I\u0027ll defer the decision. Neither is used in any project.",
+      "parentUuid": "40b8ff0d_7b5c21f1",
+      "range": {
+        "startLine": 613,
+        "startChar": 0,
+        "endLine": 614,
+        "endChar": 63
+      },
+      "revId": "d9043adbc3bd7592ef2f9972debae045068801ce",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }

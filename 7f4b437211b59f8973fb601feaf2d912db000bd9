@@ -2,6 +2,23 @@
   "comments": [
     {
       "key": {
+        "uuid": "42577ee0_cdf3a4a5",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2020-08-21T09:18:05Z",
+      "side": 1,
+      "message": "also, see comment on crrev.com/c/2363344 about line-wrapping PRESUBMIT.cfg.  maybe you\u0027d prefer that and not bother extending this code to accept a file.",
+      "revId": "7f4b437211b59f8973fb601feaf2d912db000bd9",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "d70dff2a_bf7959b9",
         "filename": "pre-upload.py",
         "patchSetId": 5

@@ -42,6 +42,30 @@
     },
     {
       "key": {
+        "uuid": "1cbcb77a_09973b65",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 599,
+      "author": {
+        "id": 1106949
+      },
+      "writtenOn": "2020-08-21T02:00:51Z",
+      "side": 1,
+      "message": "Hmm.. I like a shorter and all lower or all upper case file name. I think we can look at it as a list of blocked words as a part of coding guide, which is also referenced by PRESUBMIT.",
+      "parentUuid": "c311b8a1_7b21e5b7",
+      "range": {
+        "startLine": 599,
+        "startChar": 24,
+        "endLine": 599,
+        "endChar": 41
+      },
+      "revId": "f01df81c6d2be396b00d744074e7eda30bd3dadb",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "7ee283f8_ad62c670",
         "filename": "pre-upload.py",
         "patchSetId": 1
@@ -62,6 +86,30 @@
       "revId": "f01df81c6d2be396b00d744074e7eda30bd3dadb",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "e5216ad0_f4b86284",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 602,
+      "author": {
+        "id": 1106949
+      },
+      "writtenOn": "2020-08-21T02:00:51Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "7ee283f8_ad62c670",
+      "range": {
+        "startLine": 602,
+        "startChar": 2,
+        "endLine": 602,
+        "endChar": 74
+      },
+      "revId": "f01df81c6d2be396b00d744074e7eda30bd3dadb",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }

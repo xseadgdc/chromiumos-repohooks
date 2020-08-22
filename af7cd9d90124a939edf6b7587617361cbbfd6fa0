@@ -16,6 +16,160 @@
       "revId": "af7cd9d90124a939edf6b7587617361cbbfd6fa0",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "e260e994_3c3b2ef7",
+        "filename": "README.md",
+        "patchSetId": 5
+      },
+      "lineNbr": 131,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2020-08-22T06:11:35Z",
+      "side": 1,
+      "message": "add file names \u0026 keyword_check in `code quotes`",
+      "revId": "af7cd9d90124a939edf6b7587617361cbbfd6fa0",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "9ecb360d_b369c810",
+        "filename": "README.md",
+        "patchSetId": 5
+      },
+      "lineNbr": 136,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2020-08-22T06:11:35Z",
+      "side": 1,
+      "message": "\"initial COIL\" is a meaningless phrase.  you can say something like \"transition to the default blocked word list\".",
+      "range": {
+        "startLine": 136,
+        "startChar": 24,
+        "endLine": 136,
+        "endChar": 37
+      },
+      "revId": "af7cd9d90124a939edf6b7587617361cbbfd6fa0",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "4c5553e3_d6ea48f9",
+        "filename": "README.md",
+        "patchSetId": 5
+      },
+      "lineNbr": 138,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2020-08-22T06:11:35Z",
+      "side": 1,
+      "message": "the style guide says to use 4 space indent for lists that exceed a line",
+      "revId": "af7cd9d90124a939edf6b7587617361cbbfd6fa0",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "3a928bcd_43b065e3",
+        "filename": "README.md",
+        "patchSetId": 5
+      },
+      "lineNbr": 140,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2020-08-22T06:11:35Z",
+      "side": 1,
+      "message": "missing `code quotes`",
+      "revId": "af7cd9d90124a939edf6b7587617361cbbfd6fa0",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "2f2ab823_b4c53fe4",
+        "filename": "README.md",
+        "patchSetId": 5
+      },
+      "lineNbr": 143,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2020-08-22T06:11:35Z",
+      "side": 1,
+      "message": "\"coiling\" isn\u0027t a thing.  say \"blocking\" instead.",
+      "range": {
+        "startLine": 143,
+        "startChar": 11,
+        "endLine": 143,
+        "endChar": 18
+      },
+      "revId": "af7cd9d90124a939edf6b7587617361cbbfd6fa0",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "253023e2_17ccc57a",
+        "filename": "README.md",
+        "patchSetId": 5
+      },
+      "lineNbr": 145,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2020-08-22T06:11:35Z",
+      "side": 1,
+      "message": "replica -\u003e local",
+      "range": {
+        "startLine": 145,
+        "startChar": 22,
+        "endLine": 145,
+        "endChar": 29
+      },
+      "revId": "af7cd9d90124a939edf6b7587617361cbbfd6fa0",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "8713b376_9b1b9a82",
+        "filename": "blocked_terms.txt",
+        "patchSetId": 5
+      },
+      "lineNbr": 31,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2020-08-22T06:11:35Z",
+      "side": 1,
+      "message": "file is missing newline at the end",
+      "revId": "af7cd9d90124a939edf6b7587617361cbbfd6fa0",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "9e76b808_7fdd8180",
+        "filename": "pre-upload.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 608,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2020-08-22T06:11:35Z",
+      "side": 1,
+      "message": "as i pointed out in your previous CL, since we\u0027re making the file a per-project config file, it should support blank lines \u0026 comments.",
+      "revId": "af7cd9d90124a939edf6b7587617361cbbfd6fa0",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
     }
   ]
 }

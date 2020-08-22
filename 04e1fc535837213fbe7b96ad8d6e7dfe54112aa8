@@ -37,6 +37,24 @@
     },
     {
       "key": {
+        "uuid": "357542cc_a783d4cc",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2020-08-22T07:32:47Z",
+      "side": 1,
+      "message": "thanks for the revert",
+      "parentUuid": "a8d4c742_0626a319",
+      "revId": "04e1fc535837213fbe7b96ad8d6e7dfe54112aa8",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "f56d9176_8cdda8c8",
         "filename": "pre-upload.py",
         "patchSetId": 3
@@ -57,6 +75,30 @@
       "revId": "04e1fc535837213fbe7b96ad8d6e7dfe54112aa8",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "63406e17_7ebd86b8",
+        "filename": "pre-upload.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 2083,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2020-08-22T07:32:47Z",
+      "side": 1,
+      "message": "should be fixed in the new version at https://crrev.com/c/2368044",
+      "parentUuid": "f56d9176_8cdda8c8",
+      "range": {
+        "startLine": 2083,
+        "startChar": 4,
+        "endLine": 2083,
+        "endChar": 9
+      },
+      "revId": "04e1fc535837213fbe7b96ad8d6e7dfe54112aa8",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }

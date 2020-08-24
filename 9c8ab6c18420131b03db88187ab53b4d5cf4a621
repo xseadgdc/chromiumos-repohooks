@@ -34,6 +34,24 @@
       "revId": "9c8ab6c18420131b03db88187ab53b4d5cf4a621",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "42c4e53f_d09c8754",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000868
+      },
+      "writtenOn": "2020-08-24T18:00:36Z",
+      "side": 1,
+      "message": "I am wondering if we should refactor the blocked_terms.txt into key value pairs of word::regex to try to address this, some other similar implementations I have seen do this. \n\n...\nblackhat::black.?hat\nblacklist::black.?list\nbuildcop::build.?cop\ncrazy::crazy\n...\n\nThis way we could maintain canonical regexes here, and have the individual repos only worry about an example word. \n\nThis would also allow the error messages generated to not show a regex, though I am torn there, the example word will look nicer, but the regex might help a developer to better see the problem, maybe we could show both in the error string.\n\n\u0027x.ebuild, line 25: Matched $WORD with a regex of $REGEX\u0027",
+      "parentUuid": "609a88ef_9001cb08",
+      "revId": "9c8ab6c18420131b03db88187ab53b4d5cf4a621",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }

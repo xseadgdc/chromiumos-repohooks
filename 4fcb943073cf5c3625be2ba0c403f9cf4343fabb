@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "fdfee021_17947db0",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 8
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000868
+      },
+      "writtenOn": "2020-08-25T20:28:21Z",
+      "side": 1,
+      "message": "Thanks! \n\nI am not sure we have fully addressed the concern about being able to disable regexes in repos when they change, but I think this is good enough to go ahead regardless, I am ok adding more functionality there as we try this out.\n\nI leave the +2 to vapier@ as OWNER and someone better with proper Python than I.\n\nI would like to see this landed soon so we can add some globally blocked terms, there are a bunch of these that are rare enough in the codebase I think we can lock them off now without causing trouble (maybe anything with \u003c3k instances, or that only show up in \u003c5 repos).",
+      "revId": "4fcb943073cf5c3625be2ba0c403f9cf4343fabb",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}

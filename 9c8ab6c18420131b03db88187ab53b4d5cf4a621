@@ -52,6 +52,24 @@
       "revId": "9c8ab6c18420131b03db88187ab53b4d5cf4a621",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d0a23af1_3a4c8472",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1106949
+      },
+      "writtenOn": "2020-08-25T00:14:41Z",
+      "side": 1,
+      "message": "\u003e it will be painful to adapt the list\n\nCan we put our wisdom together to come up with a good set of regex to start with? We can start with our best then refine it over time. I think most projects are fine with the default block list and some projects will keep hard-to-accept regex in the unblock list. We can update the global list only once a year or quarter. \n\nWhen an unblock list is being copied, a project owner will let us know if there is a hard-to-accept regex. We\u0027ll discuss if it\u0027s ok to globally loosen it or remove it. Other projects don\u0027t need to be notified because we\u0027re making a regex narrower.\n\nIf we find a regex too loose, we\u0027ll make it broader. We can run a script to see what projects will be affected and notify the affected OWNERs.\n\n\u003e \u0027x.ebuild, line 25: Matched $WORD with a regex of $REGEX\u0027\n\nDone.",
+      "parentUuid": "609a88ef_9001cb08",
+      "revId": "9c8ab6c18420131b03db88187ab53b4d5cf4a621",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }

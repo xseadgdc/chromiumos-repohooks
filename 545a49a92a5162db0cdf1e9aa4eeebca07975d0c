@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "52f69b8b_b3fdfb5f",
+        "filename": "pre-upload.py",
+        "patchSetId": 7
+      },
+      "lineNbr": 614,
+      "author": {
+        "id": 1000868
+      },
+      "writtenOn": "2020-08-25T17:27:40Z",
+      "side": 1,
+      "message": "I think we might want to make both blocked and unblocked terms files read in the same way, e.g. if we allow comments in one, we should allow comments in both.\n\nMaybe bundle this into a function?\n\n...\n  def _read_terms_file(terms_file):\n    file_terms \u003d set()\n    for line in osutils.ReadFile(terms_file).splitlines():\n      # Allow comment and blank lines.\n      line \u003d line.split(\u0027#\u0027, 1)[0]\n      if not line:\n        continue\n      file_terms.add(line)\n    return file_terms\n\n  blocked_terms_file \u003d os.path.join(_get_hooks_dir(), BLOCKED_TERMS_FILE)\n  common_keywords \u003d _read_terms_file(blocked_terms_file)\n\n  unblocked_terms_file \u003d os.path.join(_get_hooks_dir(), UNBLOCKED_TERMS_FILE)\n  if os.path.isfile(os.path.join(_project.dir, UNBLOCKED_TERMS_FILE)):\n    unblocked_terms_file \u003d os.path.join(_project.dir, UNBLOCKED_TERMS_FILE)\n  unblocked_words \u003d _read_terms_file(unblocked_terms_file)\n...",
+      "range": {
+        "startLine": 609,
+        "startChar": 0,
+        "endLine": 614,
+        "endChar": 29
+      },
+      "revId": "545a49a92a5162db0cdf1e9aa4eeebca07975d0c",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}

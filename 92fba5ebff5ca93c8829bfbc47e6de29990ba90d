@@ -37,6 +37,24 @@
     },
     {
       "key": {
+        "uuid": "af7e88d3_fc2a7ad4",
+        "filename": "pre-upload.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 659,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2020-08-26T14:23:48Z",
+      "side": 1,
+      "message": "generally prefer tuples over lists if the content is never changed",
+      "parentUuid": "44fa1d5c_d5942451",
+      "revId": "92fba5ebff5ca93c8829bfbc47e6de29990ba90d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "c349868d_4d1b7415",
         "filename": "pre-upload.py",
         "patchSetId": 4

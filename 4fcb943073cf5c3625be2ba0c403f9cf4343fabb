@@ -16,6 +16,57 @@
       "revId": "4fcb943073cf5c3625be2ba0c403f9cf4343fabb",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "a6773e88_aaa5190c",
+        "filename": "README.md",
+        "patchSetId": 8
+      },
+      "lineNbr": 131,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2020-08-28T08:03:06Z",
+      "side": 1,
+      "message": "line is too long",
+      "revId": "4fcb943073cf5c3625be2ba0c403f9cf4343fabb",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "ddc0e4ab_69ea89d5",
+        "filename": "pre-upload.py",
+        "patchSetId": 8
+      },
+      "lineNbr": 600,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2020-08-28T08:03:06Z",
+      "side": 1,
+      "message": "all funcs need at least a one-line docstring",
+      "revId": "4fcb943073cf5c3625be2ba0c403f9cf4343fabb",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "96c9e706_629208d2",
+        "filename": "pre-upload.py",
+        "patchSetId": 8
+      },
+      "lineNbr": 640,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2020-08-28T08:03:06Z",
+      "side": 1,
+      "message": "use an f-string here\n\n return f\u0027Matched \"{m[0]}\" ......",
+      "revId": "4fcb943073cf5c3625be2ba0c403f9cf4343fabb",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
     }
   ]
 }

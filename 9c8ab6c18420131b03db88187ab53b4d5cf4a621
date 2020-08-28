@@ -70,6 +70,24 @@
       "revId": "9c8ab6c18420131b03db88187ab53b4d5cf4a621",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "cde43a8c_d55b72dc",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2020-08-28T08:03:06Z",
+      "side": 1,
+      "message": "if you\u0027re agreeing to do that yakshave if/when it comes, then OK.  i\u0027m not super enthusiastic about designing a system with baggage built into it.\n\nthat said, i don\u0027t see how keeping the unblock logic as Bernie implemented it is a problem.  it can remain that way without impacting your plan for file defaults \u0026 slowly rolling out on a per-project basis.",
+      "parentUuid": "d0a23af1_3a4c8472",
+      "revId": "9c8ab6c18420131b03db88187ab53b4d5cf4a621",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }

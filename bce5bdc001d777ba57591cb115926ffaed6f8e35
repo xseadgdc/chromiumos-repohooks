@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "c32a9385_50f3f732",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 617,
+      "author": {
+        "id": 1106949
+      },
+      "writtenOn": "2020-09-02T23:58:34Z",
+      "side": 1,
+      "message": "How about removing this line and indenting line 629? \u0027if m\u0027 implies matched \u003d true.",
+      "range": {
+        "startLine": 617,
+        "startChar": 6,
+        "endLine": 617,
+        "endChar": 21
+      },
+      "revId": "bce5bdc001d777ba57591cb115926ffaed6f8e35",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "2a0b1371_8be61341",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 625,
+      "author": {
+        "id": 1106949
+      },
+      "writtenOn": "2020-09-02T23:58:34Z",
+      "side": 1,
+      "message": "I think this is the main part for opts.unblock (and line 609 is just optimization).",
+      "range": {
+        "startLine": 622,
+        "startChar": 0,
+        "endLine": 625,
+        "endChar": 18
+      },
+      "revId": "bce5bdc001d777ba57591cb115926ffaed6f8e35",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "f20c2bbb_abce18de",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 628,
+      "author": {
+        "id": 1106949
+      },
+      "writtenOn": "2020-09-02T23:58:34Z",
+      "side": 1,
+      "message": "Can you \u0027break\u0027 after this?",
+      "range": {
+        "startLine": 628,
+        "startChar": 14,
+        "endLine": 628,
+        "endChar": 29
+      },
+      "revId": "bce5bdc001d777ba57591cb115926ffaed6f8e35",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}

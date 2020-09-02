@@ -33,6 +33,24 @@
       "revId": "acaa69c2e49842870d45f350547ba8e604832887",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "fbdb051c_e184ddcd",
+        "filename": "pre-upload_unittest.py",
+        "patchSetId": 11
+      },
+      "lineNbr": 168,
+      "author": {
+        "id": 1106949
+      },
+      "writtenOn": "2020-09-02T07:31:21Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "754ba33b_4dfeae11",
+      "revId": "acaa69c2e49842870d45f350547ba8e604832887",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }

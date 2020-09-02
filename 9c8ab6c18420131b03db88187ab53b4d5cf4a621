@@ -106,6 +106,24 @@
       "revId": "9c8ab6c18420131b03db88187ab53b4d5cf4a621",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "35a52153_29e0b993",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1106949
+      },
+      "writtenOn": "2020-09-02T07:31:21Z",
+      "side": 1,
+      "message": "\u003e if you\u0027re agreeing to do that yakshave if/when it comes, then OK. \n\nAck.\n\n\u003e that said, i don\u0027t see how keeping the unblock logic as Bernie implemented it is a problem.\n\nSorry this isn\u0027t clear to me. Can you explain?",
+      "parentUuid": "9a30210d_66810e22",
+      "revId": "9c8ab6c18420131b03db88187ab53b4d5cf4a621",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
     }
   ]
 }

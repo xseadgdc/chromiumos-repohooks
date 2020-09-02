@@ -614,18 +614,20 @@ def _check_keywords(_project, commit, options=()):
 
   def _check_line(line):
     for word in keywords:
+      matched = False
       m = re.search(word, line, flags=re.I)
       if m:
+        matched = True
         if opts.unblock:
           # Even though we remove the unblocked values from the keywords list
           # we walk through them here as well in the case that they are a
           # sub-regex of one of the common keyword values and not a direct
           # match.
           for unblocked in opts.unblock:
-            if not re.search(unblocked, m.group(0)):
-              return 'Matched ' + word
-        else:
-          return 'Matched ' + word
+            if re.search(unblocked, m.group(0)):
+              matched = False
+      if matched:
+        return 'Matched ' + word
     return False
 
   diff_errors = _check_lines_in_diff(commit, files, _check_line,

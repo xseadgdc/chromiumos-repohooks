@@ -124,6 +124,24 @@
       "revId": "9c8ab6c18420131b03db88187ab53b4d5cf4a621",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b50503ee_c47fd782",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2020-09-02T14:04:05Z",
+      "side": 1,
+      "message": "I mean keeping the unblock logic that was deleted",
+      "parentUuid": "35a52153_29e0b993",
+      "revId": "9c8ab6c18420131b03db88187ab53b4d5cf4a621",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
     }
   ]
 }

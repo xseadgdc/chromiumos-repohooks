@@ -88,6 +88,24 @@
       "revId": "9c8ab6c18420131b03db88187ab53b4d5cf4a621",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "9a30210d_66810e22",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2020-09-02T06:58:53Z",
+      "side": 1,
+      "message": "can you confirm/respond to the points here so we\u0027re on the same page ?",
+      "parentUuid": "cde43a8c_d55b72dc",
+      "revId": "9c8ab6c18420131b03db88187ab53b4d5cf4a621",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
     }
   ]
 }

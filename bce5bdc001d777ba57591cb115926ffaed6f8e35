@@ -120,6 +120,30 @@
     },
     {
       "key": {
+        "uuid": "f46ade37_ef7dc414",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 625,
+      "author": {
+        "id": 1000868
+      },
+      "writtenOn": "2020-09-03T17:33:15Z",
+      "side": 1,
+      "message": "I updated the comment, please let me know if you think this is sufficient, or if we should just remove it entirely.",
+      "parentUuid": "4ee83eee_78f2ca97",
+      "range": {
+        "startLine": 622,
+        "startChar": 0,
+        "endLine": 625,
+        "endChar": 18
+      },
+      "revId": "bce5bdc001d777ba57591cb115926ffaed6f8e35",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "f20c2bbb_abce18de",
         "filename": "pre-upload.py",
         "patchSetId": 1

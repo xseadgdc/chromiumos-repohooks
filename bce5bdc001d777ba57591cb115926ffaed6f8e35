@@ -96,6 +96,30 @@
     },
     {
       "key": {
+        "uuid": "4ee83eee_78f2ca97",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 625,
+      "author": {
+        "id": 1106949
+      },
+      "writtenOn": "2020-09-03T12:46:24Z",
+      "side": 1,
+      "message": "Yes, I think the comment needs to be revised or removed to avoid confusion.",
+      "parentUuid": "59e19f28_0cb14a6f",
+      "range": {
+        "startLine": 622,
+        "startChar": 0,
+        "endLine": 625,
+        "endChar": 18
+      },
+      "revId": "bce5bdc001d777ba57591cb115926ffaed6f8e35",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "f20c2bbb_abce18de",
         "filename": "pre-upload.py",
         "patchSetId": 1

@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "325935dd_66ca9d2e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000868
+      },
+      "writtenOn": "2020-09-10T16:28:19Z",
+      "side": 1,
+      "message": "I had noticed this earlier and was thinking on what the scope should be, I wonder if this is still limiting, for this sort of check are there really any files we would want to exclude generally?\n\nAs it is, for example if we had a foo.txt we would not scan it.\n\nSo I think this is a good step forward, but I am tempted to remove the exclusions in general.",
+      "revId": "0b6e15e3dcbd18c08c650b320c527ab70c846629",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}

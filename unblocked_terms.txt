@@ -1,1 +1,42 @@
-blocked_terms.txt
+# DELETE THIS COMMENT IN YOUR COPY.
+#
+# This is the global list of words which are still to commonly used in the
+# codebase to be blocked outright. This list will continue to shrink as the
+# codebase moves away from the use of these terms.
+#
+# Copy this file to your project and comment more words to enable the repo hook
+# to block the words.
+#
+# See repohooks/README.md for more details.
+
+# black.?hat # 3 instances across 2 repos
+black.?list
+build.?cop
+crazy
+cripple
+dummy
+# first.?class.?citizen # 40 instances across 15 repos
+# grandfathered # 4 instances across 4 repos
+# gr[ae]y.?hat # 0 instances!
+gr[ae]y.?list
+insane
+\bhe\b
+\bshe\b
+\bhim\b
+\bher\b
+\bhis\b
+\bhers\b
+man.?in.?the.?middle
+master
+mitm
+native
+red.?line
+rtfm
+sane
+sanity
+slave
+# white.?glove # 0 instances!
+# white.?hat # 0 instances!
+white.?label
+white.?list
+wtf

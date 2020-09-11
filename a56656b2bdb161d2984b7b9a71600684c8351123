@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "5c624453_c56fddd0",
+        "filename": "blocked_terms.txt",
+        "patchSetId": 4
+      },
+      "lineNbr": 5,
+      "author": {
+        "id": 1106949
+      },
+      "writtenOn": "2020-09-11T23:29:05Z",
+      "side": 1,
+      "message": "Isn\u0027t this for a local copy of unblocked_terms.txt? We should move this below?",
+      "range": {
+        "startLine": 3,
+        "startChar": 50,
+        "endLine": 5,
+        "endChar": 28
+      },
+      "revId": "a56656b2bdb161d2984b7b9a71600684c8351123",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "9dfa8775_dcc54d61",
+        "filename": "blocked_terms.txt",
+        "patchSetId": 4
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1106949
+      },
+      "writtenOn": "2020-09-11T23:29:05Z",
+      "side": 1,
+      "message": "I meant a blank line here to make it clear that \u0027THIS COMMENT\u0027 ends here.",
+      "range": {
+        "startLine": 7,
+        "startChar": 0,
+        "endLine": 7,
+        "endChar": 1
+      },
+      "revId": "a56656b2bdb161d2984b7b9a71600684c8351123",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}

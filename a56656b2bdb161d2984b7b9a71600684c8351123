@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "6ebd883e_58b64646",
+        "filename": "blocked_terms.txt",
+        "patchSetId": 4
+      },
+      "lineNbr": 5,
+      "author": {
+        "id": 1000868
+      },
+      "writtenOn": "2020-09-11T23:47:12Z",
+      "side": 1,
+      "message": "I think we can move this to the other file yea, I just did a blind rebase, one sec.",
+      "parentUuid": "5c624453_c56fddd0",
+      "range": {
+        "startLine": 3,
+        "startChar": 50,
+        "endLine": 5,
+        "endChar": 28
+      },
+      "revId": "a56656b2bdb161d2984b7b9a71600684c8351123",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "9dfa8775_dcc54d61",
         "filename": "blocked_terms.txt",
         "patchSetId": 4
@@ -45,6 +69,30 @@
       "revId": "a56656b2bdb161d2984b7b9a71600684c8351123",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "00fec966_f91bba31",
+        "filename": "blocked_terms.txt",
+        "patchSetId": 4
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1000868
+      },
+      "writtenOn": "2020-09-11T23:47:12Z",
+      "side": 1,
+      "message": "Ok, will remove the #.",
+      "parentUuid": "9dfa8775_dcc54d61",
+      "range": {
+        "startLine": 7,
+        "startChar": 0,
+        "endLine": 7,
+        "endChar": 1
+      },
+      "revId": "a56656b2bdb161d2984b7b9a71600684c8351123",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }

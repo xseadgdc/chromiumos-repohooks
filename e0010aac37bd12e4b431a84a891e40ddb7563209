@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "87a0ba78_99f9438f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1106949
+      },
+      "writtenOn": "2020-09-11T23:14:35Z",
+      "side": 1,
+      "message": "I have also rewrote part of the comment: https://chromium-review.googlesource.com/c/chromiumos/repohooks/+/2404957. How do we merge?",
+      "revId": "e0010aac37bd12e4b431a84a891e40ddb7563209",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}

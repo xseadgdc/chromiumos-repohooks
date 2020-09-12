@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "676a6c33_b2e2af52",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 6
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1106949
+      },
+      "writtenOn": "2020-09-12T01:46:54Z",
+      "side": 1,
+      "message": "Are we aware that this could slow down on-going development because changes being committed are more likely to need to use the blocked words but this change will force them to change the existing code.\n\nFor example, project X has a blocked word foo in foo.c:\n\n  void get_foo(void) {\n    ...\n  }\n\n  void call_foo(void) {\n    ...\n    int foo \u003d get_foo();\n    ...\n    if (foo) {\n      ...\n      return FOO_IS_TRUE;\n    }\n    ...\n  }\n\nNow if I\u0027m changing this code, I need to refer foo in my CL. Since it\u0027s not accepted by repohooks (because of this global change), I have to change all occurrences of foo in foo.c.\n\nPeople can always use --no-verify but that\u0027s best avoided if possible because it\u0027ll cause other checks to be circumvented (unintentionally).\n\nHaving said that, first.?class.?citizen and grandfathered may appear only in comments. Thus, they can be easily avoided in up-coming CLs.\n\nWe\u0027d better check how they appear in the repos where they were discovered.",
+      "range": {
+        "startLine": 9,
+        "startChar": 74,
+        "endLine": 10,
+        "endChar": 38
+      },
+      "revId": "da980671ddf2d71d409d7354fca309d21e96c1b8",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "331617d1_8b0da91b",
+        "filename": "unblocked_terms.txt",
+        "patchSetId": 6
+      },
+      "lineNbr": 17,
+      "author": {
+        "id": 1106949
+      },
+      "writtenOn": "2020-09-12T01:46:54Z",
+      "side": 1,
+      "message": "This comment is necessary? It\u0027s too temporary. Or shall we mention repo names so that we\u0027ll know when it\u0027s no longer true for sure.",
+      "range": {
+        "startLine": 17,
+        "startChar": 13,
+        "endLine": 17,
+        "endChar": 41
+      },
+      "revId": "da980671ddf2d71d409d7354fca309d21e96c1b8",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}

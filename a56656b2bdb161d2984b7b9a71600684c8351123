@@ -49,6 +49,30 @@
     },
     {
       "key": {
+        "uuid": "deb91f2f_62d2a6bc",
+        "filename": "blocked_terms.txt",
+        "patchSetId": 4
+      },
+      "lineNbr": 5,
+      "author": {
+        "id": 1106949
+      },
+      "writtenOn": "2020-09-12T00:04:02Z",
+      "side": 1,
+      "message": "Please be aware unblocked_terms.txt is a symlink to blocked_terms.txt. They\u0027re meant to be identical here. There is only one place to have comments. \n\nI wrote a comment intended for local copies because that\u0027s where the instruction is most needed.",
+      "parentUuid": "6ebd883e_58b64646",
+      "range": {
+        "startLine": 3,
+        "startChar": 50,
+        "endLine": 5,
+        "endChar": 28
+      },
+      "revId": "a56656b2bdb161d2984b7b9a71600684c8351123",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "9dfa8775_dcc54d61",
         "filename": "blocked_terms.txt",
         "patchSetId": 4

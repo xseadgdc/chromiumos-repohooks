@@ -1,0 +1,89 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "6fb9b787_b963d993",
+        "filename": "README.md",
+        "patchSetId": 3
+      },
+      "lineNbr": 135,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2020-09-12T17:40:39Z",
+      "side": 1,
+      "message": "this should clarify that this is referring to the default/repohooks copy of the file",
+      "revId": "6e0880f24091c22804d30a853a567727a3d95190",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "1fb97752_b0dd9d7c",
+        "filename": "README.md",
+        "patchSetId": 3
+      },
+      "lineNbr": 137,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2020-09-12T17:40:39Z",
+      "side": 1,
+      "message": "patches-\u003echanges\n\nlocal-\u003ethe project\u0027s",
+      "revId": "6e0880f24091c22804d30a853a567727a3d95190",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "3fe7893f_f70ce528",
+        "filename": "README.md",
+        "patchSetId": 3
+      },
+      "lineNbr": 141,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2020-09-12T17:40:39Z",
+      "side": 1,
+      "message": "never use ~/trunk. if you want to refer to the checkout, use~/chromiumos instead.",
+      "revId": "6e0880f24091c22804d30a853a567727a3d95190",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "01c81c27_a3f9b264",
+        "filename": "README.md",
+        "patchSetId": 3
+      },
+      "lineNbr": 148,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2020-09-12T17:40:39Z",
+      "side": 1,
+      "message": "bullet 1 above just calls it \"a word\". it should refer to foo if you want to use that as an example, or say \"the word\" in the rest of the section.",
+      "revId": "6e0880f24091c22804d30a853a567727a3d95190",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "1502e947_9030d2de",
+        "filename": "README.md",
+        "patchSetId": 3
+      },
+      "lineNbr": 150,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2020-09-12T17:40:39Z",
+      "side": 1,
+      "message": "don\u0027t use trunk",
+      "revId": "6e0880f24091c22804d30a853a567727a3d95190",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}

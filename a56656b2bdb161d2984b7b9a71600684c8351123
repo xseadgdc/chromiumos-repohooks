@@ -73,6 +73,30 @@
     },
     {
       "key": {
+        "uuid": "e0b659d3_7233a09c",
+        "filename": "blocked_terms.txt",
+        "patchSetId": 4
+      },
+      "lineNbr": 5,
+      "author": {
+        "id": 1000868
+      },
+      "writtenOn": "2020-09-12T00:07:19Z",
+      "side": 1,
+      "message": "They are no longer symlinked as of this CL, we now have some terms that are globally blocked. Somehow Gerrit does not show this well even though it seems to know there is a diff, but the actual git diff should.",
+      "parentUuid": "deb91f2f_62d2a6bc",
+      "range": {
+        "startLine": 3,
+        "startChar": 50,
+        "endLine": 5,
+        "endChar": 28
+      },
+      "revId": "a56656b2bdb161d2984b7b9a71600684c8351123",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "9dfa8775_dcc54d61",
         "filename": "blocked_terms.txt",
         "patchSetId": 4

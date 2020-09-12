@@ -45,6 +45,70 @@
       "revId": "da980671ddf2d71d409d7354fca309d21e96c1b8",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "e4f8bd4c_2db96153",
+        "filename": "unblocked_terms.txt",
+        "patchSetId": 6
+      },
+      "lineNbr": 17,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2020-09-12T02:43:55Z",
+      "side": 1,
+      "message": "i would omit the comments\n\nthese references are annoying as they\u0027re external websites that we can\u0027t change",
+      "parentUuid": "331617d1_8b0da91b",
+      "range": {
+        "startLine": 17,
+        "startChar": 13,
+        "endLine": 17,
+        "endChar": 41
+      },
+      "revId": "da980671ddf2d71d409d7354fca309d21e96c1b8",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "bc9b2ac8_97d9d21b",
+        "filename": "unblocked_terms.txt",
+        "patchSetId": 6
+      },
+      "lineNbr": 44,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2020-09-12T02:43:55Z",
+      "side": 1,
+      "message": "i would just delete these instead of commenting and call it a day",
+      "range": {
+        "startLine": 43,
+        "startChar": 0,
+        "endLine": 44,
+        "endChar": 27
+      },
+      "revId": "da980671ddf2d71d409d7354fca309d21e96c1b8",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "68d7c319_d93716ca",
+        "filename": "unblocked_terms.txt",
+        "patchSetId": 6
+      },
+      "lineNbr": 47,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2020-09-12T02:43:55Z",
+      "side": 1,
+      "message": "missing newline at the end of the file",
+      "revId": "da980671ddf2d71d409d7354fca309d21e96c1b8",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
     }
   ]
 }

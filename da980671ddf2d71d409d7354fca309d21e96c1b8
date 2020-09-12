@@ -72,6 +72,30 @@
     },
     {
       "key": {
+        "uuid": "1a1219c2_0667e90c",
+        "filename": "unblocked_terms.txt",
+        "patchSetId": 6
+      },
+      "lineNbr": 17,
+      "author": {
+        "id": 1106949
+      },
+      "writtenOn": "2020-09-12T14:25:36Z",
+      "side": 1,
+      "message": "Also, when copied, the context changes and these comments become irrelevant. I think the contents of this file should suit a copy.",
+      "parentUuid": "e4f8bd4c_2db96153",
+      "range": {
+        "startLine": 17,
+        "startChar": 13,
+        "endLine": 17,
+        "endChar": 41
+      },
+      "revId": "da980671ddf2d71d409d7354fca309d21e96c1b8",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "c145d6fe_72300e2f",
         "filename": "unblocked_terms.txt",
         "patchSetId": 6

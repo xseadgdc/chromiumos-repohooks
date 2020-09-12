@@ -25,6 +25,47 @@
     },
     {
       "key": {
+        "uuid": "9ec0d4e3_a18f4532",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 6
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1106949
+      },
+      "writtenOn": "2020-09-12T14:41:18Z",
+      "side": 1,
+      "message": "Sorry please ignore my comment above.\n\nIt\u0027s not a big deal (as long as developers are informed) because they can simply unblock any word if it\u0027s disturbing development. It\u0027s probably more beneficial to block them globally. Even if the affected developers are not all informed, ~20 repos are something we can deal with individually.",
+      "parentUuid": "676a6c33_b2e2af52",
+      "range": {
+        "startLine": 9,
+        "startChar": 74,
+        "endLine": 10,
+        "endChar": 38
+      },
+      "revId": "da980671ddf2d71d409d7354fca309d21e96c1b8",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "9bd554db_57d9587f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1106949
+      },
+      "writtenOn": "2020-09-12T14:41:18Z",
+      "side": 1,
+      "message": "My only concern about this CL is the comments, which will be irrelevant in a local copy. Otherwise, lgtm.",
+      "revId": "da980671ddf2d71d409d7354fca309d21e96c1b8",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "331617d1_8b0da91b",
         "filename": "unblocked_terms.txt",
         "patchSetId": 6

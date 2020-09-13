@@ -49,6 +49,30 @@
     },
     {
       "key": {
+        "uuid": "13d70948_532921b2",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 6
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1000868
+      },
+      "writtenOn": "2020-09-13T19:02:44Z",
+      "side": 1,
+      "message": "Right, my expectation is that such repos where this is commonly needed will unblock the terms. \n\nThe bar for global blocking is pretty high here, 40 instances of a term on 15 repos is super small to the scale of the entire project. \n\nWe can add that we are now blocking these terms globally to the PSA if we feel that is necessary, but my impression from the term counts here is that we are unlikely to have any pushback. \n\nFor instance first.?class.?citizen only shows up as much as it does because it is in the kernel somewhere and that is duplicated for every kernel branch we checkout, I would be surprised if we actually mess with this code in practice.\n\nbhthompson@bhthompson:/usr/local/ssd960gb/chromiumos-1/src/third_party/kernel/v5.4$ grep -ri \"first.\\?class.\\?citizen\"\nkernel/module.c:        /* Now it\u0027s a first class citizen! */\ndrivers/infiniband/hw/hfi1/qp.c: * \"first class citizen\".  Instead we hide this here and rely on Verbs ULPs\nnet/bluetooth/hci_event.c:               * connections are not \"first class citizens\" we don\u0027t\nbhthompson@bhthompson:/usr/local/ssd960gb/chromiumos-1/src/third_party/kernel/v5.4$",
+      "parentUuid": "9ec0d4e3_a18f4532",
+      "range": {
+        "startLine": 9,
+        "startChar": 74,
+        "endLine": 10,
+        "endChar": 38
+      },
+      "revId": "da980671ddf2d71d409d7354fca309d21e96c1b8",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "9bd554db_57d9587f",
         "filename": "/PATCHSET_LEVEL",
         "patchSetId": 6
@@ -60,6 +84,24 @@
       "writtenOn": "2020-09-12T14:41:18Z",
       "side": 1,
       "message": "My only concern about this CL is the comments, which will be irrelevant in a local copy. Otherwise, lgtm.",
+      "revId": "da980671ddf2d71d409d7354fca309d21e96c1b8",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "7fcd39a6_63f96593",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000868
+      },
+      "writtenOn": "2020-09-13T19:02:44Z",
+      "side": 1,
+      "message": "I am not sure I get that, if we copy the unblocked_terms.txt and we only keep the comment we say to, I think that is reasonable. We want users to avoid inadvertently deleting this commented out file and removing their ability to block... Or do you mean the comments related to how often the words show up in the global codebase? I can drop those if you think they are too redundant here.",
+      "parentUuid": "9bd554db_57d9587f",
       "revId": "da980671ddf2d71d409d7354fca309d21e96c1b8",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false

@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "6fc5e7c0_ddd39872",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 8
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000868
+      },
+      "writtenOn": "2020-09-14T20:25:32Z",
+      "side": 1,
+      "message": "Thanks! I think we just need vapier@ to +2 as OWNER.",
+      "revId": "49ad52fa5b92ef8f592863f5576cf81d0fe44fff",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}

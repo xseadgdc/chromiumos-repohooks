@@ -126,6 +126,24 @@
     },
     {
       "key": {
+        "uuid": "57b3d0cd_30946bb4",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000868
+      },
+      "writtenOn": "2020-09-14T17:49:29Z",
+      "side": 1,
+      "message": "Both block and unblock really, if you commented out all the words you would block on all terms, but if you deleted the file you would only block on globally blocked terms. Similarly if you deleted it with uncommented terms you were using to unblock you might also get into cases where you are blocking globally blocked terms you intended to unblock.\n\nI will move the instance counts into the commit message, that is probably more appropriate as it is kind of a time bound comment.",
+      "parentUuid": "aa293c9a_08206ba7",
+      "revId": "da980671ddf2d71d409d7354fca309d21e96c1b8",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "331617d1_8b0da91b",
         "filename": "unblocked_terms.txt",
         "patchSetId": 6

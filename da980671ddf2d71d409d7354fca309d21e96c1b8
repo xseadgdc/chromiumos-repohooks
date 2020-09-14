@@ -108,6 +108,24 @@
     },
     {
       "key": {
+        "uuid": "aa293c9a_08206ba7",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1106949
+      },
+      "writtenOn": "2020-09-14T15:26:11Z",
+      "side": 1,
+      "message": "Yes, I\u0027m talking about \u0027x instances in x repos\u0027 part. You mean \"removing their ability to *un*block...\", right?",
+      "parentUuid": "7fcd39a6_63f96593",
+      "revId": "da980671ddf2d71d409d7354fca309d21e96c1b8",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "331617d1_8b0da91b",
         "filename": "unblocked_terms.txt",
         "patchSetId": 6

@@ -102,6 +102,29 @@
       "revId": "0bcf62b806fb7887a1999cc70a69fda8a07fe799",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "c3371dda_4323814e",
+        "filename": "blocked_terms.txt",
+        "patchSetId": 1
+      },
+      "lineNbr": 26,
+      "author": {
+        "id": 1000868
+      },
+      "writtenOn": "2020-09-21T18:20:31Z",
+      "side": 1,
+      "message": "I am wondering if we should leave the trailing space off such that this could match natively, though this is not in the list directly I think it might be implied...\n\nEither way this is fine to land for now, and deal with that later.",
+      "range": {
+        "startLine": 26,
+        "startChar": 8,
+        "endLine": 26,
+        "endChar": 10
+      },
+      "revId": "0bcf62b806fb7887a1999cc70a69fda8a07fe799",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }

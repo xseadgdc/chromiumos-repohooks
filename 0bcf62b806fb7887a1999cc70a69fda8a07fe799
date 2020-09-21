@@ -125,6 +125,30 @@
       "revId": "0bcf62b806fb7887a1999cc70a69fda8a07fe799",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b7846c45_24985a3c",
+        "filename": "blocked_terms.txt",
+        "patchSetId": 1
+      },
+      "lineNbr": 26,
+      "author": {
+        "id": 1222289
+      },
+      "writtenOn": "2020-09-21T18:48:32Z",
+      "side": 1,
+      "message": "Ah! Yes, thank you for pointing that out.\n\nSubmitted a change to /\\bnative/ as a follow-up (https://chromium-review.googlesource.com/c/chromiumos/repohooks/+/2422368), in part because I already pressed CQ+2 here, but also because it makes it easier to revert as appropriate if that turns out not to work well.\n\nI did some git grepping in a few projects and I think /\\bnative/ (without the \\b at the end) is better; it catches not just \"natively\" but also things like \"nativePath\" and other constructions that count as a single word for regexp purposes, but still contain a use we intend to flag.",
+      "parentUuid": "c3371dda_4323814e",
+      "range": {
+        "startLine": 26,
+        "startChar": 8,
+        "endLine": 26,
+        "endChar": 10
+      },
+      "revId": "0bcf62b806fb7887a1999cc70a69fda8a07fe799",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }

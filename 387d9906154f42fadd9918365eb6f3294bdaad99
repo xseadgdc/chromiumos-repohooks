@@ -33,6 +33,24 @@
       "revId": "387d9906154f42fadd9918365eb6f3294bdaad99",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "22fa18e3_9cbaccc2",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1119929
+      },
+      "writtenOn": "2020-09-22T14:30:44Z",
+      "side": 1,
+      "message": "That\u0027s what the CL does. :)",
+      "parentUuid": "a5daa261_1812ebac",
+      "revId": "387d9906154f42fadd9918365eb6f3294bdaad99",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }

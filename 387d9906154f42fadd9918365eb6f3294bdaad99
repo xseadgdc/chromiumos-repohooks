@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "a5daa261_1812ebac",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000107
+      },
+      "writtenOn": "2020-09-22T14:29:43Z",
+      "side": 1,
+      "message": "IMO only checkpatch should be skipped.  We still care about things like confirming that BUG\u003d is set property.",
+      "revId": "387d9906154f42fadd9918365eb6f3294bdaad99",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}

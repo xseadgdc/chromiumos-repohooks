@@ -16,6 +16,23 @@
       "revId": "be9343752f88f6478fc52d9e25e22110ea72d4bb",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "8d0ec051_1edb20fc",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1301133
+      },
+      "writtenOn": "2020-09-22T18:46:29Z",
+      "side": 1,
+      "message": "this was already fixed in https://chromium-review.googlesource.com/c/chromiumos/repohooks/+/2424265",
+      "revId": "be9343752f88f6478fc52d9e25e22110ea72d4bb",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }

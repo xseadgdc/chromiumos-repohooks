@@ -22,6 +22,30 @@
       "revId": "a3f6bbc14fbfaba13153f2adc44bb164a72327be",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "04395e1e_0d0dd3c9",
+        "filename": "pre-upload_unittest.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 1996,
+      "author": {
+        "id": 1289508
+      },
+      "writtenOn": "2020-09-28T23:39:31Z",
+      "side": 1,
+      "message": "Sorry, I should have clarified, the TempDirTestCase is supposed to replace the tempfile usage. So something like:\n\n  def parse(self, data):\n    filename \u003d os.path.join(self.tempdir, \u0027config\u0027)\n    osutils.WriteFile(filename, data)\n    return pu._gph(..., config_file\u003dfilename)\n\nIt\u0027s a pedantic change when tempfile is used correctly, but we use TempDirTestCase because it doesn\u0027t let it be used incorrectly. The whole self.tempdir is deleted and a new one generated between every method being run, so the static file name won\u0027t be a problem.",
+      "parentUuid": "dc32ee9c_8ec071b1",
+      "range": {
+        "startLine": 1996,
+        "startChar": 9,
+        "endLine": 1996,
+        "endChar": 54
+      },
+      "revId": "a3f6bbc14fbfaba13153f2adc44bb164a72327be",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
     }
   ]
 }

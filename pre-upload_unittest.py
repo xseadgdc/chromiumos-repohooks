@@ -100,9 +100,11 @@ class CheckKeywordsTest(PreUploadTestCase, cros_test_lib.TempDirTestCase):
                      return_value=['x.ebuild'])
     self.PatchObject(pre_upload, '_filter_files', return_value=['x.ebuild'])
     # First call for blocked_terms.txt and second call for unblocked_terms.txt.
+    # pylint: disable=W1401
+    #   regex escap of '.'
     self.rf_mock = self.PatchObject(
         osutils, 'ReadFile',
-        side_effect=['scruffy\nmangy\ndog.?pile\ncat.?circle', 'fox'])
+        side_effect=['scruffy\nmangy\n.\.boar\ndog.?pile\ncat.?circle', 'fox'])
     self.diff_mock = self.PatchObject(pre_upload, '_get_file_diff')
     self.desc_mock = self.PatchObject(pre_upload, '_get_commit_desc')
     self.project = pre_upload.Project(name='PROJECT', dir=self.tempdir,
@@ -180,6 +182,29 @@ class CheckKeywordsTest(PreUploadTestCase, cros_test_lib.TempDirTestCase):
                                           'COMMIT', ['--unblock', 'dog.?pile',
                                                      '--unblock', 'scru.?fy'])
     self.assertEqual(failures, [])
+
+  def test_unblock_and_block_option_cases(self):
+    self.desc_mock.return_value = 'Commit message with scruffy'
+    self.diff_mock.return_value = [
+        (1, 'Two unblocked terms scruffy big dog-pile'),
+        (2, 'Without any blocked terms'),
+        (3, 'Unblocked scruffy and blocked mangy and .boar'),
+        (4, 'Unblocked boar'),
+        (5, 'Blocked mangy'),
+        (6, 'Blocked m.boar'),
+    ]
+    # scruffy matches regex of 'scruffy' in block list but excluded by
+    # different regex of 'scru.?fy' in unblock list.
+    failures = pre_upload._check_keywords(self.project,
+                                          'COMMIT', ['--unblock', 'dog.?pile',
+                                                     '--unblock', 'scru.?fy',])
+    self.assertNotEqual(failures, [])
+    self.assertEqual('Found a blocked keyword in:', failures[0].msg)
+    self.assertEqual(
+        [r'x.ebuild, line 3: Matched " .boar" with regex of ".\.boar"',
+         r'x.ebuild, line 5: Matched "mangy" with regex of "mangy"',
+         r'x.ebuild, line 6: Matched "m.boar" with regex of ".\.boar"'],
+        failures[0].items)
 
 
 class CheckNoLongLinesTest(PreUploadTestCase):

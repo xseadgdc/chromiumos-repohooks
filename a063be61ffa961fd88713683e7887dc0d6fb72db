@@ -1,0 +1,55 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "842c23af_10bd201c",
+        "filename": "pre-upload_unittest.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 1615,
+      "author": {
+        "id": 1289508
+      },
+      "writtenOn": "2020-09-28T19:48:45Z",
+      "side": 1,
+      "message": "TempDirTestCase example",
+      "revId": "a063be61ffa961fd88713683e7887dc0d6fb72db",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "62daea5e_833101e0",
+        "filename": "pre-upload_unittest.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 1817,
+      "author": {
+        "id": 1289508
+      },
+      "writtenOn": "2020-09-28T19:48:45Z",
+      "side": 1,
+      "message": "TempdirTestCase example",
+      "revId": "a063be61ffa961fd88713683e7887dc0d6fb72db",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "840e57f3_677b47df",
+        "filename": "pre-upload_unittest.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 1997,
+      "author": {
+        "id": 1289508
+      },
+      "writtenOn": "2020-09-28T19:48:45Z",
+      "side": 1,
+      "message": "Using cros_test_lib.TempDirTestCase is preferred to using tempfile. It provides a unique temp directory (path provided as self.tempdir (str)) for each function that\u0027s automatically cleaned up.\n\nI added a comment on a couple of the classes in this file that use it for reference.",
+      "revId": "a063be61ffa961fd88713683e7887dc0d6fb72db",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}

@@ -639,18 +639,33 @@ def _check_keywords(_project, commit, options=()):
   errors = []
 
   def _check_line(line):
+    blocked_span = []
+    unblocked_span = []
+
     for word in keywords:
-      m = re.search(word, line, flags=re.I)
-      if m:
-        matched = True
-        # The unblock values supercede blocked values, so if any unblock
-        # regex matches a term found by the block list, we ignore it.
-        for unblocked in unblocked_words:
-          if re.search(unblocked, m.group(0)):
-            matched = False
-            break
-        if matched:
-          return f'Matched "{m[0]}" with regex of "{word}"'
+      for match in re.finditer(word, line, flags=re.I):
+        blocked_span.append({'span' : match.span(),
+                             'group' : match.group(0),
+                             'blocked' : True,
+                             'keyword' : word})
+
+    for unblocked in unblocked_words:
+      for match in re.finditer(unblocked, line, flags=re.I):
+        unblocked_span.append(match.span())
+
+    # The unblock values supersede blocked values, so if any unblock
+    # regex matches a term found by the block list, we ignore it.
+    for b in blocked_span:
+      for ub in unblocked_span:
+        if ub[0] <= b['span'][0] and ub[1] >= b['span'][1]:
+          b['blocked'] = False
+
+    for b in blocked_span:
+      if b['blocked']:
+        gr = b['group']
+        kw = b['keyword']
+        return f'Matched "{gr}" with regex of "{kw}"'
+
     return False
 
   diff_errors = _check_lines_in_diff(commit, files, _check_line,

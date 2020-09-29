@@ -16,6 +16,23 @@
       "revId": "b89aba7c197435e5015d854945bfd0fe8834f197",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "82b563b7_64fb7b38",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1005283
+      },
+      "writtenOn": "2020-09-29T18:28:20Z",
+      "side": 1,
+      "message": "(setting expectations: given perf, it might be a couple days before I can take a look)",
+      "revId": "b89aba7c197435e5015d854945bfd0fe8834f197",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }

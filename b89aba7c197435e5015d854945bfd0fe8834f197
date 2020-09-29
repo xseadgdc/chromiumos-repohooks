@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "c391c560_07d58285",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1337146
+      },
+      "writtenOn": "2020-09-29T03:25:06Z",
+      "side": 1,
+      "message": "Some details about why the changes:\n\n\nUse case:\n  while removing some of the terms, we are left with some external dependencies that will\n  take time to clean up.\n \nExample;\n we were able to remove all instances of whitelist in comments, local variable, strings.\n we were not able to remove instances in directory path and structures that are external\n  (proto buf, kernel)\n we would like to be able to run pre-submit check to stop new addition of comments,\n local variable, strings with the term whitelist.\n\n\ntrying to block the term\n\\swhitelist\\s\n\nand unblock\n\\.white.?list.*\n/var/lib/whitelist\n\nblocking the regex from blockterms.txt is too restrictive\nwhite.?list\n\nThe patch allows us to modify th elocal unblock_terms.txt to include \n\\.white.?list\n/var/lib/whitelist\n\n\n\n\n\n",
+      "revId": "b89aba7c197435e5015d854945bfd0fe8834f197",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}

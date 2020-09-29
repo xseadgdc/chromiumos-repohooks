@@ -33,6 +33,24 @@
       "revId": "b89aba7c197435e5015d854945bfd0fe8834f197",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "137adddb_98c68bd5",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1106949
+      },
+      "writtenOn": "2020-09-29T22:09:21Z",
+      "side": 1,
+      "message": "IIUC, you want to block \\swhitelist\\s except .whitelist and /var/lib/whitelist, right?\n\nIf you add \\.whitelist and /var/lib/whitelist in the local unblocked_terms.txt (with \\swhitelist\\s enabled in the global blocked_terms.txt), does it give you what you need?",
+      "parentUuid": "c391c560_07d58285",
+      "revId": "b89aba7c197435e5015d854945bfd0fe8834f197",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }

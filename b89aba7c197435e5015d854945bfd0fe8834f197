@@ -51,6 +51,41 @@
       "revId": "b89aba7c197435e5015d854945bfd0fe8834f197",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "a9f77bdb_8388b198",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1337146
+      },
+      "writtenOn": "2020-09-29T22:47:43Z",
+      "side": 1,
+      "message": "added comments.",
+      "revId": "b89aba7c197435e5015d854945bfd0fe8834f197",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "256583f2_4e018881",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1337146
+      },
+      "writtenOn": "2020-09-29T22:47:43Z",
+      "side": 1,
+      "message": "the change is doing exactly what you are suggesting.\nthe implementation of _check_line() without the patch did not support it. \n\nthe patch allows \nadding to the local unblocked_terms.txt:\n  \\.whitelist and /var/lib/whitelist\nand keeping all other white.?list terms blocked.\n\nexample:\n\nin local unblocked_terms.txt, only 2 lines\n\\.white.?list\n/var/lib/whitelist\n\n\nin a tast-test/.../chrome.go\n\nfunc Unlock() {\n@ 120\n+\t// a new whitelist\n+\t// struct.whitelist and whitelist\n+\t// /var/lib/whitelist\n+\t// struct.whitelist and n.WhiteList\n\tcaller.Check(2, prePackages)\n\n--- output with the patch ----\n\n\u003e repohooks/pre-upload.py\n\n[COMMIT 1/1 c9a08148984f] testing do not check in\n[FAILED] chromiumos/platform/tast-tests: _check_keywords\n    Found a blocked keyword in:\n    /mnt/sdb1/chavey/chromeos/src/platform/tast-tests/src/chromiumos/tast/local/chrome/chrome.go, line 120: Matched \"whitelist\" with regex of \"white.?list\"\n    /mnt/sdb1/chavey/chromeos/src/platform/tast-tests/src/chromiumos/tast/local/chrome/chrome.go, line 121: Matched \"whitelist\" with regex of \"white.?list\"\n \n--- output without the patch ----\n\n\u003e repohooks/pre-upload.py\n\n[COMMIT 1/1 c9a08148984f] testing do not check in\n[FAILED] chromiumos/platform/tast-tests: _check_keywords                 \n    Found a blocked keyword in:\n    /mnt/sdb1/chavey/chromeos/src/platform/tast-tests/src/chromiumos/tast/local/chrome/chrome.go, line 120: Matched \"whitelist\" with regex of \"white.?list\"\n    /mnt/sdb1/chavey/chromeos/src/platform/tast-tests/src/chromiumos/tast/local/chrome/chrome.go, line 121: Matched \"whitelist\" with regex of \"white.?list\"\n    /mnt/sdb1/chavey/chromeos/src/platform/tast-tests/src/chromiumos/tast/local/chrome/chrome.go, line 122: Matched \"whitelist\" with regex of \"white.?list\"\n    /mnt/sdb1/chavey/chromeos/src/platform/tast-tests/src/chromiumos/tast/local/chrome/chrome.go, line 123: Matched \"whitelist\" with regex of \"white.?list\"",
+      "parentUuid": "137adddb_98c68bd5",
+      "revId": "b89aba7c197435e5015d854945bfd0fe8834f197",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }

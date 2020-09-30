@@ -36,6 +36,23 @@
     },
     {
       "key": {
+        "uuid": "c9464c81_9aa12909",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1337146
+      },
+      "writtenOn": "2020-09-30T02:28:11Z",
+      "side": 1,
+      "message": "added comments/answers to questions.",
+      "revId": "b7c454a8ce1717582a9d4119622d7eb0441bcf49",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "33408766_9b504e64",
         "filename": "pre-upload.py",
         "patchSetId": 3
@@ -47,6 +64,30 @@
       "writtenOn": "2020-09-30T01:18:38Z",
       "side": 1,
       "message": "How are these nested double quotes interpreted (as intended)? I assume this is working because the unittest passes. Can it be written differently?",
+      "range": {
+        "startLine": 663,
+        "startChar": 25,
+        "endLine": 663,
+        "endChar": 39
+      },
+      "revId": "b7c454a8ce1717582a9d4119622d7eb0441bcf49",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "fde4df76_24883746",
+        "filename": "pre-upload.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 663,
+      "author": {
+        "id": 1337146
+      },
+      "writtenOn": "2020-09-30T02:28:11Z",
+      "side": 1,
+      "message": "I believe that they are interpreted correctly.\nsee https://realpython.com/python-f-strings/#quotation-marks for why.\n\nif you put \nf\"Matched \"{b[\u0027group\u0027]}\" ... (use single quote), it will not work (you get a python exception).\n\nYou can use:\n  gd \u003d b[\"group\"]\n  kd \u003d b[\"keyword\"]\n  f\u0027Matched \"{gd}\" with regex of \"{kd}\"\u0027\n\n---\nI ran this quick test \n\na \u003d {}\na[\"test\"] \u003d \"this string\"\nprint(f\u0027\"matched {a[\"test\"]}\"\u0027)\n\n\u003e \"matched this string\"",
+      "parentUuid": "33408766_9b504e64",
       "range": {
         "startLine": 663,
         "startChar": 25,

@@ -105,6 +105,23 @@
     },
     {
       "key": {
+        "uuid": "4a614cd8_61a24568",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1337146
+      },
+      "writtenOn": "2020-09-30T23:49:47Z",
+      "side": 1,
+      "message": "Since Mike is out, I reassigned it to Stephane.\nStephane, thank you for the comment. I understand that you are busy with perf.\nSince Daisuke gave an ok for the \"concept\" introduced with the patch, I can\nstart working on adding the unblock files to our repo, so I am not \"blocked\"\non the CL review.\n\nthank you.",
+      "revId": "b7c454a8ce1717582a9d4119622d7eb0441bcf49",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "33408766_9b504e64",
         "filename": "pre-upload.py",
         "patchSetId": 3
@@ -140,6 +157,30 @@
       "side": 1,
       "message": "I believe that they are interpreted correctly.\nsee https://realpython.com/python-f-strings/#quotation-marks for why.\n\nif you put \nf\"Matched \"{b[\u0027group\u0027]}\" ... (use single quote), it will not work (you get a python exception).\n\nYou can use:\n  gd \u003d b[\"group\"]\n  kd \u003d b[\"keyword\"]\n  f\u0027Matched \"{gd}\" with regex of \"{kd}\"\u0027\n\n---\nI ran this quick test \n\na \u003d {}\na[\"test\"] \u003d \"this string\"\nprint(f\u0027\"matched {a[\"test\"]}\"\u0027)\n\n\u003e \"matched this string\"",
       "parentUuid": "33408766_9b504e64",
+      "range": {
+        "startLine": 663,
+        "startChar": 25,
+        "endLine": 663,
+        "endChar": 39
+      },
+      "revId": "b7c454a8ce1717582a9d4119622d7eb0441bcf49",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "736f5d8a_d5b72271",
+        "filename": "pre-upload.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 663,
+      "author": {
+        "id": 1337146
+      },
+      "writtenOn": "2020-09-30T23:49:47Z",
+      "side": 1,
+      "message": "In the above comment is should be a single quote around the whole format string.\nf\u0027Matched \"{b[\u0027group\u0027]}\u0027 ..\nfor it to fail.",
+      "parentUuid": "fde4df76_24883746",
       "range": {
         "startLine": 663,
         "startChar": 25,

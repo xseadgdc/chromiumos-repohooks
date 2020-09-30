@@ -16,6 +16,46 @@
       "revId": "b7c454a8ce1717582a9d4119622d7eb0441bcf49",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "7397fb42_6d7a3acf",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1106949
+      },
+      "writtenOn": "2020-09-30T01:18:38Z",
+      "side": 1,
+      "message": "The logic looks good to me.",
+      "revId": "b7c454a8ce1717582a9d4119622d7eb0441bcf49",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "33408766_9b504e64",
+        "filename": "pre-upload.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 663,
+      "author": {
+        "id": 1106949
+      },
+      "writtenOn": "2020-09-30T01:18:38Z",
+      "side": 1,
+      "message": "How are these nested double quotes interpreted (as intended)? I assume this is working because the unittest passes. Can it be written differently?",
+      "range": {
+        "startLine": 663,
+        "startChar": 25,
+        "endLine": 663,
+        "endChar": 39
+      },
+      "revId": "b7c454a8ce1717582a9d4119622d7eb0441bcf49",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
     }
   ]
 }

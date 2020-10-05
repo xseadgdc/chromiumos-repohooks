@@ -33,6 +33,24 @@
       "revId": "ca6f3352b6e80fe076ae708c4befaf873016f49e",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "428a211e_fb465dee",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1222289
+      },
+      "writtenOn": "2020-10-05T19:40:44Z",
+      "side": 1,
+      "message": "\u0027^.*\\.md$\u0027 is technically incorrect, and our presubmit checks warn about it. The problem is that \u0027\\.\u0027 is not a valid escape sequence. The correct way to write this in a regular string would be \u0027\\\\.\u0027 As an alternative, Python offers r-strings, where the backslash is a regular character rather than the escape character. Since that saves counting backslashes, I think the resulting r\u0027^.*\\.md$\u0027 is a bit easier to read than the also correct \u0027^.*\\\\.md$\u0027.",
+      "parentUuid": "24a11b5f_36159748",
+      "revId": "ca6f3352b6e80fe076ae708c4befaf873016f49e",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }

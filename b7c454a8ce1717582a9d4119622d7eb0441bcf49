@@ -122,6 +122,92 @@
     },
     {
       "key": {
+        "uuid": "ceb50e48_31f4eb83",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1005283
+      },
+      "writtenOn": "2020-10-05T20:14:47Z",
+      "side": 1,
+      "message": "I\u0027m missing some pieces right now, but it sounds like a super-interesting little problem :-)\ndnojiri@ already +2\u0027ed so I don\u0027t want to get in the way, but I\u0027d love to understand more. \n",
+      "revId": "b7c454a8ce1717582a9d4119622d7eb0441bcf49",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "9808c715_3d32b045",
+        "filename": "pre-upload.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 641,
+      "author": {
+        "id": 1005283
+      },
+      "writtenOn": "2020-10-05T20:14:47Z",
+      "side": 1,
+      "message": "I\u0027m not sure I follow the intent here. Can we explain the strategy, maybe give a few examples that show why the old approach isn\u0027t good enough? I mean, the old thing already supports \"the definition of regex [...] to supersede a more generic blocked word\".",
+      "range": {
+        "startLine": 641,
+        "startChar": 6,
+        "endLine": 641,
+        "endChar": 17
+      },
+      "revId": "b7c454a8ce1717582a9d4119622d7eb0441bcf49",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "f2811d2d_0bafa4ad",
+        "filename": "pre-upload.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 642,
+      "author": {
+        "id": 1005283
+      },
+      "writtenOn": "2020-10-05T20:14:47Z",
+      "side": 1,
+      "message": "Can we document what goes in these? There\u0027s clearly structure here (other languages would define a little class for this)...",
+      "range": {
+        "startLine": 642,
+        "startChar": 4,
+        "endLine": 642,
+        "endChar": 16
+      },
+      "revId": "b7c454a8ce1717582a9d4119622d7eb0441bcf49",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "1bd3a677_9a673df1",
+        "filename": "pre-upload.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 653,
+      "author": {
+        "id": 1005283
+      },
+      "writtenOn": "2020-10-05T20:14:47Z",
+      "side": 1,
+      "message": "Why are we running the unblock regex on the whole line? Why not on the blocked word, like before? Maybe so that we block/unblock some things only in some contexts? Some concrete examples must have motivated this... having them in comments would help!",
+      "range": {
+        "startLine": 653,
+        "startChar": 41,
+        "endLine": 653,
+        "endChar": 42
+      },
+      "revId": "b7c454a8ce1717582a9d4119622d7eb0441bcf49",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "33408766_9b504e64",
         "filename": "pre-upload.py",
         "patchSetId": 3

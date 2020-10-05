@@ -16,6 +16,23 @@
       "revId": "e95e57352891e7febf01a2adc57d842803f80ee3",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "0dadab29_a967633e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1222289
+      },
+      "writtenOn": "2020-10-05T21:37:09Z",
+      "side": 1,
+      "message": "Ah. It looks like Tomasz Figa landed the same fix in the meantime: crrev.com/c/2424265",
+      "revId": "e95e57352891e7febf01a2adc57d842803f80ee3",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }

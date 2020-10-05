@@ -16,6 +16,23 @@
       "revId": "ca6f3352b6e80fe076ae708c4befaf873016f49e",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "24a11b5f_36159748",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1301133
+      },
+      "writtenOn": "2020-10-05T16:38:42Z",
+      "side": 1,
+      "message": "LGTM but what does this change exactly?",
+      "revId": "ca6f3352b6e80fe076ae708c4befaf873016f49e",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }

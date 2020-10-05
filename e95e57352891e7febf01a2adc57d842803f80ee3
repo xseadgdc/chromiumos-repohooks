@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "3c062259_fcafc49c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1222289
+      },
+      "writtenOn": "2020-10-05T21:19:11Z",
+      "side": 1,
+      "message": "One day I am going to understand how to do stacked changes with Gerrit. Today is not that day.",
+      "revId": "e95e57352891e7febf01a2adc57d842803f80ee3",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}

@@ -1,6 +1,7 @@
 {
   "comments": [
     {
+      "unresolved": false,
       "key": {
         "uuid": "d4f77ca4_5822f225",
         "filename": "/PATCHSET_LEVEL",
@@ -14,10 +15,10 @@
       "side": 1,
       "message": "fixed unit test.",
       "revId": "b7c454a8ce1717582a9d4119622d7eb0441bcf49",
-      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
-      "unresolved": false
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
       "key": {
         "uuid": "7397fb42_6d7a3acf",
         "filename": "/PATCHSET_LEVEL",
@@ -31,10 +32,10 @@
       "side": 1,
       "message": "The logic looks good to me.",
       "revId": "b7c454a8ce1717582a9d4119622d7eb0441bcf49",
-      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
-      "unresolved": false
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
       "key": {
         "uuid": "c9464c81_9aa12909",
         "filename": "/PATCHSET_LEVEL",
@@ -48,10 +49,10 @@
       "side": 1,
       "message": "added comments/answers to questions.",
       "revId": "b7c454a8ce1717582a9d4119622d7eb0441bcf49",
-      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
-      "unresolved": false
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
       "key": {
         "uuid": "6c4ffd57_731f0975",
         "filename": "/PATCHSET_LEVEL",
@@ -65,10 +66,10 @@
       "side": 1,
       "message": "You need to get +2 from an OWNer. Assigning to mike.",
       "revId": "b7c454a8ce1717582a9d4119622d7eb0441bcf49",
-      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
-      "unresolved": false
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
       "key": {
         "uuid": "331f5e1b_a0f16cc4",
         "filename": "/PATCHSET_LEVEL",
@@ -82,10 +83,10 @@
       "side": 1,
       "message": "Perf still eating me alive, and will until at least Mon-Tue.",
       "revId": "b7c454a8ce1717582a9d4119622d7eb0441bcf49",
-      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
-      "unresolved": false
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
       "key": {
         "uuid": "e5dd3701_6db6c795",
         "filename": "/PATCHSET_LEVEL",
@@ -100,10 +101,10 @@
       "message": "And Mike out for another month, obviously.",
       "parentUuid": "331f5e1b_a0f16cc4",
       "revId": "b7c454a8ce1717582a9d4119622d7eb0441bcf49",
-      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
-      "unresolved": false
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
       "key": {
         "uuid": "4a614cd8_61a24568",
         "filename": "/PATCHSET_LEVEL",
@@ -117,10 +118,10 @@
       "side": 1,
       "message": "Since Mike is out, I reassigned it to Stephane.\nStephane, thank you for the comment. I understand that you are busy with perf.\nSince Daisuke gave an ok for the \"concept\" introduced with the patch, I can\nstart working on adding the unblock files to our repo, so I am not \"blocked\"\non the CL review.\n\nthank you.",
       "revId": "b7c454a8ce1717582a9d4119622d7eb0441bcf49",
-      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
-      "unresolved": false
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
       "key": {
         "uuid": "ceb50e48_31f4eb83",
         "filename": "/PATCHSET_LEVEL",
@@ -134,10 +135,28 @@
       "side": 1,
       "message": "I\u0027m missing some pieces right now, but it sounds like a super-interesting little problem :-)\ndnojiri@ already +2\u0027ed so I don\u0027t want to get in the way, but I\u0027d love to understand more. \n",
       "revId": "b7c454a8ce1717582a9d4119622d7eb0441bcf49",
-      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
-      "unresolved": false
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "e47c4a8f_f2b0bfa0",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1106949
+      },
+      "writtenOn": "2020-10-06T20:21:33Z",
+      "side": 1,
+      "message": "Basically, this patch allows a subset of a globally blocked text to be unblocked. For example, if foo is present only in a form of \u0027.foo\u0027, we will be able to block all other forms (e.g. foo.txt, /var/log/foo, etc.) except .foo.",
+      "parentUuid": "ceb50e48_31f4eb83",
+      "revId": "b7c454a8ce1717582a9d4119622d7eb0441bcf49",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
       "key": {
         "uuid": "9808c715_3d32b045",
         "filename": "pre-upload.py",
@@ -157,10 +176,10 @@
         "endChar": 17
       },
       "revId": "b7c454a8ce1717582a9d4119622d7eb0441bcf49",
-      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
-      "unresolved": true
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": true,
       "key": {
         "uuid": "7a7337a1_7d2b332f",
         "filename": "pre-upload.py",
@@ -181,10 +200,10 @@
         "endChar": 17
       },
       "revId": "b7c454a8ce1717582a9d4119622d7eb0441bcf49",
-      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
-      "unresolved": true
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": true,
       "key": {
         "uuid": "f2811d2d_0bafa4ad",
         "filename": "pre-upload.py",
@@ -204,10 +223,10 @@
         "endChar": 16
       },
       "revId": "b7c454a8ce1717582a9d4119622d7eb0441bcf49",
-      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
-      "unresolved": true
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
       "key": {
         "uuid": "0a47d113_25937671",
         "filename": "pre-upload.py",
@@ -228,10 +247,10 @@
         "endChar": 16
       },
       "revId": "b7c454a8ce1717582a9d4119622d7eb0441bcf49",
-      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
-      "unresolved": false
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": true,
       "key": {
         "uuid": "1bd3a677_9a673df1",
         "filename": "pre-upload.py",
@@ -251,10 +270,10 @@
         "endChar": 42
       },
       "revId": "b7c454a8ce1717582a9d4119622d7eb0441bcf49",
-      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
-      "unresolved": true
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
       "key": {
         "uuid": "85a92e48_e1cc63d6",
         "filename": "pre-upload.py",
@@ -275,10 +294,10 @@
         "endChar": 42
       },
       "revId": "b7c454a8ce1717582a9d4119622d7eb0441bcf49",
-      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
-      "unresolved": false
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": true,
       "key": {
         "uuid": "33408766_9b504e64",
         "filename": "pre-upload.py",
@@ -298,10 +317,10 @@
         "endChar": 39
       },
       "revId": "b7c454a8ce1717582a9d4119622d7eb0441bcf49",
-      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
-      "unresolved": true
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": true,
       "key": {
         "uuid": "fde4df76_24883746",
         "filename": "pre-upload.py",
@@ -322,10 +341,10 @@
         "endChar": 39
       },
       "revId": "b7c454a8ce1717582a9d4119622d7eb0441bcf49",
-      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
-      "unresolved": true
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": true,
       "key": {
         "uuid": "736f5d8a_d5b72271",
         "filename": "pre-upload.py",
@@ -346,10 +365,10 @@
         "endChar": 39
       },
       "revId": "b7c454a8ce1717582a9d4119622d7eb0441bcf49",
-      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
-      "unresolved": true
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
       "key": {
         "uuid": "2d9f67d5_12db631f",
         "filename": "pre-upload.py",
@@ -370,8 +389,7 @@
         "endChar": 39
       },
       "revId": "b7c454a8ce1717582a9d4119622d7eb0441bcf49",
-      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
-      "unresolved": false
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

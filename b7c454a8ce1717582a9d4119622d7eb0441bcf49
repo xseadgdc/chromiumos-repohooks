@@ -162,6 +162,30 @@
     },
     {
       "key": {
+        "uuid": "7a7337a1_7d2b332f",
+        "filename": "pre-upload.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 641,
+      "author": {
+        "id": 1337146
+      },
+      "writtenOn": "2020-10-06T00:43:44Z",
+      "side": 1,
+      "message": "The old strategy did not take into accounts overlaps (span) when looking if an unblocking regex superseded a blocking regex. It is also possible to have 2+ blocking terms in one line, and the code did not handle that particular case.\nexample:\n. want to only unblock val1.master like terms.\n. blocking regex is master.\n\nTo implement the above, one can add \\.master to unblock_terms.txt.\nThe previous code would fail, as it would try to match the unblocking\nregex (\\.master) in \"master\", the found group of regex \"master\".\n\nThe new implementation would find 2 spans.\n . blocked span which contains \"master\"\n . unblocked span which contains \".master\"\n comparing the spans, it would unblock the original span.\n\nAlso, if there were multiple block / unblock terms in the line they\nwould each be processed independently, counting each occurrences.",
+      "parentUuid": "9808c715_3d32b045",
+      "range": {
+        "startLine": 641,
+        "startChar": 6,
+        "endLine": 641,
+        "endChar": 17
+      },
+      "revId": "b7c454a8ce1717582a9d4119622d7eb0441bcf49",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "f2811d2d_0bafa4ad",
         "filename": "pre-upload.py",
         "patchSetId": 3
@@ -185,6 +209,30 @@
     },
     {
       "key": {
+        "uuid": "0a47d113_25937671",
+        "filename": "pre-upload.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 642,
+      "author": {
+        "id": 1337146
+      },
+      "writtenOn": "2020-10-06T00:43:44Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "f2811d2d_0bafa4ad",
+      "range": {
+        "startLine": 642,
+        "startChar": 4,
+        "endLine": 642,
+        "endChar": 16
+      },
+      "revId": "b7c454a8ce1717582a9d4119622d7eb0441bcf49",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "1bd3a677_9a673df1",
         "filename": "pre-upload.py",
         "patchSetId": 3
@@ -205,6 +253,30 @@
       "revId": "b7c454a8ce1717582a9d4119622d7eb0441bcf49",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "85a92e48_e1cc63d6",
+        "filename": "pre-upload.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 653,
+      "author": {
+        "id": 1337146
+      },
+      "writtenOn": "2020-10-06T00:43:44Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "1bd3a677_9a673df1",
+      "range": {
+        "startLine": 653,
+        "startChar": 41,
+        "endLine": 653,
+        "endChar": 42
+      },
+      "revId": "b7c454a8ce1717582a9d4119622d7eb0441bcf49",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     },
     {
       "key": {
@@ -276,6 +348,30 @@
       "revId": "b7c454a8ce1717582a9d4119622d7eb0441bcf49",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "2d9f67d5_12db631f",
+        "filename": "pre-upload.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 663,
+      "author": {
+        "id": 1337146
+      },
+      "writtenOn": "2020-10-06T00:43:44Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "736f5d8a_d5b72271",
+      "range": {
+        "startLine": 663,
+        "startChar": 25,
+        "endLine": 663,
+        "endChar": 39
+      },
+      "revId": "b7c454a8ce1717582a9d4119622d7eb0441bcf49",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }

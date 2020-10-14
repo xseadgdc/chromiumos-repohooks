@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "57270de2_c4dcda34",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1337146
+      },
+      "writtenOn": "2020-10-14T09:26:58Z",
+      "side": 1,
+      "message": "during testing, I found that \\bmitm\\b will not redetect \u0027Line with blocked mitm1.\nmodified regex to \\bmitm(\\b|\\d)",
+      "revId": "09e1ca994385a45599edef711d045bc458b694bb",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}

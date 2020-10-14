@@ -211,6 +211,61 @@ class CheckKeywordsTest(PreUploadTestCase, cros_test_lib.TempDirTestCase):
         failures[0].items)
 
 
+class CheckKeywordsFilesTest(PreUploadTestCase, cros_test_lib.TempDirTestCase):
+  """Tests for keywords files."""
+
+  VALUE = 'val'
+  FAILURE = 'fail'
+
+  def __get_test_instances(self):
+    # returns a list of dictionary entries. Each entry corresponds to a
+    # test for a particular keyword.
+    #   [ { VALUE:[list of values to test keyword against],
+    #       FAILURE:[list of expected failures] or None }, ... ]
+    return [
+        # regex for mitm
+        {self.VALUE:[
+            (1, 'Line with blocked mitm'),
+            (2, 'Line with blocked (mitm)'),
+            (3, 'Line with blocked .mitm'),
+            (4, 'Line with unblocked (commitment)'),
+            (5, 'Line with unblocked DailyLimitMins'),],
+         self.FAILURE:[
+             'x.ebuild, line 1: Matched "mitm" with regex of "\\bmitm\\b"',
+             'x.ebuild, line 2: Matched "mitm" with regex of "\\bmitm\\b"',
+             'x.ebuild, line 3: Matched "mitm" with regex of "\\bmitm\\b"'],
+        },
+    ] #
+
+  def setUp(self):
+    self.PatchObject(pre_upload, '_get_affected_files',
+                     return_value=['x.ebuild'])
+    self.PatchObject(pre_upload, '_filter_files', return_value=['x.ebuild'])
+
+    blocked_terms_file = os.path.join(pre_upload._get_hooks_dir(),
+                                      pre_upload.BLOCKED_TERMS_FILE)
+    common_keywords = osutils.ReadFile(blocked_terms_file)
+    self.rf_mock = self.PatchObject(
+        osutils, 'ReadFile',
+        side_effect=[common_keywords, str('')])
+
+    self.diff_mock = self.PatchObject(pre_upload, '_get_file_diff')
+    self.desc_mock = self.PatchObject(pre_upload, '_get_commit_desc')
+    self.project = pre_upload.Project(name='PROJECT', dir='./', remote=None)
+
+  def test_block_terms_regex(self):
+    for test in self.__get_test_instances():
+      self.desc_mock.return_value = 'Commit message'
+      self.diff_mock.return_value = test[self.VALUE]
+      failures = pre_upload._check_keywords(self.project, 'COMMIT', ())
+      if test[self.FAILURE]:
+        self.assertNotEqual(failures, [])
+        self.assertEqual('Found a blocked keyword in:', failures[0].msg)
+        self.assertEqual(test[self.FAILURE], failures[0].items)
+      else:
+        self.assertEqual(failures, [])
+
+
 class CheckNoLongLinesTest(PreUploadTestCase):
   """Tests for _check_no_long_lines."""
 

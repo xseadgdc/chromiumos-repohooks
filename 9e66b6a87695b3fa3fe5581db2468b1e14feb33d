@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6b9dc194_6264097a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000140
+      },
+      "writtenOn": "2020-10-14T07:45:26Z",
+      "side": 1,
+      "message": "Thank you for adding the unit test!",
+      "revId": "9e66b6a87695b3fa3fe5581db2468b1e14feb33d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "de77fdfd_badace5b",
+        "filename": "pre-upload_unittest.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 241,
+      "author": {
+        "id": 1000140
+      },
+      "writtenOn": "2020-10-14T07:45:26Z",
+      "side": 1,
+      "message": "How about including something like MITM to make sure that the matching is case-insensitive?",
+      "revId": "9e66b6a87695b3fa3fe5581db2468b1e14feb33d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}

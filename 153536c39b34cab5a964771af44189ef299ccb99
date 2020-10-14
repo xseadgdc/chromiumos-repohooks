@@ -16,6 +16,24 @@
       "message": "\\b may be better than \\s",
       "revId": "153536c39b34cab5a964771af44189ef299ccb99",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b837635e_722e2753",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1337146
+      },
+      "writtenOn": "2020-10-14T02:20:55Z",
+      "side": 1,
+      "message": "right.",
+      "parentUuid": "51b8878f_8524cab1",
+      "revId": "153536c39b34cab5a964771af44189ef299ccb99",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

@@ -33,7 +33,7 @@ insane
 \bhers\b
 man.?in.?the.?middle
 master
-mitm
+\smitm\s
 \bnative
 \bred.?line
 rtfm

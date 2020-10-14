@@ -1,0 +1,96 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b294fd79_32be5e01",
+        "filename": "pre-upload_unittest.py",
+        "patchSetId": 8
+      },
+      "lineNbr": 217,
+      "author": {
+        "id": 1106949
+      },
+      "writtenOn": "2020-10-14T15:55:47Z",
+      "side": 1,
+      "message": "nit: This is more like \u0027DIFF\u0027.",
+      "range": {
+        "startLine": 217,
+        "startChar": 2,
+        "endLine": 217,
+        "endChar": 7
+      },
+      "revId": "4a3adeab39bc7244e66d39825ed0234b13165dbe",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ac15de76_a55e4001",
+        "filename": "pre-upload_unittest.py",
+        "patchSetId": 8
+      },
+      "lineNbr": 218,
+      "author": {
+        "id": 1106949
+      },
+      "writtenOn": "2020-10-14T15:55:47Z",
+      "side": 1,
+      "message": "nit: How about \u0027MATCH\u0027?",
+      "range": {
+        "startLine": 218,
+        "startChar": 2,
+        "endLine": 218,
+        "endChar": 9
+      },
+      "revId": "4a3adeab39bc7244e66d39825ed0234b13165dbe",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "bdd90d68_f3cd2c84",
+        "filename": "pre-upload_unittest.py",
+        "patchSetId": 8
+      },
+      "lineNbr": 257,
+      "author": {
+        "id": 1106949
+      },
+      "writtenOn": "2020-10-14T15:55:47Z",
+      "side": 1,
+      "message": "Why don\u0027t you put this in setUp?",
+      "range": {
+        "startLine": 257,
+        "startChar": 0,
+        "endLine": 257,
+        "endChar": 62
+      },
+      "revId": "4a3adeab39bc7244e66d39825ed0234b13165dbe",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7b37619b_086e73eb",
+        "filename": "unblocked_terms.txt",
+        "patchSetId": 8
+      },
+      "lineNbr": 36,
+      "author": {
+        "id": 1106949
+      },
+      "writtenOn": "2020-10-14T15:55:47Z",
+      "side": 1,
+      "message": "You need to change this, too.",
+      "range": {
+        "startLine": 36,
+        "startChar": 0,
+        "endLine": 36,
+        "endChar": 8
+      },
+      "revId": "4a3adeab39bc7244e66d39825ed0234b13165dbe",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}

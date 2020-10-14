@@ -49,6 +49,29 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "d29c7323_145dca97",
+        "filename": "pre-upload_unittest.py",
+        "patchSetId": 8
+      },
+      "lineNbr": 223,
+      "author": {
+        "id": 1000868
+      },
+      "writtenOn": "2020-10-14T17:53:15Z",
+      "side": 1,
+      "message": "The keywords file is somewhat volatile, I think we should be injecting the blocked terms into the test here and not looking for the terms file itself for the purposes of testing, but if we are to do this we should add a special term regex in this test to validate against.\n\nTesting how regexes behave is ok if it is helpful, but I don\u0027t think we should depend on a particular term, this sort of test should validate that the structure in the blocked terms file is valid (like a comment works), not that a particular regex in it is valid. Someday we may decide this particular term is no longer meaningful, and the unittest should not start failing on that day. \n\nSo, IMO, we should replace mitm with some other arbitary string with the same regex properties, inject that string into what we get back from reading the file.",
+      "range": {
+        "startLine": 221,
+        "startChar": 0,
+        "endLine": 223,
+        "endChar": 52
+      },
+      "revId": "4a3adeab39bc7244e66d39825ed0234b13165dbe",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "bdd90d68_f3cd2c84",
         "filename": "pre-upload_unittest.py",
         "patchSetId": 8

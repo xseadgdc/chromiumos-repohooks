@@ -1,6 +1,23 @@
 {
   "comments": [
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "ed2f8c2e_0d5f3bb4",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1301133
+      },
+      "writtenOn": "2020-10-15T20:14:50Z",
+      "side": 1,
+      "message": "Would be nice to have an \"allowed_files\" list along with an \"allowed_directories\" list if you\u0027re up to do that, but not required for this CL.",
+      "revId": "bf7bccf0dc94c8cd25e339d3940331394954c450",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "0bead009_f101b07f",

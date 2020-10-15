@@ -1052,7 +1052,7 @@ def _check_for_uprev(project, commit, project_top=None):
       full_details=True)
 
   # Don't yell about changes to allowed files...
-  allowlist = {'ChangeLog', 'Manifest', 'metadata.xml'}
+  allowlist = {'ChangeLog', 'Manifest', 'metadata.xml', 'make.defaults'}
   affected_path_objs = [x for x in affected_path_objs
                         if os.path.basename(FinalName(x)) not in allowlist]
   if not affected_path_objs:

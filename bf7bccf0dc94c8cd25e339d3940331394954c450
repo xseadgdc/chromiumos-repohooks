@@ -18,6 +18,24 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "65e53e8d_a8812aa7",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1267126
+      },
+      "writtenOn": "2020-10-15T21:21:23Z",
+      "side": 1,
+      "message": "I think I may have to make another local function to do that. I\u0027m relying on there being only one element in the list of directories so that I can do a substring search of the path with the \u0027in\u0027 operator. If that sounds OK to you I can spend another few minutes on it.",
+      "parentUuid": "ed2f8c2e_0d5f3bb4",
+      "revId": "bf7bccf0dc94c8cd25e339d3940331394954c450",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "0bead009_f101b07f",
@@ -31,6 +49,30 @@
       "writtenOn": "2020-10-15T20:14:35Z",
       "side": 1,
       "message": "if these are path objects, you can simplify a little bit\n\n    if FinalName(x).name not in allowlist and \u0027profiles\u0027 not in FinalName(x).parts",
+      "range": {
+        "startLine": 1057,
+        "startChar": 24,
+        "endLine": 1058,
+        "endChar": 78
+      },
+      "revId": "bf7bccf0dc94c8cd25e339d3940331394954c450",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a8fd832f_8bb4d506",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 1058,
+      "author": {
+        "id": 1267126
+      },
+      "writtenOn": "2020-10-15T21:21:23Z",
+      "side": 1,
+      "message": "I think they\u0027re just strings.",
+      "parentUuid": "0bead009_f101b07f",
       "range": {
         "startLine": 1057,
         "startChar": 24,

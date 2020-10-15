@@ -1,6 +1,23 @@
 {
   "comments": [
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "e724782e_8efd1e94",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 8
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1337146
+      },
+      "writtenOn": "2020-10-15T00:15:03Z",
+      "side": 1,
+      "message": "Updated comments",
+      "revId": "4a3adeab39bc7244e66d39825ed0234b13165dbe",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "b294fd79_32be5e01",
@@ -24,6 +41,30 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "35d47568_65a6fd10",
+        "filename": "pre-upload_unittest.py",
+        "patchSetId": 8
+      },
+      "lineNbr": 217,
+      "author": {
+        "id": 1337146
+      },
+      "writtenOn": "2020-10-15T00:15:03Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "b294fd79_32be5e01",
+      "range": {
+        "startLine": 217,
+        "startChar": 2,
+        "endLine": 217,
+        "endChar": 7
+      },
+      "revId": "4a3adeab39bc7244e66d39825ed0234b13165dbe",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "ac15de76_a55e4001",
@@ -37,6 +78,30 @@
       "writtenOn": "2020-10-14T15:55:47Z",
       "side": 1,
       "message": "nit: How about \u0027MATCH\u0027?",
+      "range": {
+        "startLine": 218,
+        "startChar": 2,
+        "endLine": 218,
+        "endChar": 9
+      },
+      "revId": "4a3adeab39bc7244e66d39825ed0234b13165dbe",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "63e0df79_635e1124",
+        "filename": "pre-upload_unittest.py",
+        "patchSetId": 8
+      },
+      "lineNbr": 218,
+      "author": {
+        "id": 1337146
+      },
+      "writtenOn": "2020-10-15T00:15:03Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "ac15de76_a55e4001",
       "range": {
         "startLine": 218,
         "startChar": 2,
@@ -72,6 +137,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "2e7c2a8b_4de05882",
+        "filename": "pre-upload_unittest.py",
+        "patchSetId": 8
+      },
+      "lineNbr": 223,
+      "author": {
+        "id": 1337146
+      },
+      "writtenOn": "2020-10-15T00:15:03Z",
+      "side": 1,
+      "message": "GOAL:\nTo make sure that changes to the blocked_terms.txt and/or unblocked_terms.txt files are not breaking assumptions that were made about the regex OR breaking how the regex works.\n\nWHY:\nWhen cleaning up the terms in a project, we need to make sure that any false positive are properly documented or turned off.\nWe run presubmit checks as part of testing that we do not introduce\nunknown false positive as part of the development.\nIf blocking regex are modified, breaking how they work, it may have an\nimpact on some already \"Coiled\" projects.\n\nHOW:\nsolution 1:\n Hard code the regex to test in the test.\n Pro:\n  - simpler, do not require to read the local blocked_terms.txt file.\n Con:\n   - when modifying a regex, if one does not modify the regex\n     in the test, the new regex is not tested. This defeats the\n     goal.\n   - need to edit the unit tests every time a regex is modified. \n\nsolution 2:\n Use the blocked_terms.txt file as the source of regex. only write\n tests for the regex of interest.\n Pro:\n   - provides regression tests for the existing regex \n     \"assumptions\"\n   - can be use to validate both blocked_terms.txt (syntax etc)\n Con:  \n   - need to read the local file.\n   - when terms are removed, need to remove them from the test\n     dictionary (pretty easy...)\n\n--",
+      "parentUuid": "d29c7323_145dca97",
+      "range": {
+        "startLine": 221,
+        "startChar": 0,
+        "endLine": 223,
+        "endChar": 52
+      },
+      "revId": "4a3adeab39bc7244e66d39825ed0234b13165dbe",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "bdd90d68_f3cd2c84",
         "filename": "pre-upload_unittest.py",
         "patchSetId": 8
@@ -95,6 +184,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "b9371063_b53ee131",
+        "filename": "pre-upload_unittest.py",
+        "patchSetId": 8
+      },
+      "lineNbr": 257,
+      "author": {
+        "id": 1337146
+      },
+      "writtenOn": "2020-10-15T00:15:03Z",
+      "side": 1,
+      "message": "we want to add test for blocking and unblocking regex.\nfor blocking test only, we want the second ReadLine call to return an empty string, \nfor blocking \u0026\u0026 unblocking, we need the seconds ReadLine to return a string of unblocking regex.",
+      "parentUuid": "bdd90d68_f3cd2c84",
+      "range": {
+        "startLine": 257,
+        "startChar": 0,
+        "endLine": 257,
+        "endChar": 62
+      },
+      "revId": "4a3adeab39bc7244e66d39825ed0234b13165dbe",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "7b37619b_086e73eb",
         "filename": "unblocked_terms.txt",
         "patchSetId": 8
@@ -106,6 +219,30 @@
       "writtenOn": "2020-10-14T15:55:47Z",
       "side": 1,
       "message": "You need to change this, too.",
+      "range": {
+        "startLine": 36,
+        "startChar": 0,
+        "endLine": 36,
+        "endChar": 8
+      },
+      "revId": "4a3adeab39bc7244e66d39825ed0234b13165dbe",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "eb81cb11_a158a2d4",
+        "filename": "unblocked_terms.txt",
+        "patchSetId": 8
+      },
+      "lineNbr": 36,
+      "author": {
+        "id": 1337146
+      },
+      "writtenOn": "2020-10-15T00:15:03Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "7b37619b_086e73eb",
       "range": {
         "startLine": 36,
         "startChar": 0,

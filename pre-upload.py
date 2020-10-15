@@ -1051,10 +1051,11 @@ def _check_for_uprev(project, commit, project_top=None):
       commit, include_deletes=True, include_symlinks=True, relative=True,
       full_details=True)
 
-  # Don't yell about changes to allowed files...
+  # Don't yell about changes to allowed files or directories...
   allowlist = {'ChangeLog', 'Manifest', 'metadata.xml'}
   affected_path_objs = [x for x in affected_path_objs
-                        if os.path.basename(FinalName(x)) not in allowlist]
+                        if os.path.basename(FinalName(x)) not in allowlist
+                        and '/profiles/' not in os.path.dirname(FinalName(x))]
   if not affected_path_objs:
     return None
 

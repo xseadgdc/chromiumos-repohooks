@@ -16,6 +16,24 @@
       "message": "I guess this could look for profile/ in the path?",
       "revId": "f0cf2c3fa7fd4edbed0e8cd0db08e6d14ea21f0b",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f789c5fc_499d01dc",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1301133
+      },
+      "writtenOn": "2020-10-15T17:01:36Z",
+      "side": 1,
+      "message": "This would make the most sense to me. Files under `profiles/` can have arbitrary names.",
+      "parentUuid": "de8b0505_3514db7b",
+      "revId": "f0cf2c3fa7fd4edbed0e8cd0db08e6d14ea21f0b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

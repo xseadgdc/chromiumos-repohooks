@@ -16,6 +16,52 @@
       "message": "PTAL",
       "revId": "059f7aea19211be00f88231fa57cf48671682dd2",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "34fe76b9_e053e91c",
+        "filename": "pre-upload.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 1056,
+      "author": {
+        "id": 1301133
+      },
+      "writtenOn": "2020-10-16T17:46:16Z",
+      "side": 1,
+      "message": "How about converting the path string to a `pathlib.Path` inside this helper function? Then the checks below would be `foo.name in allowed_files` and `directory in foo.parts`.",
+      "range": {
+        "startLine": 1055,
+        "startChar": 4,
+        "endLine": 1056,
+        "endChar": 45
+      },
+      "revId": "059f7aea19211be00f88231fa57cf48671682dd2",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "668844fa_d5b16a20",
+        "filename": "pre-upload.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 1061,
+      "author": {
+        "id": 1301133
+      },
+      "writtenOn": "2020-10-16T17:46:16Z",
+      "side": 1,
+      "message": "path.split returns a tuple of (head, tail), it doesn\u0027t split out every component.",
+      "range": {
+        "startLine": 1061,
+        "startChar": 22,
+        "endLine": 1061,
+        "endChar": 50
+      },
+      "revId": "059f7aea19211be00f88231fa57cf48671682dd2",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

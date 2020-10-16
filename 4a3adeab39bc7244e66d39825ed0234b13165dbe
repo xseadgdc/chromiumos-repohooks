@@ -185,6 +185,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "b3468a6b_991c2ed0",
+        "filename": "pre-upload_unittest.py",
+        "patchSetId": 8
+      },
+      "lineNbr": 223,
+      "author": {
+        "id": 1106949
+      },
+      "writtenOn": "2020-10-16T20:48:41Z",
+      "side": 1,
+      "message": "\u003e blocked_terms_unittest.py\n\nIt sounds good to me. I personally think it\u0027s a good idea to test blocked_terms.txt and unblocked_terms.txt using both match and unmatch examples  (as done in patchset 8). It will prevent us from accidentally unblocking or blocking words in the future. \n\nAlso examples would explain why a certain regex is written in a certain way.",
+      "parentUuid": "be7bd7c6_75765f08",
+      "range": {
+        "startLine": 221,
+        "startChar": 0,
+        "endLine": 223,
+        "endChar": 52
+      },
+      "revId": "4a3adeab39bc7244e66d39825ed0234b13165dbe",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "bdd90d68_f3cd2c84",
         "filename": "pre-upload_unittest.py",
         "patchSetId": 8

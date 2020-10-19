@@ -16,6 +16,23 @@
       "message": "Added support to test blocked_terms.txt  and unblocked_terms.txt.",
       "revId": "ca6144d899d2e61417f44549ae3e1d02d327f535",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b50ce3a9_82818e71",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 10
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1337146
+      },
+      "writtenOn": "2020-10-19T04:07:33Z",
+      "side": 1,
+      "message": "Refactored code to match comments.",
+      "revId": "ca6144d899d2e61417f44549ae3e1d02d327f535",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

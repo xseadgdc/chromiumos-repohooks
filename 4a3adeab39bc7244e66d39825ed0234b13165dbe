@@ -231,6 +231,30 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "bf481f19_65740140",
+        "filename": "pre-upload_unittest.py",
+        "patchSetId": 8
+      },
+      "lineNbr": 223,
+      "author": {
+        "id": 1000868
+      },
+      "writtenOn": "2020-10-21T04:33:01Z",
+      "side": 1,
+      "message": "Perhaps I over indexed on the reading of the file being problematic, rather that it is somewhat strange to me to test regular expressions in a pre-submit (it feels like we are testing an upstream functionality), and in particular that we only test one particular regex. With the original unittests I was hoping to avoid having the terms in the unittest so that we have one less place they exist. However if we intend to change the scope here to all the regexes in general, and not just the behavior of one particular regex then this makes more sense to me and I could see value in that, and I see that direction with your comment about adding to the test_instances structure. \n\nI think having this in the pre-upload itself is fine as opposed to separating into a different file, unless we want to read a third file of test cases into the preupload.\n\nI do wonder if we could do this in a simpler way, as we only really care that it passes or fails a particular string, not necessarily that the error output is in a particular format (the other tests can verify the format), just to make it easier to add to the regex validation (it looks like this could be a long list of test_instances). So maybe break the test_instances into strings that should pass/fail (e.g. self.DIFF_PASS and self.DIFF_FAIL dropping self.MATCH, potentially reading from a validation file) and just check if any errors come up. However this is hardly even a nit, and does trade off legit format coverage and assurance the right regex is failing in the right place for simplicity... so as is this LGTM.\n\nNext, who will get to fill in more test_instances :).",
+      "parentUuid": "be7bd7c6_75765f08",
+      "range": {
+        "startLine": 221,
+        "startChar": 0,
+        "endLine": 223,
+        "endChar": 52
+      },
+      "revId": "4a3adeab39bc7244e66d39825ed0234b13165dbe",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "bdd90d68_f3cd2c84",

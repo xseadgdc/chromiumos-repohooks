@@ -255,6 +255,30 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "d063de91_dcd806de",
+        "filename": "pre-upload_unittest.py",
+        "patchSetId": 8
+      },
+      "lineNbr": 223,
+      "author": {
+        "id": 1337146
+      },
+      "writtenOn": "2020-10-21T08:10:30Z",
+      "side": 1,
+      "message": "\u003e\u003e I think having this in the pre-upload itself is fine as opposed to separating into a different file, unless we want to read a third file of test cases into the preupload.\n\nIt maybe more explicit to keep the association block_terms.txt and block_terms_unittest.py. If someone modifies a term, they do not have\nto touch the pre-upload.py file nor its associated pre-upload_unittest.py\n\n\nI forgot to add block_terms_unittest.py to PRESUBMIT.cfg. - done\n\n--\nI will revisit your suggestion about modifying the way the validation is done\nwhen I add more terms.\n\n--\n\u003e\u003eWho gets to fill in more test_instances. \nI will do that.",
+      "parentUuid": "bf481f19_65740140",
+      "range": {
+        "startLine": 221,
+        "startChar": 0,
+        "endLine": 223,
+        "endChar": 52
+      },
+      "revId": "4a3adeab39bc7244e66d39825ed0234b13165dbe",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "bdd90d68_f3cd2c84",

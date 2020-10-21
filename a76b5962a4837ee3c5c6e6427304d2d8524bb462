@@ -16,6 +16,23 @@
       "message": "Looking for owner approval",
       "revId": "a76b5962a4837ee3c5c6e6427304d2d8524bb462",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "055689aa_a153253a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 12
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1005283
+      },
+      "writtenOn": "2020-10-21T18:53:56Z",
+      "side": 1,
+      "message": "Should we split the CL? The title says \"modify mitm regex\", but line-count wise it\u0027s really mostly about adding unit tests. It might be nice to have code stuff in one, and language stuff in another?\n\nShould we add rationales/acceptable replacement/decision source for some of the less-obvious terms? Here I don\u0027t know what MitM\u0027s problem is... the innuendos in some of the songs by that title, maybe? (Or merely the gender? As you know, my native tongue is an everything-is-gendered language, so on these issues I don\u0027t trust my intuitions at all)\n",
+      "revId": "a76b5962a4837ee3c5c6e6427304d2d8524bb462",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

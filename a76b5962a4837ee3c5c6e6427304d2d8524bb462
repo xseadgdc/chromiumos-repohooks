@@ -50,6 +50,42 @@
       "message": "(whoops, meant to +2, modulo some feedback on the above)",
       "revId": "a76b5962a4837ee3c5c6e6427304d2d8524bb462",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "780d5f76_b57a68e7",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 12
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1337146
+      },
+      "writtenOn": "2020-10-22T00:04:25Z",
+      "side": 1,
+      "message": "\u003eShould we split the CL.\nThe CL is about modifying the regex and adding a unit test to make sure we do\nno regress in the future.  Maybe in the future when someone modifies one of those regex, the same one should add/modify the unit test at the same time? \n\n\u003e rationales\nThe only scope for the changes are the regex in blocked_terms.txt and\nthe replacement come from go/inclusive-codebase. go/coil may have more information.",
+      "parentUuid": "055689aa_a153253a",
+      "revId": "a76b5962a4837ee3c5c6e6427304d2d8524bb462",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1d26ab18_d0a127f5",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 12
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1337146
+      },
+      "writtenOn": "2020-10-22T00:04:25Z",
+      "side": 1,
+      "message": "thank you.",
+      "parentUuid": "3e09569c_6cbf9d42",
+      "revId": "a76b5962a4837ee3c5c6e6427304d2d8524bb462",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

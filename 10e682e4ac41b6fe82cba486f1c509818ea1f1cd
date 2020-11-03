@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f8e995cb_9d4f254d",
+        "filename": "blocked_terms_unittest.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 119,
+      "author": {
+        "id": 1106949
+      },
+      "writtenOn": "2020-11-03T19:43:56Z",
+      "side": 1,
+      "message": "I would use a real example (e.g. asanEnabled) like you did for mitm. That\u0027ll make the ex more convincing.",
+      "range": {
+        "startLine": 119,
+        "startChar": 35,
+        "endLine": 119,
+        "endChar": 46
+      },
+      "revId": "10e682e4ac41b6fe82cba486f1c509818ea1f1cd",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}

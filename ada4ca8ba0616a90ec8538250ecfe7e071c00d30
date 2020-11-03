@@ -1,6 +1,23 @@
 {
   "comments": [
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "fa05dacb_0eefc7cc",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1337146
+      },
+      "writtenOn": "2020-11-03T19:29:57Z",
+      "side": 1,
+      "message": "Thank you.\n",
+      "revId": "ada4ca8ba0616a90ec8538250ecfe7e071c00d30",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "2f158b03_54c3d03b",
@@ -18,6 +35,24 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "ce3ea6ba_cd04fd59",
+        "filename": "blocked_terms_unittest.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 75,
+      "author": {
+        "id": 1337146
+      },
+      "writtenOn": "2020-11-03T19:29:57Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "2f158b03_54c3d03b",
+      "revId": "ada4ca8ba0616a90ec8538250ecfe7e071c00d30",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "fcdd837f_6faadd9b",
@@ -31,6 +66,24 @@
       "writtenOn": "2020-11-03T19:19:27Z",
       "side": 1,
       "message": "there should be spaces after : in dict keys",
+      "revId": "ada4ca8ba0616a90ec8538250ecfe7e071c00d30",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4c86f121_99962be3",
+        "filename": "blocked_terms_unittest.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 91,
+      "author": {
+        "id": 1337146
+      },
+      "writtenOn": "2020-11-03T19:29:57Z",
+      "side": 1,
+      "message": "thank you. note that lint did not catch the format errors.",
+      "parentUuid": "fcdd837f_6faadd9b",
       "revId": "ada4ca8ba0616a90ec8538250ecfe7e071c00d30",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }

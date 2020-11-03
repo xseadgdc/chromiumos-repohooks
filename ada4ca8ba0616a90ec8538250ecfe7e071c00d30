@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2f158b03_54c3d03b",
+        "filename": "blocked_terms_unittest.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 75,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2020-11-03T19:19:27Z",
+      "side": 1,
+      "message": "comments are full sentences, and sentences end in periods",
+      "revId": "ada4ca8ba0616a90ec8538250ecfe7e071c00d30",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "fcdd837f_6faadd9b",
+        "filename": "blocked_terms_unittest.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 91,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2020-11-03T19:19:27Z",
+      "side": 1,
+      "message": "there should be spaces after : in dict keys",
+      "revId": "ada4ca8ba0616a90ec8538250ecfe7e071c00d30",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}

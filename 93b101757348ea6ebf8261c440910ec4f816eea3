@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "612939eb_3d9418f9",
+        "filename": "blocked_terms_unittest.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 116,
+      "author": {
+        "id": 1106949
+      },
+      "writtenOn": "2020-11-06T17:47:22Z",
+      "side": 1,
+      "message": "nit: It would be nice if this is derived from self.DIFF (e.g. len(self.DIFF)).",
+      "range": {
+        "startLine": 116,
+        "startChar": 20,
+        "endLine": 116,
+        "endChar": 21
+      },
+      "revId": "93b101757348ea6ebf8261c440910ec4f816eea3",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}

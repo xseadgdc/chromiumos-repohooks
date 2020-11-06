@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "18338941_4ac821a9",
+        "filename": "blocked_terms_unittest.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 129,
+      "author": {
+        "id": 1106949
+      },
+      "writtenOn": "2020-11-06T16:54:29Z",
+      "side": 1,
+      "message": "I think we should also add \u0027_whitelist\u0027, \u0027whitelist1\u0027, etc.. That\u0027ll protect the reg-ex from unintended malformation.\n\n--- \u003e8 ---\n\nWe can look at blocked_terms_unittest.py as the reference of our policy or as a reference reflecting our policy. So, I think we should start with a list of patterns in blocked_terms_unittest.py then craft a reg-ex in blocked_terms.txt which satisfies our policy.",
+      "revId": "986fa40c570e621164f3f7c054b9979835275d85",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3d6dbd30_de406d40",
+        "filename": "README.md",
+        "patchSetId": 1
+      },
+      "lineNbr": 134,
+      "author": {
+        "id": 1000868
+      },
+      "writtenOn": "2020-11-06T17:42:13Z",
+      "side": 1,
+      "message": "This could be \u0027a preponderance of\u0027, we enabled some that were not at 100% (but are very close).\n\nThis is a minor nit though.",
+      "range": {
+        "startLine": 134,
+        "startChar": 5,
+        "endLine": 134,
+        "endChar": 8
+      },
+      "revId": "5d90061e4e699607c04b3c2921dd1d1de312aa8b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}

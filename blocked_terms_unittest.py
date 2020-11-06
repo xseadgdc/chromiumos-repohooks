@@ -108,6 +108,24 @@ class CheckFilesTest(cros_test_lib.MockTestCase, cros_test_lib.TempDirTestCase):
 
     self.CheckKeyword(test_instance)
 
+  def test_whitelist_keyword(self):
+    # pylint: disable=C0301
+
+    # { DIFF:[list of values to test keyword against],
+    #   FAILURE:[list of expected failures] or None },}
+    #
+    test_instance = {
+        self.DIFF:[(1, 'Line with blocked white list '),
+                   (2, 'Line with blocked white-list'),
+                   (3, 'Line with blocked whitelist'),],
+        self.MATCH:[
+            'x.ebuild, line 1: Matched "white list" with regex of "white.?list"',
+            'x.ebuild, line 2: Matched "white-list" with regex of "white.?list"',
+            'x.ebuild, line 3: Matched "whitelist" with regex of "white.?list"'],
+    }
+
+    self.CheckKeyword(test_instance)
+
 
 if __name__ == '__main__':
   cros_test_lib.main(module=__name__)

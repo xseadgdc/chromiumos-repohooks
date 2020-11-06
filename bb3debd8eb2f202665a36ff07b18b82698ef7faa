@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e45a6b27_5580dbd8",
+        "filename": "blocked_terms.txt",
+        "patchSetId": 4
+      },
+      "lineNbr": 29,
+      "author": {
+        "id": 1000868
+      },
+      "writtenOn": "2020-11-06T04:32:22Z",
+      "side": 1,
+      "message": "I believe this should also allow for an \u0027in\u0027 prefix.",
+      "range": {
+        "startLine": 29,
+        "startChar": 0,
+        "endLine": 29,
+        "endChar": 2
+      },
+      "revId": "bb3debd8eb2f202665a36ff07b18b82698ef7faa",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}

@@ -22,6 +22,30 @@
       },
       "revId": "93b101757348ea6ebf8261c440910ec4f816eea3",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a9d4ac81_d3906c94",
+        "filename": "blocked_terms_unittest.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 116,
+      "author": {
+        "id": 1000868
+      },
+      "writtenOn": "2020-11-06T19:21:07Z",
+      "side": 1,
+      "message": "That does seem cleaner... but that can be a separate patch I think.",
+      "parentUuid": "612939eb_3d9418f9",
+      "range": {
+        "startLine": 116,
+        "startChar": 20,
+        "endLine": 116,
+        "endChar": 21
+      },
+      "revId": "93b101757348ea6ebf8261c440910ec4f816eea3",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

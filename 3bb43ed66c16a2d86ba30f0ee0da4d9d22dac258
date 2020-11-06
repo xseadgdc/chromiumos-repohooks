@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d4066612_dfc2513c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1106949
+      },
+      "writtenOn": "2020-11-06T18:34:18Z",
+      "side": 1,
+      "message": "Now",
+      "revId": "3bb43ed66c16a2d86ba30f0ee0da4d9d22dac258",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "471f6767_015d3028",
+        "filename": "blocked_terms_unittest.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 91,
+      "author": {
+        "id": 1106949
+      },
+      "writtenOn": "2020-11-06T18:34:18Z",
+      "side": 1,
+      "message": "We can further remove the duplicates by a sub-routine, which does numbering, adding \u0027blocked \u0027, and setting self.MATCH. Then, all each test case needs to define is just a list of patterns:\n\n  test_instance_blocked \u003d create_instance_blocked([\n                               \u0027mitm\u0027,\n                               \u0027(mitm)\u0027,\n                               \u0027.mitm\u0027,\n                               ...]\n\nRemoving a pattern and adding a new pattern would be easier.",
+      "range": {
+        "startLine": 91,
+        "startChar": 21,
+        "endLine": 91,
+        "endChar": 22
+      },
+      "revId": "3bb43ed66c16a2d86ba30f0ee0da4d9d22dac258",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}

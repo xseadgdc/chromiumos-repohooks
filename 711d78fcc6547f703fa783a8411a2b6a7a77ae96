@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ebbf4105_ec9fafb5",
+        "filename": "blocked_terms.txt",
+        "patchSetId": 3
+      },
+      "lineNbr": 28,
+      "author": {
+        "id": 1337146
+      },
+      "writtenOn": "2020-11-06T09:40:24Z",
+      "side": 1,
+      "message": "sorry, I made a mistake in the regex.\n\nshould be \n\\b(in)?sane(\\b|\\d)\nthis will block\ninsane, _insane, insane_, _insane_, insane1, _insane1\n\n(\\b|in) would not catch _insane, _insane_, _insane1",
+      "range": {
+        "startLine": 28,
+        "startChar": 6,
+        "endLine": 28,
+        "endChar": 7
+      },
+      "revId": "711d78fcc6547f703fa783a8411a2b6a7a77ae96",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7b218900_9994c662",
+        "filename": "blocked_terms_unittest.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 114,
+      "author": {
+        "id": 1337146
+      },
+      "writtenOn": "2020-11-06T09:40:24Z",
+      "side": 1,
+      "message": "+ (7, \u0027blocked .insane\u0027)",
+      "range": {
+        "startLine": 114,
+        "startChar": 33,
+        "endLine": 114,
+        "endChar": 39
+      },
+      "revId": "711d78fcc6547f703fa783a8411a2b6a7a77ae96",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "24cffbf3_e457058b",
+        "filename": "unblocked_terms.txt",
+        "patchSetId": 3
+      },
+      "lineNbr": 39,
+      "author": {
+        "id": 1337146
+      },
+      "writtenOn": "2020-11-06T09:40:24Z",
+      "side": 1,
+      "message": "\\b(in)?sane(\\b|\\d)",
+      "range": {
+        "startLine": 39,
+        "startChar": 7,
+        "endLine": 39,
+        "endChar": 11
+      },
+      "revId": "711d78fcc6547f703fa783a8411a2b6a7a77ae96",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}

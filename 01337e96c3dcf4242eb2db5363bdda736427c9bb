@@ -16,6 +16,52 @@
       "message": "I put this in while debugging the bug, figure we might as well use it.",
       "revId": "01337e96c3dcf4242eb2db5363bdda736427c9bb",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9d3e67fa_a53197a9",
+        "filename": "blocked_terms_unittest.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 111,
+      "author": {
+        "id": 1337146
+      },
+      "writtenOn": "2020-11-06T01:41:04Z",
+      "side": 1,
+      "message": "The original blocked_terms_unittest.py does not match the latest version that I submitted to the repo.\nhttps://chromium-review.googlesource.com/c/chromiumos/repohooks/+/2517161/4/blocked_terms_unittest.py\n\nIn the latest version I implemented the comments from the original checkin, removing the dependence on the failure message format.",
+      "range": {
+        "startLine": 111,
+        "startChar": 6,
+        "endLine": 111,
+        "endChar": 28
+      },
+      "revId": "01337e96c3dcf4242eb2db5363bdda736427c9bb",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c22ab6e8_6a651cb6",
+        "filename": "blocked_terms_unittest.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 118,
+      "author": {
+        "id": 1337146
+      },
+      "writtenOn": "2020-11-06T01:41:04Z",
+      "side": 1,
+      "message": "Do we want a test for unblocked terms?",
+      "range": {
+        "startLine": 118,
+        "startChar": 13,
+        "endLine": 118,
+        "endChar": 17
+      },
+      "revId": "01337e96c3dcf4242eb2db5363bdda736427c9bb",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

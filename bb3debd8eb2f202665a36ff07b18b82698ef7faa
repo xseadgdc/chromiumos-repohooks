@@ -46,6 +46,30 @@
       },
       "revId": "bb3debd8eb2f202665a36ff07b18b82698ef7faa",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6a3c1646_d40f738b",
+        "filename": "blocked_terms.txt",
+        "patchSetId": 4
+      },
+      "lineNbr": 29,
+      "author": {
+        "id": 1000868
+      },
+      "writtenOn": "2020-11-06T04:49:22Z",
+      "side": 1,
+      "message": "Yea I was just trying that out, putting everything in one will reduce double counting, will have a CL momentarily.",
+      "parentUuid": "d90fbf2f_bac79f88",
+      "range": {
+        "startLine": 29,
+        "startChar": 0,
+        "endLine": 29,
+        "endChar": 2
+      },
+      "revId": "bb3debd8eb2f202665a36ff07b18b82698ef7faa",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

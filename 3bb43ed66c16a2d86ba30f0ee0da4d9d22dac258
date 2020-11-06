@@ -39,6 +39,30 @@
       },
       "revId": "3bb43ed66c16a2d86ba30f0ee0da4d9d22dac258",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4a16b5d5_7b0bf2eb",
+        "filename": "blocked_terms_unittest.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 91,
+      "author": {
+        "id": 1000868
+      },
+      "writtenOn": "2020-11-06T18:40:24Z",
+      "side": 1,
+      "message": "SGTM, but I will leave that to Laurent, who I believe was looking at other optimizations to this in general.",
+      "parentUuid": "471f6767_015d3028",
+      "range": {
+        "startLine": 91,
+        "startChar": 21,
+        "endLine": 91,
+        "endChar": 22
+      },
+      "revId": "3bb43ed66c16a2d86ba30f0ee0da4d9d22dac258",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

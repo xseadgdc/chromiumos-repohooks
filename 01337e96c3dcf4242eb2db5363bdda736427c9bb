@@ -18,6 +18,23 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "bcb6261f_093c1283",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1337146
+      },
+      "writtenOn": "2020-11-06T02:04:16Z",
+      "side": 1,
+      "message": "I was unsure about the comments in the bug. What is the exact match that the regex fail\nto match?\n\nWhile we are at it, we may want to add a prefix i.e \\bwhite.?list(\\b|\\d*|ed|ing)\n\n\nComment #1: \n\nwhite.\\?glove is looking for \u0027?\u0027 in the string, as \\? is a way to escape \u0027?\u0027\n      so the above matches white+any characters+?+glove\n      \nwhite.?glove matches white + 0 or 1 any character + glove\n\nwhat we trying to match?\n\n\n",
+      "revId": "01337e96c3dcf4242eb2db5363bdda736427c9bb",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "9d3e67fa_a53197a9",

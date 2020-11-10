@@ -17,7 +17,7 @@ import sys
 
 
 # pylint: disable=W0212
-# We access private members of the pre_upload module all over the place.
+# We access private members of the pre_upload module.
 
 # Make sure we can find the chromite paths.
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.realpath(__file__)),
@@ -67,79 +67,81 @@ class CheckFilesTest(cros_test_lib.MockTestCase, cros_test_lib.TempDirTestCase):
       test: { DIFF: [(int, 'line to test keyword against'), ],
               MATCH: number of matched terms or None, }
     """
-    def __check_keyword(unblocked):
+    def _check_keyword(unblocked):
       self.desc_mock.return_value = 'Commit message'
       self.diff_mock.return_value = test[self.DIFF]
       failures = pre_upload._check_keywords(self.project, 'COMMIT', ())
       if test[self.MATCH] and not unblocked:
-        # Check that the expected number of blocked lines are found.
         self.assertNotEqual(failures, [])
-        self.assertEqual(test[self.MATCH], len(failures[0].items))
+        self.assertEqual(test[self.MATCH], len(failures[0].items),
+                         msg=failures[0].items)
       else:
         self.assertEqual(failures, [])
 
     # Check blocked terms.
     self.rf_mock.side_effect = [self.common_keywords, str('')]
-    __check_keyword(unblocked=False)
+    _check_keyword(unblocked=False)
 
     # Check unblocked terms.
     self.rf_mock.side_effect = [self.common_keywords, self.unblocked_keywords]
-    __check_keyword(unblocked=True)
+    _check_keyword(unblocked=True)
+
+  def check_lines(self, blocked_lines, unblocked_lines):
+    self.CheckKeyword({self.DIFF: blocked_lines,
+                       self.MATCH: len(blocked_lines)})
+    self.CheckKeyword({self.DIFF: unblocked_lines, self.MATCH: 0})
 
   def test_mitm_keyword(self):
-    test_instance_blocked = {
-        self.DIFF: [(1, 'blocked mitm '),
-                    (2, 'blocked (mitm)'),
-                    (3, 'blocked .mitm'),
-                    (4, 'blocked MITM'),
-                    (5, 'blocked mitm1'),],
-    }
-    test_instance_blocked[self.MATCH] = len(test_instance_blocked[self.DIFF])
-    self.CheckKeyword(test_instance_blocked)
-
-    test_instance_unblocked = {
-        self.DIFF: [(1, 'unblocked (commitment)'),
-                    (2, 'unblocked DailyLimitMins'),],
-        self.MATCH: 0,
-    }
-    self.CheckKeyword(test_instance_unblocked)
+    self.check_lines(
+        # blocked
+        [(1, 'blocked mitm '),
+         (2, 'blocked (mitm)'),
+         (3, 'blocked .mitm'),
+         (4, 'blocked MITM'),
+         (5, 'blocked mitm1'),],
+        # unblocked
+        [(11, 'unblocked (commitment)'),
+         (12, 'unblocked DailyLimitMins'),],
+    )
 
   def test_sane_keyword(self):
-    test_instance_blocked = {
-        self.DIFF: [(1, 'blocked sane '),
-                    (2, 'blocked (sane)'),
-                    (3, 'blocked .sane'),
-                    (4, 'blocked SANE'),
-                    (5, 'blocked sane1'),
-                    (6, 'blocked insane'),
-                    (7, 'blocked .insane'),],
-    }
-    test_instance_blocked[self.MATCH] = len(test_instance_blocked[self.DIFF])
-    self.CheckKeyword(test_instance_blocked)
-
-    test_instance_unblocked = {
-        self.DIFF: [(1, 'unblocked asanEnabled'),],
-        self.MATCH: 0,
-    }
-    self.CheckKeyword(test_instance_unblocked)
+    self.check_lines(
+        # blocked
+        [(1, 'blocked sane '),
+         (2, 'blocked (sane)'),
+         (3, 'blocked .sane'),
+         (4, 'blocked SANE'),
+         (5, 'blocked sane1'),
+         (6, 'blocked insane'),
+         (7, 'blocked .insane'),],
+        # unblocked
+        [(11, 'unblocked asanEnabled'),],
+    )
 
   def test_whitelist_keyword(self):
-    test_instance_blocked = {
-        self.DIFF: [(1, 'blocked white list '),
-                    (2, 'blocked white-list'),
-                    (3, 'blocked whitelist'),
-                    (4, 'blocked _whitelist'),
-                    (5, 'blocked whitelist1'),
-                    (6, 'blocked whitelisted'),],
-    }
-    test_instance_blocked[self.MATCH] = len(test_instance_blocked[self.DIFF])
-    self.CheckKeyword(test_instance_blocked)
+    self.check_lines(
+        # blocked
+        [(1, 'blocked white list '),
+         (2, 'blocked white-list'),
+         (3, 'blocked whitelist'),
+         (4, 'blocked _whitelist'),
+         (5, 'blocked whitelist1'),
+         (6, 'blocked whitelisted'),],
+        # unblocked
+        [(11, 'unblocked white dog list'),]
+    )
 
-    test_instance_unblocked = {
-        self.DIFF: [(1, 'unblocked white dog list'),],
-        self.MATCH: 0,
-    }
-    self.CheckKeyword(test_instance_unblocked)
+  def test_sanity_keyword(self):
+    self.check_lines(
+        # blocked
+        [(1, 'blocked sanity '),
+         (2, 'blocked (sanity)'),
+         (3, 'blocked struct.sanity'),
+         (4, 'blocked SANITY'),
+         (5, 'blocked AndroidSanityCheck'),],
+        # unblocked
+        []
+    )
 
 
 if __name__ == '__main__':

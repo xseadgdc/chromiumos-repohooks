@@ -1,0 +1,67 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "592dbc8e_9b063101",
+        "filename": "blocked_terms_unittest.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 87,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2020-11-10T16:22:13Z",
+      "side": 1,
+      "message": "this seems more complicated than necessary.  why can\u0027t you just assert the two lists are equal and leave it to the unittest library to display the diff ?",
+      "range": {
+        "startLine": 82,
+        "startChar": 0,
+        "endLine": 87,
+        "endChar": 40
+      },
+      "revId": "f746ddbb6ce1c5c655bef7e9a6ad0b4907ecc29c",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1e0698c4_1ca2d34b",
+        "filename": "blocked_terms_unittest.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 98,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2020-11-10T16:22:13Z",
+      "side": 1,
+      "message": "only one blankline",
+      "revId": "f746ddbb6ce1c5c655bef7e9a6ad0b4907ecc29c",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8472919d_95f46657",
+        "filename": "blocked_terms_unittest.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 104,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2020-11-10T16:22:13Z",
+      "side": 1,
+      "message": "don\u0027t do introspection.  the point of having test_ methods is that the unittest library itself will do the inspection \u0026 execution.  further, it displays each test individually in the report, and makes it so you can execute them directly.  what you have here now is that it\u0027s a single test that is reported and can be executed.\n\nall of this could be a helper method in this class that the individual tests execute to handle the common boilerplate.",
+      "range": {
+        "startLine": 102,
+        "startChar": 0,
+        "endLine": 104,
+        "endChar": 44
+      },
+      "revId": "f746ddbb6ce1c5c655bef7e9a6ad0b4907ecc29c",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}

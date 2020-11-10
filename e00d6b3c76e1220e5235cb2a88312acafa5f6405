@@ -35,6 +35,24 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "79851b14_99303a01",
+        "filename": "blocked_terms_unittest.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 89,
+      "author": {
+        "id": 1337146
+      },
+      "writtenOn": "2020-11-10T23:29:19Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "003b5def_b41e2c23",
+      "revId": "e00d6b3c76e1220e5235cb2a88312acafa5f6405",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "ec6d22c5_8a9f43db",
@@ -48,6 +66,24 @@
       "writtenOn": "2020-11-10T21:05:23Z",
       "side": 1,
       "message": "there\u0027s no need for the trailing comma after the tuple when it\u0027s followed by the closing scope.  i know the old code had it, but it shouldn\u0027t.\n\nif you want to reformat, you can do:\n\n    self.check_lines(\n        # blocked\n        [(1, \u0027blocked mitm \u0027),\n         (2, \u0027blocked (mitm)\u0027),\n         (3, \u0027blocked .mitm\u0027),\n         (4, \u0027blocked MITM\u0027),\n         (5, \u0027blocked mitm1\u0027)],\n        # unblocked\n        [(11, \u0027unblocked (commitment)\u0027),\n         (12, \u0027unblocked DailyLimitMins\u0027)],\n    )\n\nor:\n\n    self.check_lines([\n        # blocked\n        (1, \u0027blocked mitm \u0027),\n        (2, \u0027blocked (mitm)\u0027),\n        (3, \u0027blocked .mitm\u0027),\n        (4, \u0027blocked MITM\u0027),\n        (5, \u0027blocked mitm1\u0027),\n    ], [\n        # unblocked\n        (11, \u0027unblocked (commitment)\u0027),\n        (12, \u0027unblocked DailyLimitMins\u0027),\n    ])",
+      "revId": "e00d6b3c76e1220e5235cb2a88312acafa5f6405",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f7c83637_1b332874",
+        "filename": "blocked_terms_unittest.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 101,
+      "author": {
+        "id": 1337146
+      },
+      "writtenOn": "2020-11-10T23:29:19Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "ec6d22c5_8a9f43db",
       "revId": "e00d6b3c76e1220e5235cb2a88312acafa5f6405",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
@@ -69,6 +105,24 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "969ca1e7_12dca01b",
+        "filename": "blocked_terms_unittest.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 131,
+      "author": {
+        "id": 1337146
+      },
+      "writtenOn": "2020-11-10T23:29:19Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "d43f454e_07b4b0be",
+      "revId": "e00d6b3c76e1220e5235cb2a88312acafa5f6405",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "858d2bad_88714775",
@@ -82,6 +136,24 @@
       "writtenOn": "2020-11-10T21:05:23Z",
       "side": 1,
       "message": "add dangling comma after the ]",
+      "revId": "e00d6b3c76e1220e5235cb2a88312acafa5f6405",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "0d01e026_637a73df",
+        "filename": "blocked_terms_unittest.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 143,
+      "author": {
+        "id": 1337146
+      },
+      "writtenOn": "2020-11-10T23:29:19Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "858d2bad_88714775",
       "revId": "e00d6b3c76e1220e5235cb2a88312acafa5f6405",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }

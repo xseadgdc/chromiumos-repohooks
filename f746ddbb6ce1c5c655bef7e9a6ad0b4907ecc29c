@@ -41,6 +41,30 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "ebe5b314_cf16f5e4",
+        "filename": "blocked_terms_unittest.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 87,
+      "author": {
+        "id": 1337146
+      },
+      "writtenOn": "2020-11-10T18:11:25Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "592dbc8e_9b063101",
+      "range": {
+        "startLine": 82,
+        "startChar": 0,
+        "endLine": 87,
+        "endChar": 40
+      },
+      "revId": "f746ddbb6ce1c5c655bef7e9a6ad0b4907ecc29c",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "1e0698c4_1ca2d34b",
@@ -58,6 +82,24 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "0ff73a65_131ba3d9",
+        "filename": "blocked_terms_unittest.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 98,
+      "author": {
+        "id": 1337146
+      },
+      "writtenOn": "2020-11-10T18:11:25Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "1e0698c4_1ca2d34b",
+      "revId": "f746ddbb6ce1c5c655bef7e9a6ad0b4907ecc29c",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "8472919d_95f46657",
@@ -71,6 +113,30 @@
       "writtenOn": "2020-11-10T16:22:13Z",
       "side": 1,
       "message": "don\u0027t do introspection.  the point of having test_ methods is that the unittest library itself will do the inspection \u0026 execution.  further, it displays each test individually in the report, and makes it so you can execute them directly.  what you have here now is that it\u0027s a single test that is reported and can be executed.\n\nall of this could be a helper method in this class that the individual tests execute to handle the common boilerplate.",
+      "range": {
+        "startLine": 102,
+        "startChar": 0,
+        "endLine": 104,
+        "endChar": 44
+      },
+      "revId": "f746ddbb6ce1c5c655bef7e9a6ad0b4907ecc29c",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9aa26fb2_212dd9a2",
+        "filename": "blocked_terms_unittest.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 104,
+      "author": {
+        "id": 1337146
+      },
+      "writtenOn": "2020-11-10T18:11:25Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "8472919d_95f46657",
       "range": {
         "startLine": 102,
         "startChar": 0,

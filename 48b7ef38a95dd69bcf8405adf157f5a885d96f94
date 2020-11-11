@@ -1,6 +1,23 @@
 {
   "comments": [
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "6592e300_0f080f04",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1337146
+      },
+      "writtenOn": "2020-11-11T06:51:19Z",
+      "side": 1,
+      "message": "Will incorporate the changes in the next term that I add to the file.\n",
+      "revId": "48b7ef38a95dd69bcf8405adf157f5a885d96f94",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "9fa883eb_21664d0e",
@@ -88,6 +105,24 @@
       "writtenOn": "2020-11-11T06:32:11Z",
       "side": 1,
       "message": "err, why this change ?  it should be __name__.",
+      "revId": "48b7ef38a95dd69bcf8405adf157f5a885d96f94",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d774dd07_84215441",
+        "filename": "blocked_terms_unittest.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 167,
+      "author": {
+        "id": 1337146
+      },
+      "writtenOn": "2020-11-11T06:51:19Z",
+      "side": 1,
+      "message": "this is to be able to run\npython3 -m cprofile blocked_terms_unittest.py. \nthe module names does not have to be __main__ ?",
+      "parentUuid": "823acdc2_13ec2aea",
       "revId": "48b7ef38a95dd69bcf8405adf157f5a885d96f94",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }

@@ -220,6 +220,24 @@
       "parentUuid": "823acdc2_13ec2aea",
       "revId": "48b7ef38a95dd69bcf8405adf157f5a885d96f94",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1af68e54_1220a669",
+        "filename": "blocked_terms_unittest.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 167,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2020-11-11T07:39:43Z",
+      "side": 1,
+      "message": "profile support is already built in.  look at --help.\n\nhardcoding the filename adds boilerplate to every file we do not want.",
+      "parentUuid": "d774dd07_84215441",
+      "revId": "48b7ef38a95dd69bcf8405adf157f5a885d96f94",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

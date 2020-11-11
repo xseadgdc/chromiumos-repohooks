@@ -1,0 +1,95 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9fa883eb_21664d0e",
+        "filename": "blocked_terms_unittest.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 49,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2020-11-11T06:32:11Z",
+      "side": 1,
+      "message": "we just say \"mocks\"",
+      "range": {
+        "startLine": 49,
+        "startChar": 37,
+        "endLine": 49,
+        "endChar": 44
+      },
+      "revId": "48b7ef38a95dd69bcf8405adf157f5a885d96f94",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e986b263_35b844c0",
+        "filename": "blocked_terms_unittest.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 50,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2020-11-11T06:32:11Z",
+      "side": 1,
+      "message": "what is setup_initialized ?  it isn\u0027t used anywhere",
+      "revId": "48b7ef38a95dd69bcf8405adf157f5a885d96f94",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0ecbd50d_490d4258",
+        "filename": "blocked_terms_unittest.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 51,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2020-11-11T06:32:11Z",
+      "side": 1,
+      "message": "this is a @classmethod, so you can just use |cls|",
+      "revId": "48b7ef38a95dd69bcf8405adf157f5a885d96f94",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "bb88704c_8582f2dc",
+        "filename": "blocked_terms_unittest.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 71,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2020-11-11T06:32:11Z",
+      "side": 1,
+      "message": "this is a normal bound method, so use |self| rather than |CheckFilesTest|\n\nthis comes up below too",
+      "revId": "48b7ef38a95dd69bcf8405adf157f5a885d96f94",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "823acdc2_13ec2aea",
+        "filename": "blocked_terms_unittest.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 167,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2020-11-11T06:32:11Z",
+      "side": 1,
+      "message": "err, why this change ?  it should be __name__.",
+      "revId": "48b7ef38a95dd69bcf8405adf157f5a885d96f94",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}

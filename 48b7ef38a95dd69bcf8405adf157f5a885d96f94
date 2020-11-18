@@ -238,6 +238,24 @@
       "parentUuid": "d774dd07_84215441",
       "revId": "48b7ef38a95dd69bcf8405adf157f5a885d96f94",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "922c855a_74312dba",
+        "filename": "blocked_terms_unittest.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 167,
+      "author": {
+        "id": 1337146
+      },
+      "writtenOn": "2020-11-18T00:44:54Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "1af68e54_1220a669",
+      "revId": "48b7ef38a95dd69bcf8405adf157f5a885d96f94",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

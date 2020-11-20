@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "be39fd52_cd739843",
+        "filename": "pre-upload.py",
+        "patchSetId": 9
+      },
+      "lineNbr": 1636,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2020-11-20T17:18:38Z",
+      "side": 0,
+      "message": "this array needs to be empty, not add more entries.  please update all your respective PRESUBMIT.cfg files instead to opt-in.",
+      "revId": "299e3226660ab42c4bc6597085d12c5574287a10",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}

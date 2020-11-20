@@ -1,6 +1,7 @@
 {
   "comments": [
     {
+      "unresolved": true,
       "key": {
         "uuid": "17506ff0_9aedaf96",
         "filename": "/COMMIT_MSG",
@@ -20,10 +21,10 @@
         "endChar": 82
       },
       "revId": "46f432eba95aeeccddaccf370e23d43381b3faae",
-      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
-      "unresolved": true
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": true,
       "key": {
         "uuid": "5ecc1e4a_4a308eee",
         "filename": "/COMMIT_MSG",
@@ -44,8 +45,24 @@
         "endChar": 82
       },
       "revId": "46f432eba95aeeccddaccf370e23d43381b3faae",
-      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
-      "unresolved": true
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "05b9e6ae_732f9bf1",
+        "filename": "pre-upload.py",
+        "patchSetId": 9
+      },
+      "lineNbr": 1698,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2020-11-20T17:18:38Z",
+      "side": 1,
+      "message": "this is a very generic name which hides what your check is actually doing.  you\u0027re just requiring that URIs be used instead of the short form we have, so name the check along those lines.",
+      "revId": "46f432eba95aeeccddaccf370e23d43381b3faae",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

@@ -1,6 +1,41 @@
 {
   "comments": [
     {
+      "unresolved": true,
+      "key": {
+        "uuid": "77cff89e_3b684a81",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 24,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2020-11-20T17:21:48Z",
+      "side": 1,
+      "message": "drop the s-o-b tag",
+      "revId": "533406cd762128531ec73370d6d3f77315d734cb",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "55e3dd9f_84fdf563",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2020-11-20T17:21:48Z",
+      "side": 1,
+      "message": "missing unittests",
+      "revId": "533406cd762128531ec73370d6d3f77315d734cb",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
       "key": {
         "uuid": "4305d6cd_2b28eb5c",
         "filename": "pre-upload.py",
@@ -14,8 +49,25 @@
       "side": 1,
       "message": "I added an exclude pattern that should catch the existing renderscript files.  Hopefully this is specific enough to not catch any future Rust code.",
       "revId": "533406cd762128531ec73370d6d3f77315d734cb",
-      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
-      "unresolved": false
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7b07fb0d_62833e2f",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 552,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2020-11-20T17:21:48Z",
+      "side": 1,
+      "message": "add an options\u003d() field here, then parse it as a CLI.  that\u0027ll allow per-projects to opt in to filters w/out affecting others.  see _check_keywords as an example.",
+      "parentUuid": "4305d6cd_2b28eb5c",
+      "revId": "533406cd762128531ec73370d6d3f77315d734cb",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

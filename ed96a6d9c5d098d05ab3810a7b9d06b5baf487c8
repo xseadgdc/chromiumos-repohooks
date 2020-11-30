@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b60c8eb3_630dd5e5",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2020-11-30T20:11:41Z",
+      "side": 1,
+      "message": "we have go/portageowner, but it\u0027s pending publication, so i won\u0027t refer people to it just yet",
+      "revId": "ed96a6d9c5d098d05ab3810a7b9d06b5baf487c8",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}

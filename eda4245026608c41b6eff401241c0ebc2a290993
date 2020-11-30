@@ -24,6 +24,30 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "669a9e9b_27731f01",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 1304,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2020-11-30T19:57:52Z",
+      "side": 1,
+      "message": "this way we can filter out CLs that are modifying packages and not just adding them.  an upgrade would have an add \u0026 a delete.\n\ni can add a comment.",
+      "parentUuid": "7a5e0e3c_d1696632",
+      "range": {
+        "startLine": 1304,
+        "startChar": 14,
+        "endLine": 1304,
+        "endChar": 29
+      },
+      "revId": "eda4245026608c41b6eff401241c0ebc2a290993",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "28ed2890_19ad4fe9",
@@ -37,6 +61,30 @@
       "writtenOn": "2020-11-30T19:51:48Z",
       "side": 1,
       "message": "Might be better called \"new_ebuilds\"? (with the name alone, I\u0027d have expected all affected ebuilds)",
+      "range": {
+        "startLine": 1308,
+        "startChar": 2,
+        "endLine": 1308,
+        "endChar": 9
+      },
+      "revId": "eda4245026608c41b6eff401241c0ebc2a290993",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "fdfa28eb_e8c2ad1f",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 1308,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2020-11-30T19:57:52Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "28ed2890_19ad4fe9",
       "range": {
         "startLine": 1308,
         "startChar": 2,
@@ -70,6 +118,30 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "6fae800f_7bd00f77",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 1309,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2020-11-30T19:57:52Z",
+      "side": 1,
+      "message": "we do not.  we already have a bunch of other pre-upload hooks that search for \".ebuild\" suffixes and assume it\u0027s an overlay from that.",
+      "parentUuid": "6af80594_fec3a097",
+      "range": {
+        "startLine": 1309,
+        "startChar": 58,
+        "endLine": 1309,
+        "endChar": 64
+      },
+      "revId": "eda4245026608c41b6eff401241c0ebc2a290993",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "181ec1d2_fc765e8b",
@@ -83,6 +155,30 @@
       "writtenOn": "2020-11-30T19:51:48Z",
       "side": 1,
       "message": "Would it make sense to have that logic as just a warning for a little bit? or are we OK with letting folks work around it if we find an issue?",
+      "range": {
+        "startLine": 1332,
+        "startChar": 11,
+        "endLine": 1332,
+        "endChar": 22
+      },
+      "revId": "eda4245026608c41b6eff401241c0ebc2a290993",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "96825e66_f63457a1",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 1332,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2020-11-30T19:57:52Z",
+      "side": 1,
+      "message": "when i ran on a sample of most recent ~200 CLs in portage-stable \u0026 chromiumos-overlay, it only fired on \u003c10, so i think that hit rate is acceptable to start with.\n\ni\u0027ll be sending out a PSA once i CQ this.",
+      "parentUuid": "181ec1d2_fc765e8b",
       "range": {
         "startLine": 1332,
         "startChar": 11,

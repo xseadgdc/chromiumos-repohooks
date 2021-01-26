@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "92ace4e9_00a9b00b",
+        "filename": "pre-upload_unittest.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 824,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2021-01-26T01:53:20Z",
+      "side": 1,
+      "message": "you can omit the u prefix on strings.  this was needed in python2, but we don\u0027t support that anymore in this code base.",
+      "revId": "333687ae5956a2279fe846dbfdaa50946072320a",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a3911713_ce203584",
+        "filename": "pre-upload_unittest.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 844,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2021-01-26T01:53:20Z",
+      "side": 1,
+      "message": "there is an self.assertIsInstance helper",
+      "revId": "333687ae5956a2279fe846dbfdaa50946072320a",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}

@@ -16,6 +16,24 @@
       "message": "unittest coverage ?",
       "revId": "0d1ed940debe380725b26a326e9a4949b2c324f4",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "abbe0d04_3e32582a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1474888
+      },
+      "writtenOn": "2021-01-26T01:47:40Z",
+      "side": 1,
+      "message": "Done.",
+      "parentUuid": "f181987c_d1341091",
+      "revId": "0d1ed940debe380725b26a326e9a4949b2c324f4",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

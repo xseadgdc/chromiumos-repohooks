@@ -16,6 +16,24 @@
       "message": "Why are we globally blocking normal pronouns? These aren\u0027t always used in relation to some abstract user, they can also refer to specific people with specific pronoun preferences. I just saw a patch where someone changed a comment saying /* This is Van Jacobson\u0027s code from his original TCP RTT paper. */ to replace \"his\" with \"their\". Isn\u0027t this going too far if it forces us to refer to people with incorrect pronouns?",
       "revId": "2089e01b8f2c8c5f8125d7eee57dce4ead69f345",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "306eca92_c73fdd89",
+        "filename": "blocked_terms.txt",
+        "patchSetId": 14
+      },
+      "lineNbr": 25,
+      "author": {
+        "id": 1000868
+      },
+      "writtenOn": "2021-02-03T23:47:24Z",
+      "side": 1,
+      "message": "These were listed in go/inclusive-codebase as terms that should be removed, the presubmit is just following that request. \n\nYou might want to start a thread with chromeos-inclusive-language@ as the folks who would make such decisions are not really on this CL.",
+      "parentUuid": "3f997be7_5178b97a",
+      "revId": "2089e01b8f2c8c5f8125d7eee57dce4ead69f345",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

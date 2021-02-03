@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3f997be7_5178b97a",
+        "filename": "blocked_terms.txt",
+        "patchSetId": 14
+      },
+      "lineNbr": 25,
+      "author": {
+        "id": 1002133
+      },
+      "writtenOn": "2021-02-03T23:21:53Z",
+      "side": 1,
+      "message": "Why are we globally blocking normal pronouns? These aren\u0027t always used in relation to some abstract user, they can also refer to specific people with specific pronoun preferences. I just saw a patch where someone changed a comment saying /* This is Van Jacobson\u0027s code from his original TCP RTT paper. */ to replace \"his\" with \"their\". Isn\u0027t this going too far if it forces us to refer to people with incorrect pronouns?",
+      "revId": "2089e01b8f2c8c5f8125d7eee57dce4ead69f345",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}

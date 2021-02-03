@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "15e10120_a0bdd169",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1273086
+      },
+      "writtenOn": "2021-02-03T22:36:01Z",
+      "side": 1,
+      "message": "Thanks Mike.\nThis looks like it will make things simpler for us.",
+      "revId": "a592cff8129ae0e84d8c2bf531e43247c4a01e0c",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9645554a_7044653c",
+        "filename": "blocked_terms_unittest.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 53,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2021-02-15T05:40:19Z",
+      "side": 1,
+      "message": "comments are complete sentences, and periods are at the end of sentences",
+      "revId": "ad85491b13d84f97bf207abbad4a7a73b5d6f99e",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "033cd3dd_e1faadb8",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 615,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2021-02-15T05:40:19Z",
+      "side": 1,
+      "message": "move keywords to previous line",
+      "revId": "ad85491b13d84f97bf207abbad4a7a73b5d6f99e",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2ee20660_ff037cd1",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 622,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2021-02-15T05:40:19Z",
+      "side": 1,
+      "message": "the only reason we put a _ prefix on vars is because they\u0027re unused.  when you use them, you must delete the _ prefix.",
+      "revId": "ad85491b13d84f97bf207abbad4a7a73b5d6f99e",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ff869dd4_c90453d8",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 624,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2021-02-15T05:40:19Z",
+      "side": 1,
+      "message": "set unblocked_terms_file to this path and you don\u0027t need |found| or the if statement below\n\nalso use a local var to avoid repeating the os.path.join",
+      "revId": "ad85491b13d84f97bf207abbad4a7a73b5d6f99e",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f6843f79_3a59f60b",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 691,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2021-02-15T05:40:19Z",
+      "side": 1,
+      "message": "you use _project, so it must not have a _ prefix",
+      "revId": "ad85491b13d84f97bf207abbad4a7a73b5d6f99e",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}

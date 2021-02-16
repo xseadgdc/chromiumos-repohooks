@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "832cd237_6dc367e3",
+        "filename": "pre-upload.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 623,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2021-02-16T02:40:03Z",
+      "side": 1,
+      "message": "you should avoid duplicating the logic\n\n while d !\u003d project.dir:\n   terms_file \u003d os.path.join(d, UNBLOCKED_TERMS_FILE)\n   if os.path.isfile(terms_file):\n     unblocked_terms_file \u003d terms_file",
+      "revId": "f1b6d098b27ef0513089d37e0219b46d97031382",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}

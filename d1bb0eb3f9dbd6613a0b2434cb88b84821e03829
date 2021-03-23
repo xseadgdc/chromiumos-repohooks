@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8d817436_0d268193",
+        "filename": "pre-upload_unittest.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 803,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2021-03-23T21:25:04Z",
+      "side": 0,
+      "message": "two blank lines between module-level classes",
+      "revId": "d1bb0eb3f9dbd6613a0b2434cb88b84821e03829",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}

@@ -1,0 +1,174 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5aa0d1e7_63ca44e8",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2021-03-23T21:25:04Z",
+      "side": 1,
+      "message": "you\u0027ll need to reformat this\n\nhttps://chromium.googlesource.com/chromiumos/docs/+/HEAD/contributing.md#Commit-messages",
+      "revId": "b2141f1adb0fed843842c96b60d15c6844a40966",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "72951dab_de6d2867",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 1388,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2021-03-23T21:25:04Z",
+      "side": 1,
+      "message": "two blank lines between module-level classes/funcs",
+      "revId": "b2141f1adb0fed843842c96b60d15c6844a40966",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "cff8a4cf_2c023796",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 1390,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2021-03-23T21:25:04Z",
+      "side": 1,
+      "message": "the first line should fit in 80 cols\n\nhttps://chromium.googlesource.com/chromiumos/docs/+/HEAD/styleguide/python.md#Describing-arguments-in-docstrings",
+      "revId": "b2141f1adb0fed843842c96b60d15c6844a40966",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "165e9a3d_91a7b3ab",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 1391,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2021-03-23T21:25:04Z",
+      "side": 1,
+      "message": "does this need a regex ?  seems like you could just search it:\n\n bad_ebuilds \u003d [x for x in ebuilds\n                if \u0027CROS_GIT_INT_HOST_URL\u0027 in _get_file_content(x, commit)]",
+      "revId": "b2141f1adb0fed843842c96b60d15c6844a40966",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b15c14b4_216d6d6a",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 1399,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2021-03-23T21:25:04Z",
+      "side": 1,
+      "message": "you\u0027ll want to break after this matches so you don\u0027t insert it more than once",
+      "revId": "b2141f1adb0fed843842c96b60d15c6844a40966",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "eee0e3e3_a77b0072",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 1405,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2021-03-23T21:25:04Z",
+      "side": 1,
+      "message": "you want to use % here to insert the joined string into the %s",
+      "revId": "b2141f1adb0fed843842c96b60d15c6844a40966",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a09f21a8_b36b4e0f",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 2106,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2021-03-23T21:25:04Z",
+      "side": 1,
+      "message": "this is banning CROS_GIT_INT_HOST_URL in all ebuilds which is not what we want: we only want to ban it in specific overlays.  these hooks run against internal ebuilds too where CROS_GIT_INT_HOST_URL usage is correct.\n\ni think you need to move this to _HOOK_FLAGS below so we can opt-in specific repos to the check.",
+      "revId": "b2141f1adb0fed843842c96b60d15c6844a40966",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "949b7dc5_a96ef499",
+        "filename": "pre-upload_unittest.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 802,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2021-03-23T21:25:04Z",
+      "side": 1,
+      "message": "two blank lines between module-level classes",
+      "revId": "b2141f1adb0fed843842c96b60d15c6844a40966",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "221fef7f_16732aad",
+        "filename": "pre-upload_unittest.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 805,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2021-03-23T21:25:04Z",
+      "side": 1,
+      "message": "blank line above this",
+      "revId": "b2141f1adb0fed843842c96b60d15c6844a40966",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f1ac9664_dc0a40bf",
+        "filename": "pre-upload_unittest.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 819,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2021-03-23T21:25:04Z",
+      "side": 1,
+      "message": "omit the u prefix",
+      "revId": "b2141f1adb0fed843842c96b60d15c6844a40966",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}

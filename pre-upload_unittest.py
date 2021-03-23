@@ -800,6 +800,23 @@ class CheckEbuildKeywords(PreUploadTestCase):
     """Reject KEYWORDS missing any globs."""
     self._CheckContent(u'# HEADER\nKEYWORDS="~arm x86"\nblah\n', True)
 
+class CheckEbuildHostUrl(PreUploadTestCase):
+  """Test for ebuild host url"""
+  def _CheckContent(self, content, fails):
+    self.file_mock.return_value = ['a.ebuild']
+    self.content_mock.return_value = content
+
+    ret = pre_upload._check_ebuild_keywords(ProjectNamed('overlay'), 'HEAD')
+    if fails:
+      self.assertTrue(isinstance(ret, errors.HookFailure))
+    else:
+      self.assertIsNone(ret)
+
+    self.assertEqual(self.content_mock.call_count, 1)
+
+  def testUrlIsPresent(self):
+    """Check if url is present."""
+    self._CheckContent(u'CROS_WORKON_REPO="${CROS_GIT_INT_HOST_URL}"', False)
 
 class CheckEbuildR0(PreUploadTestCase):
   """Tests for _check_ebuild_r0."""

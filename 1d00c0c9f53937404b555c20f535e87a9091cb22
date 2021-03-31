@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "8e858cd3_24dd9911",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1502811
+      },
+      "writtenOn": "2021-03-31T08:38:10Z",
+      "side": 1,
+      "message": "Should i just do a `git rebase` and then upload the patch again ? to resolve merge conflicts",
+      "revId": "1d00c0c9f53937404b555c20f535e87a9091cb22",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}

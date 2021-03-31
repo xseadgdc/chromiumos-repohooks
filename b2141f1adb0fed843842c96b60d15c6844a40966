@@ -35,6 +35,24 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "45513de1_491c5175",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 1388,
+      "author": {
+        "id": 1502811
+      },
+      "writtenOn": "2021-03-31T08:11:44Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "72951dab_de6d2867",
+      "revId": "b2141f1adb0fed843842c96b60d15c6844a40966",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "cff8a4cf_2c023796",
@@ -48,6 +66,24 @@
       "writtenOn": "2021-03-23T21:25:04Z",
       "side": 1,
       "message": "the first line should fit in 80 cols\n\nhttps://chromium.googlesource.com/chromiumos/docs/+/HEAD/styleguide/python.md#Describing-arguments-in-docstrings",
+      "revId": "b2141f1adb0fed843842c96b60d15c6844a40966",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a7e0af27_9516601f",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 1390,
+      "author": {
+        "id": 1502811
+      },
+      "writtenOn": "2021-03-31T08:11:44Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "cff8a4cf_2c023796",
       "revId": "b2141f1adb0fed843842c96b60d15c6844a40966",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
@@ -69,6 +105,24 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "57d777ff_1d149137",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 1391,
+      "author": {
+        "id": 1502811
+      },
+      "writtenOn": "2021-03-31T08:11:44Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "165e9a3d_91a7b3ab",
+      "revId": "b2141f1adb0fed843842c96b60d15c6844a40966",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "b15c14b4_216d6d6a",
@@ -82,6 +136,24 @@
       "writtenOn": "2021-03-23T21:25:04Z",
       "side": 1,
       "message": "you\u0027ll want to break after this matches so you don\u0027t insert it more than once",
+      "revId": "b2141f1adb0fed843842c96b60d15c6844a40966",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4346e5e3_91f4ecc0",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 1399,
+      "author": {
+        "id": 1502811
+      },
+      "writtenOn": "2021-03-31T08:11:44Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "b15c14b4_216d6d6a",
       "revId": "b2141f1adb0fed843842c96b60d15c6844a40966",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
@@ -103,6 +175,24 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "4154ac0d_4a8f5868",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 1405,
+      "author": {
+        "id": 1502811
+      },
+      "writtenOn": "2021-03-31T08:11:44Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "eee0e3e3_a77b0072",
+      "revId": "b2141f1adb0fed843842c96b60d15c6844a40966",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "a09f21a8_b36b4e0f",
@@ -116,6 +206,24 @@
       "writtenOn": "2021-03-23T21:25:04Z",
       "side": 1,
       "message": "this is banning CROS_GIT_INT_HOST_URL in all ebuilds which is not what we want: we only want to ban it in specific overlays.  these hooks run against internal ebuilds too where CROS_GIT_INT_HOST_URL usage is correct.\n\ni think you need to move this to _HOOK_FLAGS below so we can opt-in specific repos to the check.",
+      "revId": "b2141f1adb0fed843842c96b60d15c6844a40966",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "41f7df07_745ef2e2",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 2106,
+      "author": {
+        "id": 1502811
+      },
+      "writtenOn": "2021-03-31T08:11:44Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a09f21a8_b36b4e0f",
       "revId": "b2141f1adb0fed843842c96b60d15c6844a40966",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
@@ -137,6 +245,24 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "3e05e5da_1cf6d718",
+        "filename": "pre-upload_unittest.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 802,
+      "author": {
+        "id": 1502811
+      },
+      "writtenOn": "2021-03-31T08:11:44Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "949b7dc5_a96ef499",
+      "revId": "b2141f1adb0fed843842c96b60d15c6844a40966",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "221fef7f_16732aad",
@@ -154,6 +280,24 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "5f363826_16f97ff7",
+        "filename": "pre-upload_unittest.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 805,
+      "author": {
+        "id": 1502811
+      },
+      "writtenOn": "2021-03-31T08:11:44Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "221fef7f_16732aad",
+      "revId": "b2141f1adb0fed843842c96b60d15c6844a40966",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "f1ac9664_dc0a40bf",
@@ -167,6 +311,24 @@
       "writtenOn": "2021-03-23T21:25:04Z",
       "side": 1,
       "message": "omit the u prefix",
+      "revId": "b2141f1adb0fed843842c96b60d15c6844a40966",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "80db12ac_d8ee7fc1",
+        "filename": "pre-upload_unittest.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 819,
+      "author": {
+        "id": 1502811
+      },
+      "writtenOn": "2021-03-31T08:11:44Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "f1ac9664_dc0a40bf",
       "revId": "b2141f1adb0fed843842c96b60d15c6844a40966",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }

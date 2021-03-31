@@ -16,6 +16,24 @@
       "message": "Should i just do a `git rebase` and then upload the patch again ? to resolve merge conflicts",
       "revId": "1d00c0c9f53937404b555c20f535e87a9091cb22",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "32653a74_c7dda517",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2021-03-31T14:00:57Z",
+      "side": 1,
+      "message": "`git rebase` is usually best so your local tree state stays in sync with Gerrit",
+      "parentUuid": "8e858cd3_24dd9911",
+      "revId": "1d00c0c9f53937404b555c20f535e87a9091cb22",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

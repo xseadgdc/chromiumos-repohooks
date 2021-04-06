@@ -1387,6 +1387,21 @@ def _check_ebuild_virtual_pv(project, commit):
   return None
 
 
+def check_ebuild_interal_host_url(_project, commit):
+  """Verify that the string CROS_GIT_INT_HOST_URL does not exist since it is 
+  an internal url and cant be accessed externally."""
+  bad_ebuilds = [x for x in ebuilds
+                if 'CROS_GIT_INT_HOST_URL' in _get_file_content(x, commit)]
+
+  if bad_ebuilds:
+    return HookFailure(
+        '%s\n'
+        'CROS_GIT_INT_HOST_URL is the chrome-internal GoB host which is not reachable by the public'
+        'so no public ebuilds may reference it:\n%s' % '\n'.join(bad_ebuilds))
+
+  return None
+
+
 def _check_portage_make_use_var(_project, commit):
   """Verify that $USE is set correctly in make.conf and make.defaults."""
   files = _filter_files(_get_affected_files(commit, relative=True),
@@ -2134,6 +2149,7 @@ _HOOK_FLAGS = {
     'filepath_chartype_check': _check_filepath_chartype,
     'cargo_clippy_check': _check_cargo_clippy,
     'exec_files_check': _check_exec_files,
+    'cros_git_url_check': _check_ebuild_interal_host_url,
 }
 
 

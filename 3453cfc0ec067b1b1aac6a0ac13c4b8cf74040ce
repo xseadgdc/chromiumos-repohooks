@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a454e383_b10422f1",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1502811
+      },
+      "writtenOn": "2021-04-07T11:14:13Z",
+      "side": 1,
+      "message": "I tried rebasing but it shows no merge conflicts for me. I pulled in the latest master using git pull origin and then git rebase and then I did a git cl upload but it still shows a merge conflict on this dashboard",
+      "revId": "3453cfc0ec067b1b1aac6a0ac13c4b8cf74040ce",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1743b0a8_8f0b37d7",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1502811
+      },
+      "writtenOn": "2021-04-09T18:42:06Z",
+      "side": 1,
+      "message": "I tried rebasing this and it still shows as a merge conflict however on my local it seemed to upload fine",
+      "revId": "06e16291492b74d46d897bfb381da3a2ae8a6198",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}

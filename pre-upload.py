@@ -1,5 +1,4 @@
 #!/usr/bin/env python3
-# -*- coding: utf-8 -*-
 # Copyright (c) 2012 The Chromium OS Authors. All rights reserved.
 # Use of this source code is governed by a BSD-style license that can be
 # found in the LICENSE file.
@@ -8,8 +7,6 @@
 
 You can add new checks by adding a function to the HOOKS constants.
 """
-
-from __future__ import print_function
 
 import argparse
 import collections
@@ -75,7 +72,7 @@ COMMON_INCLUDED_PATHS = [
     r'(^|.*[\\\/])[^.]+$',
     # Other
     r'.*\.java$', r'.*\.mk$', r'.*\.am$',
-    r'.*\.policy$', r'.*\.conf$', r'.*\.go$',
+    r'.*\.policy$', r'.*\.rules$', r'.*\.conf$', r'.*\.go$',
     r'(^OWNERS|/OWNERS)',
 ]
 
@@ -83,6 +80,7 @@ COMMON_INCLUDED_PATHS = [
 COMMON_EXCLUDED_PATHS = [
     # For ebuild trees, ignore any caches and manifest data.
     r'.*/Manifest$',
+    r'.*/files/srcuris$',
     r'.*/metadata/[^/]*cache[^/]*/[^/]+/[^/]+$',
 
     # Ignore profiles data (like overlay-tegra2/profiles).
@@ -277,9 +275,10 @@ def _get_file_content(path, commit):
     return cache[path]
 
   if commit == PRE_SUBMIT:
-    content = _run_command(['git', 'diff', 'HEAD', '--', path])
+    content = _run_command(['git', 'diff', 'HEAD', '--', path], stderr=True)
   else:
-    content = _run_command(['git', 'show', '%s:%s' % (commit, path)])
+    content = _run_command(['git', 'show', '%s:%s' % (commit, path)],
+                           stderr=True)
   cache[path] = content
   return content
 
@@ -524,7 +523,7 @@ def _check_no_long_lines(_project, commit, options=()):
   MAX_LEN = 80
 
   included, excluded = _parse_common_inclusion_options(options)
-  files = _filter_files(_get_affected_files(commit),
+  files = _filter_files(_get_affected_files(commit, relative=True),
                         included + COMMON_INCLUDED_PATHS,
                         excluded + COMMON_EXCLUDED_PATHS + LONG_LINE_OK_PATHS)
 
@@ -611,34 +610,24 @@ def _read_terms_file(terms_file):
   return file_terms
 
 
-def _check_keywords(_project, commit, options=()):
-  """Checks there are no blocked keywords in commit content."""
-  # Read options from override list.
-  parser = argparse.ArgumentParser()
-  parser.add_argument('--exclude_regex', action='append', default=[])
-  parser.add_argument('--include_regex', action='append', default=[])
-  parser.add_argument('--block', action='append', default=[])
-  parser.add_argument('--unblock', action='append', default=[])
-  opts = parser.parse_args(options)
+def _check_keywords_in_file(project, commit, file, keywords,
+                            unblocked_terms_file, opts):
+  """Checks there are no blocked keywords in a file being changed."""
+  if file:
+    # Search for UNBLOCKED_TERMS_FILE in the parent directories of the file
+    # being changed.
+    d = os.path.dirname(file)
+    while d != project.dir:
+      terms_file = os.path.join(d, UNBLOCKED_TERMS_FILE)
+      if os.path.isfile(terms_file):
+        unblocked_terms_file = terms_file
+        break
+      d = os.path.dirname(d)
 
-  # Read blocked word list.
-  blocked_terms_file = os.path.join(_get_hooks_dir(), BLOCKED_TERMS_FILE)
-  common_keywords = _read_terms_file(blocked_terms_file)
-
-  # Read unblocked word list. Global list is skipped if local list exists.
-  unblocked_terms_file = os.path.join(_get_hooks_dir(), UNBLOCKED_TERMS_FILE)
-  if os.path.isfile(os.path.join(_project.dir, UNBLOCKED_TERMS_FILE)):
-    unblocked_terms_file = os.path.join(_project.dir, UNBLOCKED_TERMS_FILE)
+  # Read unblocked word list.
   unblocked_words = _read_terms_file(unblocked_terms_file)
   unblocked_words.update(opts.unblock)
-
-  keywords = set(common_keywords | set(opts.block))
   keywords = sorted(keywords - unblocked_words)
-  files = _filter_files(
-      _get_affected_files(commit),
-      opts.include_regex + COMMON_INCLUDED_PATHS + [r'^.*\.md$'],
-      opts.exclude_regex + COMMON_EXCLUDED_PATHS)
-  errors = []
 
   def _check_line(line):
     # Store information about each span matching blocking regex.
@@ -678,10 +667,9 @@ def _check_keywords(_project, commit, options=()):
         return f'Matched "{b["group"]}" with regex of "{b["keyword"]}"'
     return False
 
-  diff_errors = _check_lines_in_diff(commit, files, _check_line,
-                                     'Found a blocked keyword in:')
-  if diff_errors:
-    errors.append(diff_errors)
+  if file:
+    return _check_lines_in_diff(commit, [file], _check_line,
+                                'Found a blocked keyword in:')
 
   line_num = 1
   commit_desc_errors = []
@@ -692,8 +680,50 @@ def _check_keywords(_project, commit, options=()):
                                 (line_num, result))
     line_num += 1
   if commit_desc_errors:
-    errors.append(HookFailure('Found a blocked keyword in:',
-                              commit_desc_errors))
+    return HookFailure('Found a blocked keyword in:', commit_desc_errors)
+
+  return None
+
+
+def _check_keywords(project, commit, options=()):
+  """Checks there are no blocked keywords in commit content."""
+  # Read options from override list.
+  parser = argparse.ArgumentParser()
+  parser.add_argument('--exclude_regex', action='append', default=[])
+  parser.add_argument('--include_regex', action='append', default=[])
+  parser.add_argument('--block', action='append', default=[])
+  parser.add_argument('--unblock', action='append', default=[])
+  opts = parser.parse_args(options)
+
+  # Read blocked word list.
+  blocked_terms_file = os.path.join(_get_hooks_dir(), BLOCKED_TERMS_FILE)
+  common_keywords = _read_terms_file(blocked_terms_file)
+
+  # Find unblocked word list in project root directory. If not found, global
+  # list is used.
+  unblocked_terms_file = os.path.join(_get_hooks_dir(), UNBLOCKED_TERMS_FILE)
+  if os.path.isfile(os.path.join(project.dir, UNBLOCKED_TERMS_FILE)):
+    unblocked_terms_file = os.path.join(project.dir, UNBLOCKED_TERMS_FILE)
+
+  keywords = set(common_keywords | set(opts.block))
+
+  files = _filter_files(
+      _get_affected_files(commit),
+      opts.include_regex + COMMON_INCLUDED_PATHS + [r'^.*\.md$'],
+      opts.exclude_regex + COMMON_EXCLUDED_PATHS)
+
+  errors = []
+  for file in files:
+    errs = _check_keywords_in_file(project, commit, file,
+                                   keywords, unblocked_terms_file, opts)
+    if errs:
+      errors.append(errs)
+
+  errs = _check_keywords_in_file(project, commit, None,
+                                 keywords, unblocked_terms_file, opts)
+  if errs:
+    errors.append(errs)
+
   return errors
 
 
@@ -1050,7 +1080,9 @@ def _check_for_uprev(project, commit, project_top=None):
       return obj.dst_file
 
   def AllowedPath(obj):
-    allowed_files = {'ChangeLog', 'Manifest', 'metadata.xml'}
+    allowed_files = {
+        'ChangeLog', 'Manifest', 'metadata.xml', 'OWNERS', 'README.md',
+    }
     allowed_directories = {'profiles'}
 
     affected = pathlib.Path(FinalName(obj))
@@ -1270,10 +1302,6 @@ def _check_ebuild_licenses(_project, commit):
   LICENSES_IGNORE = ['||', '(', ')']
 
   for ebuild in touched_ebuilds:
-    # Skip virutal packages.
-    if ebuild.split('/')[-3] == 'virtual':
-      continue
-
     # e.g. path/to/overlay/category/package/package.ebuild -> path/to/overlay
     overlay_path = os.sep.join(ebuild.split(os.sep)[:-3])
 
@@ -1284,6 +1312,12 @@ def _check_ebuild_licenses(_project, commit):
     except ValueError as e:
       return HookFailure(str(e), [ebuild])
 
+    # Virtual packages must use "metapackage" license.
+    if ebuild.split('/')[-3] == 'virtual':
+      if license_types != ['metapackage']:
+        return HookFailure('Virtual package must use LICENSE="metapackage".',
+                           [ebuild])
+
     # Also ignore licenses ending with '?'
     for license_type in [x for x in license_types
                          if x not in LICENSES_IGNORE and not x.endswith('?')]:
@@ -1292,6 +1326,61 @@ def _check_ebuild_licenses(_project, commit):
                                                overlay_path=overlay_path)
       except AssertionError as e:
         return HookFailure(str(e), [ebuild])
+
+  return None
+
+
+def _check_ebuild_owners(project, commit):
+  """Require all new packages include an OWNERS file."""
+  # Look for all adds/removes since we're going to ignore changes that only
+  # update a package.  We only want to flag new package imports for now.
+  affected_files_objs = _get_affected_files(
+      commit, include_deletes=True, include_symlinks=True, relative=True,
+      full_details=True)
+
+  # If this CL doesn't include any ebuilds, don't bother complaining.
+  new_ebuilds = [x for x in affected_files_objs
+                 if x.status == 'A' and x.src_file.endswith('.ebuild')]
+  if not new_ebuilds:
+    return None
+
+  # Check each package dir.
+  packages_missing_owners = []
+  package_dirs = sorted(set(os.path.dirname(x.src_file) for x in new_ebuilds))
+  for package_dir in package_dirs:
+    package_files = [
+        x for x in affected_files_objs
+        if (x.src_file and x.src_file.startswith(f'{package_dir}/')) or
+           (x.dst_file and x.dst_file.startswith(f'{package_dir}/'))]
+
+    # Only complain about new ebuilds, not existing ones.  For now.
+    # We'll assume that "all adds" means it's a new package.
+    if any(x for x in package_files if x.status != 'A'):
+      continue
+
+    # See if there's an OWNERS file in there already.
+    data = _get_file_content(os.path.join(package_dir, 'OWNERS'), commit)
+    if not data:
+      # Allow specific overlays to declare OWNERS for all packages.
+      if (project.name == 'chromiumos/overlays/board-overlays' or
+          re.match(r'^chromeos/overlays/(baseboard|chipset|project|overlay)-',
+                   project.name)):
+        data = _get_file_content(os.path.join(os.path.dirname(os.path.dirname(
+            package_dir)), 'OWNERS'), commit)
+
+    if not data:
+      packages_missing_owners.append(package_dir)
+      continue
+
+    # Require specific people and not just *.
+    lines = {x for x in data.splitlines() if x.split('#', 1)[0].strip()}
+    if not lines - {'*'}:
+      packages_missing_owners.append(package_dir)
+
+  if packages_missing_owners:
+    return HookFailure(
+        'All new packages must have an OWNERS file filled out.',
+        packages_missing_owners)
 
   return None
 
@@ -1383,6 +1472,21 @@ def _check_ebuild_virtual_pv(project, commit):
         'page for more details:\n%s\n' %
         ('\n\t'.join(['%s:\n\t\tPV is %s but should be %s' % x
                       for x in bad_ebuilds]), url))
+
+  return None
+
+
+def check_ebuild_interal_host_url(_project, commit):
+  """Verify that the string CROS_GIT_INT_HOST_URL does not exist since it is 
+  an internal url and cant be accessed externally."""
+  bad_ebuilds = [x for x in ebuilds
+                if 'CROS_GIT_INT_HOST_URL' in _get_file_content(x, commit)]
+
+  if bad_ebuilds:
+    return HookFailure(
+        '%s\n'
+        'CROS_GIT_INT_HOST_URL is the chrome-internal GoB host which is not reachable by the public'
+        'so no public ebuilds may reference it:\n%s' % '\n'.join(bad_ebuilds))
 
   return None
 
@@ -1482,9 +1586,16 @@ def _check_commit_message_style(_project, commit):
 
   # The first line cannot be too long.
   MAX_FIRST_LINE_LEN = 100
-  if len(lines[0]) > MAX_FIRST_LINE_LEN:
+  first_line = lines[0]
+  if len(first_line) > MAX_FIRST_LINE_LEN:
     return HookFailure('The first line must be less than %i chars.\n%s' %
                        (MAX_FIRST_LINE_LEN, SEE_ALSO))
+
+  # Don't allow random git keywords.
+  if first_line.startswith('fixup!') or first_line.startswith('squash!'):
+    return HookFailure(
+        'Git fixup/squash commit detected: rebase your local branch, or '
+        'cleanup the commit message')
 
   return None
 
@@ -2084,6 +2195,7 @@ _COMMON_HOOKS = [
     _check_ebuild_eapi,
     _check_ebuild_keywords,
     _check_ebuild_licenses,
+    _check_ebuild_owners,
     _check_ebuild_r0,
     _check_ebuild_virtual_pv,
     _check_exec_files,
@@ -2099,14 +2211,6 @@ _COMMON_HOOKS = [
     _check_rustfmt,
     _check_tabbed_indents,
 ]
-
-
-# A dictionary of project-specific hooks(callbacks), indexed by project name.
-# dict[project] = [callback1, callback2]
-_PROJECT_SPECIFIC_HOOKS = {
-    'chromiumos/third_party/kernel': [_kernel_configcheck],
-    'chromiumos/third_party/kernel-next': [_kernel_configcheck],
-}
 
 
 # A dictionary of flags (keys) that can appear in the config file, and the hook
@@ -2134,6 +2238,8 @@ _HOOK_FLAGS = {
     'filepath_chartype_check': _check_filepath_chartype,
     'cargo_clippy_check': _check_cargo_clippy,
     'exec_files_check': _check_exec_files,
+    'kernel_splitconfig_check': _kernel_configcheck,
+    'cros_git_url_check': _check_ebuild_interal_host_url,
 }
 
 
@@ -2214,13 +2320,12 @@ def _get_project_hook_scripts(config):
   return config.items(SECTION)
 
 
-def _get_project_hooks(project, presubmit, config_file=None):
+def _get_project_hooks(presubmit, config_file=None):
   """Returns a list of hooks that need to be run for a project.
 
   Expects to be called from within the project root.
 
   Args:
-    project: A string, name of the project.
     presubmit: A Boolean, True if the check is run as a git pre-submit script.
     config_file: A string, the config file. Defaults to _CONFIG_FILE.
   """
@@ -2249,10 +2354,6 @@ def _get_project_hooks(project, presubmit, config_file=None):
   hooks = [hook for hook in hooks if hook not in unwrapped_hooks]
 
   hooks = list(enabled_hooks) + hooks
-
-  if project in _PROJECT_SPECIFIC_HOOKS:
-    hooks.extend(hook for hook in _PROJECT_SPECIFIC_HOOKS[project]
-                 if hook not in disabled_hooks)
 
   for name, script in _get_project_hook_scripts(config):
     func = functools.partial(_run_project_hook_script, script)
@@ -2327,7 +2428,7 @@ def _run_project_hooks(project_name, proj_dir=None,
       os.chdir(pwd)
       return True
 
-  hooks = _get_project_hooks(project.name, presubmit, config_file)
+  hooks = _get_project_hooks(presubmit, config_file)
   error_found = False
   commit_count = len(commit_list)
   hook_count = len(hooks)

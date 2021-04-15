@@ -1,0 +1,72 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f289ba44_45bcce87",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 123,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2021-04-15T06:23:56Z",
+      "side": 1,
+      "message": "\"TAG_COLON\" would prob be a better name that \"BUG_COLON\" now that it\u0027s been generalized",
+      "revId": "5a98971abde82d9a7f133a17b9aedc5179b7b17a",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "628d75a7_73c6d0bb",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 124,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2021-04-15T06:23:56Z",
+      "side": 1,
+      "message": "hanging indent should be 4 spaces",
+      "revId": "5a98971abde82d9a7f133a17b9aedc5179b7b17a",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "cecd72f2_4420ee6c",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 126,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2021-04-15T06:23:56Z",
+      "side": 1,
+      "message": "use a set by changing () to {}",
+      "revId": "5a98971abde82d9a7f133a17b9aedc5179b7b17a",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4869372c_d3bfb4de",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 892,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2021-04-15T06:23:56Z",
+      "side": 1,
+      "message": "add a docstring to all funcs",
+      "revId": "5a98971abde82d9a7f133a17b9aedc5179b7b17a",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}

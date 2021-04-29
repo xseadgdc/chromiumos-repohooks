@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7094d5f9_128377b2",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2021-04-29T06:25:01Z",
+      "side": 1,
+      "message": "hmm, i was wrong about CL:1114135.  this is only about chromeos-partner-overlay which is still not handled.",
+      "revId": "e30808bb2cf1e2b0daf5d6ff0e0c48160e3ca1ab",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}

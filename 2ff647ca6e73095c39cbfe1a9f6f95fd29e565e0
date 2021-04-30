@@ -16,6 +16,40 @@
       "message": "Needs work still, no need for formal review yet, just a prototype for discussion.",
       "revId": "2ff647ca6e73095c39cbfe1a9f6f95fd29e565e0",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "090aa077_d3604023",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 702,
+      "author": {
+        "id": 1146659
+      },
+      "writtenOn": "2021-04-30T23:57:32Z",
+      "side": 1,
+      "message": "Assuming there are non-kernel public repositories with such tags, is there reason to believe that we would want to apply those checks on such repositories ?",
+      "revId": "2ff647ca6e73095c39cbfe1a9f6f95fd29e565e0",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ad1c391e_c1938cc5",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 705,
+      "author": {
+        "id": 1146659
+      },
+      "writtenOn": "2021-04-30T23:57:32Z",
+      "side": 1,
+      "message": "Does the presubmit check permit the equivalent of a warning ? Something that causes a warning message (or notice, or something else but an error) without failing would be quite useful here.",
+      "revId": "2ff647ca6e73095c39cbfe1a9f6f95fd29e565e0",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

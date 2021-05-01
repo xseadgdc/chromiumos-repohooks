@@ -18,6 +18,23 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "f07fdc92_aa41a724",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2021-05-01T02:28:33Z",
+      "side": 1,
+      "message": "unittests ?",
+      "revId": "2ff647ca6e73095c39cbfe1a9f6f95fd29e565e0",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "090aa077_d3604023",
@@ -49,6 +66,29 @@
       "side": 1,
       "message": "Right, that is why I am not sure on this, it is probably safe to apply everywhere and presume that others using these kinds of prefixes really do mean \u0027upstream content\u0027. Need to check on some of the other repos to see if this really matters anywhere else.",
       "parentUuid": "090aa077_d3604023",
+      "revId": "2ff647ca6e73095c39cbfe1a9f6f95fd29e565e0",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "35bb495c_ddc9a06d",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 702,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2021-05-01T02:28:33Z",
+      "side": 1,
+      "message": "\"Check\" and space after the :",
+      "range": {
+        "startLine": 702,
+        "startChar": 21,
+        "endLine": 702,
+        "endChar": 26
+      },
       "revId": "2ff647ca6e73095c39cbfe1a9f6f95fd29e565e0",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
@@ -102,6 +142,70 @@
       "side": 1,
       "message": "Yes, exactly. This way we would get the benefit of running the checks and maybe raise awareness of problematic terms (and patches in general) without the downsides.",
       "parentUuid": "9a711192_946ba66f",
+      "revId": "2ff647ca6e73095c39cbfe1a9f6f95fd29e565e0",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "999a2f52_742c47f8",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 705,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2021-05-01T02:28:33Z",
+      "side": 1,
+      "message": "use a tuple () instead of list []",
+      "range": {
+        "startLine": 705,
+        "startChar": 72,
+        "endLine": 705,
+        "endChar": 73
+      },
+      "revId": "2ff647ca6e73095c39cbfe1a9f6f95fd29e565e0",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9a74db3a_06150eed",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 705,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2021-05-01T02:28:33Z",
+      "side": 1,
+      "message": "our design has been to swallow all output unless the hook fails.  this avoids tools that generate noisy reports from cluttering the output.",
+      "parentUuid": "2d03a89b_196137d5",
+      "revId": "2ff647ca6e73095c39cbfe1a9f6f95fd29e565e0",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e844ff5d_d5b2bd2d",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 708,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2021-05-01T02:28:33Z",
+      "side": 1,
+      "message": "you can merge this:\n\n if any(desc.startswith(x) for x in upstream_prefixes):",
+      "range": {
+        "startLine": 707,
+        "startChar": 0,
+        "endLine": 708,
+        "endChar": 31
+      },
       "revId": "2ff647ca6e73095c39cbfe1a9f6f95fd29e565e0",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }

@@ -37,6 +37,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "eb3d9d5f_dcd1e064",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 702,
+      "author": {
+        "id": 1000868
+      },
+      "writtenOn": "2021-05-01T00:01:53Z",
+      "side": 1,
+      "message": "Right, that is why I am not sure on this, it is probably safe to apply everywhere and presume that others using these kinds of prefixes really do mean \u0027upstream content\u0027. Need to check on some of the other repos to see if this really matters anywhere else.",
+      "parentUuid": "090aa077_d3604023",
+      "revId": "2ff647ca6e73095c39cbfe1a9f6f95fd29e565e0",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "ad1c391e_c1938cc5",
         "filename": "pre-upload.py",
         "patchSetId": 1
@@ -48,6 +66,24 @@
       "writtenOn": "2021-04-30T23:57:32Z",
       "side": 1,
       "message": "Does the presubmit check permit the equivalent of a warning ? Something that causes a warning message (or notice, or something else but an error) without failing would be quite useful here.",
+      "revId": "2ff647ca6e73095c39cbfe1a9f6f95fd29e565e0",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9a711192_946ba66f",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 705,
+      "author": {
+        "id": 1000868
+      },
+      "writtenOn": "2021-05-01T00:01:53Z",
+      "side": 1,
+      "message": "I think this is a concept we would have to add... I don\u0027t see a real warning concept in the tests themselves at first glance, it should be possible to print a message without failing for sure though.\n\nAre you thinking instead of just dropping out when we see these prefixes, that we switch to a warning mode?",
+      "parentUuid": "ad1c391e_c1938cc5",
       "revId": "2ff647ca6e73095c39cbfe1a9f6f95fd29e565e0",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }

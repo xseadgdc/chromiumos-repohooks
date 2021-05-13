@@ -16,6 +16,24 @@
       "message": "What does the pre-upload check complain about without this change?",
       "revId": "ec684cb1f054f05e7eb69bf85e70394b34f8e9f6",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c8c2d2ba_09eed2bb",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1158719
+      },
+      "writtenOn": "2021-05-13T01:03:02Z",
+      "side": 1,
+      "message": "it perpetually complains that our rust virtual ebuild should be version 1, rather than 1.48, 1.49, 1.50, ...\n\ni have vague memories of \"badness happens if you don\u0027t keep the virtual in sync with rust itself,\" but don\u0027t remember the exact reason why we keep all of this along with the regular rust ebuilds.",
+      "parentUuid": "f4614d47_07966450",
+      "revId": "ec684cb1f054f05e7eb69bf85e70394b34f8e9f6",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

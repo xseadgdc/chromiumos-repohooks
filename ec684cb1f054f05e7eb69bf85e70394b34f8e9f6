@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f4614d47_07966450",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1301133
+      },
+      "writtenOn": "2021-05-13T00:58:21Z",
+      "side": 1,
+      "message": "What does the pre-upload check complain about without this change?",
+      "revId": "ec684cb1f054f05e7eb69bf85e70394b34f8e9f6",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}

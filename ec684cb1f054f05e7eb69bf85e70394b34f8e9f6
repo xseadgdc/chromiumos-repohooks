@@ -34,6 +34,64 @@
       "parentUuid": "f4614d47_07966450",
       "revId": "ec684cb1f054f05e7eb69bf85e70394b34f8e9f6",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7a44b752_4473e0bc",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1301133
+      },
+      "writtenOn": "2021-05-13T01:10:52Z",
+      "side": 1,
+      "message": "+2 with nits",
+      "revId": "ec684cb1f054f05e7eb69bf85e70394b34f8e9f6",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "20bb4911_90088606",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1301133
+      },
+      "writtenOn": "2021-05-13T01:10:52Z",
+      "side": 1,
+      "message": "we use the virtual because BDEPEND relations don\u0027t force rebuilds due to subslot changes, so there\u0027s not a great way to express \"new rustc, rebuild all the rust stuff\" :/",
+      "parentUuid": "c8c2d2ba_09eed2bb",
+      "revId": "ec684cb1f054f05e7eb69bf85e70394b34f8e9f6",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "35f153c3_b6c6f552",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 1428,
+      "author": {
+        "id": 1301133
+      },
+      "writtenOn": "2021-05-13T01:10:52Z",
+      "side": 1,
+      "message": "probably just makes sense to call this `pkg_allowlist` or somesuch since I don\u0027t think this has anything to do with upstream",
+      "range": {
+        "startLine": 1428,
+        "startChar": 4,
+        "endLine": 1428,
+        "endChar": 21
+      },
+      "revId": "ec684cb1f054f05e7eb69bf85e70394b34f8e9f6",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

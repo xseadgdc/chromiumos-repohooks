@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d1fa85b3_9ac26e79",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000868
+      },
+      "writtenOn": "2021-05-14T22:20:30Z",
+      "side": 1,
+      "message": "I believe everything has been addressed within the design philosophy we have for pre-submits, PTAL!",
+      "revId": "85fb726ec785e01776677bd4ec70949fe89fe652",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}

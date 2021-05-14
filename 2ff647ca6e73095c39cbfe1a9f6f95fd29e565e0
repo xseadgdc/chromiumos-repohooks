@@ -313,6 +313,24 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "c58bb43d_e54d34f7",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 705,
+      "author": {
+        "id": 1000868
+      },
+      "writtenOn": "2021-05-14T22:20:30Z",
+      "side": 1,
+      "message": "If we don\u0027t allow for warnings then I guess we just mask off UPSTREAM: patches for now and fail on the rest...",
+      "parentUuid": "b2958820_54073bd5",
+      "revId": "2ff647ca6e73095c39cbfe1a9f6f95fd29e565e0",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "e844ff5d_d5b2bd2d",

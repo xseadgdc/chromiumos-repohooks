@@ -16,6 +16,23 @@
       "message": "I believe everything has been addressed within the design philosophy we have for pre-submits, PTAL!",
       "revId": "85fb726ec785e01776677bd4ec70949fe89fe652",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d7a32f46_76982f9d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000868
+      },
+      "writtenOn": "2021-05-18T22:17:19Z",
+      "side": 1,
+      "message": "Friendly ping for review, wanted to get this in well in advance of turning on the presubmit globally.",
+      "revId": "85fb726ec785e01776677bd4ec70949fe89fe652",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

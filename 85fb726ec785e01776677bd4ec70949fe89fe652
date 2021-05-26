@@ -33,6 +33,74 @@
       "message": "Friendly ping for review, wanted to get this in well in advance of turning on the presubmit globally.",
       "revId": "85fb726ec785e01776677bd4ec70949fe89fe652",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a35274d4_8013c892",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 706,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2021-05-26T04:24:16Z",
+      "side": 1,
+      "message": "startswith takes tuples, so you can collapse this\n\n if desc.startswith(upstream_prefixes):",
+      "revId": "85fb726ec785e01776677bd4ec70949fe89fe652",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4d283715_00aef443",
+        "filename": "pre-upload_unittest.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 213,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2021-05-26T04:24:16Z",
+      "side": 1,
+      "message": "add a docstring",
+      "revId": "85fb726ec785e01776677bd4ec70949fe89fe652",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "566dffb4_c710304b",
+        "filename": "pre-upload_unittest.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 224,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2021-05-26T04:24:16Z",
+      "side": 1,
+      "message": "only one space after #",
+      "revId": "85fb726ec785e01776677bd4ec70949fe89fe652",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "380b487b_ca7d14f8",
+        "filename": "pre-upload_unittest.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 227,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2021-05-26T04:24:16Z",
+      "side": 1,
+      "message": "space after the ,",
+      "revId": "85fb726ec785e01776677bd4ec70949fe89fe652",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

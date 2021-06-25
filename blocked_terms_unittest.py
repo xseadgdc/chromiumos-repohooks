@@ -111,6 +111,7 @@ class CheckFilesTest(cros_test_lib.MockTestCase, cros_test_lib.TempDirTestCase):
         # unblocked
         (11, 'unblocked (commitment)'),
         (12, 'unblocked DailyLimitMins'),
+        (13, 'unblocked mitm // NOCHECK'),
     ])
 
   def test_sane_keyword(self):

@@ -102,28 +102,31 @@ class CheckFilesTest(cros_test_lib.MockTestCase, cros_test_lib.TempDirTestCase):
     """Test mitm term."""
     self.check_lines([
         # blocked
-        (1, 'blocked mitm '),
-        (2, 'blocked (mitm)'),
-        (3, 'blocked .mitm'),
-        (4, 'blocked MITM'),
-        (5, 'blocked mitm1'),
+        (1, 'blocked mitm '), # NOCHECK
+        (2, 'blocked (mitm)'), # NOCHECK
+        (3, 'blocked .mitm'), # NOCHECK
+        (4, 'blocked MITM'), # NOCHECK
+        (5, 'blocked mitm1'), # NOCHECK
+        (6, 'blocked mitm //NOCHECK'), # NOCHECK
+        (7, 'blocked mitm PLEASENOCHECKTHIS'), # NOCHECK
     ], [
         # unblocked
         (11, 'unblocked (commitment)'),
         (12, 'unblocked DailyLimitMins'),
+        (13, 'unblocked mitm // NOCHECK'), # NOCHECK
     ])
 
   def test_sane_keyword(self):
     """Test sane term."""
     self.check_lines([
         # blocked
-        (1, 'blocked sane '),
-        (2, 'blocked (sane)'),
-        (3, 'blocked .sane'),
-        (4, 'blocked SANE'),
-        (5, 'blocked sane1'),
-        (6, 'blocked insane'),
-        (7, 'blocked .insane'),
+        (1, 'blocked sane '), # NOCHECK
+        (2, 'blocked (sane)'), # NOCHECK
+        (3, 'blocked .sane'), # NOCHECK
+        (4, 'blocked SANE'), # NOCHECK
+        (5, 'blocked sane1'), # NOCHECK
+        (6, 'blocked insane'), # NOCHECK
+        (7, 'blocked .insane'), # NOCHECK
     ], [
         # unblocked
         (11, 'unblocked asanEnabled'),
@@ -133,12 +136,12 @@ class CheckFilesTest(cros_test_lib.MockTestCase, cros_test_lib.TempDirTestCase):
     """Test whitelist term."""
     self.check_lines([
         # blocked
-        (1, 'blocked white list '),
-        (2, 'blocked white-list'),
-        (3, 'blocked whitelist'),
-        (4, 'blocked _whitelist'),
-        (5, 'blocked whitelist1'),
-        (6, 'blocked whitelisted'),
+        (1, 'blocked white list '), # NOCHECK
+        (2, 'blocked white-list'), # NOCHECK
+        (3, 'blocked whitelist'), # NOCHECK
+        (4, 'blocked _whitelist'), # NOCHECK
+        (5, 'blocked whitelist1'), # NOCHECK
+        (6, 'blocked whitelisted'), # NOCHECK
     ], [
         # unblocked
         (11, 'unblocked white dog list'),
@@ -148,11 +151,11 @@ class CheckFilesTest(cros_test_lib.MockTestCase, cros_test_lib.TempDirTestCase):
     """Test sanity term."""
     self.check_lines([
         # blocked
-        (1, 'blocked sanity '),
-        (2, 'blocked (sanity)'),
-        (3, 'blocked struct.sanity'),
-        (4, 'blocked SANITY'),
-        (5, 'blocked AndroidSanityCheck'),
+        (1, 'blocked sanity '), # NOCHECK
+        (2, 'blocked (sanity)'), # NOCHECK
+        (3, 'blocked struct.sanity'), # NOCHECK
+        (4, 'blocked SANITY'), # NOCHECK
+        (5, 'blocked AndroidSanityCheck'), # NOCHECK
     ], [
         # unblocked
     ])

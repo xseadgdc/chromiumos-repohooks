@@ -22,6 +22,47 @@
       },
       "revId": "d4af442be37a0f07ef9f124d3c4f6dbea9113c1f",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d50667d7_41a1b661",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 651,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2021-06-26T14:15:55Z",
+      "side": 1,
+      "message": "i would drop the case insensitive part\n\n if \u0027NOCHECK\u0027 in line:",
+      "revId": "d4af442be37a0f07ef9f124d3c4f6dbea9113c1f",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d45a272e_1436db03",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 651,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2021-06-26T14:15:55Z",
+      "side": 1,
+      "message": "seems fine for now",
+      "parentUuid": "92c47c67_827b0162",
+      "range": {
+        "startLine": 651,
+        "startChar": 18,
+        "endLine": 651,
+        "endChar": 25
+      },
+      "revId": "d4af442be37a0f07ef9f124d3c4f6dbea9113c1f",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

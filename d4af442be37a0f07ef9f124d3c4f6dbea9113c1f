@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "92c47c67_827b0162",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 651,
+      "author": {
+        "id": 1106949
+      },
+      "writtenOn": "2021-06-26T00:11:50Z",
+      "side": 1,
+      "message": "Shouldn\u0027t we make it more unique (e.g. REPO_NOBLOCK)?",
+      "range": {
+        "startLine": 651,
+        "startChar": 18,
+        "endLine": 651,
+        "endChar": 25
+      },
+      "revId": "d4af442be37a0f07ef9f124d3c4f6dbea9113c1f",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}

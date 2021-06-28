@@ -94,6 +94,30 @@
       },
       "revId": "ad79ca18e4d40c0dd16e6cce0dda9497631111b2",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "5d08eeb6_e83249eb",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 651,
+      "author": {
+        "id": 1106949
+      },
+      "writtenOn": "2021-06-28T18:04:47Z",
+      "side": 1,
+      "message": "I meant re.search(r\u0027\\bNOCHECK\\b\u0027, line). That should do:\n\n- Ignore \u0027FLAG_NOCHECK\u0027. \u0027__NOCHECK__\u0027\n- Catch \u0027//NOCHECK\u0027, \u0027// NOCHECK\u0027,\n\nline.split() will not catch \u0027//NOCHECK\u0027.",
+      "parentUuid": "187c8920_eaf58b40",
+      "range": {
+        "startLine": 651,
+        "startChar": 4,
+        "endLine": 651,
+        "endChar": 25
+      },
+      "revId": "ad79ca18e4d40c0dd16e6cce0dda9497631111b2",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

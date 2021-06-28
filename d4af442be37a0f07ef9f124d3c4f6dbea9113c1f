@@ -18,6 +18,24 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "143f79b6_669fa85e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000868
+      },
+      "writtenOn": "2021-06-28T16:46:17Z",
+      "side": 1,
+      "message": "Done.",
+      "parentUuid": "e35a459e_c0ee5c85",
+      "revId": "d4af442be37a0f07ef9f124d3c4f6dbea9113c1f",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "92c47c67_827b0162",
@@ -72,6 +90,48 @@
       "side": 1,
       "message": "seems fine for now",
       "parentUuid": "92c47c67_827b0162",
+      "range": {
+        "startLine": 651,
+        "startChar": 18,
+        "endLine": 651,
+        "endChar": 25
+      },
+      "revId": "d4af442be37a0f07ef9f124d3c4f6dbea9113c1f",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "98740dc2_ed3f3e43",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 651,
+      "author": {
+        "id": 1000868
+      },
+      "writtenOn": "2021-06-28T16:46:17Z",
+      "side": 1,
+      "message": "Done.",
+      "parentUuid": "d50667d7_41a1b661",
+      "revId": "d4af442be37a0f07ef9f124d3c4f6dbea9113c1f",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "53b36325_272e9157",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 651,
+      "author": {
+        "id": 1000868
+      },
+      "writtenOn": "2021-06-28T16:46:17Z",
+      "side": 1,
+      "message": "NOCHECK is what has been used for other Chrome code.\n\nI don\u0027t have a super strong opinion here, but I would default to consistency here if we can.",
+      "parentUuid": "d45a272e_1436db03",
       "range": {
         "startLine": 651,
         "startChar": 18,

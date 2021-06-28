@@ -46,6 +46,30 @@
       },
       "revId": "ad79ca18e4d40c0dd16e6cce0dda9497631111b2",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "08fdb9c0_21242cba",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 651,
+      "author": {
+        "id": 1000868
+      },
+      "writtenOn": "2021-06-28T17:03:20Z",
+      "side": 1,
+      "message": "If we had a more global NOCHECK mechanism for pre-submit checks I think this would be something we would want to do... so maybe this makes sense here too if we think about it that way.\n\nI can give this a try.",
+      "parentUuid": "2d8a564a_7f223a57",
+      "range": {
+        "startLine": 651,
+        "startChar": 4,
+        "endLine": 651,
+        "endChar": 25
+      },
+      "revId": "ad79ca18e4d40c0dd16e6cce0dda9497631111b2",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

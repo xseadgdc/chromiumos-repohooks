@@ -118,6 +118,30 @@
       },
       "revId": "ad79ca18e4d40c0dd16e6cce0dda9497631111b2",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1b53492a_b695c6b9",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 651,
+      "author": {
+        "id": 1000868
+      },
+      "writtenOn": "2021-06-28T18:37:56Z",
+      "side": 1,
+      "message": "Right, I thought that was intended, in that the expected style of the comment should include a space after the comment characters (e.g. //NOCHECK is wrong for other reasons).",
+      "parentUuid": "5d08eeb6_e83249eb",
+      "range": {
+        "startLine": 651,
+        "startChar": 4,
+        "endLine": 651,
+        "endChar": 25
+      },
+      "revId": "ad79ca18e4d40c0dd16e6cce0dda9497631111b2",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

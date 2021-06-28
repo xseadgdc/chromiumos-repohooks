@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a49ba3ef_e2b9ff6c",
+        "filename": "blocked_terms_unittest.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 111,
+      "author": {
+        "id": 1106949
+      },
+      "writtenOn": "2021-06-28T19:19:22Z",
+      "side": 1,
+      "message": "I would put a little more realistic patterns: \u0027NOCHECK.\u0027, \n\u0027NOCHECK(TODO: ...)\u0027",
+      "range": {
+        "startLine": 111,
+        "startChar": 26,
+        "endLine": 111,
+        "endChar": 43
+      },
+      "revId": "fa8a0678994e59a74d7e6fc3fabb16a687a07e9a",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}

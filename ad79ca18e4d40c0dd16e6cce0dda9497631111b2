@@ -166,6 +166,30 @@
       },
       "revId": "ad79ca18e4d40c0dd16e6cce0dda9497631111b2",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ed1ee519_7f3f31ab",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 651,
+      "author": {
+        "id": 1000868
+      },
+      "writtenOn": "2021-06-28T19:13:45Z",
+      "side": 1,
+      "message": "I am ok either way really, I guess it depends on how we want these to look in the codebase, if we don\u0027t care about the use of spaces then switching back to the re.search() implementation with \\b could make sense. \n\nWe could also just do what was done on the browser side, it looks like they bake in the space and use lower case, and only support the end of the line, and they seem to do this in some other checks.\n\nhttps://chromium-review.googlesource.com/c/chromium/src/+/2744163/10/PRESUBMIT.py#5384\n\nhttps://source.chromium.org/chromium/chromium/src/+/main:third_party/depot_tools/presubmit_canned_checks.py;drc\u003da73eec2873007750f75c24648ebaeaeceaa6ec60;l\u003d1783\n\nI kind of like the flexibility of the string existing in the line as opposed to just the end, but I suppose this prevents false positives. \n\nJust for consistency I will go ahead and align this with the Chrome implementation for now and we can discuss that.",
+      "parentUuid": "53245342_053fdb16",
+      "range": {
+        "startLine": 651,
+        "startChar": 4,
+        "endLine": 651,
+        "endChar": 25
+      },
+      "revId": "ad79ca18e4d40c0dd16e6cce0dda9497631111b2",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

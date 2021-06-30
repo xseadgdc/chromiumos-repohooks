@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "283cd905_ce61c145",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000868
+      },
+      "writtenOn": "2021-06-30T20:49:34Z",
+      "side": 1,
+      "message": "Modified this to be like the chrome implementation, lower case only and end of the line only, always with a space before it. \n\nGiven this was accepted there, I am hoping this will be ok here, if we want to go to something broader I am ok with that too, just let me know.",
+      "revId": "f417449ed62097bdc226ea83e2bcefa260559086",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}

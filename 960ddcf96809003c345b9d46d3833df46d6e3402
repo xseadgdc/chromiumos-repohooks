@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d937a860_b839db10",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000868
+      },
+      "writtenOn": "2021-07-02T16:37:01Z",
+      "side": 1,
+      "message": "@vapier friendly ping for OWNER review, PTAL.",
+      "revId": "960ddcf96809003c345b9d46d3833df46d6e3402",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}

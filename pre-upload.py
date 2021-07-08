@@ -793,6 +793,67 @@ def _check_rustfmt(_project, commit):
                        "(run 'cargo fmt' to fix)", errors)
   return None
 
+def _check_seccomp_policy(_project, commit):
+  """Fail if the seccomp policy files have dangerous, undocumented syscalls."""
+  # The syscalls we have determined are more dangerous and need justification
+  # for inclusion in a policy
+  DANGEROUS_SYSCALLS = [
+          'clone',
+          'mount',
+          'setns',
+          'kill',
+          # All types of exec are dangerous
+          'exec',
+          'bpf',
+          'socket',
+          'ptrace',
+          # TODO(b/193169195): Add argument granularity for the below syscalls
+          'prctl',
+          'ioctl',
+          'mmap',
+          'mprotect',
+          'mmap2',
+  ]
+
+  errors = []
+  files = _filter_files(_get_affected_files(commit, relative=True),
+                        [r'\.policy$'])
+
+  for policyfile in files:
+    contains_dangerous_syscall = False
+    diff = _get_file_diff(policyfile, commit)
+
+    for line_ind, (line_num, line) in enumerate(diff):
+      for syscall in DANGEROUS_SYSCALLS:
+        if re.match('^' + syscall, line):
+          contains_dangerous_syscall = True
+
+          # Dangerous syscalls must be preceded with a comment. It is only
+          # preceded with a comment if the line above exists in the diff and
+          # starts with a #.
+          if (line_num < 1 or diff[line_ind - 1][0] != line_num - 1 or
+             diff[line_ind - 1][1][0] != '#'):
+            errors.append('%s, line %s, %s syscall requires a comment on the '
+                          'preceding line' %
+                          (policyfile, line_num, syscall))
+
+      if len(errors) == 5:  # Just show the first 5 errors.
+        break
+    if contains_dangerous_syscall:
+      print('seccomp: %s  contains dangerous syscalls, so requires '
+            'review from chromeos-security@' % (policyfile))
+    else:
+      print('seccomp: %s does not contain any dangerous syscalls, so '
+            'does not require review from chromeos-security@' %
+            (policyfile))
+
+  if errors:
+    msg = ('Dangerous syscalls must be preceded by a comment explaining why '
+           'they are necessary:')
+    return HookFailure(msg, errors)
+
+  return None
+
 
 class CargoClippyArgumentParserError(Exception):
   """An exception indicating an invalid check_cargo_clippy option."""
@@ -2229,6 +2290,7 @@ _COMMON_HOOKS = [
     _check_no_tabs,
     _check_portage_make_use_var,
     _check_rustfmt,
+    _check_seccomp_policy,
     _check_tabbed_indents,
 ]
 
@@ -2259,6 +2321,7 @@ _HOOK_FLAGS = {
     'cargo_clippy_check': _check_cargo_clippy,
     'exec_files_check': _check_exec_files,
     'kernel_splitconfig_check': _kernel_configcheck,
+    'seccomp_policy_check': _check_seccomp_policy,
 }
 
 

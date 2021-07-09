@@ -51,6 +51,24 @@
       "parentUuid": "93183a8c_74e4cb9b",
       "revId": "9a3971bd9778d836ebd12f893c2b0dc8a1858f52",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ea1630da_5e52e5dc",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1445173
+      },
+      "writtenOn": "2021-07-09T21:07:53Z",
+      "side": 1,
+      "message": "Sorry, not build scripts, but binaries that exist in the host build dir/in the chroot.",
+      "parentUuid": "224a09b7_e5bc30aa",
+      "revId": "9a3971bd9778d836ebd12f893c2b0dc8a1858f52",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

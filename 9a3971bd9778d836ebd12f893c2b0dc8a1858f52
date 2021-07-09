@@ -87,6 +87,24 @@
       "parentUuid": "ea1630da_5e52e5dc",
       "revId": "9a3971bd9778d836ebd12f893c2b0dc8a1858f52",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4af83707_c858fc78",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000985
+      },
+      "writtenOn": "2021-07-09T21:21:30Z",
+      "side": 1,
+      "message": "So we can call a script that exists in the chroot, even when repo upload\u0027ing from outside the chroot?",
+      "parentUuid": "fa13e0c6_dfb70062",
+      "revId": "9a3971bd9778d836ebd12f893c2b0dc8a1858f52",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

@@ -16,6 +16,23 @@
       "message": "CL is not quite done yet, still need to write unit tests and have some outstanding questions on best practices.",
       "revId": "9a3971bd9778d836ebd12f893c2b0dc8a1858f52",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "93183a8c_74e4cb9b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2021-07-09T20:33:50Z",
+      "side": 1,
+      "message": "ideally this would be a Python script in the minijail repo so anyone could run it, an then we\u0027d integrate it into `cros lint`, and that would automatically fire in many repos",
+      "revId": "9a3971bd9778d836ebd12f893c2b0dc8a1858f52",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

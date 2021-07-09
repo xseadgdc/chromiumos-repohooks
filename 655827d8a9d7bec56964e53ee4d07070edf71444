@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "cf2e2eb0_c4405d44",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 848,
+      "author": {
+        "id": 1445173
+      },
+      "writtenOn": "2021-07-09T15:59:39Z",
+      "side": 1,
+      "message": "Is there a way to print an info/warn message for when a hook doesn\u0027t fail but you need to inform the committer of something e.g. how to handle review in this case.",
+      "revId": "655827d8a9d7bec56964e53ee4d07070edf71444",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b7ea18b6_302be970",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 2324,
+      "author": {
+        "id": 1445173
+      },
+      "writtenOn": "2021-07-09T15:59:39Z",
+      "side": 1,
+      "message": "Is there a way to make this check default on?",
+      "revId": "655827d8a9d7bec56964e53ee4d07070edf71444",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}

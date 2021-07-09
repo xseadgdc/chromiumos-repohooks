@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d53243f1_9e2e092e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1445173
+      },
+      "writtenOn": "2021-07-09T15:59:39Z",
+      "side": 1,
+      "message": "CL is not quite done yet, still need to write unit tests and have some outstanding questions on best practices.",
+      "revId": "9a3971bd9778d836ebd12f893c2b0dc8a1858f52",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}

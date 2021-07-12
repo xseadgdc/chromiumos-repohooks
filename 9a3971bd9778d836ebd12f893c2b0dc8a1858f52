@@ -123,6 +123,24 @@
       "parentUuid": "4af83707_c858fc78",
       "revId": "9a3971bd9778d836ebd12f893c2b0dc8a1858f52",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9c936b75_060efb09",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000985
+      },
+      "writtenOn": "2021-07-12T13:16:44Z",
+      "side": 1,
+      "message": "Sounds good. Do we have some canonical path lookup code somewhere?",
+      "parentUuid": "27c41427_c5f98985",
+      "revId": "9a3971bd9778d836ebd12f893c2b0dc8a1858f52",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

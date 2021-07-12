@@ -159,6 +159,24 @@
       "parentUuid": "9c936b75_060efb09",
       "revId": "9a3971bd9778d836ebd12f893c2b0dc8a1858f52",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ee27cdc2_b662a3a1",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000985
+      },
+      "writtenOn": "2021-07-12T15:35:37Z",
+      "side": 1,
+      "message": "I guess that\u0027s a reasonable way to frame the question, yes. How does cros lint, when run from outside the chroot, find the minijail repo matching the source checkout?",
+      "parentUuid": "2327b29c_ce9d8d8c",
+      "revId": "9a3971bd9778d836ebd12f893c2b0dc8a1858f52",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

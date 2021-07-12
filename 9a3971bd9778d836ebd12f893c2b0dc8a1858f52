@@ -177,6 +177,24 @@
       "parentUuid": "2327b29c_ce9d8d8c",
       "revId": "9a3971bd9778d836ebd12f893c2b0dc8a1858f52",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2f7202ca_661f8f1a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2021-07-12T15:45:34Z",
+      "side": 1,
+      "message": "in cros lint we\u0027ll add a pattern match for \".policy\" files (which is a little ugly, but this is why i\u0027ve been pushing for a magic header in them so we can match more reliably).  then cros lint will use constants.SOURCE_ROOT (which is dynamic depending on current execution environment) to find the base of the CrOS checkout.  then we hardcode the minijail path src/aosp/external/minijail/\u003cname of script\u003e.",
+      "parentUuid": "ee27cdc2_b662a3a1",
+      "revId": "9a3971bd9778d836ebd12f893c2b0dc8a1858f52",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

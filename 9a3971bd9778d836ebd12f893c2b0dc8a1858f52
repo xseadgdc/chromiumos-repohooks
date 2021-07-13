@@ -195,6 +195,24 @@
       "parentUuid": "ee27cdc2_b662a3a1",
       "revId": "9a3971bd9778d836ebd12f893c2b0dc8a1858f52",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8c063edb_0e886aa9",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000985
+      },
+      "writtenOn": "2021-07-13T20:14:36Z",
+      "side": 1,
+      "message": "\"then cros lint will use constants.SOURCE_ROOT\" that\u0027s what I wanted to know.",
+      "parentUuid": "2f7202ca_661f8f1a",
+      "revId": "9a3971bd9778d836ebd12f893c2b0dc8a1858f52",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

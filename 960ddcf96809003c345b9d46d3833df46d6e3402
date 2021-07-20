@@ -33,6 +33,24 @@
       "message": "should add a codeblock with exact examples.  reading this \u0026 trying to guess the exact syntax will be a bit tedious (even if the dev happens to guess right the first time).",
       "revId": "960ddcf96809003c345b9d46d3833df46d6e3402",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "89eecf00_32e25e04",
+        "filename": "README.md",
+        "patchSetId": 6
+      },
+      "lineNbr": 158,
+      "author": {
+        "id": 1000868
+      },
+      "writtenOn": "2021-07-20T23:20:47Z",
+      "side": 1,
+      "message": "Done.",
+      "parentUuid": "ff680810_64c6251d",
+      "revId": "960ddcf96809003c345b9d46d3833df46d6e3402",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

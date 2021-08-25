@@ -1,0 +1,90 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "57f596a9_f07e1e2f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1289508
+      },
+      "writtenOn": "2021-08-25T22:58:23Z",
+      "side": 1,
+      "message": "Sorry, I have to sign off, but I\u0027m not quite done, may or may not have more tomorrow.",
+      "revId": "ce4a3967385de2c69a453908c70ccc64ee93daab",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "905cd6f8_a6766b4e",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 518,
+      "author": {
+        "id": 1289508
+      },
+      "writtenOn": "2021-08-25T22:58:23Z",
+      "side": 1,
+      "message": "I don\u0027t think this can be \u003e2 with f.read()[-2:], right? I think you just want \u003d\u003d 2.",
+      "range": {
+        "startLine": 518,
+        "startChar": 8,
+        "endLine": 518,
+        "endChar": 28
+      },
+      "revId": "ce4a3967385de2c69a453908c70ccc64ee93daab",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3f112822_d8c27965",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 519,
+      "author": {
+        "id": 1289508
+      },
+      "writtenOn": "2021-08-25T22:58:23Z",
+      "side": 1,
+      "message": "I think instead you could just do:\n\n  if last_bytes \u003d\u003d [\u0027\\n\u0027, \u0027\\n\u0027]:",
+      "range": {
+        "startLine": 518,
+        "startChar": 0,
+        "endLine": 519,
+        "endChar": 61
+      },
+      "revId": "ce4a3967385de2c69a453908c70ccc64ee93daab",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5a38accb_48a027a6",
+        "filename": "pre-upload_unittest.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 253,
+      "author": {
+        "id": 1289508
+      },
+      "writtenOn": "2021-08-25T22:58:23Z",
+      "side": 1,
+      "message": "self.MOCK_FILE_CONTENT.keys() would be clearer.",
+      "range": {
+        "startLine": 253,
+        "startChar": 34,
+        "endLine": 253,
+        "endChar": 62
+      },
+      "revId": "ce4a3967385de2c69a453908c70ccc64ee93daab",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}

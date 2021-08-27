@@ -16,6 +16,24 @@
       "message": "Sorry for the trivial mistake.",
       "revId": "b7cc536731e1552ae2682be1e509d1ec8520253a",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "fc1c268c_cf687756",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1289508
+      },
+      "writtenOn": "2021-08-27T14:45:25Z",
+      "side": 1,
+      "message": "I should have caught that too",
+      "parentUuid": "a9a4e998_86900349",
+      "revId": "b7cc536731e1552ae2682be1e509d1ec8520253a",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

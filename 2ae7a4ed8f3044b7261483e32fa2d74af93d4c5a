@@ -70,6 +70,30 @@
       },
       "revId": "2ae7a4ed8f3044b7261483e32fa2d74af93d4c5a",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "62177c82_37e1187c",
+        "filename": "pre-upload_unittest.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 253,
+      "author": {
+        "id": 1516107
+      },
+      "writtenOn": "2021-09-03T09:49:15Z",
+      "side": 1,
+      "message": "I think *_mock.side_effect \u003d ... is still the same use case, but not sure. I don\u0027t even sure what side effect is used for. Changed to new\u003d.",
+      "parentUuid": "091981e7_e8e62f93",
+      "range": {
+        "startLine": 253,
+        "startChar": 4,
+        "endLine": 253,
+        "endChar": 73
+      },
+      "revId": "2ae7a4ed8f3044b7261483e32fa2d74af93d4c5a",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

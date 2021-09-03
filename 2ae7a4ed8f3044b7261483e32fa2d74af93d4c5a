@@ -22,6 +22,30 @@
       },
       "revId": "2ae7a4ed8f3044b7261483e32fa2d74af93d4c5a",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "66ce5712_a6adc02e",
+        "filename": "pre-upload_unittest.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 253,
+      "author": {
+        "id": 1516107
+      },
+      "writtenOn": "2021-09-03T09:18:30Z",
+      "side": 1,
+      "message": "Just updated at the same time :P\n\nI use side_effect\u003d, which seems more common in this unit test file, and it works fine.",
+      "parentUuid": "eeb241a2_e5a46b7a",
+      "range": {
+        "startLine": 253,
+        "startChar": 4,
+        "endLine": 253,
+        "endChar": 73
+      },
+      "revId": "2ae7a4ed8f3044b7261483e32fa2d74af93d4c5a",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

@@ -250,9 +250,10 @@ class CheckNoBlankLinesTest(PreUploadTestCase):
 
   def _run_check(self, files):
     self.PatchObject(pre_upload, '_get_affected_files', return_value=files)
-    with mock.patch('builtins.open', side_effect=self._open_side_effect):
-      failure = pre_upload._check_no_extra_blank_lines(
-          ProjectNamed('PROJECT'), 'COMMIT')
+    with mock.patch('os.path.isfile', return_value=True):
+      with mock.patch('builtins.open', side_effect=self._open_side_effect):
+        failure = pre_upload._check_no_extra_blank_lines(
+            ProjectNamed('PROJECT'), 'COMMIT')
     return failure
 
   def test_good_cases(self):

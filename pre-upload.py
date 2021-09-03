@@ -517,6 +517,8 @@ def _check_no_extra_blank_lines(_project, commit, options=()):
                         excluded + COMMON_EXCLUDED_PATHS)
   errors = []
   for afile in files:
+    if not os.path.isfile(afile):
+      continue
     with open(afile, 'r') as f:
       last_bytes = f.read()[-2:]
     if last_bytes == '\n\n':

@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "eeb241a2_e5a46b7a",
+        "filename": "pre-upload_unittest.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 253,
+      "author": {
+        "id": 1353551
+      },
+      "writtenOn": "2021-09-03T09:15:15Z",
+      "side": 1,
+      "message": "Use\n\n self.PatchObject(pre_upload, \u0027_get_file_content\u0027, new\u003dself._get_file_content)\n\nwhere\n\n @classmethod\n def _get_file_content(cls, path, commit):\n   return cls.MOCK_FILE_CONTENT[path]",
+      "range": {
+        "startLine": 253,
+        "startChar": 4,
+        "endLine": 253,
+        "endChar": 73
+      },
+      "revId": "2ae7a4ed8f3044b7261483e32fa2d74af93d4c5a",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}

@@ -941,10 +941,18 @@ def _check_change_has_test_field(project, commit):
   SEE_ALSO = 'Please review the documentation:\n%s' % (DOC_COMMIT_MSG_URL,)
 
   TEST_FIELD_RE = _get_test_field_re(project)
-  if not re.search(TEST_FIELD_RE, _get_commit_desc(commit)):
-    msg = ('Changelist description needs TEST field (after first line)\n%s' %
-           (SEE_ALSO,))
-    return HookFailure(msg)
+  # Android internal and external projects use "Test: " to track bugs in
+  # buganizer.
+  if project.remote in TAG_COLON_REMOTES:
+    if not re.search(TEST_FIELD_RE, _get_commit_desc(commit)):
+      msg = ('Changelist description needs Test: field (after first line)\n%s' %
+            (SEE_ALSO,))
+      return HookFailure(msg)
+  else:
+    if not re.search(TEST_FIELD_RE, _get_commit_desc(commit)):
+      msg = ('Changelist description needs TEST= field (after first line)\n%s' %
+            (SEE_ALSO,))
+      return HookFailure(msg)
   return None
 
 
@@ -1000,10 +1008,10 @@ def _check_change_has_bug_field(project, commit):
   if project.remote in TAG_COLON_REMOTES:
     BUG_RE = r'\nBug: ?([Nn]one|\d+)'
     if not re.search(BUG_RE, _get_commit_desc(commit)):
-      msg = ('Changelist description needs BUG field (after first line):\n'
+      msg = ('Changelist description needs Bug field (after first line):\n'
              'Examples:\n'
              'Bug: 9999 (for buganizer)\n'
-             'BUG=None\n%s' % (SEE_ALSO,))
+             'Bug: None\n%s' % (SEE_ALSO,))
       return HookFailure(msg)
   else:
     BUG_RE = r'\nBUG=([Nn]one|(chromium|b):\d+)'

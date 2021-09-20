@@ -42,6 +42,7 @@ elif __name__ == '__main__':
 # The sys.path monkey patching confuses the linter.
 # pylint: disable=wrong-import-position
 from chromite.lib import commandline
+from chromite.lib import constants
 from chromite.lib import cros_build_lib
 from chromite.lib import git
 from chromite.lib import osutils
@@ -1539,6 +1540,69 @@ def _check_ebuild_virtual_pv(project, commit):
   return None
 
 
+def _check_ebuild_localname_exists(_project, commit):
+  """Validate CROS_WORKON_LOCALNAME values."""
+  ebuilds_re = [r'9999\.ebuild$']
+  ebuilds = _filter_files(_get_affected_files(commit, relative=True),
+                          ebuilds_re)
+
+  # Matches the whole CROS_WORKON_LOCALNAME value, whether it's a single path
+  # or multiple, including all quotes, but excluding parenthesis when used.
+  # When the value is a single, unquoted path, it will be in the 'path' group,
+  # all other values will be in the 'paths' group.
+  # Examples:
+  # CROS_WORKON_LOCALNAME=foo/bar -> m.group('path') == 'foo/bar'
+  # CROS_WORKON_LOCALNAME="foo/bar" -> m.group('paths') == '"foo/bar"'
+  # CROS_WORKON_LOCALNAME=("foo/bar"\n  "cat/pkg") ->
+  #   m.group('paths') == '"foo/bar"\n  "cat/pkg"'
+  # TODO(P3): A more exact regex?
+  #  The two cases should be able to be combined.
+  #  The end parens and quotes should probably be conditionally matched on
+  #  finding the corresponding open.
+  #  Alternatively, if assignments always used quotes we could cut the second
+  #  case all together.
+  localname_re = re.compile(
+      r'^CROS_WORKON_LOCALNAME='
+      r'(\(?\s*(?P<paths>("[^"]*"\s*)+)\)?|(?P<path>.+$))',
+      re.MULTILINE)
+
+  bad_localnames = []
+  for ebuild in ebuilds:
+    m = localname_re.search(_get_file_content(ebuild, commit))
+    if not m or not m.group('paths') and not m.group('path'):
+      # This is a problem itself, but not what we're checking for here.
+      continue
+
+    # chromeos-base packages are relative to src/.
+    base_path = os.path.join(constants.SOURCE_ROOT, 'src')
+    if 'chromeos-base/' not in ebuild:
+      # Everything else is relative to src/thrid_party/.
+      base_path = os.path.join(base_path, 'third_party')
+
+    if m.group('paths'):
+      paths = [x.strip('"\'') for x in m.group('paths').split()]
+    else:
+      paths = [m.group('path')]
+
+    for path in paths:
+      full_path = os.path.join(base_path, path)
+      if not os.path.exists(full_path):
+        bad_localnames.append(
+            (ebuild, path, os.path.relpath(full_path, constants.SOURCE_ROOT)))
+
+  if bad_localnames:
+    return HookFailure(
+        'The following ebuilds have the given CROS_WORKON_LOCALNAME values '
+        'that do not exist at the expected location.\n'
+        'chromeos-base packages should be relative to src/, all other packages '
+        'relative to src/third_party.\n\n'
+        '%s' % '\n'.join(
+            f'\t{e}: "{p}" not found at "{f}"' for e, p, f in bad_localnames)
+    )
+
+  return None
+
+
 def _check_portage_make_use_var(_project, commit):
   """Verify that $USE is set correctly in make.conf and make.defaults."""
   files = _filter_files(_get_affected_files(commit, relative=True),
@@ -2243,6 +2307,7 @@ _COMMON_HOOKS = [
     _check_ebuild_eapi,
     _check_ebuild_keywords,
     _check_ebuild_licenses,
+    _check_ebuild_localname_exists,
     _check_ebuild_owners,
     _check_ebuild_r0,
     _check_ebuild_virtual_pv,

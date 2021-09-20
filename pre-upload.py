@@ -42,10 +42,12 @@ elif __name__ == '__main__':
 # The sys.path monkey patching confuses the linter.
 # pylint: disable=wrong-import-position
 from chromite.lib import commandline
+from chromite.lib import constants
 from chromite.lib import cros_build_lib
 from chromite.lib import git
 from chromite.lib import osutils
 from chromite.lib import patch
+from chromite.lib import portage_util
 from chromite.lib import terminal
 from chromite.licensing import licenses_lib
 
@@ -944,7 +946,7 @@ def _check_change_has_test_field(project, commit):
   if not re.search(TEST_FIELD_RE, _get_commit_desc(commit)):
     tag = 'Test:' if project.remote in TAG_COLON_REMOTES else 'TEST='
     msg = ('Changelist description needs %s field (after first line)\n%s' %
-          (tag, SEE_ALSO,))
+           (tag, SEE_ALSO,))
     return HookFailure(msg)
   return None
 
@@ -1414,7 +1416,7 @@ def _check_ebuild_owners(project, commit):
     package_files = [
         x for x in affected_files_objs
         if (x.src_file and x.src_file.startswith(f'{package_dir}/')) or
-           (x.dst_file and x.dst_file.startswith(f'{package_dir}/'))]
+        (x.dst_file and x.dst_file.startswith(f'{package_dir}/'))]
 
     # Only complain about new ebuilds, not existing ones.  For now.
     # We'll assume that "all adds" means it's a new package.
@@ -1546,6 +1548,56 @@ def _check_ebuild_virtual_pv(project, commit):
         'page for more details:\n%s\n' %
         ('\n\t'.join(['%s:\n\t\tPV is %s but should be %s' % x
                       for x in bad_ebuilds]), url))
+
+  return None
+
+
+def _check_ebuild_localname_exists(_project, commit):
+  """Validate CROS_WORKON_LOCALNAME values."""
+  ebuilds_re = [r'9999\.ebuild$']
+  ebuilds = _filter_files(_get_affected_files(commit, relative=True),
+                          ebuilds_re)
+
+  bad_localnames = []
+  for ebuild in ebuilds:
+    tempdir = osutils.TempDir()
+    ebuild_path = os.path.join(tempdir.tempdir, ebuild)
+    osutils.WriteFile(ebuild_path, _get_file_content(ebuild, commit),
+                      makedirs=True)
+
+    try:
+      ebuild_obj = portage_util.EBuild(ebuild_path)
+      workon_vars = portage_util.EBuild.GetCrosWorkonVars(ebuild_path,
+                                                          ebuild_obj.pkgname)
+    except portage_util.EbuildFormatIncorrectError:
+      # Skip ebuilds we can't read for now.
+      continue
+
+    if ebuild_obj.category != 'chromeos-base':
+      # Only checking chromeos-base until we remove the implicit third-party
+      # from non-chromeos-base packages.
+      continue
+    if not workon_vars.localname:
+      # This is a problem itself, but not what we're checking for here.
+      continue
+
+    # Localnames are relative to src/.
+    base_path = os.path.join(constants.SOURCE_ROOT, 'src')
+
+    for path in workon_vars.localname:
+      full_path = os.path.join(base_path, path)
+      if not os.path.exists(full_path):
+        bad_localnames.append(
+            (ebuild, path, os.path.relpath(full_path, constants.SOURCE_ROOT)))
+
+  if bad_localnames:
+    return HookFailure(
+        'The following ebuilds have the given CROS_WORKON_LOCALNAME values '
+        'that do not exist at the expected location.\n'
+        'chromeos-base packages should be relative to src/.\n\n'
+        '%s' % '\n'.join(
+            f'\t{e}: "{p}" not found at "{f}"' for e, p, f in bad_localnames)
+    )
 
   return None
 
@@ -2254,6 +2306,7 @@ _COMMON_HOOKS = [
     _check_ebuild_eapi,
     _check_ebuild_keywords,
     _check_ebuild_licenses,
+    _check_ebuild_localname_exists,
     _check_ebuild_owners,
     _check_ebuild_r0,
     _check_ebuild_virtual_pv,

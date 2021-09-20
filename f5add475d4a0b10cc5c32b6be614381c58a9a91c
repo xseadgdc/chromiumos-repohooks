@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "167ad43d_6cbefa24",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1289508
+      },
+      "writtenOn": "2021-09-20T23:35:46Z",
+      "side": 1,
+      "message": "Example Output:\n\n[FAILED] chromeos/overlays/overlay-grunt-private: _check_ebuild_localname_exists\n    The following ebuilds have the given CROS_WORKON_LOCALNAME values that do not exist at the expected location.\n    chromeos-base packages should be relative to src/, all other packages relative to src/third_party.\n    \n    \tchromeos-base/chromeos-firmware-grunt/chromeos-firmware-grunt-9999.ebuild: \"firmware\" not found at \"src/firmware\"\n    \tchromeos-base/chromeos-firmware-grunt/chromeos-firmware-grunt-9999.ebuild: \"platform2/firmware\" not found at \"src/platform2/firmware\"\n",
+      "revId": "f5add475d4a0b10cc5c32b6be614381c58a9a91c",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}

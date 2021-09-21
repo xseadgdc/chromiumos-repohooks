@@ -56,6 +56,54 @@
       },
       "revId": "be3af405ee028107469cfc5061d226772bf393c4",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6dea3150_7e95bbf9",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 955,
+      "author": {
+        "id": 1505078
+      },
+      "writtenOn": "2021-09-21T03:09:45Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "9e9783cb_371d1f39",
+      "range": {
+        "startLine": 946,
+        "startChar": 0,
+        "endLine": 955,
+        "endChar": 29
+      },
+      "revId": "be3af405ee028107469cfc5061d226772bf393c4",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "bada75d1_6959c95c",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 955,
+      "author": {
+        "id": 1505078
+      },
+      "writtenOn": "2021-09-21T03:09:45Z",
+      "side": 1,
+      "message": "Done. Thanks!",
+      "parentUuid": "9e9783cb_371d1f39",
+      "range": {
+        "startLine": 946,
+        "startChar": 0,
+        "endLine": 955,
+        "endChar": 29
+      },
+      "revId": "be3af405ee028107469cfc5061d226772bf393c4",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

@@ -16,6 +16,29 @@
       "message": "Thanks for fixing this.",
       "revId": "be3af405ee028107469cfc5061d226772bf393c4",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9e9783cb_371d1f39",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 955,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2021-09-21T01:02:39Z",
+      "side": 1,
+      "message": "the only diff between these code paths is the \"TEST\" substring right ?  this is duplicating a lot of text for 5 bytes ;).\n\nmake it into a parameter to the msg string instead so we can keep everything else merged.\n\n tag \u003d \u0027Test:\u0027 if ... else \u0027TEST\u003d\u0027\n msg \u003d (\u0027... %s ...\u0027 % (tag, SEE_ALSO))",
+      "range": {
+        "startLine": 946,
+        "startChar": 0,
+        "endLine": 955,
+        "endChar": 29
+      },
+      "revId": "be3af405ee028107469cfc5061d226772bf393c4",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

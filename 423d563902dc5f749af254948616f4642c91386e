@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f9684c91_9048d507",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 944,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2021-09-21T03:20:54Z",
+      "side": 1,
+      "message": "not sure this comment is necessary since there\u0027s nothing Android-specific in this code\n\nalso, comments are full sentences which means periods at the end of them",
+      "revId": "423d563902dc5f749af254948616f4642c91386e",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}

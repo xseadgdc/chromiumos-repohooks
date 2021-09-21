@@ -16,6 +16,40 @@
       "message": "Example Output:\n\n[FAILED] chromeos/overlays/overlay-grunt-private: _check_ebuild_localname_exists\n    The following ebuilds have the given CROS_WORKON_LOCALNAME values that do not exist at the expected location.\n    chromeos-base packages should be relative to src/, all other packages relative to src/third_party.\n    \n    \tchromeos-base/chromeos-firmware-grunt/chromeos-firmware-grunt-9999.ebuild: \"firmware\" not found at \"src/firmware\"\n    \tchromeos-base/chromeos-firmware-grunt/chromeos-firmware-grunt-9999.ebuild: \"platform2/firmware\" not found at \"src/platform2/firmware\"\n",
       "revId": "f5add475d4a0b10cc5c32b6be614381c58a9a91c",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a76b4fd6_40fea831",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2021-09-21T01:11:07Z",
+      "side": 1,
+      "message": "we want to simplify this by killing the implicit third_party/ check.\nhttp://b/187786177\n\nso i\u0027m a bit hesitant to entrench this further.",
+      "revId": "f5add475d4a0b10cc5c32b6be614381c58a9a91c",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d1be05ea_73812970",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 1564,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2021-09-21T01:11:07Z",
+      "side": 1,
+      "message": "chromite.lib.portage_util already has logic to parse the ebuild.  we should avoid adding a 2nd implementation that can diverge.",
+      "revId": "f5add475d4a0b10cc5c32b6be614381c58a9a91c",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

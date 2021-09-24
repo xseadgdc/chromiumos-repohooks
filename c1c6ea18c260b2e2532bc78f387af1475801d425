@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a1f280b2_fbaed685",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1163674
+      },
+      "writtenOn": "2021-09-24T19:17:36Z",
+      "side": 1,
+      "message": "Just a friendly drive-by helpful hint idea - I got a little tripped up by the existing error message (Changelist description needs BUG field), when I had a BUG field, just without the prefix, so thought I\u0027d put this out there in case it sounds useful! 😊",
+      "revId": "c1c6ea18c260b2e2532bc78f387af1475801d425",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}

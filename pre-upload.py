@@ -1007,6 +1007,14 @@ def _check_change_has_bug_field(project, commit):
              'Bug: None\n%s' % (SEE_ALSO,))
       return HookFailure(msg)
   else:
+    BUG_BARE_NUMBER_RE = r'\nBug: \d+'
+    if re.search(BUG_BARE_NUMBER_RE, _get_commit_desc(commit)):
+      msg = ('BUG field in changelist description missing chromium: or b: '
+             'tracker prefix.\n Examples:\n'
+             'BUG=chromium:9999 (for public tracker)\n'
+             'BUG=b:9999 (for buganizer)\n' % (SEE_ALSO,))
+      return HookFailure(msg)
+
     BUG_RE = r'\nBUG=([Nn]one|(chromium|b):\d+)'
     if not re.search(BUG_RE, _get_commit_desc(commit)):
       msg = ('Changelist description needs BUG field (after first line):\n'

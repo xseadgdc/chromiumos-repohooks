@@ -37,6 +37,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "dc1d57d1_768ad293",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1289508
+      },
+      "writtenOn": "2021-09-30T18:13:25Z",
+      "side": 1,
+      "message": "Switched it to only check chromeos-base packages until we kill the third_party thing.",
+      "parentUuid": "a76b4fd6_40fea831",
+      "revId": "f5add475d4a0b10cc5c32b6be614381c58a9a91c",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "d1be05ea_73812970",
         "filename": "pre-upload.py",
         "patchSetId": 1
@@ -48,6 +66,24 @@
       "writtenOn": "2021-09-21T01:11:07Z",
       "side": 1,
       "message": "chromite.lib.portage_util already has logic to parse the ebuild.  we should avoid adding a 2nd implementation that can diverge.",
+      "revId": "f5add475d4a0b10cc5c32b6be614381c58a9a91c",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "cb77ddbd_1ff531ba",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 1564,
+      "author": {
+        "id": 1289508
+      },
+      "writtenOn": "2021-09-30T18:13:25Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "d1be05ea_73812970",
       "revId": "f5add475d4a0b10cc5c32b6be614381c58a9a91c",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }

@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "df587f59_3f60e23d",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 1436,
+      "author": {
+        "id": 1474888
+      },
+      "writtenOn": "2021-12-07T05:05:43Z",
+      "side": 1,
+      "message": "nit: for readability and similarity to previous block declare this as\n```\noverlay_path \u003d os.path.dirname(category)\n```",
+      "range": {
+        "startLine": 1435,
+        "startChar": 48,
+        "endLine": 1436,
+        "endChar": 23
+      },
+      "revId": "3d00e5d8a7c9a3599a0145390115b679d5da3feb",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}

@@ -16,6 +16,29 @@
       "message": "Tested that it doesn\u0027t flag me, at least.",
       "revId": "3d06273cebecb6abf6182273c144d427313c7595",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "63cfe10d_144eddfd",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 2576,
+      "author": {
+        "id": 1000868
+      },
+      "writtenOn": "2021-12-07T00:42:51Z",
+      "side": 1,
+      "message": "I think this would map to just the individual CLA, should we add a link to https://cla.developers.google.com/ for organizations? Maybe...\n\n\"Visit https://{helper.host}/settings/#Agreements to sign as an individual or https://cla.developers.google.com/ for a corporate agreement.\"",
+      "range": {
+        "startLine": 2576,
+        "startChar": 10,
+        "endLine": 2576,
+        "endChar": 67
+      },
+      "revId": "3d06273cebecb6abf6182273c144d427313c7595",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

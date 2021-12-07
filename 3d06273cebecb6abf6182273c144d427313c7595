@@ -39,6 +39,30 @@
       },
       "revId": "3d06273cebecb6abf6182273c144d427313c7595",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4495b758_e7075acb",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 2576,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2021-12-07T03:24:55Z",
+      "side": 1,
+      "message": "the Agreements page on our Gerrit hosts redirects to that site.  it\u0027s not obvious if you\u0027ve already signed it because the links are disabled in that case.  if you log in with an account that hasn\u0027t signed anything, you\u0027ll see the flow.",
+      "parentUuid": "63cfe10d_144eddfd",
+      "range": {
+        "startLine": 2576,
+        "startChar": 10,
+        "endLine": 2576,
+        "endChar": 67
+      },
+      "revId": "3d06273cebecb6abf6182273c144d427313c7595",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

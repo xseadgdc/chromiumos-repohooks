@@ -63,6 +63,30 @@
       },
       "revId": "3d06273cebecb6abf6182273c144d427313c7595",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4050c458_f6a069e7",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 2576,
+      "author": {
+        "id": 1000868
+      },
+      "writtenOn": "2021-12-07T04:04:32Z",
+      "side": 1,
+      "message": "Good point, agreed this should do nicely.",
+      "parentUuid": "4495b758_e7075acb",
+      "range": {
+        "startLine": 2576,
+        "startChar": 10,
+        "endLine": 2576,
+        "endChar": 67
+      },
+      "revId": "3d06273cebecb6abf6182273c144d427313c7595",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

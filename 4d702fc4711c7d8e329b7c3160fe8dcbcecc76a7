@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2b092c88_de0bc83a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1132414
+      },
+      "writtenOn": "2021-12-08T22:21:50Z",
+      "side": 1,
+      "message": "I\u0027m not sure if this should be looking only at files/, or the entire directory? But anyway, that\u0027s not what [1] settled on, I think, so I\u0027ll stick with the whole directory.\n\n[1] https://chromium-review.googlesource.com/c/chromiumos/repohooks/+/671128/",
+      "revId": "4d702fc4711c7d8e329b7c3160fe8dcbcecc76a7",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}

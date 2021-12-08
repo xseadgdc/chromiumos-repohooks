@@ -944,7 +944,7 @@ def _check_change_has_test_field(project, commit):
   if not re.search(TEST_FIELD_RE, _get_commit_desc(commit)):
     tag = 'Test:' if project.remote in TAG_COLON_REMOTES else 'TEST='
     msg = ('Changelist description needs %s field (after first line)\n%s' %
-          (tag, SEE_ALSO,))
+           (tag, SEE_ALSO,))
     return HookFailure(msg)
   return None
 
@@ -1401,7 +1401,7 @@ def _check_ebuild_owners(project, commit):
     package_files = [
         x for x in affected_files_objs
         if (x.src_file and x.src_file.startswith(f'{package_dir}/')) or
-           (x.dst_file and x.dst_file.startswith(f'{package_dir}/'))]
+        (x.dst_file and x.dst_file.startswith(f'{package_dir}/'))]
 
     # Only complain about new ebuilds, not existing ones.  For now.
     # We'll assume that "all adds" means it's a new package.

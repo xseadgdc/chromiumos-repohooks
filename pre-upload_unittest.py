@@ -236,12 +236,12 @@ class CheckNoBlankLinesTest(PreUploadTestCase):
   """Tests for _check_no_extra_blank_lines."""
 
   MOCK_FILE_CONTENT = {
-    'x0.cc': '',            # Good
-    'x1.cc': 'y',           # Good
-    'x2.cc': 'z\n',         # Good
-    'x3.cc': '\n\n',        # Bad
-    'x4.cc': 'y\n\n',       # Bad
-    'x5.cc': 'z\nz\n\n\n',  # Bad
+      'x0.cc': '',            # Good
+      'x1.cc': 'y',           # Good
+      'x2.cc': 'z\n',         # Good
+      'x3.cc': '\n\n',        # Bad
+      'x4.cc': 'y\n\n',       # Bad
+      'x5.cc': 'z\nz\n\n\n',  # Bad
   }
 
   @classmethod
@@ -1613,8 +1613,8 @@ class CheckCommitMessageBug(CommitMessageTestCase):
     """Reject any TEST line before any BUG line."""
     middle_field = 'A random between line\n'
     for project, bug_field, test_field in (
-            (self.AOSP_PROJECT, 'Bug:none\n', 'Test: i did not do it\n'),
-            (self.CROS_PROJECT, 'BUG=None\n', 'TEST=i did not do it\n')):
+        (self.AOSP_PROJECT, 'Bug:none\n', 'Test: i did not do it\n'),
+        (self.CROS_PROJECT, 'BUG=None\n', 'TEST=i did not do it\n')):
       self.assertMessageRejected(
           '\n' + test_field + middle_field + bug_field, project)
       self.assertMessageRejected(
@@ -2096,11 +2096,10 @@ class CheckForUprev(PreUploadTestCase, cros_test_lib.TempDirTestCase):
   def testModifiedFilesIn9999SubDirsWithout9999Change(self):
     """Accept changes in multiple files/ with parent 9999 ebuilds"""
     for ebuild_9999_file in [
-            os.path.join(self.tempdir, 'c/p/p-9999.ebuild'),
-            os.path.join(self.tempdir, 'c/p2/p2-9999.ebuild'),
-            ]:
-        os.makedirs(os.path.dirname(ebuild_9999_file))
-        osutils.WriteFile(ebuild_9999_file, 'fake')
+        os.path.join(self.tempdir, 'c/p/p-9999.ebuild'),
+        os.path.join(self.tempdir, 'c/p2/p2-9999.ebuild')]:
+      os.makedirs(os.path.dirname(ebuild_9999_file))
+      osutils.WriteFile(ebuild_9999_file, 'fake')
     self.assertAccepted([
         DiffEntry(src_file='c/p/files/f', status='M'),
         DiffEntry(src_file='c/p2/files/g', status='M')])

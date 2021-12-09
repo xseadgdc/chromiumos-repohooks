@@ -36,6 +36,24 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "74e4fa6a_2b0fc6b3",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1132414
+      },
+      "writtenOn": "2021-12-09T18:48:03Z",
+      "side": 1,
+      "message": "Ah, right. So we should still skip anything in the main dir (like Manifest files) for this check, b/c if they mean anything, they have to have corresponding changes in the ebuild or files/ or something.\n\nIOW, I take it this CL is good as is.",
+      "parentUuid": "329a0fc3_6e6994b9",
+      "revId": "4d702fc4711c7d8e329b7c3160fe8dcbcecc76a7",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "26d25ab0_f4eadae7",
@@ -49,6 +67,24 @@
       "writtenOn": "2021-12-09T09:02:56Z",
       "side": 1,
       "message": "use a tuple instead of a list",
+      "revId": "4d702fc4711c7d8e329b7c3160fe8dcbcecc76a7",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "11b4e9ab_4eb013a0",
+        "filename": "pre-upload_unittest.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 2098,
+      "author": {
+        "id": 1132414
+      },
+      "writtenOn": "2021-12-09T18:48:03Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "26d25ab0_f4eadae7",
       "revId": "4d702fc4711c7d8e329b7c3160fe8dcbcecc76a7",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
@@ -70,6 +106,24 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "17f18cbc_b0325506",
+        "filename": "pre-upload_unittest.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 2101,
+      "author": {
+        "id": 1132414
+      },
+      "writtenOn": "2021-12-09T18:48:03Z",
+      "side": 1,
+      "message": "Sure. I barely even need the for loop now, but Done.",
+      "parentUuid": "d0bc7695_00a6dd30",
+      "revId": "4d702fc4711c7d8e329b7c3160fe8dcbcecc76a7",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "b48e167b_9268dce2",
@@ -83,6 +137,24 @@
       "writtenOn": "2021-12-09T09:02:56Z",
       "side": 1,
       "message": "pass makedirs\u003dTrue to osutils.WriteFile instead",
+      "revId": "4d702fc4711c7d8e329b7c3160fe8dcbcecc76a7",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "af24afba_47b5cc65",
+        "filename": "pre-upload_unittest.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 2102,
+      "author": {
+        "id": 1132414
+      },
+      "writtenOn": "2021-12-09T18:48:03Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "b48e167b_9268dce2",
       "revId": "4d702fc4711c7d8e329b7c3160fe8dcbcecc76a7",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }

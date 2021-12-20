@@ -889,7 +889,6 @@ class CheckEbuildKeywords(PreUploadTestCase):
     """Reject KEYWORDS missing any globs."""
     self._CheckContent('# HEADER\nKEYWORDS="~arm x86"\nblah\n', True)
 
-
 class CheckEbuildLicense(PreUploadTestCase):
   """Tests for _check_ebuild_licenses."""
 

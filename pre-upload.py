@@ -1100,6 +1100,42 @@ def _check_change_no_include_oem(project, commit):
 
   return None
 
+def match_board_phases(line):
+  """Helper function to identify lines that contain board phases."""
+
+  BOARD_PHASES = [r'proto\d+', 'evt', 'dvt', 'pvt']
+
+  # Construct regex
+  name_re = r'\b(%s)\b' % '|'.join([phase for phase in BOARD_PHASES])
+  matches = [x[0] for x in re.findall(name_re, line, re.IGNORECASE)]
+
+  if matches:
+    return ''.join(matches)
+  else:
+    return False
+
+def _check_change_no_include_board_phase(project, commit):
+  """Check that the change does not reference board phases."""
+  ALLOWLIST = {
+      'chromiumos/platform/ec',
+      # Used by unit tests.
+      'project',
+  }
+  if project.name not in ALLOWLIST:
+    return None
+
+  commit_message = ' '.join(x for x in _get_commit_desc(commit).splitlines())
+  commit_message = re.sub(r'[\s_-]+', ' ', commit_message)
+
+  matches = match_board_phases(commit_message)
+  if matches:
+    # If there's a match, throw an error.
+    error_msg = ('Changelist description contains the name of an'
+                 ' %s: "%s".' % ('Board Phase', ''.join(matches)))
+    return HookFailure(error_msg)
+
+  return None
+
 
 def _check_for_uprev(project, commit, project_top=None):
   """Check that we're not missing a revbump of an ebuild in the given commit.
@@ -2313,6 +2349,7 @@ _PATCH_DESCRIPTION_HOOKS = [
     _check_commit_message_style,
     _check_change_is_contribution,
     _check_change_no_include_oem,
+    _check_change_no_include_board_phase,
 ]
 
 # A list of hooks that are not project-specific

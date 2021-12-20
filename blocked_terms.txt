@@ -63,3 +63,9 @@ white.?label
 white.?list
 # WTF
 \bwtf
+# Board Phases
+\bproto(\d+)?\b
+\bevt\b
+\bdvt\b
+\bpvt\b
+\bmp\b

@@ -1810,6 +1810,18 @@ class CheckCommitMessageNoOEM(CommitMessageTestCase):
     self.assertMessageAccepted('oheahpohea')
     self.assertMessageAccepted('Play an Asus7 guitar chord.\n\n')
 
+  def testContainsProductPhase(self):
+    """Check that the check handles word boundaries properly."""
+    self.assertMessageAccepted('foo')
+    self.assertMessageRejected('proto')
+    self.assertMessageRejected('proto1')
+    self.assertMessageRejected('proto32')
+    self.assertMessageRejected('Testing board proto321')
+    self.assertMessageRejected('evt')
+    self.assertMessageRejected('DVT')
+    self.assertMessageRejected('pVt')
+    self.assertMessageRejected('mp')
+
   def testTag(self):
     """Check that the check ignores tags."""
     self.assertMessageAccepted(

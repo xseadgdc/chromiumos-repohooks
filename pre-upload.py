@@ -1096,6 +1096,17 @@ def _check_change_no_include_oem(project, commit):
                    ' %s: "%s".' % (name_type, '","'.join(matches)))
       return HookFailure(error_msg)
 
+  PRODUCT_PHASE = [r'proto(\d+)?', 'evt', 'dvt', 'pvt', 'mp']
+  # Construct regex but don't escape the string like above for OEM/ODMS
+  # breaks proto regex
+  name_re = r'\b(%s)\b' % '|'.join(PRODUCT_PHASE)
+  matches = [x[0] for x in re.findall(name_re, commit_message, re.IGNORECASE)]
+  if matches:
+    # If there's a match, throw an error.
+    error_msg = ('Changelist description contains the name of an'
+                 ' %s: "%s".' % ('Product Phase', '","'.join(matches)))
+    return HookFailure(error_msg)
+
   return None
 
 

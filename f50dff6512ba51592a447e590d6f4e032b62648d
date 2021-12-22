@@ -1,0 +1,55 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "27324249_763ba0df",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2021-12-22T02:56:57Z",
+      "side": 1,
+      "message": "please audit the tree to see where these terms are actually used and how much pain this will cause.  especially considering this is going to block the terms in private repos where use of these terms is not a problem as the code would never be public.",
+      "revId": "f50dff6512ba51592a447e590d6f4e032b62648d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "53a8b666_476c9f91",
+        "filename": "blocked_terms.txt",
+        "patchSetId": 3
+      },
+      "lineNbr": 67,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2021-12-22T02:56:57Z",
+      "side": 1,
+      "message": "you want to ban \"proto\" ?  that\u0027s way too generic.",
+      "revId": "f50dff6512ba51592a447e590d6f4e032b62648d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "bfca4e36_1a519e17",
+        "filename": "blocked_terms.txt",
+        "patchSetId": 3
+      },
+      "lineNbr": 71,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2021-12-22T02:56:57Z",
+      "side": 1,
+      "message": "we use \"mp\" constantly in signing/release circles.  this seems inappropriate to ban.",
+      "revId": "f50dff6512ba51592a447e590d6f4e032b62648d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}

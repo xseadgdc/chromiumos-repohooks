@@ -1840,12 +1840,12 @@ class CheckCommitMessageNoBoardPhase(CommitMessageTestCase):
 
   def testContainsBoardPhase(self):
     """Catch commit messages referencing Board phase."""
-    self.assertMessageRejected('proto')
+    self.assertMessageAccepted('proto')
     self.assertMessageRejected('proTo33')
     self.assertMessageRejected('evt')
     self.assertMessageRejected('DVT\n')
     self.assertMessageRejected('PvT')
-    self.assertMessageRejected('mp')
+    self.assertMessageAccepted('mp')
 
 
 class CheckCommitMessageStyle(CommitMessageTestCase):

@@ -641,6 +641,7 @@ def _check_no_tabs(_project, commit, options=()):
                               'Found a tab character in:')
 
 
+
 def _read_terms_file(terms_file):
   """Read list of words from file, skipping comments and blank lines."""
   file_terms = set()
@@ -1100,11 +1101,17 @@ def _check_change_no_include_oem(project, commit):
 
 def match_board_phases(line):
   """Helper function to identify lines that contain board phases."""
-  BOARD_PHASES = [r'proto(\d+)?', 'evt', 'dvt', 'pvt', 'mp']
+
+  BOARD_PHASES = [r'proto\d+', 'evt', 'dvt', 'pvt']
+
   # Construct regex
   name_re = r'\b(%s)\b' % '|'.join([phase for phase in BOARD_PHASES])
   matches = [x[0] for x in re.findall(name_re, line, re.IGNORECASE)]
-  return matches
+
+  if matches:
+    return ''.join(matches)
+  else:
+    return False
 
 def _check_change_no_include_board_phase(project, commit):
   """Check that the change does not reference board phases."""
@@ -1123,7 +1130,7 @@ def _check_change_no_include_board_phase(project, commit):
   if matches:
     # If there's a match, throw an error.
     error_msg = ('Changelist description contains the name of an'
-                  ' %s: "%s".' % ('Board Phase', '","'.join(matches)))
+                 ' %s: "%s".' % ('Board Phase', ''.join(matches)))
     return HookFailure(error_msg)
 
   return None

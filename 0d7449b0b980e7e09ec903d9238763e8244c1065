@@ -18,6 +18,24 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "1bfa59a0_49b71230",
+        "filename": "pre-upload.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 1563,
+      "author": {
+        "id": 1289508
+      },
+      "writtenOn": "2021-12-23T20:10:04Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "0f5520f5_a446510e",
+      "revId": "0d7449b0b980e7e09ec903d9238763e8244c1065",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "aa5a6557_a79e9f4c",
@@ -31,6 +49,24 @@
       "writtenOn": "2021-10-02T09:17:40Z",
       "side": 1,
       "message": "I\u0027m pretty sure the default checkout does not include all projects that builders do. see the use of \"nodefault\" in the manifest.\n\nalso, what about minilayout users? they won\u0027t have most projects in their checkout by design. they should be able to upload CLs just fine.\n\nI suspect you can\u0027t test the local filesystem ... instead you\u0027ll need to compare to the current manifest.",
+      "revId": "0d7449b0b980e7e09ec903d9238763e8244c1065",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "38771abf_80a5d6f1",
+        "filename": "pre-upload.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 1589,
+      "author": {
+        "id": 1289508
+      },
+      "writtenOn": "2021-12-23T20:10:04Z",
+      "side": 1,
+      "message": "Yeah, you\u0027re right. I have something for it now, but haven\u0027t tested it, doing that later.",
+      "parentUuid": "aa5a6557_a79e9f4c",
       "revId": "0d7449b0b980e7e09ec903d9238763e8244c1065",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }

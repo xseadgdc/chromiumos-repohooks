@@ -56,6 +56,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "cadadfce_620df569",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1308749
+      },
+      "writtenOn": "2021-12-23T17:30:30Z",
+      "side": 1,
+      "message": "Adding the board phases to the blocked terms doesn\u0027t seem like the correct approach.  How about adding it to the pre-upload check, similar to the checks for ODM/OEM names?\n\nhttp://cs/chromeos_public/src/repohooks/pre-upload.py?l\u003d1046\u0026rcl\u003d7eaecacb78ba7dfc506591d7a9f33a9caa0bcda1\n\nAccidentally leaking the board phase is probably most common in the firmware code.  The board phase check could be added to the _HOOK_FLAGS[] so that it can be enabled in certain repos.\n\nMike - WDYT?",
+      "parentUuid": "45f19b71_11a5a358",
+      "revId": "f50dff6512ba51592a447e590d6f4e032b62648d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "53a8b666_476c9f91",
         "filename": "blocked_terms.txt",
         "patchSetId": 3

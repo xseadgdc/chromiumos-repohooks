@@ -16,6 +16,24 @@
       "message": "period at the end",
       "revId": "8007e2c9b6a9e461d4bc8c6dadcd6e31910432a6",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "5042b995_860a1c65",
+        "filename": "pre-upload.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 1592,
+      "author": {
+        "id": 1289508
+      },
+      "writtenOn": "2021-12-23T20:36:09Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "8f106fc5_2cf5685a",
+      "revId": "8007e2c9b6a9e461d4bc8c6dadcd6e31910432a6",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

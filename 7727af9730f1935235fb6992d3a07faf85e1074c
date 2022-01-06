@@ -35,6 +35,24 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "428fe492_f34f26bb",
+        "filename": "blocked_terms.txt",
+        "patchSetId": 5
+      },
+      "lineNbr": 65,
+      "author": {
+        "id": 1530058
+      },
+      "writtenOn": "2022-01-06T19:52:12Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "9619e7bb_9507d424",
+      "revId": "7727af9730f1935235fb6992d3a07faf85e1074c",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "fefa28c1_2a37ed39",

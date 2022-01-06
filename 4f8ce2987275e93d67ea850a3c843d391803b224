@@ -71,6 +71,24 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "add0b404_27567a32",
+        "filename": "pre-upload.py",
+        "patchSetId": 7
+      },
+      "lineNbr": 1119,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2022-01-06T19:47:22Z",
+      "side": 1,
+      "message": "if we end up wanting to disable this, we can change to per project settings. the check above should have been doing that already.",
+      "parentUuid": "00da69b2_018995be",
+      "revId": "4f8ce2987275e93d67ea850a3c843d391803b224",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "0ac05648_15d8a3bd",

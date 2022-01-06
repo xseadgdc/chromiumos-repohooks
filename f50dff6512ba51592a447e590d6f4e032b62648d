@@ -125,6 +125,24 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "5a8076bf_7d8e6b4c",
+        "filename": "blocked_terms.txt",
+        "patchSetId": 3
+      },
+      "lineNbr": 67,
+      "author": {
+        "id": 1530058
+      },
+      "writtenOn": "2022-01-06T19:52:28Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "53a8b666_476c9f91",
+      "revId": "f50dff6512ba51592a447e590d6f4e032b62648d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "bfca4e36_1a519e17",
@@ -138,6 +156,24 @@
       "writtenOn": "2021-12-22T02:56:57Z",
       "side": 1,
       "message": "we use \"mp\" constantly in signing/release circles.  this seems inappropriate to ban.",
+      "revId": "f50dff6512ba51592a447e590d6f4e032b62648d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f3c11461_6e2f22dd",
+        "filename": "blocked_terms.txt",
+        "patchSetId": 3
+      },
+      "lineNbr": 71,
+      "author": {
+        "id": 1530058
+      },
+      "writtenOn": "2022-01-06T19:52:28Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "bfca4e36_1a519e17",
       "revId": "f50dff6512ba51592a447e590d6f4e032b62648d",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }

@@ -16,6 +16,24 @@
       "message": "2 blank lines",
       "revId": "1d4e9d02176c517d7780449842adcc899a081971",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2ac004e3_a2d48291",
+        "filename": "pre-upload.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 1102,
+      "author": {
+        "id": 1530058
+      },
+      "writtenOn": "2022-01-06T17:48:12Z",
+      "side": 0,
+      "message": "Done",
+      "parentUuid": "35abc83d_387fc97a",
+      "revId": "1d4e9d02176c517d7780449842adcc899a081971",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

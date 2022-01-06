@@ -1,0 +1,72 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0ecefb2a_70479ec7",
+        "filename": "pre-upload.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 1108,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2022-01-06T17:20:43Z",
+      "side": 1,
+      "message": "periods at the end of comments",
+      "revId": "345e1c57316ebaffcca64ac918b488c0148cf51f",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9ae9157f_b4677fcb",
+        "filename": "pre-upload.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 1109,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2022-01-06T17:20:43Z",
+      "side": 1,
+      "message": "don\u0027t need the [] here",
+      "revId": "345e1c57316ebaffcca64ac918b488c0148cf51f",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b0c25c53_237f1b60",
+        "filename": "pre-upload.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 1113,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2022-01-06T17:20:43Z",
+      "side": 1,
+      "message": "just return this all the time.  an empty string is falsey so the caller doesn\u0027t have to change behavior.",
+      "revId": "345e1c57316ebaffcca64ac918b488c0148cf51f",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8e485db3_707bae5b",
+        "filename": "pre-upload.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 1120,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2022-01-06T17:20:43Z",
+      "side": 1,
+      "message": "i thought you had explicitly said that you were seeing leaks in the ec repo ?",
+      "revId": "345e1c57316ebaffcca64ac918b488c0148cf51f",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}

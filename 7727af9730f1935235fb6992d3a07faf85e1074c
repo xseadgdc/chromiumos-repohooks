@@ -1,0 +1,55 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "64c3f386_cd76b528",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1308749
+      },
+      "writtenOn": "2022-01-06T00:54:21Z",
+      "side": 1,
+      "message": "Reminder, you should set Verified+1 when the change is ready for review.",
+      "revId": "7727af9730f1935235fb6992d3a07faf85e1074c",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9619e7bb_9507d424",
+        "filename": "blocked_terms.txt",
+        "patchSetId": 5
+      },
+      "lineNbr": 65,
+      "author": {
+        "id": 1308749
+      },
+      "writtenOn": "2022-01-06T00:54:21Z",
+      "side": 1,
+      "message": "Add newline back.",
+      "revId": "7727af9730f1935235fb6992d3a07faf85e1074c",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "fefa28c1_2a37ed39",
+        "filename": "pre-upload.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 646,
+      "author": {
+        "id": 1308749
+      },
+      "writtenOn": "2022-01-06T00:54:21Z",
+      "side": 1,
+      "message": "Delete extra line.",
+      "revId": "7727af9730f1935235fb6992d3a07faf85e1074c",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}

@@ -69,6 +69,23 @@
       "parentUuid": "d05528bf_6e0f0fa0",
       "revId": "1d4e9d02176c517d7780449842adcc899a081971",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f05ad4f4_7400b9a9",
+        "filename": "pre-upload_unittest.py",
+        "patchSetId": 8
+      },
+      "lineNbr": 1973,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2022-01-07T04:41:51Z",
+      "side": 0,
+      "message": "2 blank lines",
+      "revId": "1d4e9d02176c517d7780449842adcc899a081971",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

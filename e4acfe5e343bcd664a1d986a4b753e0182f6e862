@@ -16,6 +16,24 @@
       "message": "i\u0027m not a fan of upload checks modifying local state like this.  preupload/lint checks should only touch cache files which this is not.",
       "revId": "e4acfe5e343bcd664a1d986a4b753e0182f6e862",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f9cf1a20_08e5f636",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 918,
+      "author": {
+        "id": 1265562
+      },
+      "writtenOn": "2022-01-18T22:10:17Z",
+      "side": 1,
+      "message": "If that is a case, the original check itself is unsound. Unfortunately, it is too slow to not use caching. We could possibly force the build path to something other than ./target. The downside is it wouldn\u0027t benefit from any runs the user has already made. We could work around this by pre-populating the cache path from the local ./target if it exists and the cached path doesn\u0027t exist or is not fresh.\n\nRealistically if the user is hitting E0460, they are not running cargo in the directory anyway because it would be blocking their workflow, so running clean shouldn\u0027t clobber anything they care about.",
+      "parentUuid": "182701ad_eb2bffba",
+      "revId": "e4acfe5e343bcd664a1d986a4b753e0182f6e862",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

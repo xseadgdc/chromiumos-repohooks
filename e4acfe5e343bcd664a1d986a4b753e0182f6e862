@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "182701ad_eb2bffba",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 918,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2022-01-18T21:54:48Z",
+      "side": 1,
+      "message": "i\u0027m not a fan of upload checks modifying local state like this.  preupload/lint checks should only touch cache files which this is not.",
+      "revId": "e4acfe5e343bcd664a1d986a4b753e0182f6e862",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}

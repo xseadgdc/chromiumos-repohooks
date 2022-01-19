@@ -70,6 +70,24 @@
       "parentUuid": "db94c056_bbefe790",
       "revId": "e4acfe5e343bcd664a1d986a4b753e0182f6e862",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8b795264_7b862abc",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 918,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2022-01-19T17:30:25Z",
+      "side": 1,
+      "message": "i guess my concern is about timing \u0026 location.\n\ntiming-wise, is this \"slow\" ?  if it is \"slow\", is it a \"always is slow\", or \"it\u0027s slow with cold/warm-caches, and then fast once it\u0027s hot\" ?  and even then, is this something rust developers are used to and/or expect ?\n\nlocation-wise, where are these artifacts being written to ?  are they going to the same place as non-clippy builds ?  or are these clippy-specific build locations ?  is it directly in the workspace (i.e. alongside Cargo.toml files) ?  is there a desire for these to always be there and thus conflict with real builds, or should we carve out a dedicated space to hold these ?",
+      "parentUuid": "f93ad51d_0d6e581c",
+      "revId": "e4acfe5e343bcd664a1d986a4b753e0182f6e862",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

@@ -88,6 +88,24 @@
       "parentUuid": "f93ad51d_0d6e581c",
       "revId": "e4acfe5e343bcd664a1d986a4b753e0182f6e862",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ac6811a3_9fbf7623",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 918,
+      "author": {
+        "id": 1265562
+      },
+      "writtenOn": "2022-01-19T20:51:31Z",
+      "side": 1,
+      "message": "\u003e timing-wise, is this \"slow\" ?  if it is \"slow\", is it a \"always is slow\", or \"it\u0027s slow with cold/warm-caches, and then fast once it\u0027s hot\" ?  and even then, is this something rust developers are used to and/or expect ?\n\nIt is slow with cold/warm-caches and after it is hot is is really fast. Rust developers expect the first build to be slow and fast for incremental changes or building again (without clean).\n\n\u003e location-wise, where are these artifacts being written to ?  are they going to the same place as non-clippy builds ?  or are these clippy-specific build locations ?  is it directly in the workspace (i.e. alongside Cargo.toml files) ?\n\n`cargo build`, `cargo test`, and `clippy clippy` all write to the ./target folder for the workspace. `target` usually has the same parent path as the Cargo.toml, but it might be one of the upper directories for sub crates. `target` is one of the first things to add to .gitignore for Rust projects, so cargo shouldn\u0027t affect the git state (build.rs files can violate this in practice even though it is frowned upon). The target folder tends to be fairly large (on the order of a few hundred Mb even for a small project depending on what dependencies it pulls in) for crosh it is 429Mb after running `cargo clean` and `cargo clippy`.\n\n\u003e  is there a desire for these to always be there and thus conflict with real builds, or should we carve out a dedicated space to hold these ?\n\nPersonally, I feel like the linter should reuse the same caches as the build because if the developer just ran `cargo clippy` themselves then the cache would be hot for the linter and repo upload would be quick. This shouldn\u0027t conflict with real builds at all.\n\nThe only time clean would be called is if we push a patch to rustc / the Rust standard library without bumping the version of rustc leading to a different hash for the Rust standard library. Someone working on a non-Rust change to system_api ran into this. I was able to reproduce it and figured it made sense to run clean for the developer since this really should only happen in cases where people are not running Cargo themselves.",
+      "parentUuid": "8b795264_7b862abc",
+      "revId": "e4acfe5e343bcd664a1d986a4b753e0182f6e862",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

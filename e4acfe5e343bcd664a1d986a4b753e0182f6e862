@@ -52,6 +52,24 @@
       "parentUuid": "f9cf1a20_08e5f636",
       "revId": "e4acfe5e343bcd664a1d986a4b753e0182f6e862",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f93ad51d_0d6e581c",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 918,
+      "author": {
+        "id": 1265562
+      },
+      "writtenOn": "2022-01-19T15:54:00Z",
+      "side": 1,
+      "message": "It builds something, but it is not the same as compiling with either `cargo build` or `cargo test`. I ran some du experiments and it looks like from a disk space usage perspective:\n * 40% is shared between build/test and clippy\n * 16% is clippy specific\n * 44% is build/test specific.",
+      "parentUuid": "db94c056_bbefe790",
+      "revId": "e4acfe5e343bcd664a1d986a4b753e0182f6e862",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

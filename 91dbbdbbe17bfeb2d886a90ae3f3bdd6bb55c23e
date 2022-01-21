@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e61f1bd2_ca45ab2b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1353551
+      },
+      "writtenOn": "2022-01-21T04:09:27Z",
+      "side": 1,
+      "message": "This bug caused pre-upload to fail on CL:3403896.",
+      "revId": "91dbbdbbe17bfeb2d886a90ae3f3bdd6bb55c23e",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}

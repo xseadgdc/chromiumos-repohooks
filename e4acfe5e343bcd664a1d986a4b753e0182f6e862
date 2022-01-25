@@ -124,6 +124,24 @@
       "parentUuid": "ac6811a3_9fbf7623",
       "revId": "e4acfe5e343bcd664a1d986a4b753e0182f6e862",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c10cb1f8_09d5aab5",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 918,
+      "author": {
+        "id": 1265562
+      },
+      "writtenOn": "2022-01-25T18:24:58Z",
+      "side": 1,
+      "message": "cargo clean isn\u0027t like make clean in that a developer cannot specify clean functionality, it is all handled by cargo, so it is easier to reason about. I would be more concerned with `cargo clippy` invoking the build.rs which can generate sources. Ideally, anything that is changed by `cargo clippy` or `cargo clean` should be covered by .gitignore so it shouldn\u0027t affect `git status`. This could be seen loosely as treating the source as read only.\n\nIt is possible a developer has an old copy of a build they are using out of ./target and they might be annoyed it if went away, but arguably it would be stale if clean was run and wouldn\u0027t reflect the present state of the tree / Rust std lib. I expect this to be a very unlikely scenario, because the example I have so far of someone running into this error a case of someone not doing Rust development at all. Someone who was doing Rust development would have already run into the issue in their own workflow and needed to run the clean themselves already.\n\nI think cargo is designed with internal locking to avoid races inside ./target, but I don\u0027t know for a fact that is the case, so it would probably be safer for it to be managed per subproject if we went that route.",
+      "parentUuid": "bf0b1364_2df70a74",
+      "revId": "e4acfe5e343bcd664a1d986a4b753e0182f6e862",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

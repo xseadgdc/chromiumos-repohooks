@@ -106,6 +106,24 @@
       "parentUuid": "8b795264_7b862abc",
       "revId": "e4acfe5e343bcd664a1d986a4b753e0182f6e862",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "bf0b1364_2df70a74",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 918,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2022-01-25T08:43:36Z",
+      "side": 1,
+      "message": "fundamentally, linters \u0026 upload checks are supposed to create the source as read-only.  i won\u0027t claim that, in practice, we don\u0027t violate that in a bunch of places.  and it sounds like this code is already doing that.  but that isn\u0027t reason enough given the current state to not improve the check as it exists.\n\nlet\u0027s focus on the fact that this deletes/modifies developer content.  is there a reasonable situation in which the dev has done something where they would be annoyed by cargo clean running and messing that up, or otherwise deleting data they didn\u0027t want ?\n\nif the target/ cache doesn\u0027t exist at all, is it really best for this check to generate that here ?  or would it be better if we moved this to a per-checkout cache tree (which we have under ~/chromiumos/.cache/) ?\n\ni\u0027m guessing that if cargo is invoked multiple times in parallel, it\u0027s not going to work well.",
+      "parentUuid": "ac6811a3_9fbf7623",
+      "revId": "e4acfe5e343bcd664a1d986a4b753e0182f6e862",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

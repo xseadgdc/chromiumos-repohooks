@@ -160,6 +160,24 @@
       "parentUuid": "c10cb1f8_09d5aab5",
       "revId": "e4acfe5e343bcd664a1d986a4b753e0182f6e862",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "98d8b28e_847843c0",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 918,
+      "author": {
+        "id": 1265562
+      },
+      "writtenOn": "2022-01-26T15:48:48Z",
+      "side": 1,
+      "message": "The move over to bazel should be a good time to revisit how this is handled, if we don\u0027t get to it before then.",
+      "parentUuid": "84c210a0_7dd3ca2e",
+      "revId": "e4acfe5e343bcd664a1d986a4b753e0182f6e862",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

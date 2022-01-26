@@ -142,6 +142,24 @@
       "parentUuid": "bf0b1364_2df70a74",
       "revId": "e4acfe5e343bcd664a1d986a4b753e0182f6e862",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "84c210a0_7dd3ca2e",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 918,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2022-01-26T12:19:57Z",
+      "side": 1,
+      "message": "i think eventually we\u0027re going to this out, but we don\u0027t have the necessary pieces in place today.  so let\u0027s merge this, but don\u0027t take my approval as endorsement of this pattern in general :p.",
+      "parentUuid": "c10cb1f8_09d5aab5",
+      "revId": "e4acfe5e343bcd664a1d986a4b753e0182f6e862",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

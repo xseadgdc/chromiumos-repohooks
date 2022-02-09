@@ -2565,31 +2565,24 @@ signoff_check: true
     self.assertIn(pre_upload._check_change_has_signoff_field, enabled)
     self.assertNotIn(pre_upload._check_change_has_signoff_field, disabled)
 
-  def testBranchField(self):
-    """Verify branch field enabling."""
+  def testBoardPhase(self):
+    """Verify board phase name disabling."""
     # Should be disabled by default.
     enabled, disabled = self.parse('')
-    self.assertIn(pre_upload._check_change_has_no_branch_field, enabled)
-    self.assertNotIn(pre_upload._check_change_has_branch_field, enabled)
-    self.assertNotIn(pre_upload._check_change_has_branch_field, disabled)
-
-    # Should be disabled if requested.
+    self.assertNotIn(pre_upload._check_change_no_include_board_phase, enabled)
+    self.assertNotIn(pre_upload._check_change_no_include_board_phase, disabled)
     enabled, disabled = self.parse("""
 [Hook Overrides]
-branch_check: false
+check_change_no_include_board_phase: false
 """)
-    self.assertIn(pre_upload._check_change_has_no_branch_field, enabled)
-    self.assertNotIn(pre_upload._check_change_has_branch_field, enabled)
-    self.assertIn(pre_upload._check_change_has_branch_field, disabled)
-
-    # Should be enabled if requested.
+    self.assertIn(pre_upload._check_change_no_include_board_phase, disabled)
+    self.assertNotIn(pre_upload._check_change_no_include_board_phase, enabled)
     enabled, disabled = self.parse("""
 [Hook Overrides]
-branch_check: true
+check_change_no_include_board_phase: true
 """)
-    self.assertNotIn(pre_upload._check_change_has_no_branch_field, enabled)
-    self.assertIn(pre_upload._check_change_has_branch_field, enabled)
-    self.assertNotIn(pre_upload._check_change_has_branch_field, disabled)
+    self.assertIn(pre_upload._check_change_no_include_board_phase, enabled)
+    self.assertNotIn(pre_upload._check_change_no_include_board_phase, disabled)
 
 
 class ProjectHooksProcessing(PreUploadTestCase, cros_test_lib.TempDirTestCase):

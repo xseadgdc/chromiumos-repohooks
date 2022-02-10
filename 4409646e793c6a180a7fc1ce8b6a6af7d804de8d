@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "70590f81_4e359c11",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 2443,
+      "author": {
+        "id": 1000497
+      },
+      "writtenOn": "2022-02-10T00:02:12Z",
+      "side": 1,
+      "message": "sorted alphabetically and added check_change_no_include_board_phase",
+      "range": {
+        "startLine": 2419,
+        "startChar": 2,
+        "endLine": 2443,
+        "endChar": 58
+      },
+      "revId": "4409646e793c6a180a7fc1ce8b6a6af7d804de8d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}

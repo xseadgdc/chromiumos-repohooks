@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b7c97abe_7688a5dc",
+        "filename": "pre-upload_unittest.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 2599,
+      "author": {
+        "id": 1301133
+      },
+      "writtenOn": "2022-02-18T17:57:48Z",
+      "side": 1,
+      "message": "should this be `assertIn`, since it should be disabled by default?",
+      "range": {
+        "startLine": 2599,
+        "startChar": 9,
+        "endLine": 2599,
+        "endChar": 20
+      },
+      "revId": "3cd36f6cb12097b4ed99bffa595b95a4c40ebf5d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}

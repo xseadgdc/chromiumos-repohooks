@@ -22,6 +22,30 @@
       },
       "revId": "3cd36f6cb12097b4ed99bffa595b95a4c40ebf5d",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "daf51bc6_2842ff57",
+        "filename": "pre-upload_unittest.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 2599,
+      "author": {
+        "id": 1000039
+      },
+      "writtenOn": "2022-02-18T18:07:26Z",
+      "side": 1,
+      "message": "My understanding is that these are the sets of non-default settings, so if the flag not listed in the config file explicitly, it is not included in either of the sets.",
+      "parentUuid": "b7c97abe_7688a5dc",
+      "range": {
+        "startLine": 2599,
+        "startChar": 9,
+        "endLine": 2599,
+        "endChar": 20
+      },
+      "revId": "3cd36f6cb12097b4ed99bffa595b95a4c40ebf5d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

@@ -555,6 +555,8 @@ def _check_no_long_lines(_project, commit, options=()):
       r'.*\.go$',
       # Python does its own long line checks via pylint.
       r'.*\.py$',
+      # udev rules do not allow line continuation.
+      r'.*\d+-[^/]*.rules$',
   ]
 
   DEFAULT_MAX_LENGTHS = [

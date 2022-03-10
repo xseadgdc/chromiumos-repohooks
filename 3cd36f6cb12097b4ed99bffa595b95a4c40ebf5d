@@ -35,6 +35,41 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "0f5aa31a_19fa17e1",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1301133
+      },
+      "writtenOn": "2022-03-10T22:43:13Z",
+      "side": 1,
+      "message": "Ugh, sorry for the slow reply here. My bad.",
+      "parentUuid": "a14c2aea_e3888633",
+      "revId": "3cd36f6cb12097b4ed99bffa595b95a4c40ebf5d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c70a1fa1_78fdbe76",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1301133
+      },
+      "writtenOn": "2022-03-10T22:43:13Z",
+      "side": 1,
+      "message": "After looking at the original CL where this check was added I think it could easily be disabled entirely for projects on the internal host. The `project` argument to the hook function has a `remote` attribute that can be inspect to see which host the project is on.\n\nWDYT about that approach instead of adding a config file override?",
+      "revId": "3cd36f6cb12097b4ed99bffa595b95a4c40ebf5d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "b7c97abe_7688a5dc",

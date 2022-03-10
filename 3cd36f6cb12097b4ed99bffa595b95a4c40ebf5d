@@ -72,6 +72,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "a093474a_c23a07cb",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000039
+      },
+      "writtenOn": "2022-03-10T23:02:56Z",
+      "side": 1,
+      "message": "Sounds reasonable to me, as long as we have information about which servers are internal and which are not, is this hardcoded somewhere or can be discovered at run time?",
+      "parentUuid": "c70a1fa1_78fdbe76",
+      "revId": "3cd36f6cb12097b4ed99bffa595b95a4c40ebf5d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "b7c97abe_7688a5dc",
         "filename": "pre-upload_unittest.py",
         "patchSetId": 2
@@ -107,6 +125,30 @@
       "side": 1,
       "message": "My understanding is that these are the sets of non-default settings, so if the flag not listed in the config file explicitly, it is not included in either of the sets.",
       "parentUuid": "b7c97abe_7688a5dc",
+      "range": {
+        "startLine": 2599,
+        "startChar": 9,
+        "endLine": 2599,
+        "endChar": 20
+      },
+      "revId": "3cd36f6cb12097b4ed99bffa595b95a4c40ebf5d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "627dd5e1_0da446ff",
+        "filename": "pre-upload_unittest.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 2599,
+      "author": {
+        "id": 1000039
+      },
+      "writtenOn": "2022-03-10T23:02:56Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "daf51bc6_2842ff57",
       "range": {
         "startLine": 2599,
         "startChar": 9,

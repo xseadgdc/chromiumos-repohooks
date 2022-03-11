@@ -125,6 +125,41 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "5c9465a1_92d0a0ac",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2022-03-11T08:33:10Z",
+      "side": 1,
+      "message": "i think Vadim\u0027s current patch we want to land regardless.  we\u0027ve been moving policy out of repohooks and into projects as much as possible, and this CL as-is is doing that.  if that unblocks Vadim, then maybe that\u0027s good enough.\n\nafter that, there\u0027s the question of what should the defaults be.  that policy aspect still lives in repohooks.  the static parts should get moved out, but you\u0027re proposing a dynamic rule which is a bit harder.  maybe defaulting it on for public and off for internal is the right balance.  but we shouldn\u0027t be hard turning it on or off based on the GoB host.",
+      "parentUuid": "adfd2f0c_c559bcab",
+      "revId": "3cd36f6cb12097b4ed99bffa595b95a4c40ebf5d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d403895c_8e3f1180",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 2424,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2022-03-11T08:33:10Z",
+      "side": 1,
+      "message": "i like the sorting, but at this point it\u0027s pretty hard to see what you actually changed.  i think this is the only line you added, but i\u0027m just guessing.  so if we want to sort, that formatting CL should be independent.",
+      "revId": "3cd36f6cb12097b4ed99bffa595b95a4c40ebf5d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "b7c97abe_7688a5dc",
         "filename": "pre-upload_unittest.py",
         "patchSetId": 2

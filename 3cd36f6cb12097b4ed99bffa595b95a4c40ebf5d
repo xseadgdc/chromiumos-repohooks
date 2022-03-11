@@ -90,6 +90,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "adfd2f0c_c559bcab",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1301133
+      },
+      "writtenOn": "2022-03-11T00:12:56Z",
+      "side": 1,
+      "message": "The values are in `_remotes{_internal,}.xml`: https://source.corp.google.com/chromeos_internal/manifest-internal/_remotes_internal.xml\n\nI believe all internal repos are going to have a remote of `cros-internal`, anything else can be treated as potentially public.",
+      "parentUuid": "a093474a_c23a07cb",
+      "revId": "3cd36f6cb12097b4ed99bffa595b95a4c40ebf5d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "b7c97abe_7688a5dc",
         "filename": "pre-upload_unittest.py",
         "patchSetId": 2

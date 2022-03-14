@@ -18,6 +18,24 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "f29212a0_c6f466f9",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 1145,
+      "author": {
+        "id": 1536202
+      },
+      "writtenOn": "2022-03-14T06:34:39Z",
+      "side": 1,
+      "message": "pre-upload_unittest.py testContainsBoardPhase() has covered the implementation here. According to go/unit-testing-overview#focused, I prefer to keep current unit test design as it takes the hook function, like _check_change_no_include_board_phase, as a test unit.",
+      "parentUuid": "e01406ab_6fcef0ed",
+      "revId": "5da79375c30e19fa6ed5b1f41896b85c2a2716b3",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "49e40c1d_9f2b7a53",
@@ -31,6 +49,24 @@
       "writtenOn": "2022-03-14T06:09:55Z",
       "side": 1,
       "message": "If it matches more than one board phases, shall we return them with separator \u0027, \u0027 or \u0027; \u0027 instead of just concatenating them?",
+      "revId": "5da79375c30e19fa6ed5b1f41896b85c2a2716b3",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "0f4e9ca5_b99881da",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 1154,
+      "author": {
+        "id": 1536202
+      },
+      "writtenOn": "2022-03-14T06:34:39Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "49e40c1d_9f2b7a53",
       "revId": "5da79375c30e19fa6ed5b1f41896b85c2a2716b3",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }

@@ -16,6 +16,40 @@
       "message": "Al and Keith, PTAL",
       "revId": "7ad4727473522502a795ac09deca21313409a903",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b1d35e52_fef34061",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2022-03-14T17:56:42Z",
+      "side": 1,
+      "message": "i\u0027m fine approving message improvements, but as for the functional change, you\u0027ll need to consult with the folks who added this check in the first place",
+      "revId": "7ad4727473522502a795ac09deca21313409a903",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f3a14582_5eece7a1",
+        "filename": "pre-upload.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 1152,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2022-03-14T17:56:42Z",
+      "side": 1,
+      "message": "please provide an example before/after error message here so we can review",
+      "revId": "7ad4727473522502a795ac09deca21313409a903",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

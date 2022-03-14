@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e01406ab_6fcef0ed",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 1145,
+      "author": {
+        "id": 1001853
+      },
+      "writtenOn": "2022-03-14T06:09:55Z",
+      "side": 1,
+      "message": "As long as you changed to output of the function and the function does not have an unittest to test the output, please help adding a test case to cover it.",
+      "revId": "5da79375c30e19fa6ed5b1f41896b85c2a2716b3",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "49e40c1d_9f2b7a53",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 1154,
+      "author": {
+        "id": 1001853
+      },
+      "writtenOn": "2022-03-14T06:09:55Z",
+      "side": 1,
+      "message": "If it matches more than one board phases, shall we return them with separator \u0027, \u0027 or \u0027; \u0027 instead of just concatenating them?",
+      "revId": "5da79375c30e19fa6ed5b1f41896b85c2a2716b3",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}

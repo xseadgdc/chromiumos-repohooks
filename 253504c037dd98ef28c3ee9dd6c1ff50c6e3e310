@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ec222eab_17d3b21c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1001853
+      },
+      "writtenOn": "2022-03-14T02:11:23Z",
+      "side": 1,
+      "message": "Removing the match of \"_{board phase}\" is a must as \"_proto\" and \"_evt\" are used in function and file names for different meanings.\n\nIndeed match_board_phase() shall return the matched phase. Please add an unittest case for it.\n\n",
+      "revId": "253504c037dd98ef28c3ee9dd6c1ff50c6e3e310",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}

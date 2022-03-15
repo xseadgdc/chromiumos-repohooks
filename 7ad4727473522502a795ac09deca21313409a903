@@ -50,6 +50,52 @@
       "message": "please provide an example before/after error message here so we can review",
       "revId": "7ad4727473522502a795ac09deca21313409a903",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3100d76c_9580b21b",
+        "filename": "pre-upload.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 1161,
+      "author": {
+        "id": 1308749
+      },
+      "writtenOn": "2022-03-15T15:24:44Z",
+      "side": 1,
+      "message": "Non-blocking comment: I\u0027d prefer an exception explicitly for \"_evt\" instead of allowing a leading underscore on all the matches.",
+      "range": {
+        "startLine": 1161,
+        "startChar": 0,
+        "endLine": 1161,
+        "endChar": 57
+      },
+      "revId": "7ad4727473522502a795ac09deca21313409a903",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0d32126d_041720e1",
+        "filename": "pre-upload_unittest.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 1995,
+      "author": {
+        "id": 1308749
+      },
+      "writtenOn": "2022-03-15T15:24:44Z",
+      "side": 1,
+      "message": "This test essentially duplicates the test of \u0027proto\u0027.",
+      "range": {
+        "startLine": 1995,
+        "startChar": 0,
+        "endLine": 1995,
+        "endChar": 63
+      },
+      "revId": "7ad4727473522502a795ac09deca21313409a903",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

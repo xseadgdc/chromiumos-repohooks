@@ -141,6 +141,24 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "9b7bbca2_34c36985",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000039
+      },
+      "writtenOn": "2022-03-15T15:46:24Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "5c9465a1_92d0a0ac",
+      "revId": "3cd36f6cb12097b4ed99bffa595b95a4c40ebf5d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "d403895c_8e3f1180",
@@ -154,6 +172,24 @@
       "writtenOn": "2022-03-11T08:33:10Z",
       "side": 1,
       "message": "i like the sorting, but at this point it\u0027s pretty hard to see what you actually changed.  i think this is the only line you added, but i\u0027m just guessing.  so if we want to sort, that formatting CL should be independent.",
+      "revId": "3cd36f6cb12097b4ed99bffa595b95a4c40ebf5d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "727aaded_91246ef7",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 2424,
+      "author": {
+        "id": 1000039
+      },
+      "writtenOn": "2022-03-15T15:46:24Z",
+      "side": 1,
+      "message": "added a separate patch to sort the list.",
+      "parentUuid": "d403895c_8e3f1180",
       "revId": "3cd36f6cb12097b4ed99bffa595b95a4c40ebf5d",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },

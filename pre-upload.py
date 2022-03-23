@@ -1249,10 +1249,11 @@ def _check_for_uprev(project, commit, project_top=None):
   if touched_revved_ebuild:
     return None
 
-  # If we're creating new ebuilds from scratch, then we don't need an uprev.
-  # Find all the dirs that new ebuilds and ignore their files/.
+  # If we're creating new ebuilds from scratch or renaming them, then we don't
+  # need an uprev. Find all the dirs with new or renamed ebuilds and ignore
+  # their files/.
   ebuild_dirs = [os.path.dirname(FinalName(x)) + '/' for x in affected_path_objs
-                 if FinalName(x).endswith('.ebuild') and x.status == 'A']
+                 if FinalName(x).endswith('.ebuild') and x.status in ('A', 'R')]
   affected_path_objs = [obj for obj in affected_path_objs
                         if not any(FinalName(obj).startswith(x)
                                    for x in ebuild_dirs)]
@@ -1288,8 +1289,7 @@ def _check_for_uprev(project, commit, project_top=None):
       continue
 
     if ebuilds:
-      return HookFailure('Changelist probably needs a revbump of an ebuild, '
-                         'or a -r1.ebuild symlink if this is a new ebuild:\n'
+      return HookFailure('Changelist probably needs a revbump of an ebuild:\n'
                          '%s' % dir_path)
 
   return None

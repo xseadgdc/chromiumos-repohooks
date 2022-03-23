@@ -50,6 +50,24 @@
       "message": "I never looked at the docstring for this check before. It seems like the original author was a bit too fixated on *revision* bumps, without considering that files/ changes accompanied by *version* bumps are also fine. (The wording here suggests that the author didn\u0027t quite understand the distinction between version and revision.) So I think you\u0027re fixing both of these TODOs in this patch.",
       "revId": "e0ca4a73b5d9f033243e48b47f5102881a7c54c5",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ca97ed9b_e887e940",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 1186,
+      "author": {
+        "id": 1132414
+      },
+      "writtenOn": "2022-03-23T23:13:41Z",
+      "side": 1,
+      "message": "Huh, indeed, I think these TODOs are handled now. I should drop line ~1247 then too.\n\nAlso, +Doug, since he wrote these TODOs almost a decade ago ;)\n\nSide note: do we have a pithy name for \"version bump\"? Is \"verbump\" a thing? I think I throw around \"revision\" sometimes, where the right term might be \"version.\"",
+      "parentUuid": "f6e371ad_2126e005",
+      "revId": "e0ca4a73b5d9f033243e48b47f5102881a7c54c5",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

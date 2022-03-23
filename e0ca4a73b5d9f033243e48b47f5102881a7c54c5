@@ -16,6 +16,40 @@
       "message": "WDYT?",
       "revId": "e0ca4a73b5d9f033243e48b47f5102881a7c54c5",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ad2226d8_537a873e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1508123
+      },
+      "writtenOn": "2022-03-23T23:03:38Z",
+      "side": 1,
+      "message": "Makes sense to me. Thanks for actually looking at this and fixing it, instead of being lazy and using --ignore-hooks like me and everyone else has been doing :-)",
+      "revId": "e0ca4a73b5d9f033243e48b47f5102881a7c54c5",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f6e371ad_2126e005",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 1186,
+      "author": {
+        "id": 1508123
+      },
+      "writtenOn": "2022-03-23T23:03:38Z",
+      "side": 1,
+      "message": "I never looked at the docstring for this check before. It seems like the original author was a bit too fixated on *revision* bumps, without considering that files/ changes accompanied by *version* bumps are also fine. (The wording here suggests that the author didn\u0027t quite understand the distinction between version and revision.) So I think you\u0027re fixing both of these TODOs in this patch.",
+      "revId": "e0ca4a73b5d9f033243e48b47f5102881a7c54c5",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

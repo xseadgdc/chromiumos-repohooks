@@ -68,6 +68,24 @@
       "parentUuid": "f6e371ad_2126e005",
       "revId": "e0ca4a73b5d9f033243e48b47f5102881a7c54c5",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2af8c979_9948a266",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 1186,
+      "author": {
+        "id": 1508123
+      },
+      "writtenOn": "2022-03-24T01:16:43Z",
+      "side": 1,
+      "message": "I don\u0027t think \"verbump\" is a thing. \"Revbump\" refers specifically to increasing the revision to the next number (by adding/renaming the symlink) due to a packaging change. When you pull in a new upstream version you\u0027re not necessarily just \"bumping\" it to the next number in line, but rather intentionally picking a new upstream version. We use \"uprev\" to refer to that situation although \"uprev\" is Google-specific or Chrome OS-specific as far as I can tell. I had never heard it before coming to Chrome OS. Personally I would just say \"update\" a package, to refer to either a new upstream version or packaging changes with a revbump.",
+      "parentUuid": "ca97ed9b_e887e940",
+      "revId": "e0ca4a73b5d9f033243e48b47f5102881a7c54c5",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

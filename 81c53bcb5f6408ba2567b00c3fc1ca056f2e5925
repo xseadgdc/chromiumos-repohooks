@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "85852f2a_f7d23bef",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1350933
+      },
+      "writtenOn": "2022-03-25T07:07:00Z",
+      "side": 1,
+      "message": "Do let me know if I haven\u0027t understood the versioning scheme correctly\n\n",
+      "revId": "81c53bcb5f6408ba2567b00c3fc1ca056f2e5925",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}

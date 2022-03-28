@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4082abc0_fbd7aa57",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2022-03-28T14:04:21Z",
+      "side": 1,
+      "message": "commit messages aren\u0027t md, so just use the typical plain text [1] link style\n\n CrOS\u0027s virtual package versioning policy [1] indicates that ...",
+      "revId": "f7ec08d3fa799ddc590e41b58c9035bd9f3d73f8",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}

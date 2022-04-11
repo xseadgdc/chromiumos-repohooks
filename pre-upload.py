@@ -565,7 +565,7 @@ def _check_no_long_lines(_project, commit, options=()):
       (r'.*\.rs$', 100),
   ]
 
-  MAX_LEN = 80
+  MAX_LEN = 100
 
   included, excluded = _parse_common_inclusion_options(options)
   files = _filter_files(_get_affected_files(commit, relative=True),

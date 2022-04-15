@@ -16,6 +16,24 @@
       "message": "Is this going to enforce the default line length checks on Rust source files? I wouldn\u0027t want a ton of linter complaints around lines above 80 characters to start popping up since the convention for Rust is usually 100.",
       "revId": "e2fcb298b601764906d5b188fb3f0c00eb4857aa",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3b4f2897_9384aa13",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2022-04-15T22:38:40Z",
+      "side": 1,
+      "message": "the goal was for licensing checks which are currently being missed so people are committing files w/out license+copyright headers.\n\nif you look at _check_no_long_lines you\u0027ll see we already enforce 100 cols for rust files.",
+      "parentUuid": "c9bd7061_73f5882f",
+      "revId": "e2fcb298b601764906d5b188fb3f0c00eb4857aa",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

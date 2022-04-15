@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c9bd7061_73f5882f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1301133
+      },
+      "writtenOn": "2022-04-15T22:33:47Z",
+      "side": 1,
+      "message": "Is this going to enforce the default line length checks on Rust source files? I wouldn\u0027t want a ton of linter complaints around lines above 80 characters to start popping up since the convention for Rust is usually 100.",
+      "revId": "e2fcb298b601764906d5b188fb3f0c00eb4857aa",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}

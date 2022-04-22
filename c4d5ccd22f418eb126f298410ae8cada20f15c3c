@@ -34,6 +34,24 @@
       "parentUuid": "12f103ea_faf514eb",
       "revId": "c4d5ccd22f418eb126f298410ae8cada20f15c3c",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "bc88f483_89dd4ac9",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 8,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2022-04-22T18:46:05Z",
+      "side": 1,
+      "message": "if it\u0027s only deleting an ebuild, and there\u0027s an existing ebuild in there, then it\u0027s safe to skip the check.  you\u0027ll need to add a unittest to cover this though (and prob add a unittest to cover other scenarios which would require a revbump).",
+      "parentUuid": "1b40d929_8bf3a3e1",
+      "revId": "c4d5ccd22f418eb126f298410ae8cada20f15c3c",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

@@ -16,6 +16,24 @@
       "message": "there\u0027s no explanation here\nhttps://chromium.googlesource.com/chromiumos/docs/+/HEAD/contributing.md#Commit-messages\n\ndeleting files/ should require an uprev",
       "revId": "c4d5ccd22f418eb126f298410ae8cada20f15c3c",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1b40d929_8bf3a3e1",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 8,
+      "author": {
+        "id": 1532958
+      },
+      "writtenOn": "2022-04-22T18:43:34Z",
+      "side": 1,
+      "message": "Sorry, I will update the commit message with details.\n\nThe hook failed when I tried to upload a patch which removed unused ebuilds.\nSo the proper fix is to check if the deleted file ends with \".ebuild\" then allow it?\n\nhttps://chromium-review.googlesource.com/c/chromiumos/overlays/chromiumos-overlay/+/3601526/2",
+      "parentUuid": "12f103ea_faf514eb",
+      "revId": "c4d5ccd22f418eb126f298410ae8cada20f15c3c",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

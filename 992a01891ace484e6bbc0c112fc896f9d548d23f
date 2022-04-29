@@ -34,6 +34,24 @@
       "parentUuid": "68540aa9_76a2a844",
       "revId": "992a01891ace484e6bbc0c112fc896f9d548d23f",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b5817c70_54d3277e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2022-04-29T23:51:11Z",
+      "side": 1,
+      "message": "the CL you posted here can\u0027t merge into ToT because it has a conflict which implies your checkout is not synced to the latest",
+      "parentUuid": "219a9202_e74fa879",
+      "revId": "992a01891ace484e6bbc0c112fc896f9d548d23f",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ],
   "submitRequirementResults": [

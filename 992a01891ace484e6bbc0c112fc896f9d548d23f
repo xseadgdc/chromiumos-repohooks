@@ -52,6 +52,24 @@
       "parentUuid": "219a9202_e74fa879",
       "revId": "992a01891ace484e6bbc0c112fc896f9d548d23f",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "12f6d3e4_ae892edd",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2022-05-02T19:05:15Z",
+      "side": 1,
+      "message": "sorry, i thought another CL had merged last week, but that only just landed now",
+      "parentUuid": "b5817c70_54d3277e",
+      "revId": "992a01891ace484e6bbc0c112fc896f9d548d23f",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ],
   "submitRequirementResults": [

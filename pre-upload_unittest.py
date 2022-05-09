@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# Copyright (c) 2012 The Chromium OS Authors. All rights reserved.
+# Copyright 2022 The ChromiumOS Authors. All rights reserved.
 # Use of this source code is governed by a BSD-style license that can be
 # found in the LICENSE file.
 
@@ -12,6 +12,7 @@ import sys
 from unittest import mock
 
 import errors
+
 
 # We access private members of the pre_upload module.
 # pylint: disable=protected-access
@@ -1429,7 +1430,7 @@ class CheckCrosLicenseCopyrightHeader(PreUploadTestCase):
          '# Use of this source code is governed by a BSD-style license that'
          ' can be\n'
          '# found in the LICENSE file.\n'),
-        ('// Copyright 2010-2013 The Chromium OS Authors. All rights reserved.'
+        ('// Copyright 2010-2013 The ChromiumOS Authors. All rights reserved.'
          '\n// Use of this source code is governed by a BSD-style license that'
          ' can be\n'
          '// found in the LICENSE file.\n'),
@@ -1443,11 +1444,11 @@ class CheckCrosLicenseCopyrightHeader(PreUploadTestCase):
     """Added files should have the current year in license header."""
     year = datetime.datetime.now().year
     HEADERS = (
-        ('// Copyright 2016 The Chromium OS Authors. All rights reserved.\n'
+        ('// Copyright 2016 The ChromiumOS Authors. All rights reserved.\n'
          '// Use of this source code is governed by a BSD-style license that'
          ' can be\n'
          '// found in the LICENSE file.\n'),
-        ('// Copyright %d The Chromium OS Authors. All rights reserved.\n'
+        ('// Copyright %d The ChromiumOS Authors. All rights reserved.\n'
          '// Use of this source code is governed by a BSD-style license that'
          ' can be\n'
          '// found in the LICENSE file.\n') % year,
@@ -1471,12 +1472,12 @@ class CheckCrosLicenseCopyrightHeader(PreUploadTestCase):
   def testRejectC(self):
     """Reject the (c) in newer headers."""
     HEADERS = (
-        ('// Copyright (c) 2015 The Chromium OS Authors. All rights reserved.'
+        ('// Copyright (c) 2015 The ChromiumOS Authors. All rights reserved.'
          '\n'
          '// Use of this source code is governed by a BSD-style license that'
          ' can be\n'
          '// found in the LICENSE file.\n'),
-        ('// Copyright (c) 2020 The Chromium OS Authors. All rights reserved.'
+        ('// Copyright (c) 2020 The ChromiumOS Authors. All rights reserved.'
          '\n'
          '// Use of this source code is governed by a BSD-style license that'
          ' can be\n'
@@ -1487,10 +1488,30 @@ class CheckCrosLicenseCopyrightHeader(PreUploadTestCase):
       self.content_mock.return_value = header
       self.assertTrue(pre_upload._check_cros_license('proj', 'sha1'))
 
+  def testSpacesInChromiumOS(self):
+    """Reject spelling "Chromium OS" with a space in newer headers."""
+    year = datetime.datetime.now().year
+    HEADERS = (
+        ('// Copyright %d The Chromium OS Authors. All rights reserved.\n'
+         '// Use of this source code is governed by a BSD-style license that'
+         ' can be\n'
+         '// found in the LICENSE file.\n') % year,
+        ('// Copyright %d The ChromiumOS Authors. All rights reserved.\n'
+         '// Use of this source code is governed by a BSD-style license that'
+         ' can be\n'
+         '// found in the LICENSE file.\n') % year,
+    )
+    want_error = (True, False)
+    self.file_mock.side_effect = lambda *_, **__: ['file']
+    for header, should_error in zip(HEADERS, want_error):
+      self.content_mock.return_value = header
+      has_error = bool(pre_upload._check_cros_license('proj', 'sha1'))
+      self.assertEqual(has_error, should_error)
+
   def testNoLeadingSpace(self):
     """Allow headers without leading space (e.g., not a source comment)"""
     HEADERS = (
-        ('Copyright 2018 The Chromium OS Authors. All rights reserved.\n'
+        ('Copyright 2018 The ChromiumOS Authors. All rights reserved.\n'
          'Use of this source code is governed by a BSD-style license that '
          'can be\n'
          'found in the LICENSE file.\n'),

@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b160a663_8007c3e6",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1289508
+      },
+      "writtenOn": "2022-05-12T18:46:00Z",
+      "side": 1,
+      "message": "New header will look like this:\n\n  # Copyright 2022 The ChromiumOS Authors.\n  # Use of this source code is governed by a BSD-style license that can be\n  # found in the LICENSE file.\n  \nI made as few changes to it as possible to simplify parsing, but we could get that down to two lines at this point too, e.g.\n\n  # Copyright 2022 The ChromiumOS Authors. Use of this source code is\n  # governed by a BSD-style license that can be found in the LICENSE file.\n\nThoughts?",
+      "revId": "7e7eb4d29b941a1af938de90febbf946fca04785",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}

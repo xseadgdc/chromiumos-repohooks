@@ -1445,11 +1445,11 @@ class CheckCrosLicenseCopyrightHeader(PreUploadTestCase):
     """Added files should have the current year in license header."""
     year = datetime.datetime.now().year
     HEADERS = (
-        ('// Copyright 2016 The Chromium OS Authors. All rights reserved.\n'
+        ('// Copyright 2016 The ChromiumOS Authors.\n'
          '// Use of this source code is governed by a BSD-style license that'
          ' can be\n'
          '// found in the LICENSE file.\n'),
-        ('// Copyright %d The Chromium OS Authors. All rights reserved.\n'
+        ('// Copyright %d The ChromiumOS Authors.\n'
          '// Use of this source code is governed by a BSD-style license that'
          ' can be\n'
          '// found in the LICENSE file.\n') % year,

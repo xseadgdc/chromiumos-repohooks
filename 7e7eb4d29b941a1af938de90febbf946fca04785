@@ -33,6 +33,24 @@
       "message": "historically, this seems to not be as accurate as we\u0027d like.  much like (c) is banned in 2015+ files, we should ban things below in 2023+.",
       "revId": "7e7eb4d29b941a1af938de90febbf946fca04785",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9801c7e6_34584f88",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 1839,
+      "author": {
+        "id": 1289508
+      },
+      "writtenOn": "2022-05-12T23:11:10Z",
+      "side": 1,
+      "message": "Good call, I was assuming as long as we caught it on the way in it\u0027d not get changed back to the old ones. Fixed.",
+      "parentUuid": "f153e29c_652d762d",
+      "revId": "7e7eb4d29b941a1af938de90febbf946fca04785",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

@@ -16,6 +16,24 @@
       "message": "unfortunately it means all the incorrect usage won\u0027t get caught",
       "revId": "bd43cf2c321f4d144d1f49bb0a7cbee2daeb71af",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "5f8a49a5_ffb7323e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000868
+      },
+      "writtenOn": "2022-05-17T16:25:34Z",
+      "side": 1,
+      "message": "Right, I fear automatically detecting incorrect vs acceptable usage is going to need more than a regex, if you have ideas on how we can catch just incorrect usage I am interested in them. \n\nOne thought on a thread on this topic was to have warnings for these instead of errors, but I think we want to avoid using warnings in presubmits to avoid developers learning to ignore presubmit results generally.",
+      "parentUuid": "3d6bad6d_e6665eda",
+      "revId": "bd43cf2c321f4d144d1f49bb0a7cbee2daeb71af",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

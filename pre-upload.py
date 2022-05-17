@@ -1791,8 +1791,8 @@ def _check_cros_license(_project, commit, options=()):
   """
   # For older years, be a bit more flexible as our policy says leave them be.
   LICENSE_HEADER = (
-      r'.*Copyright(?: \(c\))? (20[0-9]{2})(?:-20[0-9]{2})? The Chromium OS '
-      r'Authors\. All rights reserved\.\n'
+      r'.*Copyright(?: \(c\))? (20[0-9]{2})(?:-20[0-9]{2})? The '
+      r'(Chromium OS|ChromiumOS) Authors\. All rights reserved\.\n'
       r'.*Use of this source code is governed by a BSD-style license that can '
       r'be\n'
       r'.*found in the LICENSE file\.'
@@ -1802,7 +1802,8 @@ def _check_cros_license(_project, commit, options=()):
 
   # For newer years, be stricter.
   BAD_COPYRIGHT_LINE = (
-      r'.*Copyright \(c\) 20(1[5-9]|[2-9][0-9]) The Chromium OS Authors\. '
+      r'.*Copyright \(c\) 20(1[5-9]|[2-9][0-9]) The (?:Chromium OS|ChromiumOS)'
+      r' Authors\. '
       r'All rights reserved\.' r'\n'
   )
   bad_copyright_re = re.compile(BAD_COPYRIGHT_LINE)
@@ -1812,6 +1813,7 @@ def _check_cros_license(_project, commit, options=()):
   bad_files = []
   bad_copyright_files = []
   bad_year_files = []
+  bad_cros_no_space_files = []
 
   files = _filter_files(
       _get_affected_files(commit, relative=True),
@@ -1838,6 +1840,10 @@ def _check_cros_license(_project, commit, options=()):
       if year != current_year:
         bad_year_files.append(f)
 
+      brand = m.group(2)
+      if brand != 'ChromiumOS':
+        bad_cros_no_space_files.append(f)
+
   errors = []
   if bad_files:
     msg = '%s:\n%s\n%s' % (
@@ -1851,6 +1857,9 @@ def _check_cros_license(_project, commit, options=()):
     msg = 'Use current year (%s) in copyright headers in new files:' % (
         current_year)
     errors.append(HookFailure(msg, bad_year_files))
+  if bad_cros_no_space_files:
+    msg = 'Use "ChromiumOS" (no space) in copyright headers in new files:'
+    errors.append(HookFailure(msg, bad_cros_no_space_files))
 
   return errors
 

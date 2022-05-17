@@ -1422,6 +1422,7 @@ class CheckCrosLicenseCopyrightHeader(PreUploadTestCase):
   def setUp(self):
     self.file_mock = self.PatchObject(pre_upload, '_get_affected_files')
     self.content_mock = self.PatchObject(pre_upload, '_get_file_content')
+    self.year = datetime.datetime.now().year
 
   def testOldHeaders(self):
     """Accept old header styles."""
@@ -1435,6 +1436,14 @@ class CheckCrosLicenseCopyrightHeader(PreUploadTestCase):
          '\n// Use of this source code is governed by a BSD-style license that'
          ' can be\n'
          '// found in the LICENSE file.\n'),
+        ('// Copyright 2016 The Chromium OS Authors. All rights reserved.\n'
+         '// Use of this source code is governed by a BSD-style license that'
+         ' can be\n'
+         '// found in the LICENSE file.\n'),
+        ('// Copyright %d The ChromiumOS Authors. All rights reserved.\n'
+         '// Use of this source code is governed by a BSD-style license that'
+         ' can be\n'
+         '// found in the LICENSE file.\n') % self.year,
     )
     self.file_mock.return_value = ['file']
     for header in HEADERS:
@@ -1443,16 +1452,15 @@ class CheckCrosLicenseCopyrightHeader(PreUploadTestCase):
 
   def testNewFileYear(self):
     """Added files should have the current year in license header."""
-    year = datetime.datetime.now().year
     HEADERS = (
         ('// Copyright 2016 The Chromium OS Authors. All rights reserved.\n'
          '// Use of this source code is governed by a BSD-style license that'
          ' can be\n'
          '// found in the LICENSE file.\n'),
-        ('// Copyright %d The Chromium OS Authors. All rights reserved.\n'
+        ('// Copyright %d The ChromiumOS Authors. All rights reserved.\n'
          '// Use of this source code is governed by a BSD-style license that'
          ' can be\n'
-         '// found in the LICENSE file.\n') % year,
+         '// found in the LICENSE file.\n') % self.year,
     )
     want_error = (True, False)
     def fake_get_affected_files(_, relative, include_adds=True):
@@ -1483,6 +1491,10 @@ class CheckCrosLicenseCopyrightHeader(PreUploadTestCase):
          '// Use of this source code is governed by a BSD-style license that'
          ' can be\n'
          '// found in the LICENSE file.\n'),
+        ('// Copyright (c) %d The ChromiumOS Authors. All rights reserved.\n'
+         '// Use of this source code is governed by a BSD-style license that'
+         ' can be\n'
+         '// found in the LICENSE file.\n') % self.year,
     )
     self.file_mock.return_value = ['file']
     for header in HEADERS:
@@ -1496,6 +1508,10 @@ class CheckCrosLicenseCopyrightHeader(PreUploadTestCase):
          'Use of this source code is governed by a BSD-style license that '
          'can be\n'
          'found in the LICENSE file.\n'),
+        ('Copyright %d The ChromiumOS Authors. All rights reserved.\n'
+         'Use of this source code is governed by a BSD-style license that '
+         'can be\n'
+         'found in the LICENSE file.\n') % self.year,
     )
     self.file_mock.return_value = ['file']
     for header in HEADERS:

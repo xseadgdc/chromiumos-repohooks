@@ -16,6 +16,24 @@
       "message": "Is this CL waiting on comms first?",
       "revId": "af240505ede889b51e3b94ac9894d878f7a45c54",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b59323c6_b05ec5f7",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2022-05-24T22:12:29Z",
+      "side": 1,
+      "message": "i already sent out the PSA before uploading ;)",
+      "parentUuid": "a015f68b_f2f749dc",
+      "revId": "af240505ede889b51e3b94ac9894d878f7a45c54",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

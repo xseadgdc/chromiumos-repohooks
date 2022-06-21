@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4d074c07_c6605820",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 919,
+      "author": {
+        "id": 1265562
+      },
+      "writtenOn": "2022-06-21T21:12:42Z",
+      "side": 1,
+      "message": "I left out `check\u003dTrue` so this doesn\u0027t work-as-intended. I will include the fix in https://crrev.com/c/3717102",
+      "revId": "e322b4af8abd1bc63a98c42bb4e831320d02f79a",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}

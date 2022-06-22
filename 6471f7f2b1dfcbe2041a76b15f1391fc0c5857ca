@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a575aa17_914140df",
+        "filename": "pre-upload.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 900,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2022-06-22T00:34:59Z",
+      "side": 1,
+      "message": "when using `enter_chroot\u003dTrue`, the `cwd` should automatically be translated inside.  does that not work for you ?",
+      "revId": "6471f7f2b1dfcbe2041a76b15f1391fc0c5857ca",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}

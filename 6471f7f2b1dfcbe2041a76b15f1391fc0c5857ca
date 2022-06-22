@@ -16,6 +16,24 @@
       "message": "when using `enter_chroot\u003dTrue`, the `cwd` should automatically be translated inside.  does that not work for you ?",
       "revId": "6471f7f2b1dfcbe2041a76b15f1391fc0c5857ca",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "8ba59113_b7dafbf7",
+        "filename": "pre-upload.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 900,
+      "author": {
+        "id": 1265562
+      },
+      "writtenOn": "2022-06-22T01:30:49Z",
+      "side": 1,
+      "message": "`cwd` is cleaner than the original `--manifest-path` flag, so I dropped it to take advantage of the automatic path translation. Thanks",
+      "parentUuid": "a575aa17_914140df",
+      "revId": "6471f7f2b1dfcbe2041a76b15f1391fc0c5857ca",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

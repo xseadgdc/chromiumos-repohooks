@@ -34,6 +34,24 @@
       "parentUuid": "a575aa17_914140df",
       "revId": "6471f7f2b1dfcbe2041a76b15f1391fc0c5857ca",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8ed72f1e_fc11aaac",
+        "filename": "pre-upload.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 900,
+      "author": {
+        "id": 1265562
+      },
+      "writtenOn": "2022-06-28T20:08:16Z",
+      "side": 1,
+      "message": "It turns out entry_chroot replaces cwd with the scripts directory so I am bringing back this patch-set.",
+      "parentUuid": "8ba59113_b7dafbf7",
+      "revId": "6471f7f2b1dfcbe2041a76b15f1391fc0c5857ca",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

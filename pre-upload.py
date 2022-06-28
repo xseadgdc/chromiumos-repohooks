@@ -896,10 +896,21 @@ def _run_clippy_on_dir(root, cmd, errors):
   If cmd is empty the default is used.
   If clippy fails, a HookFailure will be appended to errors.
   """
+  # The cwd kwarg for run_command is replaced with src/scripts when entering the
+  # chroot, so specify the manifest path to cargo as a workaround.
+  chroot_project_dir = (
+      os.path.join(constants.CHROOT_SOURCE_ROOT,
+                   os.path.relpath(root, constants.SOURCE_ROOT)))
+  manifest_flag = f'--manifest-path={chroot_project_dir}/Cargo.toml'
+
   # Overwrite the clippy command if a project-specific script is specified.
   if not cmd:
     cmd = ['cargo', 'clippy', '--all-features', '--all-targets', '--workspace',
-           '--', '-D', 'warnings']
+           manifest_flag, '--', '-D', 'warnings']
+
+  if not cros_build_lib.IsInsideChroot():
+    print('\nRunning cargo commands inside the chroot.')
+    print('You may be prompted to authenticate by sudo.')
 
   # If Cargo.lock isn't tracked by git, regenerate it. This fixes the case a
   # dependency has been updated since the last time the presubmit checks
@@ -909,7 +920,8 @@ def _run_clippy_on_dir(root, cmd, errors):
     _run_command(['git', 'ls-files', '--error-unmatch', 'Cargo.lock'],
                  check=True, cwd=root, stderr=subprocess.STDOUT)
   except cros_build_lib.RunCommandError:
-    _run_command(['cargo', 'generate-lockfile'], cwd=root, enter_chroot=True)
+    _run_command(['cargo', 'generate-lockfile', manifest_flag],
+                 enter_chroot=True)
 
   tries = 0
   while tries < 2:
@@ -921,7 +933,7 @@ def _run_clippy_on_dir(root, cmd, errors):
       # E0460 indicates the build is stale and clean needs to be run, but only
       # act on it for the first try.
       if tries < 2 and error.group(1) == '[E0460]':
-        _run_command(['cargo', 'clean'], cwd=root, enter_chroot=True)
+        _run_command(['cargo', 'clean', manifest_flag], enter_chroot=True)
         continue
       else:
         # An unexpected error so return it without retrying.

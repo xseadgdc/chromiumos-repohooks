@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b656de00_dc88635a",
+        "filename": "pre-upload_unittest.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 2492,
+      "author": {
+        "id": 1289508
+      },
+      "writtenOn": "2022-06-30T21:10:54Z",
+      "side": 1,
+      "message": "You can use `self.PatchObject(path_util, \u0027ToChrootPath\u0027, side_effect\u003dlambda x: x)` to bypass the translation logic and spit back out whatever it was given rather than changing it to a static value. If you stick with return_value, you\u0027ll want `return_value\u003dself.project.dir`, ToChrootPath returns a string. I probably lean a bit towards using side_effect, but I don\u0027t have a strong preference in this case, either is fine.",
+      "range": {
+        "startLine": 2490,
+        "startChar": 0,
+        "endLine": 2492,
+        "endChar": 58
+      },
+      "revId": "5fe32a081d5d95a201b5fea16a9769c9cdd101f7",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}

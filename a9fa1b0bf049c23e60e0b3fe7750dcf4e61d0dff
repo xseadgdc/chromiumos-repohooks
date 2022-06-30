@@ -48,6 +48,30 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "adea2173_b17b578f",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 900,
+      "author": {
+        "id": 1289508
+      },
+      "writtenOn": "2022-06-30T21:10:54Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "00273dd4_3a486d2f",
+      "range": {
+        "startLine": 900,
+        "startChar": 12,
+        "endLine": 900,
+        "endChar": 65
+      },
+      "revId": "a9fa1b0bf049c23e60e0b3fe7750dcf4e61d0dff",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "4dd231f1_acacdb50",
@@ -85,6 +109,30 @@
       "side": 1,
       "message": "Thanks that is cleaner, but it breaks the unit tests because self.tempdir for TempDirTestCase is not in the chroot, so I had to use PatchObject to hack around the issue.",
       "parentUuid": "4dd231f1_acacdb50",
+      "range": {
+        "startLine": 901,
+        "startChar": 23,
+        "endLine": 903,
+        "endChar": 65
+      },
+      "revId": "a9fa1b0bf049c23e60e0b3fe7750dcf4e61d0dff",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "0982f672_6b9bb8c8",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 903,
+      "author": {
+        "id": 1289508
+      },
+      "writtenOn": "2022-06-30T21:10:54Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "2e160dac_70f83ab3",
       "range": {
         "startLine": 901,
         "startChar": 23,

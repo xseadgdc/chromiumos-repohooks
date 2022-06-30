@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7919a68d_3293aa2f",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 900,
+      "author": {
+        "id": 1289508
+      },
+      "writtenOn": "2022-06-30T19:20:53Z",
+      "side": 1,
+      "message": "FYI, you can also do `_run_command(..., chroot_args\u003d[\u0027--working-dir\u0027, chroot_project_dir], ...)` to set the path you land at inside the chroot. Either is fine with me, just wanted to make you aware of the option.",
+      "range": {
+        "startLine": 900,
+        "startChar": 12,
+        "endLine": 900,
+        "endChar": 65
+      },
+      "revId": "a9fa1b0bf049c23e60e0b3fe7750dcf4e61d0dff",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4dd231f1_acacdb50",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 903,
+      "author": {
+        "id": 1289508
+      },
+      "writtenOn": "2022-06-30T19:20:53Z",
+      "side": 1,
+      "message": "`path_util.ToChrootPath(root)` instead. It\u0027s in chromite/lib.",
+      "range": {
+        "startLine": 901,
+        "startChar": 23,
+        "endLine": 903,
+        "endChar": 65
+      },
+      "revId": "a9fa1b0bf049c23e60e0b3fe7750dcf4e61d0dff",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}

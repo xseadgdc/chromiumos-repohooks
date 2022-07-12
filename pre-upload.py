@@ -21,6 +21,7 @@ import re
 import stat
 import subprocess
 import sys
+import tempfile
 
 from errors import HookFailure
 from errors import PrintErrorForProject
@@ -2002,6 +2003,36 @@ def _check_no_new_gyp(_project, commit):
 # Project-specific hooks
 
 
+def _check_black(_project, commit, options=()):
+  """Validate that all Python code is formatted with black."""
+  included, excluded = _parse_common_inclusion_options(options)
+  included += [re.compile(r'\.pyi?$')]
+  excluded += [re.compile(r'third_party/')]
+  files = _filter_files(_get_affected_files(commit, relative=True),
+                        included, excluded)
+
+  files_need_formatted = []
+  for f in files:
+    contents = _get_file_content(f, commit)
+    with tempfile.NamedTemporaryFile(mode='w+') as tmp:
+      tmp.write(contents)
+      tmp.flush()
+      result = cros_build_lib.run(
+          ['black', '--check', tmp.name],
+          check=False,
+          stderr=subprocess.DEVNULL,
+      )
+      if result.returncode:
+        files_need_formatted.append(f)
+
+  if files_need_formatted:
+    return HookFailure('Files need formatted with black: '
+                       '(run black on each file to fix)',
+                       files_need_formatted)
+
+  return None
+
+
 def _check_clang_format(_project, commit, options=()):
   """Runs clang-format on the given project"""
   hooks_dir = _get_hooks_dir()
@@ -2420,6 +2451,7 @@ _COMMON_HOOKS = [
 # that the flag controls (value).
 _HOOK_FLAGS = {
     'aosp_license_check': _check_aosp_license,
+    'black_check': _check_black,
     'blank_line_check': _check_no_extra_blank_lines,
     'branch_check': _check_change_has_branch_field,
     'bug_field_check': _check_change_has_bug_field,

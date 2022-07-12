@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e5468fad_a8229d26",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1265562
+      },
+      "writtenOn": "2022-07-12T21:50:25Z",
+      "side": 1,
+      "message": "Patchset #2 LGTM, and covers the general case. I don\u0027t have OWNERS+1.",
+      "revId": "b8efaa393889f39ca7abf7f6303488556d11cadf",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}

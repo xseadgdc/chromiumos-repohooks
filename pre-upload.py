@@ -824,7 +824,7 @@ def _check_gofmt(_project, commit, options=()):
   return None
 
 
-def _check_rustfmt(_project, commit):
+def _check_rustfmt(project, commit):
   """Checks that Rust files are formatted with rustfmt."""
   errors = []
   files = _filter_files(_get_affected_files(commit, relative=True),
@@ -832,8 +832,10 @@ def _check_rustfmt(_project, commit):
 
   for rustfile in files:
     contents = _get_file_content(rustfile, commit)
+    # Ti50 currently supports building and uploading outside the ChromeOS chroot
+    enter_chroot = project.remote != 'ti50-internal'
     output = _run_command(cmd=['rustfmt', '--edition', '2018'],
-                          enter_chroot=True,
+                          enter_chroot=enter_chroot,
                           input=contents.encode('utf-8'),
                           stderr=subprocess.STDOUT)
     if output != contents:

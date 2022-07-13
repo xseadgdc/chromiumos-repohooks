@@ -185,6 +185,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "be7bdbbd_11000292",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 2021,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2022-07-13T18:51:26Z",
+      "side": 1,
+      "message": "\u003e Why do you want to override black\u0027s default line length\n\nwhy do you want to violate the Google Python style guide ?  it\u0027s pretty clear.\nhttps://github.com/google/styleguide/blob/gh-pages/pyguide.md#32-line-length\n\nthe default CrOS behavior follows CrOS style guides.\n\nif you dislike Google styleguides, you should really be raising it in common forums instead of doing your own thing.  developers are not islands.",
+      "parentUuid": "9bc5cbdd_4e0399e1",
+      "revId": "c95e6c945b904bd0d59db458caba8610fab069b5",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "1f0f693d_f2fa7fda",
         "filename": "pre-upload.py",
         "patchSetId": 2

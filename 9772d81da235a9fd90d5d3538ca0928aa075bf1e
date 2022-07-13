@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a369e51e_c2d498fe",
+        "filename": "pre-upload.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 2022,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2022-07-13T18:51:26Z",
+      "side": 1,
+      "message": "i think you can split this to avoid the f-string ?\n\n```\n\u0027--stdin-filename\u0027, file,\n```",
+      "revId": "9772d81da235a9fd90d5d3538ca0928aa075bf1e",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}

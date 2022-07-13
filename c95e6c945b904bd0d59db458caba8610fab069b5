@@ -203,6 +203,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "79344e4e_e5641dae",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 2021,
+      "author": {
+        "id": 1330845
+      },
+      "writtenOn": "2022-07-13T21:38:10Z",
+      "side": 1,
+      "message": "Sent https://groups.google.com/a/google.com/g/python-style/c/eYAi-ShSnMo",
+      "parentUuid": "be7bdbbd_11000292",
+      "revId": "c95e6c945b904bd0d59db458caba8610fab069b5",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "1f0f693d_f2fa7fda",
         "filename": "pre-upload.py",
         "patchSetId": 2

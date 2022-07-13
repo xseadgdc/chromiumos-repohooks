@@ -16,6 +16,24 @@
       "message": "i think you can split this to avoid the f-string ?\n\n```\n\u0027--stdin-filename\u0027, file,\n```",
       "revId": "9772d81da235a9fd90d5d3538ca0928aa075bf1e",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "0503f6d3_67f8d17d",
+        "filename": "pre-upload.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 2022,
+      "author": {
+        "id": 1330845
+      },
+      "writtenOn": "2022-07-13T21:38:10Z",
+      "side": 1,
+      "message": "Did this so that it stays on one line once formatted with Black (presuming that happens here one day).",
+      "parentUuid": "a369e51e_c2d498fe",
+      "revId": "9772d81da235a9fd90d5d3538ca0928aa075bf1e",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

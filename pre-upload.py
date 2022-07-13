@@ -833,6 +833,7 @@ def _check_rustfmt(_project, commit):
   for rustfile in files:
     contents = _get_file_content(rustfile, commit)
     output = _run_command(cmd=['rustfmt', '--edition', '2018'],
+                          chroot_args=['--no-ns-pid', '--no-ns-net'],
                           enter_chroot=True,
                           input=contents.encode('utf-8'),
                           stderr=subprocess.STDOUT)
@@ -906,6 +907,7 @@ def _run_clippy_on_dir(root, cmd, errors):
   if not cmd:
     cmd = ['cargo', 'clippy', '--all-features', '--all-targets', '--workspace',
            manifest_flag, '--', '-D', 'warnings']
+  chroot_args = ['--no-ns-pid', '--no-ns-net']
 
   if not cros_build_lib.IsInsideChroot():
     print('\nRunning cargo commands inside the chroot.')
@@ -920,19 +922,20 @@ def _run_clippy_on_dir(root, cmd, errors):
                  check=True, cwd=root, stderr=subprocess.STDOUT)
   except cros_build_lib.RunCommandError:
     _run_command(['cargo', 'generate-lockfile', manifest_flag],
-                 enter_chroot=True)
+                 chroot_args=chroot_args, enter_chroot=True)
 
   tries = 0
   while tries < 2:
-    output = _run_command(cmd, cwd=root, enter_chroot=True,
-                          stderr=subprocess.STDOUT)
+    output = _run_command(cmd, cwd=root, chroot_args=chroot_args,
+                          enter_chroot=True, stderr=subprocess.STDOUT)
     error = re.search(r'^error(\[E[0-9]+\])?:', output, flags=re.MULTILINE)
     tries += 1
     if error:
       # E0460 indicates the build is stale and clean needs to be run, but only
       # act on it for the first try.
       if tries < 2 and error.group(1) == '[E0460]':
-        _run_command(['cargo', 'clean', manifest_flag], enter_chroot=True)
+        _run_command(['cargo', 'clean', manifest_flag],
+                     chroot_args=chroot_args, enter_chroot=True)
         continue
       else:
         # An unexpected error so return it without retrying.

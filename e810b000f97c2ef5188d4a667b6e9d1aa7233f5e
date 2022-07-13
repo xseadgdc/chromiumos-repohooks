@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "563dbc84_393c2031",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2022-07-13T18:58:24Z",
+      "side": 1,
+      "message": "this commit message is vague.  why would pid ns matter here ?  the bug says \"suspended (tty input)\".  these tools shouldn\u0027t be reading from stdin in the first place.\n\nyou might be able to argue speed reasons for disabling namespace usage, but tty/suspend access doesn\u0027t cut it.",
+      "revId": "e810b000f97c2ef5188d4a667b6e9d1aa7233f5e",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}

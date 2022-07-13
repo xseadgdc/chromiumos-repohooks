@@ -142,6 +142,13 @@ TAG_COLON_REMOTES = {
     'goog',
 }
 
+# Do not enter a pid namespace to avoid the unintended side-effect of the
+# `repo upload` being backgrounded prior to taking the yes or no input to
+# upload the CL(s) (b/238386007).
+#
+# Cargo needs access to crates.io, so do not enter a network namespace.
+CHROOT_ARGS = ['--no-ns-pid', '--no-ns-net']
+
 # Exceptions
 
 
@@ -206,7 +213,7 @@ def _run_command(cmd, **kwargs):
   result = cros_build_lib.run(cmd, **kwargs)
   # NB: We decode this directly rather than through kwargs as our tests rely
   # on this post-processing behavior currently.
-  return result.output.decode('utf-8', 'replace')
+  return result.stdout.decode('utf-8', 'replace')
 
 
 def _get_hooks_dir():
@@ -853,6 +860,7 @@ def _check_rustfmt(project, commit):
   for rustfile in files:
     contents = _get_file_content(rustfile, commit)
     output = _run_command(cmd=['rustfmt', '--edition', '2018'],
+                          chroot_args=CHROOT_ARGS,
                           enter_chroot=enter_chroot,
                           input=contents.encode('utf-8'),
                           stderr=subprocess.STDOUT)
@@ -940,19 +948,20 @@ def _run_clippy_on_dir(root, cmd, errors):
                  check=True, cwd=root, stderr=subprocess.STDOUT)
   except cros_build_lib.RunCommandError:
     _run_command(['cargo', 'generate-lockfile', manifest_flag],
-                 enter_chroot=True)
+                 chroot_args=CHROOT_ARGS, enter_chroot=True)
 
   tries = 0
   while tries < 2:
-    output = _run_command(cmd, cwd=root, enter_chroot=True,
-                          stderr=subprocess.STDOUT)
+    output = _run_command(cmd, cwd=root, chroot_args=CHROOT_ARGS,
+                          enter_chroot=True, stderr=subprocess.STDOUT)
     error = re.search(r'^error(\[E[0-9]+\])?:', output, flags=re.MULTILINE)
     tries += 1
     if error:
       # E0460 indicates the build is stale and clean needs to be run, but only
       # act on it for the first try.
       if tries < 2 and error.group(1) == '[E0460]':
-        _run_command(['cargo', 'clean', manifest_flag], enter_chroot=True)
+        _run_command(['cargo', 'clean', manifest_flag],
+                     chroot_args=CHROOT_ARGS, enter_chroot=True)
         continue
       else:
         # An unexpected error so return it without retrying.

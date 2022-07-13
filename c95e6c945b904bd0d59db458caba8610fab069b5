@@ -1,0 +1,101 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e4a6dbb0_6c7afe00",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 2017,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2022-07-13T16:34:47Z",
+      "side": 1,
+      "message": "you don\u0027t need a tempfile.  black works on stdin just fine.\n\n```\nblack --check - \u003c foo.py\n```\n\nin this case you\u0027d pass `input\u003dcontents` with `.run()` below\n\nyou\u0027d also want to pass `--stdin-filename ...` to it",
+      "revId": "c95e6c945b904bd0d59db458caba8610fab069b5",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "55543380_58c180fd",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 2021,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2022-07-13T16:34:47Z",
+      "side": 1,
+      "message": "this relies on black in $PATH.  use the one from depot_tools instead.  chromite\u0027s constants module has it.",
+      "range": {
+        "startLine": 2021,
+        "startChar": 11,
+        "endLine": 2021,
+        "endChar": 18
+      },
+      "revId": "c95e6c945b904bd0d59db458caba8610fab069b5",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "03692026_ab95a470",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 2021,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2022-07-13T16:34:47Z",
+      "side": 1,
+      "message": "missing `--line-length 80`",
+      "revId": "c95e6c945b904bd0d59db458caba8610fab069b5",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "343ffa26_35c0a93b",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 2021,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2022-07-13T16:34:47Z",
+      "side": 1,
+      "message": "i think we should include `--diff` here to make it obvious to people what\u0027s wrong.  you can capture that output and include it in the hook failure below.",
+      "range": {
+        "startLine": 2021,
+        "startChar": 23,
+        "endLine": 2021,
+        "endChar": 28
+      },
+      "revId": "c95e6c945b904bd0d59db458caba8610fab069b5",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1f0f693d_f2fa7fda",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 2023,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2022-07-13T16:34:47Z",
+      "side": 1,
+      "message": "i get not wanting to include the random emojis, but you can suppress those with `--quiet` so we don\u0027t throw away stderr entirely.",
+      "revId": "c95e6c945b904bd0d59db458caba8610fab069b5",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}

@@ -16,6 +16,24 @@
       "message": "this commit message is vague.  why would pid ns matter here ?  the bug says \"suspended (tty input)\".  these tools shouldn\u0027t be reading from stdin in the first place.\n\nyou might be able to argue speed reasons for disabling namespace usage, but tty/suspend access doesn\u0027t cut it.",
       "revId": "e810b000f97c2ef5188d4a667b6e9d1aa7233f5e",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9422c1cd_3356737b",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1265562
+      },
+      "writtenOn": "2022-07-13T19:04:08Z",
+      "side": 1,
+      "message": "I don\u0027t know exactly what is going on because strace hides the issue. The symptom f the issue is once the checks are done and the prompt for [Y/N] to upload the CLs is printed the repo upload process is stopped/suspended. It can be foregrounded with `fg` and then functions as expected. It also functions as expected inside `strace -f`. Either not entering the chroot or dropping the pid namespace stops the issue from showing up.\n\nI suspect there is some kind of child process tracking going on that breaks when the child process(es) enter a pid namespace. If you have a better idea for how to address or root cause the issue. I could look into it further.",
+      "parentUuid": "563dbc84_393c2031",
+      "revId": "e810b000f97c2ef5188d4a667b6e9d1aa7233f5e",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

@@ -83,6 +83,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "b561c670_ab5adfe1",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 2021,
+      "author": {
+        "id": 1483403
+      },
+      "writtenOn": "2022-07-13T17:29:24Z",
+      "side": 1,
+      "message": "Why do you want to override black\u0027s default line length? A repo can always check in a .black file that changes that.",
+      "parentUuid": "03692026_ab95a470",
+      "revId": "c95e6c945b904bd0d59db458caba8610fab069b5",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "1f0f693d_f2fa7fda",
         "filename": "pre-upload.py",
         "patchSetId": 2

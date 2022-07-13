@@ -18,6 +18,24 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "5bd5475f_37e3c158",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 2017,
+      "author": {
+        "id": 1330845
+      },
+      "writtenOn": "2022-07-13T18:28:56Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "e4a6dbb0_6c7afe00",
+      "revId": "c95e6c945b904bd0d59db458caba8610fab069b5",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "55543380_58c180fd",
@@ -101,6 +119,72 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "9bc5cbdd_4e0399e1",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 2021,
+      "author": {
+        "id": 1330845
+      },
+      "writtenOn": "2022-07-13T18:28:56Z",
+      "side": 1,
+      "message": "+1. For the EC codebase (amongst other code that\u0027s already been formatted with black, e.g., cros_config), we opted to just use the default settings, which look pretty good.  Unless we have a really good reason, I think we should just use the defaults.\n\nAnd as Jeremy mentions, projects can just add their own config file should they absolutely need some non-default options.",
+      "parentUuid": "b561c670_ab5adfe1",
+      "revId": "c95e6c945b904bd0d59db458caba8610fab069b5",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "39422d7a_a8bd9245",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 2021,
+      "author": {
+        "id": 1330845
+      },
+      "writtenOn": "2022-07-13T18:28:56Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "343ffa26_35c0a93b",
+      "range": {
+        "startLine": 2021,
+        "startChar": 23,
+        "endLine": 2021,
+        "endChar": 28
+      },
+      "revId": "c95e6c945b904bd0d59db458caba8610fab069b5",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ff195af8_fe7b8d33",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 2021,
+      "author": {
+        "id": 1330845
+      },
+      "writtenOn": "2022-07-13T18:28:56Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "55543380_58c180fd",
+      "range": {
+        "startLine": 2021,
+        "startChar": 11,
+        "endLine": 2021,
+        "endChar": 18
+      },
+      "revId": "c95e6c945b904bd0d59db458caba8610fab069b5",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "1f0f693d_f2fa7fda",
         "filename": "pre-upload.py",
         "patchSetId": 2
@@ -112,6 +196,24 @@
       "writtenOn": "2022-07-13T16:34:47Z",
       "side": 1,
       "message": "i get not wanting to include the random emojis, but you can suppress those with `--quiet` so we don\u0027t throw away stderr entirely.",
+      "revId": "c95e6c945b904bd0d59db458caba8610fab069b5",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "832484ab_64c093c0",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 2023,
+      "author": {
+        "id": 1330845
+      },
+      "writtenOn": "2022-07-13T18:28:56Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "1f0f693d_f2fa7fda",
       "revId": "c95e6c945b904bd0d59db458caba8610fab069b5",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }

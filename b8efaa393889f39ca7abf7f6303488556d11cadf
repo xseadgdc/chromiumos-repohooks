@@ -51,6 +51,24 @@
       "parentUuid": "a28be7d1_5aca2385",
       "revId": "b8efaa393889f39ca7abf7f6303488556d11cadf",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ad37ade6_a26958ee",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1541362
+      },
+      "writtenOn": "2022-07-14T20:48:38Z",
+      "side": 1,
+      "message": "Ti50 currently supports an in-CrOS-tree and out-of-CrOS-tree checkout. This out-of-CrOS-tree has its manifest here: https://chrome-internal.googlesource.com/ti50/manifest. It uses some sub repos, including repohooks. I\u0027d like for us to eventually drop support for this workflow, but there\u0027s significant pushback by members of the team. So, for now, I\u0027d like to not break our workflow with this change.",
+      "parentUuid": "cfcf8dc4_607f445e",
+      "revId": "b8efaa393889f39ca7abf7f6303488556d11cadf",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

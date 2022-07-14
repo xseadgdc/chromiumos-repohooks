@@ -33,6 +33,24 @@
       "message": "Why/how is repo running chromiumos hooks outside of the chromiumos tree in the first place? Is this happening in a different repo-managed project\u0027s tree?",
       "revId": "b8efaa393889f39ca7abf7f6303488556d11cadf",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "cfcf8dc4_607f445e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1265562
+      },
+      "writtenOn": "2022-07-14T19:16:44Z",
+      "side": 1,
+      "message": "IIUC Ti50 supports an in-CrOS-tree and of out-of-CrOS-tree checkout. It works fine as part of the ChromeOS tree, but breaks because the Ti50 tree includes ChromeOS sub repositories which run the pre-upload checks. Since they don\u0027t have the chroot, the pre-upload check cannot enter the chroot to run rustfmt (or cargo) and needs to fall back on the system copy.",
+      "parentUuid": "a28be7d1_5aca2385",
+      "revId": "b8efaa393889f39ca7abf7f6303488556d11cadf",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

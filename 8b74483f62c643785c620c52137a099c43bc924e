@@ -46,6 +46,30 @@
       },
       "revId": "8b74483f62c643785c620c52137a099c43bc924e",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9b073703_5e262ccb",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 836,
+      "author": {
+        "id": 1265562
+      },
+      "writtenOn": "2022-07-18T20:23:58Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "6216e6fa_47667722",
+      "range": {
+        "startLine": 836,
+        "startChar": 54,
+        "endLine": 836,
+        "endChar": 67
+      },
+      "revId": "8b74483f62c643785c620c52137a099c43bc924e",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

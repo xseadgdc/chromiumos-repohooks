@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b041129d_219e8822",
+        "filename": "pre-upload_unittest.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 2484,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2022-07-18T17:41:35Z",
+      "side": 1,
+      "message": "self.tempdir is already a Path",
+      "revId": "4ad5a592591f91168a70a341bb64e63bfdebd5d2",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}

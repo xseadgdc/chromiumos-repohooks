@@ -158,11 +158,13 @@ class BadInvocation(Exception):
 
 # General Helpers
 
-def _in_chromiumos_tree(path: Path) -> bool:
+def _in_chromiumos_tree(path) -> bool:
   """Returns True if the given path is within a Chromium OS source tree.
 
   This is distinct from being *within* the chroot.
   """
+  if not isinstance(path, Path):
+    path = Path(path)
 
   result = False
   for p in itertools.chain([path], path.parents):
@@ -856,7 +858,7 @@ def _check_rustfmt(project, commit):
   files = _filter_files(_get_affected_files(commit, relative=True),
                         [r'\.rs$'])
 
-  enter_chroot = _in_chromiumos_tree(Path(project.dir))
+  enter_chroot = _in_chromiumos_tree(project.dir)
   for rustfile in files:
     contents = _get_file_content(rustfile, commit)
     output = _run_command(cmd=['rustfmt', '--edition', '2018'],

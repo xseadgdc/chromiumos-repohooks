@@ -34,6 +34,24 @@
       "parentUuid": "563dbc84_393c2031",
       "revId": "e810b000f97c2ef5188d4a667b6e9d1aa7233f5e",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f35a442a_bff1f22e",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1289508
+      },
+      "writtenOn": "2022-07-18T16:28:49Z",
+      "side": 1,
+      "message": "It really seems like this shouldn\u0027t be necessary, but I have no suggestions for how else to proceed.",
+      "parentUuid": "9422c1cd_3356737b",
+      "revId": "e810b000f97c2ef5188d4a667b6e9d1aa7233f5e",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

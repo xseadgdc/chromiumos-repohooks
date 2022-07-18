@@ -2432,6 +2432,7 @@ class CheckRustfmtTest(PreUploadTestCase):
 
   def setUp(self):
     self.content_mock = self.PatchObject(pre_upload, '_get_file_content')
+    self.PatchObject(pre_upload, '_in_chromiumos_tree', return_value=True)
 
   def testBadRustFile(self):
     self.PatchObject(pre_upload, '_get_affected_files', return_value=['a.rs'])

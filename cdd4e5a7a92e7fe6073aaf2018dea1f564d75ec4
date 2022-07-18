@@ -1,0 +1,72 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5f6079b2_3efed067",
+        "filename": "pre-upload.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 2045,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2022-07-18T13:25:34Z",
+      "side": 1,
+      "message": "shouldn\u0027t this be the same black we ran above ?",
+      "revId": "cdd4e5a7a92e7fe6073aaf2018dea1f564d75ec4",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "dc9a5c87_2d8e5af2",
+        "filename": "pre-upload.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 2048,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2022-07-18T13:25:34Z",
+      "side": 1,
+      "message": "never construct a shell command yourself.  `cros_build_lib.CmdToStr` handles this.",
+      "revId": "cdd4e5a7a92e7fe6073aaf2018dea1f564d75ec4",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "47cd4cf4_1a8203f5",
+        "filename": "pre-upload.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 2050,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2022-07-18T13:25:34Z",
+      "side": 1,
+      "message": "suggesting commands to run should be on a line by themselves so people can easily copy \u0026 paste",
+      "revId": "cdd4e5a7a92e7fe6073aaf2018dea1f564d75ec4",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "27801baf_767adde0",
+        "filename": "pre-upload_unittest.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 2482,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2022-07-18T13:25:34Z",
+      "side": 1,
+      "message": "if you use `cros_test_lib.TempDirTestCase`, you get `self.tempdir` for free",
+      "revId": "cdd4e5a7a92e7fe6073aaf2018dea1f564d75ec4",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}

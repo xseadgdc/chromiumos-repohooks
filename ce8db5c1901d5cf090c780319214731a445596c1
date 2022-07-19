@@ -1,0 +1,72 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0b0fe3f8_aaea2a39",
+        "filename": "pre-upload.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 154,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2022-07-19T13:30:45Z",
+      "side": 1,
+      "message": "this should be caching the result using chromite.utils.memoize.Memoize",
+      "revId": "ce8db5c1901d5cf090c780319214731a445596c1",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "df7395b9_fb628feb",
+        "filename": "pre-upload.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 161,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2022-07-19T13:30:45Z",
+      "side": 1,
+      "message": "there\u0027s no need to do searches like this.  chromite has constants.SOURCE_ROOT already.",
+      "revId": "ce8db5c1901d5cf090c780319214731a445596c1",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b56bdd50_b3cffc72",
+        "filename": "pre-upload.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 165,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2022-07-19T13:30:45Z",
+      "side": 1,
+      "message": "this isn\u0027t something we should be hardcoding in places.  chromite has a chromite.lib.chromeos_version.VersionInfo API that could be used as a proxy.",
+      "revId": "ce8db5c1901d5cf090c780319214731a445596c1",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "956a0346_79c82765",
+        "filename": "pre-upload.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 168,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2022-07-19T13:30:45Z",
+      "side": 1,
+      "message": "should just return immediately and avoid the need for a variable entirely",
+      "revId": "ce8db5c1901d5cf090c780319214731a445596c1",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}

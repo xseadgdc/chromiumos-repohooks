@@ -70,6 +70,24 @@
       "parentUuid": "8ed72f1e_fc11aaac",
       "revId": "6471f7f2b1dfcbe2041a76b15f1391fc0c5857ca",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f51b4d22_c8d6c88f",
+        "filename": "pre-upload.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 900,
+      "author": {
+        "id": 1265562
+      },
+      "writtenOn": "2022-07-19T17:09:28Z",
+      "side": 1,
+      "message": "My understanding is cros_sdk should only create a new chroot if there isn\u0027t one already. If you deleted your chroot, then ran this, it would create a new one with the default flags. Also --nouse-image is the default now IIRC.",
+      "parentUuid": "5eaeb9e1_5ee5f309",
+      "revId": "6471f7f2b1dfcbe2041a76b15f1391fc0c5857ca",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

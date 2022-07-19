@@ -52,6 +52,24 @@
       "parentUuid": "9422c1cd_3356737b",
       "revId": "e810b000f97c2ef5188d4a667b6e9d1aa7233f5e",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "75ccca77_91538541",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2022-07-19T15:17:07Z",
+      "side": 1,
+      "message": "i posted 2 CLs to fix cros_sdk to not take over terminal control when stdin is not the tty.  i think that addresses this bug too.",
+      "parentUuid": "f35a442a_bff1f22e",
+      "revId": "e810b000f97c2ef5188d4a667b6e9d1aa7233f5e",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

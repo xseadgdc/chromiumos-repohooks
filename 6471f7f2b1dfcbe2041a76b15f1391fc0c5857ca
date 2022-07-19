@@ -106,6 +106,24 @@
       "parentUuid": "f51b4d22_c8d6c88f",
       "revId": "6471f7f2b1dfcbe2041a76b15f1391fc0c5857ca",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0790cf6e_1507034e",
+        "filename": "pre-upload.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 900,
+      "author": {
+        "id": 1270601
+      },
+      "writtenOn": "2022-07-19T17:54:02Z",
+      "side": 1,
+      "message": "Thanks for the clarification!",
+      "parentUuid": "5ce6439a_cb7e9f87",
+      "revId": "6471f7f2b1dfcbe2041a76b15f1391fc0c5857ca",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

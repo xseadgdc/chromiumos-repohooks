@@ -20,6 +20,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "c637d9a6_7c0d48bb",
+        "filename": "pre-upload.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 154,
+      "author": {
+        "id": 1265562
+      },
+      "writtenOn": "2022-07-19T15:18:46Z",
+      "side": 1,
+      "message": "Ti50 is using this outside of the CrOS tree so chromite isn\u0027t available (yet).",
+      "parentUuid": "0b0fe3f8_aaea2a39",
+      "revId": "ce8db5c1901d5cf090c780319214731a445596c1",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "df7395b9_fb628feb",
         "filename": "pre-upload.py",
         "patchSetId": 4

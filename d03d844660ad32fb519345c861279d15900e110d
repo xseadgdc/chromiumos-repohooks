@@ -16,6 +16,24 @@
       "message": "Do you know if this breaks the sudo prompt for entering the chroot?",
       "revId": "d03d844660ad32fb519345c861279d15900e110d",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "13a30d1f_1e68ed62",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2022-07-19T15:37:46Z",
+      "side": 1,
+      "message": "testing says it still works",
+      "parentUuid": "1f235ae7_065a556a",
+      "revId": "d03d844660ad32fb519345c861279d15900e110d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

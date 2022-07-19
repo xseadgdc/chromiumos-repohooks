@@ -52,6 +52,24 @@
       "parentUuid": "8ba59113_b7dafbf7",
       "revId": "6471f7f2b1dfcbe2041a76b15f1391fc0c5857ca",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5eaeb9e1_5ee5f309",
+        "filename": "pre-upload.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 900,
+      "author": {
+        "id": 1270601
+      },
+      "writtenOn": "2022-07-19T17:06:16Z",
+      "side": 1,
+      "message": "Hrmm, what parameters does `enter_chroot` use to invoke `cros_sdk`? I run with `--nouse-image` normally. Is this change going to make it so `cros_sdk` creates a new LLVM backed chroot?",
+      "parentUuid": "8ed72f1e_fc11aaac",
+      "revId": "6471f7f2b1dfcbe2041a76b15f1391fc0c5857ca",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

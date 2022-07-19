@@ -88,6 +88,24 @@
       "parentUuid": "5eaeb9e1_5ee5f309",
       "revId": "6471f7f2b1dfcbe2041a76b15f1391fc0c5857ca",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5ce6439a_cb7e9f87",
+        "filename": "pre-upload.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 900,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2022-07-19T17:42:17Z",
+      "side": 1,
+      "message": "if an SDK already exists at the default path (`chroot`), then it will be used.  there is no need to manually specify `--no-use-image` once the SDK already exists.  cros_sdk is intelligent enough to detect existing image states without needing an explicit flag.",
+      "parentUuid": "f51b4d22_c8d6c88f",
+      "revId": "6471f7f2b1dfcbe2041a76b15f1391fc0c5857ca",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

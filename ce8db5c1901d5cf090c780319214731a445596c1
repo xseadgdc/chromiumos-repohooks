@@ -38,6 +38,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "bf699439_84fcfe1f",
+        "filename": "pre-upload.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 154,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2022-07-19T16:47:11Z",
+      "side": 1,
+      "message": "if you look at lines ~50-60 above, this module imports from chromite.  so it is impossible to execute repohooks if you don\u0027t have chromite.  hence repohooks may fully import \u0026 assume chromite is available.",
+      "parentUuid": "c637d9a6_7c0d48bb",
+      "revId": "ce8db5c1901d5cf090c780319214731a445596c1",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "df7395b9_fb628feb",
         "filename": "pre-upload.py",
         "patchSetId": 4

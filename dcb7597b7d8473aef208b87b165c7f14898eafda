@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a9ad1639_2dd7b290",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 2306,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2022-07-20T22:53:35Z",
+      "side": 1,
+      "message": "this was a bugfix -- os.devnull is `\"/dev/null\"` so it was actually running the script with the string \"/dev/null\" as its input.  a previous cleanup changed it from `open(os.devnull)` which was passing an open file object.",
+      "revId": "dcb7597b7d8473aef208b87b165c7f14898eafda",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}

@@ -33,6 +33,24 @@
       "message": "if you want to accept strings or Paths, you want `Union[str, os.PathLike]` rather than deleting the typing info\n\nalthough normally i\u0027d expect new APIs to only use Path\u0027s unless there\u0027s a compelling reason to support both",
       "revId": "c9b4b89c8bcf290ad50d4f0fc7b207804cf82e16",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9b93c636_e1d560ae",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 161,
+      "author": {
+        "id": 1289508
+      },
+      "writtenOn": "2022-07-20T16:27:00Z",
+      "side": 1,
+      "message": "+1",
+      "parentUuid": "979ea3f9_5fb3c475",
+      "revId": "c9b4b89c8bcf290ad50d4f0fc7b207804cf82e16",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

@@ -16,6 +16,23 @@
       "message": "I\u0027ve confirmed this works with a test commit inside and outside the chroot with the Ti50 tree.",
       "revId": "c393545dbecc98bf163550fc359c5111ba5e79ce",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "85d05cda_21c7bd2e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1265562
+      },
+      "writtenOn": "2022-07-21T21:21:45Z",
+      "side": 1,
+      "message": "Thanks",
+      "revId": "c393545dbecc98bf163550fc359c5111ba5e79ce",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

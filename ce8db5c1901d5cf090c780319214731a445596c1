@@ -1,6 +1,23 @@
 {
   "comments": [
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "500b8d9c_63e82381",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1541362
+      },
+      "writtenOn": "2022-07-21T21:06:57Z",
+      "side": 1,
+      "message": "See crrev.com/c/3781742 for a much simpler implementation that performs the same for Ti50.",
+      "revId": "ce8db5c1901d5cf090c780319214731a445596c1",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "0b0fe3f8_aaea2a39",
@@ -54,6 +71,24 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "d14c8244_5fa71d1e",
+        "filename": "pre-upload.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 154,
+      "author": {
+        "id": 1541362
+      },
+      "writtenOn": "2022-07-21T21:06:57Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "bf699439_84fcfe1f",
+      "revId": "ce8db5c1901d5cf090c780319214731a445596c1",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "df7395b9_fb628feb",
@@ -67,6 +102,24 @@
       "writtenOn": "2022-07-19T13:30:45Z",
       "side": 1,
       "message": "there\u0027s no need to do searches like this.  chromite has constants.SOURCE_ROOT already.",
+      "revId": "ce8db5c1901d5cf090c780319214731a445596c1",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "25f99b65_e3f28a51",
+        "filename": "pre-upload.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 161,
+      "author": {
+        "id": 1541362
+      },
+      "writtenOn": "2022-07-21T21:06:57Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "df7395b9_fb628feb",
       "revId": "ce8db5c1901d5cf090c780319214731a445596c1",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
@@ -88,6 +141,24 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "0c84f15d_f2ad0515",
+        "filename": "pre-upload.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 165,
+      "author": {
+        "id": 1541362
+      },
+      "writtenOn": "2022-07-21T21:06:57Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "b56bdd50_b3cffc72",
+      "revId": "ce8db5c1901d5cf090c780319214731a445596c1",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "956a0346_79c82765",
@@ -101,6 +172,24 @@
       "writtenOn": "2022-07-19T13:30:45Z",
       "side": 1,
       "message": "should just return immediately and avoid the need for a variable entirely",
+      "revId": "ce8db5c1901d5cf090c780319214731a445596c1",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4ec1403c_6a0bc930",
+        "filename": "pre-upload.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 168,
+      "author": {
+        "id": 1541362
+      },
+      "writtenOn": "2022-07-21T21:06:57Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "956a0346_79c82765",
       "revId": "ce8db5c1901d5cf090c780319214731a445596c1",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }

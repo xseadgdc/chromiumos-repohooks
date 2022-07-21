@@ -69,6 +69,24 @@
       "parentUuid": "9b93c636_e1d560ae",
       "revId": "c9b4b89c8bcf290ad50d4f0fc7b207804cf82e16",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1e815ace_e1c08242",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 161,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2022-07-21T04:45:40Z",
+      "side": 1,
+      "message": "if the feedback / failures don\u0027t get addressed, we can always revert ;)\n\ni wonder how these unittest failures got passed the CQ though",
+      "parentUuid": "45af5b53_53252e2a",
+      "revId": "c9b4b89c8bcf290ad50d4f0fc7b207804cf82e16",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

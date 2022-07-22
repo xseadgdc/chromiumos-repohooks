@@ -51,6 +51,52 @@
       "parentUuid": "85d05cda_21c7bd2e",
       "revId": "c393545dbecc98bf163550fc359c5111ba5e79ce",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c8747172_44a2ee12",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 136,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2022-07-22T00:14:08Z",
+      "side": 1,
+      "message": "it\u0027s better to avoid large boolean flags like this.  people might interpret it to mean different things, and then it\u0027s a giant unwieldy setting that we can\u0027t untangle.  think of it like the BKL vs fine grained locks we have now.\n\nso name it exactly what you intend it to gate: it\u0027s only whether the cros_sdk is available.",
+      "range": {
+        "startLine": 136,
+        "startChar": 0,
+        "endLine": 136,
+        "endChar": 18
+      },
+      "revId": "c393545dbecc98bf163550fc359c5111ba5e79ce",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f3d0fcec_b0a1d24a",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 136,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2022-07-22T00:14:08Z",
+      "side": 1,
+      "message": "this constant is relative, so this always returns false.  you have to join it to the SOURCE_ROOT constant yourself.",
+      "range": {
+        "startLine": 136,
+        "startChar": 21,
+        "endLine": 136,
+        "endChar": 59
+      },
+      "revId": "c393545dbecc98bf163550fc359c5111ba5e79ce",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

@@ -14,7 +14,6 @@ import configparser
 import datetime
 import fnmatch
 import functools
-import itertools
 import json
 import os
 from pathlib import Path
@@ -159,23 +158,23 @@ class BadInvocation(Exception):
 
 # General Helpers
 
-def _in_chromiumos_tree(path: Path) -> bool:
-  """Returns True if the given path is within a Chromium OS source tree.
 
-  This is distinct from being *within* the chroot.
+def _find_chromiumos_checkout():
+  """Returns the root of the ChromiumOS checkout of repohooks/.
+
+  returns None if not in a ChromiumOS checkout.
   """
 
-  result = False
-  for p in itertools.chain([path], path.parents):
+  path = Path(__file__).absolute()
+  for p in path.parents:
     version_script = (
         p
         / 'src/third_party/chromiumos-overlay'
         / 'chromeos/config/chromeos_version.sh'
     )
     if version_script.exists():
-      result = True
-      break
-  return result
+      return p
+  return None
 
 
 class Cache(object):
@@ -858,17 +857,27 @@ def _check_gofmt(_project, commit, options=()):
   return None
 
 
-def _check_rustfmt(project, commit):
+def _find_rustfmt():
+  """Finds the rustfmt command, preferably from the SDK."""
+  if cros_build_lib.IsInsideChroot():
+    return 'rustfmt'
+  checkout = _find_chromiumos_checkout()
+  if checkout is None:
+    # Not a chromiumos checkout. Use system rustfmt instead.
+    return 'rustfmt'
+  return str(checkout / 'chroot' / 'usr' / 'bin' / 'rustfmt')
+
+
+def _check_rustfmt(_project, commit):
   """Checks that Rust files are formatted with rustfmt."""
   errors = []
   files = _filter_files(_get_affected_files(commit, relative=True),
                         [r'\.rs$'])
+  rustfmt = _find_rustfmt()
 
-  enter_chroot = _in_chromiumos_tree(Path(project.dir))
   for rustfile in files:
     contents = _get_file_content(rustfile, commit)
-    output = _run_command(cmd=['rustfmt', '--edition', '2018'],
-                          enter_chroot=enter_chroot,
+    output = _run_command(cmd=[rustfmt, '--edition', '2018'],
                           input=contents.encode('utf-8'),
                           stderr=subprocess.STDOUT)
     if output != contents:

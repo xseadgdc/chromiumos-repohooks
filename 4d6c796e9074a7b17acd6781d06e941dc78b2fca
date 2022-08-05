@@ -16,6 +16,24 @@
       "message": "FYI this change has introduced a presubmit error for every ebuild which declares itself GPLv2 instead of BSD, which is... a lot of them. 2415 ebuilds in chromiumos-overlay at least, according to my rough grepping.\n\nIs there a plan to mass-update the license header in ebuilds? Should I maybe file a bug so that this doesn\u0027t confuse every person who touches an ebuild file and gets a presubmit error about a wrong license?",
       "revId": "4d6c796e9074a7b17acd6781d06e941dc78b2fca",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c832bbca_a5bdde18",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2022-08-05T06:00:25Z",
+      "side": 1,
+      "message": "the intention was only to detect bad copyright blocks, not force GPL-\u003eBSD on ebuilds\n\nmight be easier to revert this and add copyright checking to `cros lint` ...",
+      "parentUuid": "07a506ca_b16d7078",
+      "revId": "4d6c796e9074a7b17acd6781d06e941dc78b2fca",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

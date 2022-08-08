@@ -73,6 +73,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "f2fe1ae6_5568514c",
+        "filename": "pre-upload.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 2760,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2022-08-08T12:11:05Z",
+      "side": 1,
+      "message": "these are two separate things\n\n1. always print it after the hook message.  i\u0027m saying you should do that.\n2. how to control the output.  you can see everything now already with `\u003e\u0026 log` and then reading the log in an editor.  it\u0027s not ideal which is why i suggested we add tty detection so you could `| cat` to force omission of that too.  whether we add an explicit command line option, and what that option should be named, is basically step 3.",
+      "parentUuid": "a63f16ab_fdedbc58",
+      "revId": "4966e559daee005153081697a8003d196f419d63",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "7ca69b82_112e6c84",
         "filename": "pre-upload.py",
         "patchSetId": 3
@@ -102,6 +120,24 @@
       "side": 1,
       "message": "Switched to %-formatting",
       "parentUuid": "7ca69b82_112e6c84",
+      "revId": "4966e559daee005153081697a8003d196f419d63",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "69bd624a_46095e60",
+        "filename": "pre-upload.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 2761,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2022-08-08T12:11:05Z",
+      "side": 1,
+      "message": "you should be using chromite.utils.pformat to display it rather than breaking it down yourself",
+      "parentUuid": "6c617032_7b2136eb",
       "revId": "4966e559daee005153081697a8003d196f419d63",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }

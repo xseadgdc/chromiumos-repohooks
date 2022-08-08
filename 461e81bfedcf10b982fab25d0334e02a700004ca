@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1ca76f91_7b6fefaf",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2022-08-08T12:12:07Z",
+      "side": 1,
+      "message": "there is no reason projects should be opting in or out of this behavior.  project hooks should have no understanding at all here.  either it works consistently for all projects, or it doesn\u0027t.",
+      "revId": "461e81bfedcf10b982fab25d0334e02a700004ca",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}

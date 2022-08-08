@@ -34,6 +34,24 @@
       "parentUuid": "1ca76f91_7b6fefaf",
       "revId": "461e81bfedcf10b982fab25d0334e02a700004ca",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4f7feff7_47eabbee",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1265562
+      },
+      "writtenOn": "2022-08-08T13:28:27Z",
+      "side": 1,
+      "message": "Is it 6x slower every run or was it just slower because it hadn\u0027t been run in the chroot before?\n\nThe first run is always slow because it has to download all the dependencies and build everything for the first time.",
+      "parentUuid": "f178c323_53c56bc6",
+      "revId": "461e81bfedcf10b982fab25d0334e02a700004ca",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

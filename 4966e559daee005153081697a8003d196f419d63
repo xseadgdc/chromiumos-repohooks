@@ -1,0 +1,55 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6f18383a_dc417196",
+        "filename": "pre-upload.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 2756,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2022-08-08T08:05:08Z",
+      "side": 1,
+      "message": "use `utcnow()`",
+      "revId": "4966e559daee005153081697a8003d196f419d63",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c6842ea7_22b21629",
+        "filename": "pre-upload.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 2760,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2022-08-08T08:05:08Z",
+      "side": 1,
+      "message": "you should print the timing information before the print statement above all the time.  the next print statement will clear the line, but that\u0027s only in the terminal.  if you ran `./pre-upload.py \u003e\u0026 log`, all the lines would still be in the log for you to check ...\n\na bit unwieldy for sure.  i think we could improve this though by only clearing output when it\u0027s not a terminal.",
+      "revId": "4966e559daee005153081697a8003d196f419d63",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7ca69b82_112e6c84",
+        "filename": "pre-upload.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 2761,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2022-08-08T08:05:08Z",
+      "side": 1,
+      "message": "we never use `.format()`\nhttps://chromium.googlesource.com/chromiumos/docs/+/HEAD/styleguide/python.md#String-formatting\n\nif you want to format the timedelta for humans, use chromite.utils.pformat.timedelta instead.",
+      "revId": "4966e559daee005153081697a8003d196f419d63",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}

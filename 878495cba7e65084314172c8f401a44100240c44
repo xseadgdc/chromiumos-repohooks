@@ -56,6 +56,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "070fdec8_42cb6df5",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2022-08-08T08:05:08Z",
+      "side": 1,
+      "message": "my point is that it\u0027s not really project-specific.  if i have a CL that touches 100 Python files, it\u0027s going to be slow to check them all, and it\u0027s not really the hook\u0027s fault.",
+      "parentUuid": "1da6524f_cbb171fe",
+      "revId": "878495cba7e65084314172c8f401a44100240c44",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "5d097c1a_eaaaac94",
         "filename": "pre-upload.py",
         "patchSetId": 2

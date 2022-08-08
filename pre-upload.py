@@ -22,6 +22,7 @@ import re
 import stat
 import subprocess
 import sys
+import time
 
 from errors import HookFailure
 from errors import PrintErrorForProject
@@ -2650,7 +2651,7 @@ def _get_project_hooks(presubmit, config_file=None):
 
 def _run_project_hooks(project_name, proj_dir=None,
                        commit_list=None, presubmit=False,
-                       config_file=None):
+                       config_file=None, profile=False):
   """For each project run its project specific hook from the hooks dictionary.
 
   Args:
@@ -2662,6 +2663,7 @@ def _run_project_hooks(project_name, proj_dir=None,
     presubmit: A Boolean, True if the check is run as a git pre-submit script.
     config_file: A string, the presubmit config file. If not specified,
         defaults to PRESUBMIT.cfg in the project directory.
+    profile: A Boolean, if True prints the execution time of each hook.
 
   Returns:
     Boolean value of whether any errors were ecountered while running the hooks.
@@ -2744,9 +2746,15 @@ def _run_project_hooks(project_name, proj_dir=None,
                  hook.__name__))
       print(output, end='\r')
       sys.stdout.flush()
+
+      t0 = time.perf_counter()
       hook_error = hook(project, commit)
+      t1 = time.perf_counter()
       print(' ' * len(output), end='\r')
+      if profile:
+        print(f'{t1-t0:.2f}', hook.__name__)
       sys.stdout.flush()
+
       if hook_error:
         if not isinstance(hook_error, list):
           hook_error = [hook_error]
@@ -2891,6 +2899,8 @@ def direct_main(argv):
                       help='Specify presubmit config file to be used.')
   parser.add_argument('commits', nargs='*',
                       help='Check specific commits')
+  parser.add_argument('--profile', action='store_true',
+                      help='Profile execution times of hooks.')
   opts = parser.parse_args(argv)
 
   if opts.rerun_since:
@@ -2947,7 +2957,8 @@ def direct_main(argv):
   found_error = _run_project_hooks(opts.project, proj_dir=opts.dir,
                                    commit_list=opts.commits,
                                    presubmit=opts.pre_submit,
-                                   config_file=opts.presubmit_config)
+                                   config_file=opts.presubmit_config,
+                                   profile=opts.profile)
   if found_error:
     return 1
   return 0

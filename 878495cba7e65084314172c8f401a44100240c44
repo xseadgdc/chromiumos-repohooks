@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "bd97b8b9_6989424a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2022-08-08T06:11:12Z",
+      "side": 1,
+      "message": "i don\u0027t know how helpful this is being behind a flag.  i\u0027ve been debating adding a warning \"this hook is too slow\" for a while if it exceeds a certain threshold, but it\u0027s not clear what that threshold would be when some commits can be (reasonably) quite large, and running any hooks on them will understandably be slow.",
+      "revId": "878495cba7e65084314172c8f401a44100240c44",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5d097c1a_eaaaac94",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 2750,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2022-08-08T06:11:12Z",
+      "side": 1,
+      "message": "i don\u0027t think we need to use perf counter here.  we\u0027re already relying on `datetime.datetime.now()` for sub-second resolution for overall runtime.  let\u0027s just use that here too.",
+      "revId": "878495cba7e65084314172c8f401a44100240c44",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}

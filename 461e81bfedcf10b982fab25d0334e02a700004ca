@@ -52,6 +52,24 @@
       "parentUuid": "f178c323_53c56bc6",
       "revId": "461e81bfedcf10b982fab25d0334e02a700004ca",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5c1a17f4_3da6a810",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1512777
+      },
+      "writtenOn": "2022-08-08T13:54:48Z",
+      "side": 1,
+      "message": "The 6x difference comes from the fact that `time cros_sdk echo` takes 1.7 seconds.\n\n`cargo_clippy_check` with enter_chroot\u003dTrue takes 3.8 seconds. `cargo_clippy_check` enters the chroot twice so I guess most of the time is spent entering the chroot. Running `cargo clippy` directly outside takes 0.22 seconds.\n\nAlso in `_check_rustfmt` the chroot is entered once for each changed rust file, which contributes a lot to the time.\n\nFor one or two changes this is fine, but I\u0027m working on a chain of 7+ CLs and repo upload easily takes a minute. Specifically I was uploading https://crrev.com/c/3757038/11.",
+      "parentUuid": "4f7feff7_47eabbee",
+      "revId": "461e81bfedcf10b982fab25d0334e02a700004ca",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

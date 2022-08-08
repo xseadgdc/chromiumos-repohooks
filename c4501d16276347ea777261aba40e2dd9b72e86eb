@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "bbfa33dc_05419311",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1541362
+      },
+      "writtenOn": "2022-08-08T18:29:32Z",
+      "side": 1,
+      "message": "I\u0027ve talked with my team, and we\u0027ll be dropping support for the outside-chroot build setup as it\u0027s too much maintenance friction.",
+      "revId": "c4501d16276347ea777261aba40e2dd9b72e86eb",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}

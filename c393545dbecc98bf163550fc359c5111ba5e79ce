@@ -70,6 +70,24 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "94454f28_a1295750",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1541362
+      },
+      "writtenOn": "2022-08-08T18:30:44Z",
+      "side": 1,
+      "message": "Apologies, I was at a conference. I +1\u0027d the revert, since our team is dropping support for the outside-chroot workflow.",
+      "parentUuid": "8236b6a5_004f51a1",
+      "revId": "c393545dbecc98bf163550fc359c5111ba5e79ce",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "c8747172_44a2ee12",

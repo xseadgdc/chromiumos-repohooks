@@ -91,6 +91,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "83d0e4e5_6f0e37ba",
+        "filename": "pre-upload.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 2760,
+      "author": {
+        "id": 1512777
+      },
+      "writtenOn": "2022-08-08T13:01:16Z",
+      "side": 1,
+      "message": "Please help check if the new patch set is what you mean, thanks!",
+      "parentUuid": "f2fe1ae6_5568514c",
+      "revId": "4966e559daee005153081697a8003d196f419d63",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "7ca69b82_112e6c84",
         "filename": "pre-upload.py",
         "patchSetId": 3
@@ -138,6 +156,24 @@
       "side": 1,
       "message": "you should be using chromite.utils.pformat to display it rather than breaking it down yourself",
       "parentUuid": "6c617032_7b2136eb",
+      "revId": "4966e559daee005153081697a8003d196f419d63",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "fac4c871_ce917a5e",
+        "filename": "pre-upload.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 2761,
+      "author": {
+        "id": 1512777
+      },
+      "writtenOn": "2022-08-08T13:01:16Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "69bd624a_46095e60",
       "revId": "4966e559daee005153081697a8003d196f419d63",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }

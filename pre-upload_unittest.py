@@ -2378,7 +2378,7 @@ class DirectMainTest(PreUploadTestCase, cros_test_lib.TempDirTestCase):
     self.assertEqual(ret, 0)
     self.hooks_mock.assert_called_once_with(
         mock.ANY, proj_dir=str(Path.cwd()), commit_list=[], presubmit=mock.ANY,
-        config_file=mock.ANY)
+        config_file=mock.ANY, profile=False)
 
   def testExplicitDir(self):
     """Verify we can run on a diff dir."""
@@ -2387,7 +2387,7 @@ class DirectMainTest(PreUploadTestCase, cros_test_lib.TempDirTestCase):
     self.assertEqual(ret, 0)
     self.hooks_mock.assert_called_once_with(
         mock.ANY, proj_dir=constants.CHROMITE_DIR, commit_list=[],
-        presubmit=mock.ANY, config_file=mock.ANY)
+        presubmit=mock.ANY, config_file=mock.ANY, profile=False)
 
   def testBogusProject(self):
     """A bogus project name should be fine (use default settings)."""
@@ -2397,7 +2397,7 @@ class DirectMainTest(PreUploadTestCase, cros_test_lib.TempDirTestCase):
     self.assertEqual(ret, 0)
     self.hooks_mock.assert_called_once_with(
         'foooooooooo', proj_dir=constants.CHROMITE_DIR, commit_list=[],
-        presubmit=mock.ANY, config_file=mock.ANY)
+        presubmit=mock.ANY, config_file=mock.ANY, profile=False)
 
   def testBogustProjectNoDir(self):
     """Make sure --dir is detected even with --project."""
@@ -2405,7 +2405,8 @@ class DirectMainTest(PreUploadTestCase, cros_test_lib.TempDirTestCase):
     self.assertEqual(ret, 0)
     self.hooks_mock.assert_called_once_with(
         'foooooooooo', proj_dir=str(DIR),
-        commit_list=[], presubmit=mock.ANY, config_file=mock.ANY)
+        commit_list=[], presubmit=mock.ANY, config_file=mock.ANY,
+        profile=False)
 
   def testNoGitDir(self):
     """We should die when run on a non-git dir."""
@@ -2424,8 +2425,15 @@ class DirectMainTest(PreUploadTestCase, cros_test_lib.TempDirTestCase):
     self.assertEqual(ret, 0)
     self.hooks_mock.assert_called_once_with(
         mock.ANY, proj_dir=mock.ANY, commit_list=commits, presubmit=mock.ANY,
-        config_file=mock.ANY)
+        config_file=mock.ANY, profile=False)
 
+  def testProfile(self):
+    """Make sure --profile is parsed"""
+    ret = pre_upload.direct_main(['--profile'])
+    self.assertEqual(ret, 0)
+    self.hooks_mock.assert_called_once_with(
+        mock.ANY, proj_dir=mock.ANY, commit_list=[], presubmit=mock.ANY,
+        config_file=mock.ANY, profile=True)
 
 class CheckBlack(PreUploadTestCase, cros_test_lib.TempDirTestCase):
   """Tests for _check_black."""

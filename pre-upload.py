@@ -914,11 +914,12 @@ def _get_cargo_clippy_parser():
 
   parser = CargoClippyArgumentParser()
   parser.add_argument('--project', action=_AddClippyProjectAction, default=[])
+  parser.add_argument('--no-enter-chroot', action='store_true')
 
   return parser
 
 
-def _run_clippy_on_dir(root, cmd, errors):
+def _run_clippy_on_dir(root, cmd, errors, enter_chroot):
   """Runs clippy with cargo clean if needed.
 
   If clippy fails with E0460, cargo clean is run, and clippy is run again.
@@ -929,14 +930,17 @@ def _run_clippy_on_dir(root, cmd, errors):
   # The cwd kwarg for run_command is replaced with src/scripts when entering the
   # chroot, so specify the manifest path to cargo as a workaround since it works
   # both inside and outside the chroot.
-  manifest_flag = f'--manifest-path={path_util.ToChrootPath(root)}/Cargo.toml'
+  if enter_chroot:
+    manifest_flag = f'--manifest-path={path_util.ToChrootPath(root)}/Cargo.toml'
+  else:
+    manifest_flag = f'--manifest-path={root}/Cargo.toml'
 
   # Overwrite the clippy command if a project-specific script is specified.
   if not cmd:
     cmd = ['cargo', 'clippy', '--all-features', '--all-targets', '--workspace',
            manifest_flag, '--', '-D', 'warnings']
 
-  if not cros_build_lib.IsInsideChroot():
+  if enter_chroot:
     print('\nRunning cargo commands inside the chroot.')
     print('You may be prompted to authenticate by sudo.')
 
@@ -949,11 +953,11 @@ def _run_clippy_on_dir(root, cmd, errors):
                  check=True, cwd=root, stderr=subprocess.STDOUT)
   except cros_build_lib.RunCommandError:
     _run_command(['cargo', 'generate-lockfile', manifest_flag],
-                 enter_chroot=True)
+                 enter_chroot=enter_chroot)
 
   tries = 0
   while tries < 2:
-    output = _run_command(cmd, cwd=root, enter_chroot=True,
+    output = _run_command(cmd, cwd=root, enter_chroot=enter_chroot,
                           stderr=subprocess.STDOUT)
     error = re.search(r'^error(\[E[0-9]+\])?:', output, flags=re.MULTILINE)
     tries += 1
@@ -961,7 +965,8 @@ def _run_clippy_on_dir(root, cmd, errors):
       # E0460 indicates the build is stale and clean needs to be run, but only
       # act on it for the first try.
       if tries < 2 and error.group(1) == '[E0460]':
-        _run_command(['cargo', 'clean', manifest_flag], enter_chroot=True)
+        _run_command(['cargo', 'clean', manifest_flag],
+                     enter_chroot=enter_chroot)
         continue
       else:
         # An unexpected error so return it without retrying.
@@ -985,6 +990,9 @@ def _check_cargo_clippy(project, commit, options=()):
                         f' Please check PRESUBMIT.cfg is correct: {e}')]
   files = _get_affected_files(commit)
 
+  enter_chroot = (not opts.no_enter_chroot
+                  and not cros_build_lib.IsInsideChroot())
+
   errors = []
   for clippy in opts.project:
     root = os.path.normpath(os.path.join(project.dir, clippy.root))
@@ -999,7 +1007,7 @@ def _check_cargo_clippy(project, commit, options=()):
       continue
 
     cmd = [os.path.join(project.dir, clippy.script)] if clippy.script else []
-    _run_clippy_on_dir(root, cmd, errors)
+    _run_clippy_on_dir(root, cmd, errors, enter_chroot=enter_chroot)
 
   return errors
 

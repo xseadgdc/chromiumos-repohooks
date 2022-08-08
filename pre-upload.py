@@ -61,6 +61,7 @@ from chromite.lib import path_util
 from chromite.lib import portage_util
 from chromite.lib import terminal
 from chromite.licensing import licenses_lib
+from chromite.utils import pformat
 
 
 assert sys.version_info >= (3, 6), 'This module requires Python 3.6+'
@@ -2746,14 +2747,20 @@ def _run_project_hooks(project_name, proj_dir=None,
            desc.splitlines()[0]))
 
     for h, hook in enumerate(hooks):
-      output = ('[%s %i/%i PRESUBMIT.cfg] %s' %
+      output = ('[%s %i/%i PRESUBMIT.cfg] %s ' %
                 (color.Color(color.YELLOW, 'RUNNING'), h + 1, hook_count,
                  hook.__name__))
-      print(output, end='\r')
+      print(output, end='')
       sys.stdout.flush()
+
+      start_time = datetime.datetime.utcnow()
       hook_error = hook(project, commit)
-      print(' ' * len(output), end='\r')
+      end_time = datetime.datetime.utcnow()
+      time_output = pformat.timedelta(end_time - start_time)
+      print(time_output, end='\r')
+      print(' ' * (len(output) + len(time_output)), end='\r')
       sys.stdout.flush()
+
       if hook_error:
         if not isinstance(hook_error, list):
           hook_error = [hook_error]

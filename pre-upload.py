@@ -852,13 +852,41 @@ def _check_gofmt(_project, commit, options=()):
   return None
 
 
-def _check_rustfmt(project, commit):
+class RustfmtArgumentParserError(Exception):
+  """An exception indicating an invalid _check_rustfmt option."""
+
+
+class RustfmtArgumentParser(argparse.ArgumentParser):
+  """A argument parser for _check_rustfmt."""
+
+  def error(self, message):
+    raise RustfmtArgumentParserError(message)
+
+
+def _get_rustfmt_parser():
+  """Creates a parser for _check_rustfmt options."""
+
+  parser = CargoClippyArgumentParser()
+  parser.add_argument('--no-enter-chroot', action='store_true')
+
+  return parser
+
+
+def _check_rustfmt(project, commit, options=()):
   """Checks that Rust files are formatted with rustfmt."""
+  parser = _get_rustfmt_parser()
+  try:
+    opts = parser.parse_args(options)
+  except CargoClippyArgumentParserError as e:
+    return [HookFailure('invalid rustfmt_check option is given.'
+                        f' Please check PRESUBMIT.cfg is correct: {e}')]
+
   errors = []
   files = _filter_files(_get_affected_files(commit, relative=True),
                         [r'\.rs$'])
 
-  enter_chroot = _in_chromiumos_tree(Path(project.dir))
+  enter_chroot = (not opts.no_enter_chroot
+                  and _in_chromiumos_tree(Path(project.dir)))
   for rustfile in files:
     contents = _get_file_content(rustfile, commit)
     output = _run_command(cmd=['rustfmt', '--edition', '2018'],
@@ -2527,6 +2555,7 @@ _HOOK_FLAGS = {
     'exec_files_check': _check_exec_files,
     'filepath_chartype_check': _check_filepath_chartype,
     'gofmt_check': _check_gofmt,
+    'rustfmt_check': _check_rustfmt,
     'handle_eintr_close_check': _check_no_handle_eintr_close,
     'json_check': _run_json_check,
     'kernel_splitconfig_check': _kernel_configcheck,

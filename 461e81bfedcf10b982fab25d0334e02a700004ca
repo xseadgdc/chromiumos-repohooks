@@ -142,6 +142,24 @@
       "parentUuid": "e7f3f7bb_894bd937",
       "revId": "461e81bfedcf10b982fab25d0334e02a700004ca",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "78fb1405_35e2f863",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1265562
+      },
+      "writtenOn": "2022-08-09T13:29:27Z",
+      "side": 1,
+      "message": "rustfmt is less fragile but there still can be differences of behavior between toolchain versions so the system toolchain may not give the same result as the SDK version.\n\nPersonally I think we should just fix the delay rather than work around it.",
+      "parentUuid": "c062d7f6_86b99cf4",
+      "revId": "461e81bfedcf10b982fab25d0334e02a700004ca",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

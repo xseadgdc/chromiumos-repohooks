@@ -16,6 +16,24 @@
       "message": "I\u0027ve talked with my team, and we\u0027ll be dropping support for the outside-chroot build setup as it\u0027s too much maintenance friction.",
       "revId": "c4501d16276347ea777261aba40e2dd9b72e86eb",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a80bed83_81adeed7",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2022-08-09T00:59:20Z",
+      "side": 1,
+      "message": "to be clear, I\u0027m fine with landing either CL. the issue is the tests have been broken for a while now.",
+      "parentUuid": "bbfa33dc_05419311",
+      "revId": "c4501d16276347ea777261aba40e2dd9b72e86eb",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

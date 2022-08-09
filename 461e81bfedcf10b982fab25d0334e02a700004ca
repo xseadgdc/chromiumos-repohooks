@@ -106,6 +106,24 @@
       "parentUuid": "e72ab6a3_368bd4d1",
       "revId": "461e81bfedcf10b982fab25d0334e02a700004ca",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e7f3f7bb_894bd937",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1512777
+      },
+      "writtenOn": "2022-08-09T12:35:44Z",
+      "side": 1,
+      "message": "\u003e it\u0027s to make things \"just work\" transparently\nFrom my perspective, the hook used to \"just work\" transparently. Now with the enter_chroot it\u0027s 6x slow and has an sudo prompt. Of course I already went through rustup to make my out-of-chroot-editor happy, the extra \"rustup\" step is not transparent for outsiders.\n\nIf the overhead of the hooks out of chroot cannot be eliminated, this seems like a conflict of choosing:\n1. slowing down the team working with the code\n2. slowing down people out of the team who\u0027s unaware they need to have cargo and rustfmt in PATH to run `adhd`\u0027s hooks.\n3. get rid of cargo_clippy_check in `adhd`.\n\n\u003e we specifically cannot support that situation because it is inherently non-hermetic.\nFair enough. However, cargo (clippy) is only hermetic if provided with Cargo.lock. ChromiumOS has way more Cargo.toml than Cargo.lock checked in with git.\n\n\u003e \u003e We also make the adhd work with cargo out of the SDK.\n\u003e i don\u0027t think it does.\nSome crates might depend on the bindgen executable being available. From http://g/chromeos-chatty-eng/fMJlWXmC4sc I get that you don\u0027t want to support asking people to install extra stuff out of SDK.",
+      "parentUuid": "56b6c999_c8b4873c",
+      "revId": "461e81bfedcf10b982fab25d0334e02a700004ca",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

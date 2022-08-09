@@ -151,6 +151,24 @@ class BadInvocation(Exception):
 # General Helpers
 
 
+def _find_chromiumos_checkout():
+  """Returns the root of the ChromiumOS checkout of repohooks/.
+
+  returns None if not in a ChromiumOS checkout.
+  """
+
+  path = Path(__file__).absolute()
+  for p in path.parents:
+    version_script = (
+        p
+        / 'src/third_party/chromiumos-overlay'
+        / 'chromeos/config/chromeos_version.sh'
+    )
+    if version_script.exists():
+      return p
+  return None
+
+
 class Cache(object):
   """General helper for caching git content."""
 
@@ -824,16 +842,27 @@ def _check_gofmt(_project, commit, options=()):
   return None
 
 
+def _find_rustfmt():
+  """Finds the rustfmt command, preferably from the SDK."""
+  if cros_build_lib.IsInsideChroot():
+    return 'rustfmt'
+  checkout = _find_chromiumos_checkout()
+  if checkout is None:
+    # Not a chromiumos checkout. Use system rustfmt instead.
+    return 'rustfmt'
+  return str(checkout / 'chroot' / 'usr' / 'bin' / 'rustfmt')
+
+
 def _check_rustfmt(_project, commit):
   """Checks that Rust files are formatted with rustfmt."""
   errors = []
   files = _filter_files(_get_affected_files(commit, relative=True),
                         [r'\.rs$'])
+  rustfmt = _find_rustfmt()
 
   for rustfile in files:
     contents = _get_file_content(rustfile, commit)
-    output = _run_command(cmd=['rustfmt', '--edition', '2018'],
-                          enter_chroot=True,
+    output = _run_command(cmd=[rustfmt, '--edition', '2018'],
                           input=contents.encode('utf-8'),
                           stderr=subprocess.STDOUT)
     if output != contents:

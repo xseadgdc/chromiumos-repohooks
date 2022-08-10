@@ -214,6 +214,24 @@
       "parentUuid": "a0e34da2_2ff8e7cc",
       "revId": "461e81bfedcf10b982fab25d0334e02a700004ca",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "77cc0ba3_79e20fff",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2022-08-10T23:49:20Z",
+      "side": 1,
+      "message": "an interesting idea.  tbh, i don\u0027t think these are mutually exclusive improvements.  running everything inside the SDK might be a bigger lift than doing the single rustfmt improvement now though.",
+      "parentUuid": "fd378433_7be91aff",
+      "revId": "461e81bfedcf10b982fab25d0334e02a700004ca",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

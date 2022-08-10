@@ -16,6 +16,24 @@
       "message": "i think this plus https://crrev.com/c/3820405 will get you what you want, albeit perhaps not in an overtly obvious way.  if you want to debug things, you can run repo upload or pre-upload.py and pipe it to a pager and it will include all the lines for you to review.",
       "revId": "5f8ae763b2c0c7bed315ca81a821069e19f34a25",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "5b2f2ca0_26303fe3",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 10
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1512777
+      },
+      "writtenOn": "2022-08-10T04:00:30Z",
+      "side": 1,
+      "message": "Yes that works for me, thanks! Just learned the tty detection \u0026 the sequence to clear a full line.",
+      "parentUuid": "09e04042_fe0d6fb0",
+      "revId": "5f8ae763b2c0c7bed315ca81a821069e19f34a25",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

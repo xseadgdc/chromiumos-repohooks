@@ -63,6 +63,30 @@
       },
       "revId": "34613bc01cf8d29a533b8fde71e4bb6a71a1beaa",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "db725ab3_d3c80782",
+        "filename": "pre-upload.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 174,
+      "author": {
+        "id": 1512777
+      },
+      "writtenOn": "2022-08-11T16:30:58Z",
+      "side": 1,
+      "message": "\u003e making it possible to enter the chroot without a 1.7 second overhead\nI don\u0027t know about the feasibility, but with other factors unchanged, to close the gap of rustfmt between inside/outside to within 2 times, enter_chroot needs to be really fast, at the same order of magnitude as rustfmt, which finishes for each files in milliseconds. We might not need to improve it that much if we reduce the enter chroot calls by:\n- rustfmt all files at once (one enter_chroot per CL) \n- or enter the chroot to run all hooks (one enter_chroot per repo upload)\ndiscussed in [1].\n\n\u003e clang format\nFrom my understanding the one depot_tools (and also in the repo hook) tries to find a standalone clang-format from buildtools [2], which is in turn downloaded from GCS. The clang-format I inspected depends on `GLIBC_2.15`, looks pretty portable. IMO it\u0027s too much hassle to maintain a portable rustfmt in buildtools for this purpose, but if one day Chrome folks decide to ship rustfmt too we could start using that.\n\n[1] https://chromium-review.googlesource.com/c/chromiumos/repohooks/+/3814951/comments/1ca76f91_7b6fefaf\n[2] https://chromium.googlesource.com/chromium/src/buildtools/+/refs/heads/main/linux64/clang-format.sha1",
+      "parentUuid": "2d031db7_d536693c",
+      "range": {
+        "startLine": 171,
+        "startChar": 0,
+        "endLine": 174,
+        "endChar": 0
+      },
+      "revId": "34613bc01cf8d29a533b8fde71e4bb6a71a1beaa",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

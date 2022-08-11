@@ -16,6 +16,29 @@
       "message": "Took over from CL:3821221",
       "revId": "34613bc01cf8d29a533b8fde71e4bb6a71a1beaa",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "22b5a3cc_3e21cfc8",
+        "filename": "pre-upload.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 174,
+      "author": {
+        "id": 1512777
+      },
+      "writtenOn": "2022-08-11T09:07:18Z",
+      "side": 1,
+      "message": "Or we could probably just try to find `p / \u0027chroot/usr/bin/rustfmt\u0027`",
+      "range": {
+        "startLine": 171,
+        "startChar": 0,
+        "endLine": 174,
+        "endChar": 0
+      },
+      "revId": "34613bc01cf8d29a533b8fde71e4bb6a71a1beaa",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

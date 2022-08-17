@@ -34,6 +34,24 @@
       "parentUuid": "571734a5_fe228e62",
       "revId": "970c368bc4d21e9de74d5c835b1cccb77bda5f9c",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "10e48e6b_9b19defa",
+        "filename": "pre-upload.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 872,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2022-08-17T11:59:30Z",
+      "side": 1,
+      "message": "Comment removed by: Mike Frysinger; Reason: didn\u0027t mean to double post",
+      "parentUuid": "2ebdad84_3232b543",
+      "revId": "970c368bc4d21e9de74d5c835b1cccb77bda5f9c",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ],
   "submitRequirementResults": [

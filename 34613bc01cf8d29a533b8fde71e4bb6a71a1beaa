@@ -87,6 +87,30 @@
       },
       "revId": "34613bc01cf8d29a533b8fde71e4bb6a71a1beaa",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e592d4fe_fae0ce63",
+        "filename": "pre-upload.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 174,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2022-08-17T11:59:30Z",
+      "side": 1,
+      "message": "http://b/242511866 would provide that from our own SDK",
+      "parentUuid": "db725ab3_d3c80782",
+      "range": {
+        "startLine": 171,
+        "startChar": 0,
+        "endLine": 174,
+        "endChar": 0
+      },
+      "revId": "34613bc01cf8d29a533b8fde71e4bb6a71a1beaa",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

@@ -2390,7 +2390,7 @@ def _check_filepath_chartype(_project, commit):
   return None
 
 
-def _check_exec_files(_project, commit):
+def _check_exec_files(_project, commit, options=()):
   """Make +x bits on files."""
   # List of files that should never be +x.
   NO_EXEC = (
@@ -2449,12 +2449,22 @@ def _check_exec_files(_project, commit):
       return obj.dst_file
 
   bad_files = []
+
+  parser = argparse.ArgumentParser()
+  parser.add_argument('--exclude_regex', action='append', default=[])
+  opts = parser.parse_args(options)
+
   files = _get_affected_files(commit, relative=True, full_details=True)
+  excluded = [re.compile(x) for x in opts.exclude_regex]
   for f in files:
     mode = int(f.dst_mode, 8)
     if not mode & 0o111:
       continue
+
     name = FinalName(f)
+    if any(x.search(name) for x in excluded):
+      continue
+
     for no_exec in NO_EXEC:
       if fnmatch.fnmatch(name, no_exec):
         bad_files.append(name)
@@ -2519,6 +2529,7 @@ _HOOK_FLAGS = {
     'bug_field_check': _check_change_has_bug_field,
     'cargo_clippy_check': _check_cargo_clippy,
     'check_change_no_include_board_phase': _check_change_no_include_board_phase,
+    'check_rustfmt': _check_rustfmt,
     'checkpatch_check': _run_checkpatch,
     'clang_format_check': _check_clang_format,
     'contribution_check': _check_change_is_contribution,

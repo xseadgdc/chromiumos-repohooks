@@ -34,6 +34,24 @@
       "parentUuid": "6e5748dd_cf0ef66a",
       "revId": "8df02e239e72e10839cbfb1332545e0077f677b4",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "958f0e02_d2cc1921",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1158719
+      },
+      "writtenOn": "2022-08-31T06:43:04Z",
+      "side": 1,
+      "message": "yeah, my mistake. i guess i\u0027m on the fence to a degree for whether it\u0027s \"better\" to disable lints wholesale, or better to have them filter vendor/ out entirely. rustfmt seemed more intuitive to simply disable, whereas exec file checking seemed more useful to have enabled for everything but vendor/ in the repo i care about.\n\nupdated the commit message accordingly; please lmk if this makes a bit more sense",
+      "parentUuid": "49faa454_5f8c1a38",
+      "revId": "8df02e239e72e10839cbfb1332545e0077f677b4",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

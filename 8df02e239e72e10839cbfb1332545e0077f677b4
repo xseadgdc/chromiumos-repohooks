@@ -70,6 +70,24 @@
       "parentUuid": "958f0e02_d2cc1921",
       "revId": "8df02e239e72e10839cbfb1332545e0077f677b4",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ff7a5e6d_7fdeda08",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1158719
+      },
+      "writtenOn": "2022-08-31T07:03:09Z",
+      "side": 1,
+      "message": "random files dropped on us by a crate are flagged by it. i presume the reason they\u0027re `+x` by mistake, but as a user, i\u0027m not sure what action should be taken unless we\u0027d prefer to maintain patches to keep this happy (or have logic in vendor.py that mass `-x`es files that don\u0027t look `+x`able enough):\n\n```\n[FAILED] chromiumos/third_party/rust_crates: _check_exec_files\n    These files should not be executable.  Please `chmod -x` them.\n    vendor/tonic-0.4.3/benches-disabled/README.md\n    vendor/tonic-0.4.3/benches-disabled/proto/diverse_types/diverse_types.proto\n    vendor/tonic-0.4.3/benches-disabled/proto/helloworld/helloworld.proto\n```",
+      "parentUuid": "3a3ee275_a0d03055",
+      "revId": "8df02e239e72e10839cbfb1332545e0077f677b4",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

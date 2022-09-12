@@ -16,6 +16,24 @@
       "message": "Seems like this should have waited until you actually did the tree-wide update.",
       "revId": "b6d75e6356355fddf7b64bc724b9c77bcb14537d",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ba7e9572_92dad373",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2022-09-12T16:57:17Z",
+      "side": 1,
+      "message": "that doesn\u0027t work if the check is enforcing the old style but we\u0027re landing the new style, and people are constantly writing \u0026 landing new code\n\nsimilarly, landing O(10s) of CLs together with Cq-Depend that touches basically every file in every major repo doesn\u0027t work",
+      "parentUuid": "18c44c12_4f1be7a2",
+      "revId": "b6d75e6356355fddf7b64bc724b9c77bcb14537d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

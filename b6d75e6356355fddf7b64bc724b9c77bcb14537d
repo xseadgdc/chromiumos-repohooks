@@ -52,6 +52,24 @@
       "parentUuid": "ba7e9572_92dad373",
       "revId": "b6d75e6356355fddf7b64bc724b9c77bcb14537d",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "84d4f54f_46c02433",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2022-09-12T17:59:13Z",
+      "side": 1,
+      "message": "a PSA was already sent out before any of these CLs landed\n\nthere are CLs pending CQ in major repos (chromite, platform2, chromiumos-overlay).  if you\u0027re adding new files, you should update them to start with.",
+      "parentUuid": "25e251ae_6cc04fd0",
+      "revId": "b6d75e6356355fddf7b64bc724b9c77bcb14537d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

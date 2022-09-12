@@ -34,6 +34,24 @@
       "parentUuid": "18c44c12_4f1be7a2",
       "revId": "b6d75e6356355fddf7b64bc724b9c77bcb14537d",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "25e251ae_6cc04fd0",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1330845
+      },
+      "writtenOn": "2022-09-12T17:42:05Z",
+      "side": 1,
+      "message": "This could use a PSA.\n\nShould people use `--no-verify` to get around the failing check, or fix the header?",
+      "parentUuid": "ba7e9572_92dad373",
+      "revId": "b6d75e6356355fddf7b64bc724b9c77bcb14537d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

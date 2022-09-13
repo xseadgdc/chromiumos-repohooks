@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "791b3a3d_d7751a0f",
+        "filename": "pre-upload.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 2084,
+      "author": {
+        "id": 1350839
+      },
+      "writtenOn": "2022-09-13T17:08:47Z",
+      "side": 1,
+      "message": "I\u0027m failing the preupload checks following this change: https://paste.googleplex.com/5736731314749440",
+      "revId": "a550833c460cae1908c81e3418687999f3ff02a3",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}

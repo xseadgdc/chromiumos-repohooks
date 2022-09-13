@@ -16,6 +16,24 @@
       "message": "I\u0027m failing the preupload checks following this change: https://paste.googleplex.com/5736731314749440",
       "revId": "a550833c460cae1908c81e3418687999f3ff02a3",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "40eb8e8b_91efd59a",
+        "filename": "pre-upload.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 2084,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2022-09-13T17:17:41Z",
+      "side": 1,
+      "message": "fairly certain that failure has nothing to do with this CL.  this CL is only about formatting the code.  it has no functional changes.\n\npretty sure your failure is because you need to sync your tree to pick up https://crrev.com/c/3890326.",
+      "parentUuid": "791b3a3d_d7751a0f",
+      "revId": "a550833c460cae1908c81e3418687999f3ff02a3",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

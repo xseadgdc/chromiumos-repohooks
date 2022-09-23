@@ -52,6 +52,24 @@
       "parentUuid": "8ee6daf3_8cedba40",
       "revId": "bfcb23fb2fcd7b48e84db3c155d771954da059a1",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3f41e8af_d82f45cf",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2022-09-23T19:25:45Z",
+      "side": 1,
+      "message": "b/229737306 might have some background. it\u0027s about using newer clang-format in Android (which has a fork of our repohooks). it\u0027s what i alluded to in your recent CL.\n\ni wonder if your manifest change brought in the latest version, or a known broken one.",
+      "parentUuid": "6aab15f2_ca3c5957",
+      "revId": "bfcb23fb2fcd7b48e84db3c155d771954da059a1",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

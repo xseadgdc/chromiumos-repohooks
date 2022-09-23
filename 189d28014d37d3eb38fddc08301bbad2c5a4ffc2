@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c9382073_97c4fa32",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2022-09-23T15:17:08Z",
+      "side": 1,
+      "message": "i\u0027m fairly certain there\u0027s more logic we could assert in here wrt returncode, but i don\u0027t super feel like untangling it atm",
+      "revId": "189d28014d37d3eb38fddc08301bbad2c5a4ffc2",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}

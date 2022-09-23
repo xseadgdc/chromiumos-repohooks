@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e46869e0_679ad9a3",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2022-09-23T19:00:22Z",
+      "side": 1,
+      "message": "i don\u0027t know if this CL fixes it or breaks it.  but you might have to revert https://crrev.com/i/4999806 too.",
+      "revId": "bfcb23fb2fcd7b48e84db3c155d771954da059a1",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}

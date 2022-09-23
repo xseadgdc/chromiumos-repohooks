@@ -16,6 +16,24 @@
       "message": "i don\u0027t know if this CL fixes it or breaks it.  but you might have to revert https://crrev.com/i/4999806 too.",
       "revId": "bfcb23fb2fcd7b48e84db3c155d771954da059a1",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "8ee6daf3_8cedba40",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1330845
+      },
+      "writtenOn": "2022-09-23T19:13:26Z",
+      "side": 1,
+      "message": "Revert just crrev.com/i/4999806, not this CL. This CL isn\u0027t causing the break, but the upgrade to the newer clang-format script might be.\n\nI did some minor investigation from the CL on the linked bug, and it appears git-clang-format is not doing the right thing for some reason. Haven\u0027t looked further.",
+      "parentUuid": "e46869e0_679ad9a3",
+      "revId": "bfcb23fb2fcd7b48e84db3c155d771954da059a1",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

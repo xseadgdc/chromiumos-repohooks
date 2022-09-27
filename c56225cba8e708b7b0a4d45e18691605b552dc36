@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "44d19e5d_515db7d8",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 663,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2022-09-27T18:51:16Z",
+      "side": 1,
+      "message": "should match metadata/layout.conf and not just any file named layout.conf",
+      "revId": "c56225cba8e708b7b0a4d45e18691605b552dc36",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}

@@ -1,6 +1,23 @@
 {
   "comments": [
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "52cceb5a_a4386ec7",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1459152
+      },
+      "writtenOn": "2022-09-28T19:08:31Z",
+      "side": 1,
+      "message": "x",
+      "revId": "3ff07ed3f6ac5bb515976715eb0d5297775b4d2b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "8866e13b_835cd523",
@@ -14,6 +31,24 @@
       "writtenOn": "2022-09-28T18:47:24Z",
       "side": 1,
       "message": "style is broken.  use `cros format` to fix it.",
+      "revId": "3ff07ed3f6ac5bb515976715eb0d5297775b4d2b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "70aa5ff6_311cd817",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 1196,
+      "author": {
+        "id": 1459152
+      },
+      "writtenOn": "2022-09-28T19:08:31Z",
+      "side": 1,
+      "message": "It passed the pre commit :S. I just uploaded a new version\nThanks!",
+      "parentUuid": "8866e13b_835cd523",
       "revId": "3ff07ed3f6ac5bb515976715eb0d5297775b4d2b",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }

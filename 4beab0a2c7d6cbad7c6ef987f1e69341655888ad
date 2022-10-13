@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "cd5c4eca_579918f4",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 3006,
+      "author": {
+        "id": 1301133
+      },
+      "writtenOn": "2022-10-13T20:11:25Z",
+      "side": 1,
+      "message": "slightly more than a nit but not exactly a material complaint: IMO avoid negated config values like this. I prefer `cla_check\u003dTrue` and then checking `if cla_check: ...` down below rather than `no_cla_check` and `if not no_cla_check: ...`. Repeated negations can be harder to raead (for me at least).",
+      "range": {
+        "startLine": 3006,
+        "startChar": 4,
+        "endLine": 3006,
+        "endChar": 22
+      },
+      "revId": "4beab0a2c7d6cbad7c6ef987f1e69341655888ad",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3e34ada9_b46b0a1f",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 3310,
+      "author": {
+        "id": 1301133
+      },
+      "writtenOn": "2022-10-13T20:11:25Z",
+      "side": 1,
+      "message": "To avoid the negated config option you can set `dest\u003d\"cla_check\"` and just set the action to `store_false`.",
+      "range": {
+        "startLine": 3304,
+        "startChar": 4,
+        "endLine": 3310,
+        "endChar": 5
+      },
+      "revId": "4beab0a2c7d6cbad7c6ef987f1e69341655888ad",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ecc0f09b_9be40dab",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 3382,
+      "author": {
+        "id": 1301133
+      },
+      "writtenOn": "2022-10-13T20:11:25Z",
+      "side": 1,
+      "message": "with the above suggested changes then this can just be \n```\ncla_check\u003dopts.cla_check,\n```",
+      "range": {
+        "startLine": 3382,
+        "startChar": 8,
+        "endLine": 3382,
+        "endChar": 39
+      },
+      "revId": "4beab0a2c7d6cbad7c6ef987f1e69341655888ad",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}

@@ -10,6 +10,7 @@ You can add new checks by adding a function to the HOOKS constants.
 
 import argparse
 import collections
+import concurrent.futures
 import configparser
 import datetime
 import fnmatch
@@ -61,7 +62,6 @@ from chromite.lib import path_util
 from chromite.lib import portage_util
 from chromite.lib import terminal
 from chromite.licensing import licenses_lib
-from chromite.utils import pformat
 
 
 assert sys.version_info >= (3, 6), "This module requires Python 3.6+"
@@ -3096,45 +3096,29 @@ def _run_project_hooks(
 
     hooks = _get_project_hooks(presubmit, config_file)
     error_found = False
-    commit_count = len(commit_list)
-    hook_count = len(hooks)
-    for i, commit in enumerate(commit_list):
-        CACHE.clear()
 
-        # If run with --pre-submit, then commit is PRE_SUBMIT, and not a commit.
-        # Use that as the description.
-        desc = commit if commit == PRE_SUBMIT else _get_commit_desc(commit)
-        print(
-            "[%s %i/%i %s] %s"
-            % (
-                color.Color(color.CYAN, "COMMIT"),
-                i + 1,
-                commit_count,
-                commit[0:12],
-                desc.splitlines()[0],
-            )
-        )
+    with concurrent.futures.ThreadPoolExecutor() as executor:
 
-        for h, hook in enumerate(hooks):
-            output = "[%s %i/%i PRESUBMIT.cfg] %s" % (
-                color.Color(color.YELLOW, "RUNNING"),
-                h + 1,
-                hook_count,
-                hook.__name__,
-            )
-            print(output, end="", flush=True)
-            start_time = datetime.datetime.utcnow()
-            hook_error = hook(project, commit)
-            end_time = datetime.datetime.utcnow()
-            print(" " + pformat.timedelta(end_time - start_time), end="")
-            if sys.stdout.isatty():
-                print(f"\r{CSI_ERASE_LINE_AFTER}", end="", flush=True)
-            else:
-                print()
-            if hook_error:
-                if not isinstance(hook_error, list):
-                    hook_error = [hook_error]
-                PrintErrorsForCommit(color, hook, project.name, hook_error)
+        def run_hooks_for_commit(commit):
+            def run_hook_for_commit(hook):
+                return (hook, hook(project, commit))
+
+            errors = []
+            for (hook, err) in executor.map(run_hook_for_commit, hooks):
+                if err:
+                    if not isinstance(err, list):
+                        err = [err]
+                    errors.append((hook, err))
+            return (commit, errors)
+
+        for (commit, errors) in executor.map(run_hooks_for_commit, commit_list):
+            print(commit)
+            print(errors)
+            # TODO: cache needs to be thread-safe
+            CACHE.clear()
+
+            for (hook, hook_errors) in errors:
+                PrintErrorsForCommit(color, hook, project.name, hook_errors)
                 error_found = True
 
     os.chdir(pwd)

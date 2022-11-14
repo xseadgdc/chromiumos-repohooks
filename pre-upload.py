@@ -10,6 +10,7 @@ You can add new checks by adding a function to the HOOKS constants.
 
 import argparse
 import collections
+import concurrent.futures
 import configparser
 import datetime
 import fnmatch
@@ -261,6 +262,23 @@ CACHE = Cache()
 Project = collections.namedtuple("Project", ["name", "dir", "remote"])
 
 
+def _display_status(message=None):
+    """Display execution status to standard output.
+
+    The provided message is displayed, or a blank line if message is None.
+
+    If stdout is a terminal, the current line is replaced with the message
+    (with the effect of erasing the line if message is None). Otherwise
+    (if not a terminal), the message is printed on a new line.
+    """
+    if sys.stdout.isatty():
+        print(f"\r{CSI_ERASE_LINE_AFTER}", end="")
+    else:
+        print()
+    if message is not None:
+        print(message, end="", flush=True)
+
+
 def _run_command(cmd, **kwargs):
     """Executes the passed in command and returns raw stdout output.
 
@@ -334,6 +352,50 @@ def _filter_files(files, include_list, exclude_list=()):
         ):
             filtered.append(f)
     return filtered
+
+
+def mt_safe(is_safe, reason="no reason provided"):
+    """Annotate whether a hook function is safe to execute concurrently.
+
+    Hooks that cannot safely execute concurrently with other hooks (either
+    other instances of the same function or different functions) must be
+    decorated @mt_safe(false) so they will be executed serially.
+
+    This sets a property is_mt_safe on the function, which is checked during
+    execution. If no such property exists, the hook is assumed to be
+    threadsafe.
+
+    Non-threadsafe hooks decorated with @mt_safe(False) will throw an
+    exception if executed outside the main thread.
+    """
+
+    def _mt_safe_inner(f):
+        if is_safe:
+            out = f
+        else:
+
+            @functools.wraps(f)
+            def _wrap_mt_safe(*args, **kwargs):
+                assert threading.current_thread() is threading.main_thread(), (
+                    f"Hook {f} is not MT-safe but was executed on"
+                    f" a non-main thread: {reason}"
+                )
+                return f(*args, **kwargs)
+
+            out = _wrap_mt_safe
+        out.is_mt_safe = is_safe
+        return out
+
+    return _mt_safe_inner
+
+
+def is_mt_safe(hook):
+    """Return whether a hook is annotated as multithreading-safe.
+
+    Items that are marked @mt_safe(True) or are not annotated are treated
+    as safe; only @mt_safe(False) will block multithreaded execution.
+    """
+    return getattr(hook, "is_mt_safe", True)
 
 
 # Git Helpers
@@ -2972,11 +3034,20 @@ def _get_project_hook_scripts(config):
     Args:
         config: A ConfigParser for the project's config file.
     """
-    SECTION = "Hook Scripts"
-    if not config.has_section(SECTION):
-        return []
+    PARALLEL_SECTION = "Hook Scripts"
+    if config.has_section(PARALLEL_SECTION):
+        parallel_scripts = config.items(PARALLEL_SECTION)
+    else:
+        parallel_scripts = []
 
-    return config.items(SECTION)
+    SERIAL_SECTION = "Serial Hook Scripts"
+    serial_scripts = []
+    if config.has_section(SERIAL_SECTION):
+        for k, v in config.items(SERIAL_SECTION):
+            v.is_mt_safe = False
+            serial_scripts.append((k, v))
+
+    return itertools.chain(parallel_scripts, serial_scripts)
 
 
 def _get_project_hooks(presubmit, config):
@@ -3009,6 +3080,10 @@ def _get_project_hooks(presubmit, config):
     for name, script in _get_project_hook_scripts(config):
         func = functools.partial(_run_project_hook_script, script)
         func.__name__ = name
+        if not is_mt_safe(script):
+            func = mt_safe(
+                False, "external script marked for serial execution"
+            )(func)
         hooks.append(func)
 
     return hooks
@@ -3078,6 +3153,7 @@ def _run_project_hooks(
     presubmit=False,
     config_file=None,
     cla_check=True,
+    jobs=None,
 ):
     """For each project run its project specific hook from the hooks dictionary.
 
@@ -3093,6 +3169,8 @@ def _run_project_hooks(
         config_file: A string, the presubmit config file. If not specified,
             defaults to PRESUBMIT.cfg in the project directory.
         cla_check: A Boolean, True if CLA check is to be run.
+        jobs: Maximum number of tasks to run in parallel, or choose
+            automatically if None.
 
     Returns:
         Boolean value of whether any errors were ecountered while running the
@@ -3172,48 +3250,67 @@ def _run_project_hooks(
             return True
 
     hooks = _get_project_hooks(presubmit, config)
-    error_found = False
-    commit_count = len(commit_list)
+    parallel_hooks = [h for h in hooks if is_mt_safe(h)]
+    serial_hooks = [h for h in hooks if not is_mt_safe(h)]
     hook_count = len(hooks)
-    for i, commit in enumerate(commit_list):
-        CACHE.clear()
+    error_found = False
 
-        # If run with --pre-submit, then commit is PRE_SUBMIT, and not a commit.
-        # Use that as the description.
-        desc = commit if commit == PRE_SUBMIT else _get_commit_desc(commit)
-        print(
-            "[%s %i/%i %s] %s"
-            % (
-                color.Color(color.CYAN, "COMMIT"),
-                i + 1,
-                commit_count,
-                commit[0:12],
-                desc.splitlines()[0],
-            )
-        )
+    with concurrent.futures.ThreadPoolExecutor(max_workers=jobs) as executor:
 
-        for h, hook in enumerate(hooks):
-            output = "[%s %i/%i PRESUBMIT.cfg] %s" % (
-                color.Color(color.YELLOW, "RUNNING"),
-                h + 1,
-                hook_count,
-                hook.__name__,
+        for (i, commit) in enumerate(commit_list):
+            # If run with --pre-submit, then commit is PRE_SUBMIT,
+            # and not a commit. Use that as the description.
+            desc = commit if commit == PRE_SUBMIT else _get_commit_desc(commit)
+            _display_status(
+                "[%s %i/%i %s] %s\n"
+                % (
+                    color.Color(color.CYAN, "COMMIT"),
+                    i + 1,
+                    len(commit_list),
+                    commit[0:12],
+                    desc.splitlines()[0],
+                )
             )
-            print(output, end="", flush=True)
+
+            CACHE.clear()
+
+            # Run hooks for commit, reporting progress as we go.
+            def _run_hook(commit, hook):
+                return (hook, hook(project, commit))
+
+            parallel_results = executor.map(
+                functools.partial(_run_hook, commit), parallel_hooks
+            )
+            serial_results = (_run_hook(commit, h) for h in serial_hooks)
+
             start_time = datetime.datetime.utcnow()
-            hook_error = hook(project, commit)
-            end_time = datetime.datetime.utcnow()
-            print(" " + pformat.timedelta(end_time - start_time), end="")
-            if sys.stdout.isatty():
-                print(f"\r{CSI_ERASE_LINE_AFTER}", end="", flush=True)
-            else:
-                print()
-            if hook_error:
-                if not isinstance(hook_error, list):
-                    hook_error = [hook_error]
-                PrintErrorsForCommit(color, hook, project.name, hook_error)
-                error_found = True
+            for (j, (hook, err)) in enumerate(
+                itertools.chain(parallel_results, serial_results)
+            ):
+                _display_status(
+                    "[%s %i/%i PRESUBMIT.cfg] %s"
+                    % (
+                        color.Color(color.YELLOW, "RUNNING"),
+                        j + 1,
+                        hook_count,
+                        hook.__name__,
+                    )
+                )
 
+                end_time = datetime.datetime.utcnow()
+                print(" " + pformat.timedelta(end_time - start_time), end="")
+
+                if err:
+                    _display_status()
+                    if not isinstance(err, list):
+                        err = [err]
+                    PrintErrorsForCommit(color, hook, project.name, err)
+                    error_found = True
+
+                start_time = datetime.datetime.utcnow()
+
+    # Erase the last progress report.
+    _display_status()
     os.chdir(pwd)
     return error_found
 
@@ -3386,6 +3483,15 @@ def direct_main(argv):
         "context of a rebase as the CLA check requires being "
         "on a branch.",
     )
+    parser.add_argument(
+        "-j",
+        "--jobs",
+        dest="jobs",
+        type=int,
+        help="Run up to this many hooks in parallel. Setting to 1 forces "
+        "serial execution, and the default automatically chooses an "
+        "appropriate number for the current system.",
+    )
     opts = parser.parse_args(argv)
 
     if opts.rerun_since:
@@ -3458,6 +3564,7 @@ def direct_main(argv):
         presubmit=opts.pre_submit,
         config_file=opts.presubmit_config,
         cla_check=opts.cla_check,
+        jobs=opts.jobs,
     )
     if found_error:
         return 1

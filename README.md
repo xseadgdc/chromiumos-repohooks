@@ -90,6 +90,22 @@ some fish = linter --ate-a-cat ${PRESUBMIT_FILES}
 some cat = formatter --cat-commit ${PRESUBMIT_COMMIT}
 ```
 
+### Thread safety
+
+Normally all hooks for each commit will be executed in parallel (and each
+commit will be processed serially).  If it is not safe to execute a given hook
+script in parallel with others (perhaps because it makes changes to the working
+directory that conflict with other scripts), those scripts should instead be
+specified in the `Serial Hook Scripts` section:
+
+```
+[Serial Hook Scripts]
+modify in place = frobnicate --in-place
+```
+
+Serial hooks are executed alone after all other hooks, ensuring that they
+cannot interfere with other hooks that may depend on the same mutable state.
+
 ## [Hook Overrides]
 
 This section allows for turning off common/builtin hooks.

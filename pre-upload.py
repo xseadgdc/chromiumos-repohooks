@@ -10,6 +10,7 @@ You can add new checks by adding a function to the HOOKS constants.
 
 import argparse
 import collections
+import concurrent.futures
 import configparser
 import datetime
 import fnmatch
@@ -22,6 +23,7 @@ import re
 import stat
 import subprocess
 import sys
+import threading
 
 from errors import HookFailure
 from errors import PrintErrorForProject
@@ -61,7 +63,6 @@ from chromite.lib import path_util
 from chromite.lib import portage_util
 from chromite.lib import terminal
 from chromite.licensing import licenses_lib
-from chromite.utils import pformat
 
 
 assert sys.version_info >= (3, 6), "This module requires Python 3.6+"
@@ -206,13 +207,23 @@ class Cache(object):
     """General helper for caching git content."""
 
     def __init__(self):
-        self._cache = {}
-
-    def get_subcache(self, scope):
-        return self._cache.setdefault(scope, {})
+        self._cache = collections.defaultdict(lambda: (threading.Lock(), {}))
 
     def clear(self):
         self._cache.clear()
+
+    def get_or_compute(self, commit, scope, key, fn):
+        """Get the current value of a key, or compute its value.
+
+        This is thread-safe but does not guarantee that fn will be called
+        exactly once for any given commit-scope-key triple (because the
+        underlying defaultdict lookup is not guaranteed to be atomic).
+        """
+        (lock, items) = self._cache[f"{commit}-{scope}"]
+        with lock:
+            if key not in items:
+                items[key] = fn()
+            return items[key]
 
 
 CACHE = Cache()
@@ -296,6 +307,45 @@ def _filter_files(files, include_list, exclude_list=()):
     return filtered
 
 
+def mt_safe(is_safe, reason="no reason provided"):
+    """Annotate whether a hook function is safe to execute concurrently.
+
+    Hooks that cannot safely execute concurrently with other hooks (either
+    other instances of the same function or different functions) must be
+    decorated @mt_safe(false) so they will be executed serially.
+
+    This sets a property is_mt_safe on the function, which is checked during
+    execution. If no such property exists, the hook is assumed to be
+    threadsafe.
+
+    Non-threadsafe hooks decorated with @mt_safe(false) will throw an
+    exception if executed outside the main thread.
+    """
+
+    def _mt_safe_inner(f):
+        if is_safe:
+            out = f
+        else:
+
+            @functools.wraps(f)
+            def _wrap_mt_safe(*args, **kwargs):
+                assert threading.current_thread() is threading.main_thread(), (
+                    f"Hook {f} is not MT-safe but was executed on"
+                    f" a non-main thread: {reason}"
+                )
+                return f(*args, **kwargs)
+
+            out = _wrap_mt_safe
+        out.is_mt_safe = is_safe
+        return out
+
+    return _mt_safe_inner
+
+
+def is_mt_safe(h):
+    return getattr(h, "is_mt_safe", True)
+
+
 # Git Helpers
 
 
@@ -346,65 +396,64 @@ def _get_file_content(path, commit):
             "_get_file_content must be called with relative paths: %s" % (path,)
         )
 
-    # {<commit>: {<path1>: <content>, <path2>: <content>}}
-    cache = CACHE.get_subcache("get_file_content")
-    if path in cache:
-        return cache[path]
+    def fetch_content():
+        if commit == PRE_SUBMIT:
+            content = _run_command(
+                ["git", "diff", "HEAD", "--", path], stderr=True
+            )
+        else:
+            content = _run_command(
+                ["git", "show", "%s:%s" % (commit, path)], stderr=True
+            )
+        return content
 
-    if commit == PRE_SUBMIT:
-        content = _run_command(["git", "diff", "HEAD", "--", path], stderr=True)
-    else:
-        content = _run_command(
-            ["git", "show", "%s:%s" % (commit, path)], stderr=True
-        )
-    cache[path] = content
-    return content
+    # {<path1>: <content>, <path2>: <content>}}
+    return CACHE.get_or_compute(commit, "get_file_content", path, fetch_content)
 
 
 def _get_file_diff(path, commit):
     """Returns a list of (linenum, lines) tuples that the commit touched."""
-    # {<commit>: {<path1>: <content>, <path2>: <content>}}
-    cache = CACHE.get_subcache("get_file_diff")
-    if path in cache:
-        return cache[path]
 
-    if commit == PRE_SUBMIT:
-        command = [
-            "git",
-            "diff",
-            "-p",
-            "--pretty=format:",
-            "--no-ext-diff",
-            "HEAD",
-            "--",
-            path,
-        ]
-    else:
-        command = [
-            "git",
-            "show",
-            "-p",
-            "--pretty=format:",
-            "--no-ext-diff",
-            commit,
-            "--",
-            path,
-        ]
-    output = _run_command(command)
+    def fetch_diff():
+        if commit == PRE_SUBMIT:
+            command = [
+                "git",
+                "diff",
+                "-p",
+                "--pretty=format:",
+                "--no-ext-diff",
+                "HEAD",
+                "--",
+                path,
+            ]
+        else:
+            command = [
+                "git",
+                "show",
+                "-p",
+                "--pretty=format:",
+                "--no-ext-diff",
+                commit,
+                "--",
+                path,
+            ]
+        output = _run_command(command)
 
-    new_lines = []
-    line_num = 0
-    for line in output.splitlines():
-        m = re.match(r"^@@ [0-9\,\+\-]+ \+([0-9]+)\,[0-9]+ @@", line)
-        if m:
-            line_num = int(m.groups(1)[0])
-            continue
-        if line.startswith("+") and not line.startswith("++"):
-            new_lines.append((line_num, line[1:]))
-        if not line.startswith("-"):
-            line_num += 1
-    cache[path] = new_lines
-    return new_lines
+        new_lines = []
+        line_num = 0
+        for line in output.splitlines():
+            m = re.match(r"^@@ [0-9\,\+\-]+ \+([0-9]+)\,[0-9]+ @@", line)
+            if m:
+                line_num = int(m.groups(1)[0])
+                continue
+            if line.startswith("+") and not line.startswith("++"):
+                new_lines.append((line_num, line[1:]))
+            if not line.startswith("-"):
+                line_num += 1
+        return new_lines
+
+    # {<path1>: <content>, <path2>: <content>}}
+    return CACHE.get_or_compute(commit, "get_file_diff", path, fetch_diff)
 
 
 def _get_ignore_wildcards(directory, cache):
@@ -505,11 +554,13 @@ def _get_affected_files(
         ).split()
 
     path = os.getcwd()
-    # {<commit>: {<path1>: <content>, <path2>: <content>}}
-    cache = CACHE.get_subcache("get_affected_files")
-    if path not in cache:
-        cache[path] = git.RawDiff(path, "%s^!" % commit)
-    files = cache[path]
+    # {<path1>: <content>, <path2>: <content>}
+    files = CACHE.get_or_compute(
+        commit,
+        "get_affected_files",
+        path,
+        lambda: git.RawDiff(path, "%s^!" % commit),
+    )
 
     # Filter out symlinks.
     if not include_symlinks:
@@ -556,12 +607,12 @@ def _get_commit_desc(commit):
         return ""
 
     # {<commit>: <content>}
-    cache = CACHE.get_subcache("get_commit_desc")
-    if commit not in cache:
-        cache[commit] = _run_command(
-            ["git", "log", "--format=%B", commit + "^!"]
-        )
-    return cache[commit]
+    return CACHE.get_or_compute(
+        commit,
+        "get_commit_desc",
+        commit,
+        lambda: _run_command(["git", "log", "--format=%B", commit + "^!"]),
+    )
 
 
 def _check_lines_in_diff(commit, files, check_callable, error_description):
@@ -2386,6 +2437,10 @@ def _check_black(project, commit, options=()):
     return None
 
 
+@mt_safe(
+    False,
+    reason="git-clang-format locks the git index when diffing and fails if already locked",
+)
 def _check_clang_format(_project, commit, options=()):
     """Runs clang-format on the given project"""
     hooks_dir = _get_hooks_dir()
@@ -3004,6 +3059,7 @@ def _run_project_hooks(
     presubmit=False,
     config_file=None,
     cla_check=True,
+    max_workers=None,
 ):
     """For each project run its project specific hook from the hooks dictionary.
 
@@ -3019,6 +3075,8 @@ def _run_project_hooks(
         config_file: A string, the presubmit config file. If not specified,
             defaults to PRESUBMIT.cfg in the project directory.
         cla_check: A Boolean, True if CLA check is to be run.
+        max_workers: Maximum number of tasks to run in parallel, or choose
+            automatically if None.
 
     Returns:
         Boolean value of whether any errors were ecountered while running the
@@ -3095,47 +3153,89 @@ def _run_project_hooks(
             return True
 
     hooks = _get_project_hooks(presubmit, config_file)
-    error_found = False
-    commit_count = len(commit_list)
-    hook_count = len(hooks)
-    for i, commit in enumerate(commit_list):
-        CACHE.clear()
 
-        # If run with --pre-submit, then commit is PRE_SUBMIT, and not a commit.
-        # Use that as the description.
-        desc = commit if commit == PRE_SUBMIT else _get_commit_desc(commit)
+    # Track progress and print it out as we go
+    n_tasks_complete = -1
+
+    def task_completed(_future):
+        """Display progress in running hooks."""
+        nonlocal n_tasks_complete
+        n_tasks_complete += 1
+
+        if sys.stdout.isatty():
+            prefix = f"\r{CSI_ERASE_LINE_AFTER}"
+        else:
+            prefix = "\n"
+        print(
+            "%s%i / %i hooks completed"
+            % (prefix, n_tasks_complete, len(hooks) * len(commit_list)),
+            end="",
+            flush=True,
+        )
+
+    # Show initial status (before any tasks have completed)
+    task_completed(None)
+
+    # Run MT-safe hooks in a thread pool
+    with concurrent.futures.ThreadPoolExecutor(
+        max_workers=max_workers
+    ) as executor:
+
+        # Start running each hook for each commit, returning a triple of (commit, hook, errors)
+        def execute_hook(commit, hook):
+            return (commit, hook, hook(project, commit))
+
+        hook_futures = []
+        for hook in (h for h in hooks if is_mt_safe(h)):
+            for commit in commit_list:
+                future = executor.submit(execute_hook, commit, hook)
+                future.add_done_callback(task_completed)
+                hook_futures.append(future)
+        # executor.__exit__ will block here until all tasks complete, updating progress
+        # output via task_completed().
+
+    # Collect parallel task errors, grouping by associated commit
+    errors_by_commit = collections.defaultdict(list)
+    for (commit, hook, err) in (f.result() for f in hook_futures):
+        if not err:
+            continue
+        if not isinstance(err, list):
+            err = [err]
+        errors_by_commit[commit].append((hook, err))
+
+    # Run non-MT-safe hooks serially, gathering up errors
+    for hook in (h for h in hooks if not is_mt_safe(h)):
+        for commit in commit_list:
+            err = hook(project, commit)
+            if not err:
+                continue
+            if not isinstance(err, list):
+                err = [err]
+            errors_by_commit[commit].append((hook, err))
+            task_completed(None)
+
+    # New line after final progress output
+    print()
+
+    # Print error information for each commit
+    error_found = False
+    for (i, commit) in enumerate(commit_list):
         print(
             "[%s %i/%i %s] %s"
             % (
                 color.Color(color.CYAN, "COMMIT"),
                 i + 1,
-                commit_count,
+                len(commit_list),
                 commit[0:12],
-                desc.splitlines()[0],
+                (
+                    commit if commit == PRE_SUBMIT else _get_commit_desc(commit)
+                ).splitlines()[0],
             )
         )
 
-        for h, hook in enumerate(hooks):
-            output = "[%s %i/%i PRESUBMIT.cfg] %s" % (
-                color.Color(color.YELLOW, "RUNNING"),
-                h + 1,
-                hook_count,
-                hook.__name__,
-            )
-            print(output, end="", flush=True)
-            start_time = datetime.datetime.utcnow()
-            hook_error = hook(project, commit)
-            end_time = datetime.datetime.utcnow()
-            print(" " + pformat.timedelta(end_time - start_time), end="")
-            if sys.stdout.isatty():
-                print(f"\r{CSI_ERASE_LINE_AFTER}", end="", flush=True)
-            else:
-                print()
-            if hook_error:
-                if not isinstance(hook_error, list):
-                    hook_error = [hook_error]
-                PrintErrorsForCommit(color, hook, project.name, hook_error)
-                error_found = True
+        for (hook, hook_errors) in errors_by_commit[commit]:
+            PrintErrorsForCommit(color, hook, project.name, hook_errors)
+            error_found = True
 
     os.chdir(pwd)
     return error_found
@@ -3309,6 +3409,15 @@ def direct_main(argv):
         "context of a rebase as the CLA check requires being "
         "on a branch.",
     )
+    parser.add_argument(
+        "-j",
+        "--jobs",
+        dest="max_workers",
+        type=int,
+        help="Run up to this many hooks in parallel. Setting to 1 forces "
+        "serial execution, and the default automatically chooses an "
+        "appropriate number for the current system.",
+    )
     opts = parser.parse_args(argv)
 
     if opts.rerun_since:
@@ -3381,6 +3490,7 @@ def direct_main(argv):
         presubmit=opts.pre_submit,
         config_file=opts.presubmit_config,
         cla_check=opts.cla_check,
+        max_workers=opts.max_workers,
     )
     if found_error:
         return 1

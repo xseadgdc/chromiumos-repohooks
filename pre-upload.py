@@ -242,6 +242,10 @@ def _display_status(message=None, overwrite=True):
         print(message, end="", flush=True)
 
 
+def _run_hook(project, commit, hook):
+    return hook(project, commit)
+
+
 def _run_command(cmd, **kwargs):
     """Executes the passed in command and returns raw stdout output.
 
@@ -3233,7 +3237,7 @@ def _run_project_hooks(
     hook_count = len(hooks)
     error_found = False
 
-    with concurrent.futures.ThreadPoolExecutor(
+    with concurrent.futures.ProcessPoolExecutor(
         max_workers=max_workers
     ) as executor:
 
@@ -3255,17 +3259,19 @@ def _run_project_hooks(
             CACHE.clear()
 
             # Run hooks for commit, reporting progress as we go
-            def _run_hook(commit, hook):
-                return (hook, hook(project, commit))
-
             parallel_results = executor.map(
-                functools.partial(_run_hook, commit), parallel_hooks
+                functools.partial(_run_hook, project, commit), parallel_hooks
             )
-            serial_results = (_run_hook(commit, h) for h in serial_hooks)
+            serial_results = (
+                _run_hook(project, commit, h) for h in serial_hooks
+            )
 
             start_time = datetime.datetime.utcnow()
             for (j, (hook, err)) in enumerate(
-                itertools.chain(parallel_results, serial_results)
+                zip(
+                    itertools.chain(parallel_hooks, serial_hooks),
+                    itertools.chain(parallel_results, serial_results),
+                )
             ):
                 _display_status(
                     "[%s %i/%i PRESUBMIT.cfg] %s"

@@ -16,6 +16,23 @@
       "message": "This feels a little bit dangerous because it\u0027s hard to audit every user for thread-safety, but 2x speedup on every commit uploaded seems worth it.",
       "revId": "3e4d58e1f17436e80d882f2414af156180685d72",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d373e869_f73408c8",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 11
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1301133
+      },
+      "writtenOn": "2022-11-17T18:44:19Z",
+      "side": 1,
+      "message": "I am *very* hesitant about doing this via threads. Would you be open to implementing this via a process pool (e.g. https://docs.python.org/3/library/multiprocessing.html#multiprocessing.pool.Pool ) and see how the performance compares to threads?",
+      "revId": "3e4d58e1f17436e80d882f2414af156180685d72",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

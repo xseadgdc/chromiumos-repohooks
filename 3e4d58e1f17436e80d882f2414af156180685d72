@@ -33,6 +33,24 @@
       "message": "I am *very* hesitant about doing this via threads. Would you be open to implementing this via a process pool (e.g. https://docs.python.org/3/library/multiprocessing.html#multiprocessing.pool.Pool ) and see how the performance compares to threads?",
       "revId": "3e4d58e1f17436e80d882f2414af156180685d72",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c9765f38_05eca3c2",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 11
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1361259
+      },
+      "writtenOn": "2022-11-17T23:05:57Z",
+      "side": 1,
+      "message": "Performance seems unchanged within the (pretty large) margin of error, but running a multiprocessing version via repo (`repo upload`) fails because of how repo uses `exec(compile())` to load hooks (`_ExecuteHookViaImport`):\n\n```\n_pickle.PicklingError: Can\u0027t pickle \u003cfunction _run_hook at 0x7f55dd60e440\u003e: attribute lookup _run_hook on __main__ failed\n```\n\n`multiprocessing` appears to see the top-level context as `__main__` when exec\u0027d from repo like that (instead of being imported), which breaks the pickling of tasks to send them to subprocesses.\n\nI\u0027ve made this change in a child commit to illustrate how it changes (not much), but it doesn\u0027t seem like an option because it seems like the changes to repo would need to be pretty complex: it might be possible to load hooks from repo using importlib instead of `exec()`, but I\u0027m not sure if pickling from such a dynamically-loaded module will work either.",
+      "parentUuid": "d373e869_f73408c8",
+      "revId": "3e4d58e1f17436e80d882f2414af156180685d72",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

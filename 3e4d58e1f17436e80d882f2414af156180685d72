@@ -51,6 +51,177 @@
       "parentUuid": "d373e869_f73408c8",
       "revId": "3e4d58e1f17436e80d882f2414af156180685d72",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6e63f51f_485aa9a8",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 11
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2022-11-25T14:28:33Z",
+      "side": 1,
+      "message": "https://crrev.com/c/1757358 uses multiprocessing and i found it to be slower",
+      "parentUuid": "c9765f38_05eca3c2",
+      "revId": "3e4d58e1f17436e80d882f2414af156180685d72",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "60e36f0c_923b5846",
+        "filename": "README.md",
+        "patchSetId": 11
+      },
+      "lineNbr": 95,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2022-11-25T14:28:33Z",
+      "side": 1,
+      "message": "maybe we simply shouldn\u0027t allow this in the first place",
+      "revId": "3e4d58e1f17436e80d882f2414af156180685d72",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "dc152890_5048bb68",
+        "filename": "pre-upload.py",
+        "patchSetId": 11
+      },
+      "lineNbr": 216,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2022-11-25T14:28:33Z",
+      "side": 1,
+      "message": "might be easier to review \u0026 merge if this was split up ... like 1 CL just to rework caching to be thread safe",
+      "revId": "3e4d58e1f17436e80d882f2414af156180685d72",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6316f2b7_63fbf257",
+        "filename": "pre-upload.py",
+        "patchSetId": 11
+      },
+      "lineNbr": 236,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2022-11-25T14:28:33Z",
+      "side": 1,
+      "message": "do you actually need this function ?",
+      "revId": "3e4d58e1f17436e80d882f2414af156180685d72",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "467065d0_06b185ae",
+        "filename": "pre-upload.py",
+        "patchSetId": 11
+      },
+      "lineNbr": 355,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2022-11-25T14:28:33Z",
+      "side": 1,
+      "message": "all functions need a docstring, if only a one-liner\n\nalso this `h` meaning is not obvious, so use a longer name",
+      "revId": "3e4d58e1f17436e80d882f2414af156180685d72",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "94da8716_7e0e77df",
+        "filename": "pre-upload.py",
+        "patchSetId": 11
+      },
+      "lineNbr": 2453,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2022-11-25T14:28:33Z",
+      "side": 1,
+      "message": "line is too long",
+      "revId": "3e4d58e1f17436e80d882f2414af156180685d72",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "87f74279_6e9e40a6",
+        "filename": "pre-upload.py",
+        "patchSetId": 11
+      },
+      "lineNbr": 2453,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2022-11-25T14:28:33Z",
+      "side": 1,
+      "message": "does it only lock the index when diffing HEAD ?",
+      "revId": "3e4d58e1f17436e80d882f2414af156180685d72",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "aea7c1e7_3644296b",
+        "filename": "pre-upload.py",
+        "patchSetId": 11
+      },
+      "lineNbr": 3241,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2022-11-25T14:28:33Z",
+      "side": 1,
+      "message": "line is too long",
+      "revId": "3e4d58e1f17436e80d882f2414af156180685d72",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7add15a1_cf31980d",
+        "filename": "pre-upload.py",
+        "patchSetId": 11
+      },
+      "lineNbr": 3292,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2022-11-25T14:28:33Z",
+      "side": 1,
+      "message": "comments are full sentences, and full sentences end in periods\n\ncomes up a few times in your CL",
+      "revId": "3e4d58e1f17436e80d882f2414af156180685d72",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "887a6e13_0002c183",
+        "filename": "pre-upload.py",
+        "patchSetId": 11
+      },
+      "lineNbr": 3469,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2022-11-25T14:28:33Z",
+      "side": 1,
+      "message": "just call it \"jobs\" like we do everywhere else",
+      "revId": "3e4d58e1f17436e80d882f2414af156180685d72",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

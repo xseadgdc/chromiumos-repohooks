@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "72c7208b_8546dc13",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2022-11-25T14:26:51Z",
+      "side": 1,
+      "message": "see https://crrev.com/c/1757358 for a working multiprocess version\n\ntl;dr: it is slower",
+      "revId": "697bc93aac657a00397acce99d48af353a70313c",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}

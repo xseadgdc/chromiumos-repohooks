@@ -93,6 +93,42 @@ class TryUTF8DecodeTest(PreUploadTestCase):
         self.assertEqual("hi \ufffd there", ret)
 
 
+class CacheTest(cros_test_lib.MockTestCase):
+    """Tests for Cache."""
+
+    def setUp(self):
+        self.cache = pre_upload.Cache()
+
+    def testGetOrCompute(self):
+        """get_or_compute caches a value."""
+        self.assertEqual(
+            1, self.cache.get_or_compute("test", "value", lambda: 1)
+        )
+        self.assertEqual(
+            1, self.cache.get_or_compute("test", "value", lambda: 2)
+        )
+
+    def testDistinctScopes(self):
+        """Keys are separated between scopes."""
+        self.assertEqual(1, self.cache.get_or_compute("s1", "value", lambda: 1))
+        self.assertEqual(2, self.cache.get_or_compute("s2", "value", lambda: 2))
+
+    def testDecorator(self):
+        """The cache_function decorator works as get_or_compute shorthand."""
+        mock_fn = mock.Mock(return_value=123)
+        mock_fn.__name__ = "decorated"
+
+        cached_fn = self.cache.cache_function()(mock_fn)
+        self.assertEqual(123, cached_fn("a"))
+        self.assertEqual(123, cached_fn("a"))
+        mock_fn.assert_called_once_with("a")
+
+        # get_or_compute works with the same cache as the cached function.
+        self.assertEqual(
+            123, self.cache.get_or_compute("decorated", "a", lambda: None)
+        )
+
+
 class CheckKeywordsTest(PreUploadTestCase, cros_test_lib.TempDirTestCase):
     """Tests for _check_keywords."""
 

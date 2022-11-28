@@ -124,6 +124,24 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "3258bc96_003353d7",
+        "filename": "README.md",
+        "patchSetId": 11
+      },
+      "lineNbr": 95,
+      "author": {
+        "id": 1361259
+      },
+      "writtenOn": "2022-11-28T04:39:31Z",
+      "side": 1,
+      "message": "Removed this feature.",
+      "parentUuid": "5fa7b00f_651b41cd",
+      "revId": "3e4d58e1f17436e80d882f2414af156180685d72",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "dc152890_5048bb68",
@@ -208,6 +226,24 @@
       "side": 1,
       "message": "it\u0027s not clear why you need to rewrite \u0026 change the output logic in the first place.  you\u0027re still processing the results serially, so you shouldn\u0027t be line-erasing 4 times in the first place.",
       "parentUuid": "80f522e0_a67e3dd1",
+      "revId": "3e4d58e1f17436e80d882f2414af156180685d72",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b7c11af0_efc30e34",
+        "filename": "pre-upload.py",
+        "patchSetId": 11
+      },
+      "lineNbr": 236,
+      "author": {
+        "id": 1361259
+      },
+      "writtenOn": "2022-11-28T04:39:31Z",
+      "side": 1,
+      "message": "The loop now blocks waiting for new items rather than inside each iteration, so output needs to be split across iterations in order to show anything.\n\nSimply copying the old logic causes us to display some output, then immediately erase it and wait for the next item to complete. We need to do this in multiple paths in order to continue showing *something* while waiting but maintain the same format for error messages and on completion.",
+      "parentUuid": "23bdb2a6_42719c27",
       "revId": "3e4d58e1f17436e80d882f2414af156180685d72",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },

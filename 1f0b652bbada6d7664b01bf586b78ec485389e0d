@@ -20,6 +20,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "50c4005d_671f973d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1361259
+      },
+      "writtenOn": "2022-11-28T03:55:52Z",
+      "side": 1,
+      "message": "The functools cache doesn\u0027t make any particular guarantees about thread-safety, and based on an inspection of the implementation lacks the useful property of this version that in most cases the function will be called only once.\n\nfunctools doesn\u0027t serialize accesses to entries at all, so it\u0027s likely that the cache will be much less useful for concurrent execution if we use that; I\u0027m inclined to keep this custom version for that reason.",
+      "parentUuid": "122f5b0c_cd3444a4",
+      "revId": "1f0b652bbada6d7664b01bf586b78ec485389e0d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "e718bdd4_968e4f08",
         "filename": "pre-upload.py",
         "patchSetId": 1
@@ -31,6 +49,24 @@
       "writtenOn": "2022-11-28T02:00:38Z",
       "side": 1,
       "message": "these comments made sense when the cache was inline and we were pulling from a random dict.  now that the cache has been merged with the func itself, we don\u0027t need these anymore, so just delete them.",
+      "revId": "1f0b652bbada6d7664b01bf586b78ec485389e0d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "8d0de9d9_eeeab7ef",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 372,
+      "author": {
+        "id": 1361259
+      },
+      "writtenOn": "2022-11-28T03:55:52Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "e718bdd4_968e4f08",
       "revId": "1f0b652bbada6d7664b01bf586b78ec485389e0d",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }

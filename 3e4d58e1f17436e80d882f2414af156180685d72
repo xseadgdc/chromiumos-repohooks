@@ -108,6 +108,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "5fa7b00f_651b41cd",
+        "filename": "README.md",
+        "patchSetId": 11
+      },
+      "lineNbr": 95,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2022-11-28T02:06:43Z",
+      "side": 1,
+      "message": "the escape hatch is to disable the hook",
+      "parentUuid": "3efd6650_8fd2abde",
+      "revId": "3e4d58e1f17436e80d882f2414af156180685d72",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "dc152890_5048bb68",
         "filename": "pre-upload.py",
         "patchSetId": 11
@@ -172,6 +190,24 @@
       "side": 1,
       "message": "It\u0027s used four times, so it seemed preferable to break out into a function rather than duplicate the line-erasing logic four times.",
       "parentUuid": "6316f2b7_63fbf257",
+      "revId": "3e4d58e1f17436e80d882f2414af156180685d72",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "23bdb2a6_42719c27",
+        "filename": "pre-upload.py",
+        "patchSetId": 11
+      },
+      "lineNbr": 236,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2022-11-28T02:06:43Z",
+      "side": 1,
+      "message": "it\u0027s not clear why you need to rewrite \u0026 change the output logic in the first place.  you\u0027re still processing the results serially, so you shouldn\u0027t be line-erasing 4 times in the first place.",
+      "parentUuid": "80f522e0_a67e3dd1",
       "revId": "3e4d58e1f17436e80d882f2414af156180685d72",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },

@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "122f5b0c_cd3444a4",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2022-11-28T02:00:38Z",
+      "side": 1,
+      "message": "hmm, let\u0027s back up a little bit.  the reason i wrote the cache logic this way was because i needed to clear it (for multi-commit runs, and for unittests), and i wasn\u0027t using decorators (due to retrofitting existing codebase).\n\nif you have a path that uses decorators now, i think we can do better.  you\u0027ve basically reimplemented `functools.lru_cache`.  can we rework the Cache class into keeping track of all the caches, and then just using lru_cache itself ?  that way we can still just call `CACHE.clear()` and it\u0027ll walk all the registered lru_cache\u0027s and call their .clear() method.  this seems less error prone than having to remember to update a clear function whenever we want to add/remove a new cache point.\n\n```\n# untested\nclass PerCommitCache:\n  def __init__(self):\n    self._caches \u003d []\n\n  def clear(self):\n    for c in self._caches:\n      c.cache_clear()\n\n  def lru_cache(self, func):\n    @functools.lru_cache(maxsize\u003dNone)\n    @functools.wraps(func)\n    def _wrapped(*args, **kwargs):\n      return func(*args, **kwargs)\n\n    self._caches.append(_wrapped)\n    return _wrapped\n```",
+      "revId": "1f0b652bbada6d7664b01bf586b78ec485389e0d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e718bdd4_968e4f08",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 372,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2022-11-28T02:00:38Z",
+      "side": 1,
+      "message": "these comments made sense when the cache was inline and we were pulling from a random dict.  now that the cache has been merged with the func itself, we don\u0027t need these anymore, so just delete them.",
+      "revId": "1f0b652bbada6d7664b01bf586b78ec485389e0d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}

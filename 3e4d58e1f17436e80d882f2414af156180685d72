@@ -90,6 +90,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "3efd6650_8fd2abde",
+        "filename": "README.md",
+        "patchSetId": 11
+      },
+      "lineNbr": 95,
+      "author": {
+        "id": 1361259
+      },
+      "writtenOn": "2022-11-28T01:33:18Z",
+      "side": 1,
+      "message": "That would be easier, but it seemed useful to offer an escape hatch that we can point to if this turns out to be an issue for any given user.",
+      "parentUuid": "60e36f0c_923b5846",
+      "revId": "3e4d58e1f17436e80d882f2414af156180685d72",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "dc152890_5048bb68",
         "filename": "pre-upload.py",
         "patchSetId": 11
@@ -101,6 +119,24 @@
       "writtenOn": "2022-11-25T14:28:33Z",
       "side": 1,
       "message": "might be easier to review \u0026 merge if this was split up ... like 1 CL just to rework caching to be thread safe",
+      "revId": "3e4d58e1f17436e80d882f2414af156180685d72",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f96e9637_a405d120",
+        "filename": "pre-upload.py",
+        "patchSetId": 11
+      },
+      "lineNbr": 216,
+      "author": {
+        "id": 1361259
+      },
+      "writtenOn": "2022-11-28T01:33:18Z",
+      "side": 1,
+      "message": "https://crrev.com/c/4059806",
+      "parentUuid": "dc152890_5048bb68",
       "revId": "3e4d58e1f17436e80d882f2414af156180685d72",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
@@ -122,6 +158,24 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "80f522e0_a67e3dd1",
+        "filename": "pre-upload.py",
+        "patchSetId": 11
+      },
+      "lineNbr": 236,
+      "author": {
+        "id": 1361259
+      },
+      "writtenOn": "2022-11-28T01:33:18Z",
+      "side": 1,
+      "message": "It\u0027s used four times, so it seemed preferable to break out into a function rather than duplicate the line-erasing logic four times.",
+      "parentUuid": "6316f2b7_63fbf257",
+      "revId": "3e4d58e1f17436e80d882f2414af156180685d72",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "467065d0_06b185ae",
@@ -135,6 +189,24 @@
       "writtenOn": "2022-11-25T14:28:33Z",
       "side": 1,
       "message": "all functions need a docstring, if only a one-liner\n\nalso this `h` meaning is not obvious, so use a longer name",
+      "revId": "3e4d58e1f17436e80d882f2414af156180685d72",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ada82a14_39e293af",
+        "filename": "pre-upload.py",
+        "patchSetId": 11
+      },
+      "lineNbr": 355,
+      "author": {
+        "id": 1361259
+      },
+      "writtenOn": "2022-11-28T01:33:18Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "467065d0_06b185ae",
       "revId": "3e4d58e1f17436e80d882f2414af156180685d72",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
@@ -173,6 +245,42 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "c11d405f_2365501f",
+        "filename": "pre-upload.py",
+        "patchSetId": 11
+      },
+      "lineNbr": 2453,
+      "author": {
+        "id": 1361259
+      },
+      "writtenOn": "2022-11-28T01:33:18Z",
+      "side": 1,
+      "message": "I think so, but can\u0027t tell now; this was an issue when all hooks for all commits were run in parallel, but it\u0027s not a problem when running commits serially (which I changed because it was more difficult to guarantee that custom hook scripts would be well-behaved).\nI\u0027ve removed the annotation from this function since it doesn\u0027t seem to matter anymore.",
+      "parentUuid": "87f74279_6e9e40a6",
+      "revId": "3e4d58e1f17436e80d882f2414af156180685d72",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c578f5a2_bb00db72",
+        "filename": "pre-upload.py",
+        "patchSetId": 11
+      },
+      "lineNbr": 2453,
+      "author": {
+        "id": 1361259
+      },
+      "writtenOn": "2022-11-28T01:33:18Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "94da8716_7e0e77df",
+      "revId": "3e4d58e1f17436e80d882f2414af156180685d72",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "aea7c1e7_3644296b",
@@ -186,6 +294,24 @@
       "writtenOn": "2022-11-25T14:28:33Z",
       "side": 1,
       "message": "line is too long",
+      "revId": "3e4d58e1f17436e80d882f2414af156180685d72",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "22af3f97_7b162379",
+        "filename": "pre-upload.py",
+        "patchSetId": 11
+      },
+      "lineNbr": 3241,
+      "author": {
+        "id": 1361259
+      },
+      "writtenOn": "2022-11-28T01:33:18Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "aea7c1e7_3644296b",
       "revId": "3e4d58e1f17436e80d882f2414af156180685d72",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
@@ -207,6 +333,24 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "9c7f213e_08bb2ffc",
+        "filename": "pre-upload.py",
+        "patchSetId": 11
+      },
+      "lineNbr": 3292,
+      "author": {
+        "id": 1361259
+      },
+      "writtenOn": "2022-11-28T01:33:18Z",
+      "side": 1,
+      "message": "Done.",
+      "parentUuid": "7add15a1_cf31980d",
+      "revId": "3e4d58e1f17436e80d882f2414af156180685d72",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "887a6e13_0002c183",
@@ -220,6 +364,24 @@
       "writtenOn": "2022-11-25T14:28:33Z",
       "side": 1,
       "message": "just call it \"jobs\" like we do everywhere else",
+      "revId": "3e4d58e1f17436e80d882f2414af156180685d72",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "0b079b35_3cb5178f",
+        "filename": "pre-upload.py",
+        "patchSetId": 11
+      },
+      "lineNbr": 3469,
+      "author": {
+        "id": 1361259
+      },
+      "writtenOn": "2022-11-28T01:33:18Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "887a6e13_0002c183",
       "revId": "3e4d58e1f17436e80d882f2414af156180685d72",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }

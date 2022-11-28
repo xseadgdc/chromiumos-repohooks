@@ -16,6 +16,24 @@
       "message": "maybe it\u0027d be faster with multiple commits if i created a single manager for them all ...",
       "revId": "5e40a4d38de90e4df3d5e90652c4b813fbb41197",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "319a0a35_b3642381",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 1932,
+      "author": {
+        "id": 1265562
+      },
+      "writtenOn": "2022-11-28T14:39:08Z",
+      "side": 1,
+      "message": "That makes sense if there are big chunks of time when not all cores are utilized.",
+      "parentUuid": "cdcfeac2_a1cca114",
+      "revId": "5e40a4d38de90e4df3d5e90652c4b813fbb41197",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

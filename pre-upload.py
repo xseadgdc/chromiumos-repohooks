@@ -22,6 +22,7 @@ import re
 import stat
 import subprocess
 import sys
+import threading
 
 from errors import HookFailure
 from errors import PrintErrorForProject
@@ -206,13 +207,72 @@ class Cache(object):
     """General helper for caching git content."""
 
     def __init__(self):
-        self._cache = {}
-
-    def get_subcache(self, scope):
-        return self._cache.setdefault(scope, {})
+        self._cache = collections.defaultdict(lambda: (threading.RLock(), {}))
 
     def clear(self):
-        self._cache.clear()
+        # Retain existing scopes (and their locks) while clearing all keys.
+        for (lock, scope) in self._cache.values():
+            with lock:
+                scope.clear()
+
+    def _get_scope(self, scope) -> "tuple[threading.RLock, dict]":
+        return self._cache[scope]
+
+    def get_or_compute(self, scope, key, fn):
+        """Get the current value of a key, or compute its value.
+
+        The provided scope identifies a cache partition: cache keys will only
+        match other keys in the same scope.
+
+        This is thread-safe and in most cases the first thread to request the
+        value for a given key will block all other threads accessing the same
+        key until the value is computed, avoiding duplicate work.
+
+        It is not guaranteed that fn will will be called exactly once for any
+        given scope-key pair (because the underlying defaultdict lookup is not
+        guaranteed to be atomic); however the window for this race is narrow
+        enough that it should not often occur.
+        """
+        (lock, items) = self._get_scope(scope)
+        with lock:
+            if key not in items:
+                items[key] = fn()
+            return items[key]
+
+    def cache_function(self, f):
+        """Decorator to cache the return value of a function.
+
+        The first positional argument to the function is used as the cache key.
+
+        The cache scope (as passed to get_or_compute) will be the __name__ of
+        the decorated function.
+
+        >>> cache = Cache()
+        >>> @cache.cache_function
+        ... def fact(n):
+        ...     if n == 1:
+        ...         return 1
+        ...     else:
+        ...         return n * fact(n - 1)
+        >>> fact(4)
+        24
+        >>> cache.get_or_compute('fact', 4, lambda: None)
+        24
+        """
+        scope = f.__name__
+        # "prefault" the target scope to prevent races on scope acquisition
+        # as can normally occur with get_or_compute(). Not required, but
+        # allows this use to guarantee there won't be duplicate work done by
+        # concurrent accesses to the same key.
+        self._get_scope(scope)
+
+        @functools.wraps(f)
+        def _do_cached_function(*args, **kwargs):
+            return self.get_or_compute(
+                scope, args[0], lambda: f(*args, **kwargs)
+            )
+
+        return _do_cached_function
 
 
 CACHE = Cache()
@@ -329,6 +389,7 @@ def _get_patch(commit):
         return _run_command(["git", "format-patch", "--stdout", "-1", commit])
 
 
+@CACHE.cache_function
 def _get_file_content(path, commit):
     """Returns the content of a file at a specific commit.
 
@@ -346,28 +407,18 @@ def _get_file_content(path, commit):
             "_get_file_content must be called with relative paths: %s" % (path,)
         )
 
-    # {<commit>: {<path1>: <content>, <path2>: <content>}}
-    cache = CACHE.get_subcache("get_file_content")
-    if path in cache:
-        return cache[path]
-
     if commit == PRE_SUBMIT:
         content = _run_command(["git", "diff", "HEAD", "--", path], stderr=True)
     else:
         content = _run_command(
             ["git", "show", "%s:%s" % (commit, path)], stderr=True
         )
-    cache[path] = content
     return content
 
 
+@CACHE.cache_function
 def _get_file_diff(path, commit):
     """Returns a list of (linenum, lines) tuples that the commit touched."""
-    # {<commit>: {<path1>: <content>, <path2>: <content>}}
-    cache = CACHE.get_subcache("get_file_diff")
-    if path in cache:
-        return cache[path]
-
     if commit == PRE_SUBMIT:
         command = [
             "git",
@@ -403,7 +454,6 @@ def _get_file_diff(path, commit):
             new_lines.append((line_num, line[1:]))
         if not line.startswith("-"):
             line_num += 1
-    cache[path] = new_lines
     return new_lines
 
 
@@ -505,11 +555,9 @@ def _get_affected_files(
         ).split()
 
     path = os.getcwd()
-    # {<commit>: {<path1>: <content>, <path2>: <content>}}
-    cache = CACHE.get_subcache("get_affected_files")
-    if path not in cache:
-        cache[path] = git.RawDiff(path, "%s^!" % commit)
-    files = cache[path]
+    files = CACHE.get_or_compute(
+        "get_affected_files", path, lambda: git.RawDiff(path, "%s^!" % commit)
+    )
 
     # Filter out symlinks.
     if not include_symlinks:
@@ -552,18 +600,13 @@ def _get_commits(ignore_merged_commits=False):
     return _run_command(cmd).split()
 
 
+@CACHE.cache_function
 def _get_commit_desc(commit):
     """Returns the full commit message of a commit."""
     if commit == PRE_SUBMIT:
         return ""
 
-    # {<commit>: <content>}
-    cache = CACHE.get_subcache("get_commit_desc")
-    if commit not in cache:
-        cache[commit] = _run_command(
-            ["git", "log", "--format=%B", commit + "^!"]
-        )
-    return cache[commit]
+    return _run_command(["git", "log", "--format=%B", commit + "^!"])
 
 
 def _check_lines_in_diff(commit, files, check_callable, error_description):

@@ -250,6 +250,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "7e406c68_a794d917",
+        "filename": "pre-upload.py",
+        "patchSetId": 11
+      },
+      "lineNbr": 236,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2022-11-29T14:23:50Z",
+      "side": 1,
+      "message": "the per-commit status line does not need to use `_display_status`.  it should be a plain print.  you work around things by inserting a `\\n`, but it\u0027s easier to leave the `print` in place.\n\nthe fact that we print status output after the hook finishes is actually a problem.  the status line is \"we\u0027re currently running check X, and if you see this message for a while, it\u0027s because the check is slow\".  but now, even though the status line still says \"we\u0027re currently running check X\", it\u0027s actually \"we finished running check X\", and the question of what is still pending is unknown.  we have this behavior in some other tools and devs constantly file bugs when they\u0027re confused why check X is stuck.  then we have to explain to them that it isn\u0027t check X, it\u0027s check Y, we just haven\u0027t told them that anywhere, and they have to run `ps auxOT` in another terminal to try and guess what check is actually slow.\n\ni don\u0027t know if there are any existing python libraries off the shelf to help here.",
+      "parentUuid": "b7c11af0_efc30e34",
+      "revId": "3e4d58e1f17436e80d882f2414af156180685d72",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "467065d0_06b185ae",
         "filename": "pre-upload.py",
         "patchSetId": 11

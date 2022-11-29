@@ -3177,14 +3177,14 @@ def _run_project_hooks(
                 hook_count,
                 hook.__name__,
             )
+            if isatty:
+                output = f"\r{output}{CSI_ERASE_LINE_AFTER}"
             print(output, end="", flush=True)
             start_time = datetime.datetime.utcnow()
             hook_error = hook(project, commit)
             end_time = datetime.datetime.utcnow()
             print(" " + pformat.timedelta(end_time - start_time), end="")
-            if isatty:
-                print(f"\r{CSI_ERASE_LINE_AFTER}", end="", flush=True)
-            else:
+            if not isatty:
                 print()
             if hook_error:
                 if not isinstance(hook_error, list):

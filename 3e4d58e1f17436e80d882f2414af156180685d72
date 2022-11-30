@@ -268,6 +268,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "4565019f_35ca2695",
+        "filename": "pre-upload.py",
+        "patchSetId": 11
+      },
+      "lineNbr": 236,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2022-11-30T01:26:35Z",
+      "side": 1,
+      "message": "i think we can address this if we invert the logic.  instead of showing how far we\u0027ve gone, we show how far we have to go.\n\nso the status line would show how many hooks are still *pending* instead of how many hooks have *finished*.  this will make it obvious which hooks are slowest as they\u0027re the ones that stick around in pending state.\n\nthe output gets a little more messy/verbose because chances are showing all of them will overflow a single line.  so we\u0027ll have to get the current terminal size and truncate the output to that many cols.",
+      "parentUuid": "7e406c68_a794d917",
+      "revId": "3e4d58e1f17436e80d882f2414af156180685d72",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "467065d0_06b185ae",
         "filename": "pre-upload.py",
         "patchSetId": 11

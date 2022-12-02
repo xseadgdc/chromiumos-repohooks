@@ -38,6 +38,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "362721f6_cf335eaa",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 220,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2022-12-02T08:17:33Z",
+      "side": 1,
+      "message": "seems fairly trivial to address this properly by initializing the cache (with lock) at decorator time",
+      "parentUuid": "d3dab59d_c4e92b50",
+      "revId": "db9dfc4b2eac5a147af46546621ba95678b4b57c",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "8ddb3876_5909ab71",
         "filename": "pre-upload.py",
         "patchSetId": 2

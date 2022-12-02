@@ -18,6 +18,24 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "d3dab59d_c4e92b50",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 220,
+      "author": {
+        "id": 1361259
+      },
+      "writtenOn": "2022-12-02T04:36:04Z",
+      "side": 1,
+      "message": "Yes, but that\u0027s not problematic because only one of those locks will end up in the cache later: one of the racing threads will duplicate the work in that case, with no effect on overall consistency.",
+      "parentUuid": "2e9952b6_cc9b7ff9",
+      "revId": "db9dfc4b2eac5a147af46546621ba95678b4b57c",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "8ddb3876_5909ab71",
@@ -31,6 +49,24 @@
       "writtenOn": "2022-11-29T13:45:52Z",
       "side": 1,
       "message": "since the scope always matches the function name, use the function\u0027s `__name__` instead to avoid the boilerplate",
+      "revId": "db9dfc4b2eac5a147af46546621ba95678b4b57c",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3745823d_9c31a6bc",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 228,
+      "author": {
+        "id": 1361259
+      },
+      "writtenOn": "2022-12-02T04:36:04Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "8ddb3876_5909ab71",
       "revId": "db9dfc4b2eac5a147af46546621ba95678b4b57c",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }

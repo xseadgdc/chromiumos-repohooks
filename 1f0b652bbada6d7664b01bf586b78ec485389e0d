@@ -92,6 +92,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "e3df8016_04a20e3d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1361259
+      },
+      "writtenOn": "2022-12-02T04:36:04Z",
+      "side": 1,
+      "message": "Yes, because the window for duplication is much narrower with locking. The functools cache will only become visible to other threads once a value is computed (with other threads doing the same work in parallel if they attempt to get the same value while it\u0027s still working), whereas duplicate work can only happen here if multiple threads race in the initial check for a cached value.\n\nI\u0027ve expanded the docstring to address this more comprehensively.",
+      "parentUuid": "1bfefaa9_c1259967",
+      "revId": "1f0b652bbada6d7664b01bf586b78ec485389e0d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "e718bdd4_968e4f08",
         "filename": "pre-upload.py",
         "patchSetId": 1

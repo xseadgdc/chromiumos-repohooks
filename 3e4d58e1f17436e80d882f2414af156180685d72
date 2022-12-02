@@ -286,6 +286,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "a7aff0f4_03745422",
+        "filename": "pre-upload.py",
+        "patchSetId": 11
+      },
+      "lineNbr": 236,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2022-12-02T05:22:14Z",
+      "side": 1,
+      "message": "i posted https://crrev.com/c/4075046 to rework the output.  i think that should make it compatible with parallel execution like you have here.",
+      "parentUuid": "4565019f_35ca2695",
+      "revId": "3e4d58e1f17436e80d882f2414af156180685d72",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "467065d0_06b185ae",
         "filename": "pre-upload.py",
         "patchSetId": 11

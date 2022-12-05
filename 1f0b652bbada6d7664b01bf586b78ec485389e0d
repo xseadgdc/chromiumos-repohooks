@@ -146,6 +146,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "5050f142_a274cae5",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2022-12-05T05:56:13Z",
+      "side": 1,
+      "message": "this docstring exists only for users of the get_or_compute API.  afaict, anyone using that function now has a guarantee that `fn` is never called more than once.  where is the race there ?",
+      "parentUuid": "a2cbb8ee_df1dd069",
+      "revId": "1f0b652bbada6d7664b01bf586b78ec485389e0d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "e718bdd4_968e4f08",
         "filename": "pre-upload.py",
         "patchSetId": 1

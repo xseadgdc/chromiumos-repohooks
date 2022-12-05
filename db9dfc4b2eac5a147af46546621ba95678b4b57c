@@ -54,6 +54,24 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "89d7c9b2_1a8efa20",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 220,
+      "author": {
+        "id": 1361259
+      },
+      "writtenOn": "2022-12-05T02:57:42Z",
+      "side": 1,
+      "message": "Yes, rather neat that the decorator use can prevent this.",
+      "parentUuid": "362721f6_cf335eaa",
+      "revId": "db9dfc4b2eac5a147af46546621ba95678b4b57c",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "8ddb3876_5909ab71",

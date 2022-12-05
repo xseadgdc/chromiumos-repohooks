@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "08bfc958_ca124888",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 3175,
+      "author": {
+        "id": 1361259
+      },
+      "writtenOn": "2022-12-05T00:19:31Z",
+      "side": 1,
+      "message": "Since we already have an index for enumerate(), could we avoid storing this list?\n\n    output \u003d output_prefix + \", \".join(x.__name__ for x in hooks[h:])",
+      "revId": "e9662f32406a975f1be3548ef9c9edbf5fbea6cc",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}

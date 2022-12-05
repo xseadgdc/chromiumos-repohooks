@@ -16,6 +16,24 @@
       "message": "Since we already have an index for enumerate(), could we avoid storing this list?\n\n    output \u003d output_prefix + \", \".join(x.__name__ for x in hooks[h:])",
       "revId": "e9662f32406a975f1be3548ef9c9edbf5fbea6cc",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "360565cc_4fca0565",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 3175,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2022-12-05T01:36:41Z",
+      "side": 1,
+      "message": "that is an alternative way of doing it.  i wrote it this way with the expectation that a parallel implementation using threads would want a mutable list to .remove since the exact order \u0026 count won\u0027t exist.  so the `.pop(0)` below would change to something like `.remove(hook.__name__)`.",
+      "parentUuid": "08bfc958_ca124888",
+      "revId": "e9662f32406a975f1be3548ef9c9edbf5fbea6cc",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

@@ -128,6 +128,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "a2cbb8ee_df1dd069",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1361259
+      },
+      "writtenOn": "2022-12-05T05:19:49Z",
+      "side": 1,
+      "message": "It remains true of the documented function, just that we\u0027re providing a stronger guarantee for the decorator use case because it\u0027s convenient. We could make that a private API and change the documented guarantees, but I\u0027d prefer to leave it as-is.",
+      "parentUuid": "f4a269d3_c3036ec2",
+      "revId": "1f0b652bbada6d7664b01bf586b78ec485389e0d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "e718bdd4_968e4f08",
         "filename": "pre-upload.py",
         "patchSetId": 1

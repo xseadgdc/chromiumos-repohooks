@@ -1122,6 +1122,9 @@ def _check_cargo_clippy(project, commit, options=()):
             )
         ]
     files = _get_affected_files(commit)
+    if not any(f for f in files if f.endswith(".rs")):
+        # No rust files modified, skip this check
+        return []
 
     errors = []
     for clippy in opts.project:

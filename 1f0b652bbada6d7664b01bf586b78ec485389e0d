@@ -182,6 +182,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "9f281217_60716e69",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2022-12-09T21:07:31Z",
+      "side": 1,
+      "message": "the point of the cache_function decorator is to guarantee the cache is seeded, so _get_scope should never create a new scope\n\nif that\u0027s your concern, change `collections.defaultdict` to `{}`, and change the decorator to init the cache directly.  then any usage of `_get_scope` with a new scope will crash, and we know it won\u0027t race.",
+      "parentUuid": "0a5df129_e6308539",
+      "revId": "1f0b652bbada6d7664b01bf586b78ec485389e0d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "e718bdd4_968e4f08",
         "filename": "pre-upload.py",
         "patchSetId": 1

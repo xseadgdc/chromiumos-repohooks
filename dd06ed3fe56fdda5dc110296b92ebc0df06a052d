@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ce70bbda_abbe8cd3",
+        "filename": "pre-upload.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 218,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2022-12-09T21:07:31Z",
+      "side": 1,
+      "message": "why do you need quotes on this ?  all the types/APIs you\u0027re using here are available.  there is no nested imports or TYPE_CHECKING logic here.",
+      "revId": "dd06ed3fe56fdda5dc110296b92ebc0df06a052d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}

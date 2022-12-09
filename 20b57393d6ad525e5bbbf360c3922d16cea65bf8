@@ -37,6 +37,29 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "66840353_9b3a033d",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 1125,
+      "author": {
+        "id": 1265562
+      },
+      "writtenOn": "2022-12-09T13:31:06Z",
+      "side": 1,
+      "message": "There are other files that would affect a Rust build, but we are probably ok with just checking .rs because clippy is mainly a lint. You should probably also run the check when files named `clippy.toml` or `.clippy.toml` are changed since those affect which lints apply.",
+      "range": {
+        "startLine": 1125,
+        "startChar": 46,
+        "endLine": 1125,
+        "endChar": 51
+      },
+      "revId": "20b57393d6ad525e5bbbf360c3922d16cea65bf8",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "b22c5336_9b355f99",
         "filename": "pre-upload.py",
         "patchSetId": 1

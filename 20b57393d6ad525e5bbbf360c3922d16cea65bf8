@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d2ef14e8_21d4c2b7",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1356080
+      },
+      "writtenOn": "2022-12-09T05:34:09Z",
+      "side": 1,
+      "message": "+allenwebb@ because clippy and context on the linked bug, +zland@ for OWNERS.",
+      "revId": "20b57393d6ad525e5bbbf360c3922d16cea65bf8",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}

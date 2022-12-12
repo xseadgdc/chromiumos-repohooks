@@ -58,6 +58,48 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "27fe510b_a844ba38",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 1125,
+      "author": {
+        "id": 1356080
+      },
+      "writtenOn": "2022-12-12T04:07:56Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "4db4cd0f_57a91e29",
+      "revId": "20b57393d6ad525e5bbbf360c3922d16cea65bf8",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3d10bd57_4e7b60b2",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 1125,
+      "author": {
+        "id": 1356080
+      },
+      "writtenOn": "2022-12-12T04:07:56Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "66840353_9b3a033d",
+      "range": {
+        "startLine": 1125,
+        "startChar": 46,
+        "endLine": 1125,
+        "endChar": 51
+      },
+      "revId": "20b57393d6ad525e5bbbf360c3922d16cea65bf8",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "b22c5336_9b355f99",
@@ -71,6 +113,24 @@
       "writtenOn": "2022-12-09T08:13:40Z",
       "side": 1,
       "message": "comments are full sentences, and sentences end in periods",
+      "revId": "20b57393d6ad525e5bbbf360c3922d16cea65bf8",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "0f56e6bc_f5bf08d8",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 1126,
+      "author": {
+        "id": 1356080
+      },
+      "writtenOn": "2022-12-12T04:07:56Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "b22c5336_9b355f99",
       "revId": "20b57393d6ad525e5bbbf360c3922d16cea65bf8",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }

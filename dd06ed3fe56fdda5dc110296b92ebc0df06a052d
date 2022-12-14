@@ -16,6 +16,24 @@
       "message": "why do you need quotes on this ?  all the types/APIs you\u0027re using here are available.  there is no nested imports or TYPE_CHECKING logic here.",
       "revId": "dd06ed3fe56fdda5dc110296b92ebc0df06a052d",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "94540333_e9ed78c0",
+        "filename": "pre-upload.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 218,
+      "author": {
+        "id": 1361259
+      },
+      "writtenOn": "2022-12-14T05:44:01Z",
+      "side": 1,
+      "message": "`tuple` as a builtin isn\u0027t indexable like this until Python 3.9, so I\u0027ve quoted it rather than importing `typing.Tuple`.",
+      "parentUuid": "ce70bbda_abbe8cd3",
+      "revId": "dd06ed3fe56fdda5dc110296b92ebc0df06a052d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

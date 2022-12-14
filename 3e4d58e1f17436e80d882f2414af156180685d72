@@ -302,6 +302,24 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "ee34ac4d_9443ab95",
+        "filename": "pre-upload.py",
+        "patchSetId": 11
+      },
+      "lineNbr": 236,
+      "author": {
+        "id": 1361259
+      },
+      "writtenOn": "2022-12-14T05:48:57Z",
+      "side": 1,
+      "message": "Rebased on top of that, which required reworking how this is structured. I\u0027ve made one change to the output in only displaying time taken when not writing to a tty, because when writing to a tty that causes the list of pending hooks to be immediately overwritten by the last one\u0027s runtime.\n\nWe need to choose only one of those to show, and I\u0027ve chosen the pending list to be consistent with the unthreaded behavior because the runtime gets immediately overwritten by the pending list (or error) in the existing code.",
+      "parentUuid": "a7aff0f4_03745422",
+      "revId": "3e4d58e1f17436e80d882f2414af156180685d72",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "467065d0_06b185ae",

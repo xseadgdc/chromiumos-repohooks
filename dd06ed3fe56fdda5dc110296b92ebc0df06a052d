@@ -34,6 +34,24 @@
       "parentUuid": "ce70bbda_abbe8cd3",
       "revId": "dd06ed3fe56fdda5dc110296b92ebc0df06a052d",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "663fb925_3eaafbed",
+        "filename": "pre-upload.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 218,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2022-12-15T09:14:01Z",
+      "side": 1,
+      "message": "just import Typing then.  we use the typing module everywhere for List, Tuple, etc... already.",
+      "parentUuid": "94540333_e9ed78c0",
+      "revId": "dd06ed3fe56fdda5dc110296b92ebc0df06a052d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

@@ -16,6 +16,24 @@
       "message": "is this style supported by git-watcher \u0026 linkified in our GoB hosts ?",
       "revId": "0703503650fd13b79425e098f3c2b6d4808294f0",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c5ba81fc_cfa5e397",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1271167
+      },
+      "writtenOn": "2022-12-15T10:23:49Z",
+      "side": 1,
+      "message": "Yes. e.g. like https://crbug.com/oss-fuzz/49921#c2",
+      "parentUuid": "85ddb87f_498e2eef",
+      "revId": "0703503650fd13b79425e098f3c2b6d4808294f0",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

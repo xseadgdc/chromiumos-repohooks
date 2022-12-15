@@ -1,0 +1,89 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1934eb89_7d9ab30d",
+        "filename": "pre-upload.py",
+        "patchSetId": 21
+      },
+      "lineNbr": 352,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2022-12-15T09:41:17Z",
+      "side": 1,
+      "message": "we aren\u0027t using these anywhere right ?  so we can drop this ?",
+      "revId": "0279a704091097d63628ff7ba66bd6f31babd6b8",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9e8c72cd_a8f42dbb",
+        "filename": "pre-upload.py",
+        "patchSetId": 21
+      },
+      "lineNbr": 3266,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2022-12-15T09:41:17Z",
+      "side": 1,
+      "message": "line is too long",
+      "revId": "0279a704091097d63628ff7ba66bd6f31babd6b8",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4a50696b_856cf712",
+        "filename": "pre-upload.py",
+        "patchSetId": 21
+      },
+      "lineNbr": 3292,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2022-12-15T09:41:17Z",
+      "side": 1,
+      "message": "line is too long",
+      "revId": "0279a704091097d63628ff7ba66bd6f31babd6b8",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ea5179ea_c6d07781",
+        "filename": "pre-upload.py",
+        "patchSetId": 21
+      },
+      "lineNbr": 3296,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2022-12-15T09:41:17Z",
+      "side": 1,
+      "message": "for one-liners, we prefer to use a throwaway iterator like `x`.  it makes the code shorter, easier to scan (as the `x` is always the replaced part), and it\u0027ll fit on one line here.\n\ncomes up below a few times too.",
+      "revId": "0279a704091097d63628ff7ba66bd6f31babd6b8",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "cf96f744_46562e81",
+        "filename": "pre-upload.py",
+        "patchSetId": 21
+      },
+      "lineNbr": 3514,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2022-12-15T09:41:17Z",
+      "side": 1,
+      "message": "redundant -\u003e delete",
+      "revId": "0279a704091097d63628ff7ba66bd6f31babd6b8",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}

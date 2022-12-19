@@ -16,6 +16,24 @@
       "message": "Alternative: maybe we should allow `cros format` to take `--exclude-formatters` so we can use specialized hooks like gofmt_check or clang_format_check along with `cros format --check`?",
       "revId": "fb5a048b7d2943bb1d676158efe08b070c8291c2",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d375fd7d_246ed5dd",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2022-12-19T18:43:42Z",
+      "side": 1,
+      "message": "yes, we want to collapse the specialized hooks\n\notherwise, `cros format \u003d cros format --check ${PRESUBMIT_FILES}` is what we\u0027ve been adding to PRESUBMIT.cfg files",
+      "parentUuid": "09893aeb_bf9292ba",
+      "revId": "fb5a048b7d2943bb1d676158efe08b070c8291c2",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

@@ -2921,6 +2921,70 @@ class CheckRustfmtTest(PreUploadTestCase):
         self.assertIsNone(failure)
 
 
+class CheckBuildifierTest(PreUploadTestCase):
+    """Tests for _check_buildifier."""
+
+    affected_files = [
+        "BUILD",
+        "a/BUILD",
+        "a/BUILD.bazel",
+        "WORKSPACE",
+        "a/WORKSPACE",
+        "a/WORKSPACE.bazel",
+        "a/foo.star",
+        "a/bar.bzl",
+    ]
+
+    def setUp(self):
+        self.content_mock = self.PatchObject(pre_upload, "_get_file_content")
+
+    def testBadStarFile(self):
+        self.PatchObject(
+            pre_upload,
+            "_get_affected_files",
+            return_value=self.affected_files,
+        )
+        # Bad because missing spaces between "="
+        content = 'workspace(name="foo")\n'
+        self.content_mock.return_value = content
+        failure = pre_upload._check_buildifier(
+            ProjectNamed("PROJECT"), "COMMIT"
+        )
+        self.assertIsNotNone(failure)
+        self.assertEqual(
+            "Files not formatted with buildifier: (run `cros format` to fix)",
+            failure.msg,
+        )
+        self.assertCountEqual(self.affected_files, failure.items)
+
+    def testGoodStarFile(self):
+        self.PatchObject(
+            pre_upload,
+            "_get_affected_files",
+            return_value=self.affected_files,
+        )
+        content = 'workspace(name = "foo")\n'
+        self.content_mock.return_value = content
+        failure = pre_upload._check_buildifier(
+            ProjectNamed("PROJECT"), "COMMIT"
+        )
+        self.assertIsNone(failure)
+
+    def testFilterNonStarFiles(self):
+        self.PatchObject(
+            pre_upload,
+            "_get_affected_files",
+            return_value=["a.cc", "b.txt", "c.xml", "BUILG.gn"],
+        )
+        # Bad because missing spaces between "="
+        content = 'workspace(name="foo")\n'
+        self.content_mock.return_value = content
+        failure = pre_upload._check_buildifier(
+            ProjectNamed("PROJECT"), "COMMIT"
+        )
+        self.assertIsNone(failure)
+
+
 class GetCargoClippyParserTest(cros_test_lib.TestCase):
     """Tests for _get_cargo_clippy_parser."""
 

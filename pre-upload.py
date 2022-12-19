@@ -52,6 +52,7 @@ elif __name__ == "__main__":
 
 # The sys.path monkey patching confuses the linter.
 # pylint: disable=wrong-import-position
+from chromite.format import formatters
 from chromite.lib import commandline
 from chromite.lib import constants
 from chromite.lib import cros_build_lib
@@ -1028,6 +1029,32 @@ def _check_rustfmt(project, commit):
         return HookFailure(
             "Files not formatted with rustfmt: " "(run 'cargo fmt' to fix)",
             errors,
+        )
+    return None
+
+
+def _check_buildifier(_project, commit):
+    """Checks that Starlark files are formatted with buildifier."""
+    unformatted_files = []
+
+    affected_files = _get_affected_files(commit, relative=True)
+    for pattern, formatter in [
+        (r"\.bzl$", formatters.star.BzlData),
+        (r"\.star$", formatters.star.Data),
+        (r"^(.*/)?BUILD(\.bazel)?$", formatters.star.BuildData),
+        (r"^(.*/)?WORKSPACE(\.bazel)?$", formatters.star.WorkspaceData),
+    ]:
+        files = _filter_files(affected_files, [pattern])
+        for file in files:
+            content = _get_file_content(file, commit)
+            output = formatter(content)
+            if output != content:
+                unformatted_files.append(file)
+
+    if unformatted_files:
+        return HookFailure(
+            "Files not formatted with buildifier: (run `cros format` to fix)",
+            unformatted_files,
         )
     return None
 
@@ -2931,6 +2958,7 @@ _HOOK_FLAGS = {
     "tab_check": _check_no_tabs,
     "tabbed_indent_required_check": _check_tabbed_indents,
     "test_field_check": _check_change_has_test_field,
+    "buildifier_check": _check_buildifier,
 }
 
 

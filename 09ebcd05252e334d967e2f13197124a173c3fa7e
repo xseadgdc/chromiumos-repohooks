@@ -16,6 +16,24 @@
       "message": "Do we want to allow `Cq-Depend` as well?",
       "revId": "09ebcd05252e334d967e2f13197124a173c3fa7e",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "0c243ff4_ebd2c389",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000039
+      },
+      "writtenOn": "2022-12-20T23:36:54Z",
+      "side": 1,
+      "message": "`Cq-Depend` gets added before `Change-Id`",
+      "parentUuid": "e5ad612f_e020567d",
+      "revId": "09ebcd05252e334d967e2f13197124a173c3fa7e",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

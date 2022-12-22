@@ -34,6 +34,24 @@
       "parentUuid": "cdcfeac2_a1cca114",
       "revId": "5e40a4d38de90e4df3d5e90652c4b813fbb41197",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7e9b50b1_152a9067",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 1932,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2022-12-22T16:30:30Z",
+      "side": 1,
+      "message": "i tried to do this, but couldn\u0027t get the implicit pickling to work out\n\nPeter\u0027s work to use threads seems to work well enough in this case",
+      "parentUuid": "319a0a35_b3642381",
+      "revId": "5e40a4d38de90e4df3d5e90652c4b813fbb41197",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

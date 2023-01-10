@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "13b14c87_71faf2d6",
+        "filename": "pre-upload.py",
+        "patchSetId": 23
+      },
+      "lineNbr": 3206,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2023-01-10T02:31:51Z",
+      "side": 1,
+      "message": "this is just time.Timer() like the current code already does",
+      "revId": "84f37a0bc8ce8c63f5bd41804147df75f3bae27a",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}

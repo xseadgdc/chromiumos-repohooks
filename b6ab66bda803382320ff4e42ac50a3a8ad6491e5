@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "de29a92f_a0884cdc",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2023-01-12T18:41:52Z",
+      "side": 1,
+      "message": "we\u0027ve already integrated this into `cros format --check`",
+      "revId": "b6ab66bda803382320ff4e42ac50a3a8ad6491e5",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}

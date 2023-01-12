@@ -52,6 +52,24 @@
       "parentUuid": "bccfb2c3_a63c8517",
       "revId": "b6ab66bda803382320ff4e42ac50a3a8ad6491e5",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "17411d9b_ec02846c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1330845
+      },
+      "writtenOn": "2023-01-12T20:48:22Z",
+      "side": 1,
+      "message": "buildifier has a lint mode (`-lint` flag) that reports more than just formatting errors. would be nice to find a place for those.",
+      "parentUuid": "66be000a_3c21b74b",
+      "revId": "b6ab66bda803382320ff4e42ac50a3a8ad6491e5",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ],
   "submitRequirementResults": [

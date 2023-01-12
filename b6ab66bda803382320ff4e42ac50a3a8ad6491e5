@@ -70,6 +70,24 @@
       "parentUuid": "66be000a_3c21b74b",
       "revId": "b6ab66bda803382320ff4e42ac50a3a8ad6491e5",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c602db75_5785ad0a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2023-01-12T20:56:28Z",
+      "side": 1,
+      "message": "as long as it doesn\u0027t do formatting checks, that sounds like a great addition to `cros lint` if you want to add a new module under lint/linters/",
+      "parentUuid": "17411d9b_ec02846c",
+      "revId": "b6ab66bda803382320ff4e42ac50a3a8ad6491e5",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ],
   "submitRequirementResults": [

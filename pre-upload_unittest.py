@@ -2896,6 +2896,73 @@ class CheckBlack(PreUploadTestCase, cros_test_lib.TempDirTestCase):
         self.assertEqual(["ok.py"], [x.splitlines()[0] for x in result.items])
 
 
+class CheckBuildifier(PreUploadTestCase, cros_test_lib.TempDirTestCase):
+    """Tests for _check_buildifier."""
+
+    FILE_CONTENTS = {
+        "ok.star": "def something(hello = None):\n    return hello\n",
+        "BUILD.needs_reformatted": "def another(hello=None):\n  return hello\n",
+        "syntax_err.bzl": "def havent_finished_this():\n",
+        "not_starlark.cc": "int main() {\n  return 0;\n}\n",
+    }
+
+    def _get_file_content(self, name, _commit):
+        return self.FILE_CONTENTS[name]
+
+    def setUp(self):
+        self.PatchObject(
+            pre_upload,
+            "_get_file_content",
+            new=self._get_file_content,
+        )
+
+    def testNoFilesAffected(self):
+        """Don't complain when only unrelated files are changed."""
+        self.PatchObject(
+            pre_upload,
+            "_get_affected_files",
+            return_value=["not_starlark.cc"],
+        )
+        result = pre_upload._check_buildifier(ProjectNamed("PROJECT"), "COMMIT")
+        self.assertIsNone(result)
+
+    def testOkCodeAffected(self):
+        """Don't complain when only formatted code is affected."""
+        self.PatchObject(
+            pre_upload, "_get_affected_files", return_value=["ok.star"]
+        )
+        result = pre_upload._check_buildifier(ProjectNamed("PROJECT"), "COMMIT")
+        self.assertIsNone(result)
+
+    def testNeedsReformatting(self):
+        """When non-formatted code is affected, the hook should complain."""
+        self.PatchObject(
+            pre_upload,
+            "_get_affected_files",
+            return_value=["BUILD.needs_reformatted"],
+        )
+        result = pre_upload._check_buildifier(ProjectNamed("PROJECT"), "COMMIT")
+        self.assertIsNotNone(result)
+        self.assertEqual(
+            ["BUILD.needs_reformatted (formatting or lint errors)"],
+            [x.splitlines()[0] for x in result.items],
+        )
+
+    def testSyntaxError(self):
+        """When starlark has syntax errors, the hook should complain."""
+        self.PatchObject(
+            pre_upload,
+            "_get_affected_files",
+            return_value=["syntax_err.bzl"],
+        )
+        result = pre_upload._check_buildifier(ProjectNamed("PROJECT"), "COMMIT")
+        self.assertIsNotNone(result)
+        self.assertEqual(
+            ["syntax_err.bzl (syntax errors)"],
+            [x.splitlines()[0] for x in result.items],
+        )
+
+
 class CheckRustfmtTest(PreUploadTestCase):
     """Tests for _check_rustfmt."""
 

@@ -53,6 +53,7 @@ elif __name__ == "__main__":
 
 # The sys.path monkey patching confuses the linter.
 # pylint: disable=wrong-import-position
+from chromite.lib import cipd
 from chromite.lib import commandline
 from chromite.lib import constants
 from chromite.lib import cros_build_lib
@@ -2433,6 +2434,89 @@ def _check_black(project, commit, options=()):
     return None
 
 
+def _check_buildifier(_project, commit, options=()):
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--exclude-regex", action="append")
+    parser.add_argument("--include-regex", action="append")
+    parser.add_argument("--buildifier-version", default="latest")
+    parser.add_argument("--lint", action="store_true")
+    parser.add_argument("--no-lint", action="store_false", dest="lint")
+    opts = parser.parse_args(options)
+    included = opts.include_regex or []
+    excluded = opts.exclude_regex or []
+
+    included += [
+        re.compile(r"\.(star|sky|bzl)$"),
+        re.compile(r"WORKSPACE$"),
+        re.compile(r"BUILD[^/]*$"),
+    ]
+    files = _filter_files(
+        _get_affected_files(commit, relative=True), included, excluded
+    )
+    if not files:
+        return None
+
+    cipd_dir = cipd.InstallPackage(
+        cipd.GetCIPDFromCache(),
+        "infra/3pp/tools/buildifier/${platform}",
+        opts.buildifier_version,
+    )
+    buildifier = cipd_dir / "buildifier"
+
+    files_need_formatting = []
+    files_with_syntax_errors = []
+    for file in files:
+        contents = _get_file_content(file, commit)
+        try:
+            cros_build_lib.run(
+                [
+                    buildifier,
+                    "-mode",
+                    "diff",
+                    "-diff_command",
+                    "diff -u0",
+                    "-lint",
+                    "warn" if opts.lint else "off",
+                    "-path",
+                    file,
+                ],
+                print_cmd=False,
+                input=contents,
+                stdout=subprocess.PIPE,
+                stderr=subprocess.STDOUT,
+                encoding="utf-8",
+            )
+        except cros_build_lib.RunCommandError as e:
+            if e.returncode == 4:
+                files_need_formatting.append((file, e.stdout))
+            elif e.returncode == 1:
+                files_with_syntax_errors.append((file, e.stdout))
+            else:
+                raise
+
+    if not files_need_formatting and not files_with_syntax_errors:
+        return None
+
+    err = "Buildifier reports problems with the following files."
+    if files_need_formatting:
+        fix_cmd = [buildifier, "-mode", "fix"]
+        if opts.lint:
+            fix_cmd.extend(["-lint", "fix"])
+        for path, _ in files_need_formatting:
+            fix_cmd.append(path)
+        err += (
+            f"\nYou may be able to correct some problems automatically by "
+            f"running:\n  {cros_build_lib.CmdToStr(fix_cmd)}"
+        )
+
+    file_errors = []
+    for file, diff in files_need_formatting:
+        file_errors.append(f"{file} (formatting or lint errors)\n{diff}")
+    for file, syntax_errors in files_with_syntax_errors:
+        file_errors.append(f"{file} (syntax errors)\n{syntax_errors}")
+    return HookFailure(err, file_errors)
+
+
 def _check_clang_format(_project, commit, options=()):
     """Runs clang-format on the given project"""
     hooks_dir = _get_hooks_dir()
@@ -2891,6 +2975,7 @@ _HOOK_FLAGS = {
     "blank_line_check": _check_no_extra_blank_lines,
     "branch_check": _check_change_has_branch_field,
     "bug_field_check": _check_change_has_bug_field,
+    "buildifier_check": _check_buildifier,
     "cargo_clippy_check": _check_cargo_clippy,
     "check_change_no_include_board_phase": _check_change_no_include_board_phase,
     "check_rustfmt": _check_rustfmt,

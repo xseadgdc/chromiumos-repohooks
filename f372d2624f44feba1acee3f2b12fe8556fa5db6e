@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f7654c7a_6f7e3fc8",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2023-01-18T05:07:18Z",
+      "side": 1,
+      "message": "i\u0027m somewhat on the fence about changing this behavior",
+      "revId": "f372d2624f44feba1acee3f2b12fe8556fa5db6e",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}

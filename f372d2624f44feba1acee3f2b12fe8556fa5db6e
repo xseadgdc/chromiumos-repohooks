@@ -51,6 +51,24 @@
       "parentUuid": "f7654c7a_6f7e3fc8",
       "revId": "f372d2624f44feba1acee3f2b12fe8556fa5db6e",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "bff73671_fb5ad7c0",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2023-01-19T21:00:24Z",
+      "side": 1,
+      "message": "it will break.  let\u0027s update that check instead.\n\ni\u0027ve added an example to the README.md here to make it more clear.\n(and thus needs re-CR+2)",
+      "parentUuid": "94ecf634_277a5228",
+      "revId": "f372d2624f44feba1acee3f2b12fe8556fa5db6e",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

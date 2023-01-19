@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d7c817ae_fa82e157",
+        "filename": "README.md",
+        "patchSetId": 2
+      },
+      "lineNbr": 68,
+      "author": {
+        "id": 1132414
+      },
+      "writtenOn": "2023-01-19T21:19:55Z",
+      "side": 1,
+      "message": "dunno if it makes sense to try to represent the newline here (`\\n`?), or just assume the reader can guess that part",
+      "range": {
+        "startLine": 68,
+        "startChar": 29,
+        "endLine": 68,
+        "endChar": 30
+      },
+      "revId": "b7a39a36739e8afdd4387f191d7c774081aab8bc",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}

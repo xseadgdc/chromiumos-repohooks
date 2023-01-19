@@ -16,6 +16,41 @@
       "message": "i\u0027m somewhat on the fence about changing this behavior",
       "revId": "f372d2624f44feba1acee3f2b12fe8556fa5db6e",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "94ecf634_277a5228",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1132414
+      },
+      "writtenOn": "2023-01-19T18:23:04Z",
+      "side": 1,
+      "message": "by reading, I can\u0027t tell whether the \"relative path\" output will break this check: http://shortn/_whIskjBHTI\n\nIs \"relative\" more like `./my/path` or `my/path`?",
+      "revId": "f372d2624f44feba1acee3f2b12fe8556fa5db6e",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "029b30a7_133efaff",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1132414
+      },
+      "writtenOn": "2023-01-19T18:23:04Z",
+      "side": 1,
+      "message": "there are clearly some other bugs to work out in $BUG, but it\u0027s definitely harder to write a precise per-project file filter with full paths.",
+      "parentUuid": "f7654c7a_6f7e3fc8",
+      "revId": "f372d2624f44feba1acee3f2b12fe8556fa5db6e",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

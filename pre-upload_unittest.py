@@ -2915,7 +2915,8 @@ class CheckRustfmtTest(PreUploadTestCase):
         failure = pre_upload._check_rustfmt(ProjectNamed("PROJECT"), "COMMIT")
         self.assertIsNotNone(failure)
         self.assertEqual(
-            "Files not formatted with rustfmt: " "(run 'cargo fmt' to fix)",
+            "Files not formatted with rustfmt "
+            "(run `cros format` or `cargo fmt` to fix):",
             failure.msg,
         )
         self.assertEqual(["a.rs"], failure.items)

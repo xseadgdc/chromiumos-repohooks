@@ -53,6 +53,7 @@ elif __name__ == "__main__":
 
 # The sys.path monkey patching confuses the linter.
 # pylint: disable=wrong-import-position
+from chromite.format import formatters
 from chromite.lib import commandline
 from chromite.lib import constants
 from chromite.lib import cros_build_lib
@@ -976,15 +977,12 @@ def _check_gofmt(_project, commit, options=()):
 
     for gofile in files:
         contents = _get_file_content(gofile, commit)
-        output = _run_command(
-            cmd=["gofmt", "-l"],
-            input=contents.encode("utf-8"),
-            stderr=subprocess.STDOUT,
-        )
-        if output:
+        if contents != formatters.go.Data(contents):
             errors.append(gofile)
     if errors:
-        return HookFailure("Files not formatted with gofmt:", errors)
+        return HookFailure(
+            "Files not formatted with gofmt (run `cros format` to fix):", errors
+        )
     return None
 
 
@@ -997,17 +995,12 @@ def _check_rustfmt(_project, commit):
 
     for rustfile in files:
         contents = _get_file_content(rustfile, commit)
-        output = _run_command(
-            cmd=["rustfmt", "--edition", "2018"],
-            enter_chroot=True,
-            input=contents.encode("utf-8"),
-            stderr=subprocess.STDOUT,
-        )
-        if output != contents:
+        if contents != formatters.rust.Data(contents):
             errors.append(rustfile)
     if errors:
         return HookFailure(
-            "Files not formatted with rustfmt: " "(run 'cargo fmt' to fix)",
+            "Files not formatted with rustfmt "
+            "(run `cros format` or `cargo fmt` to fix):",
             errors,
         )
     return None

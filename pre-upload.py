@@ -144,12 +144,6 @@ _IGNORE_FILE = '.presubmitignore'
 BLOCKED_TERMS_FILE = 'blocked_terms.txt'
 UNBLOCKED_TERMS_FILE = 'unblocked_terms.txt'
 
-# Android internal and external projects use "Bug: " to track bugs in
-# buganizer, so use Bug: and Test: instead of BUG= and TEST=.
-TAG_COLON_REMOTES = {
-    'aosp',
-    'goog',
-}
 
 # Exceptions
 
@@ -1015,16 +1009,9 @@ def _check_cargo_clippy(project, commit, options=()):
 _check_cargo_clippy.cleaned_root = set()
 
 
-def _get_test_field_re(project):
-  """Provide the regular expression that matches the test field.
-
-  Android internal and external projects use "Bug: " in the commit messages to
-  track bugs in buganizer, so "Test: " is used instead of "TEST=".
-  """
-  if project.remote in TAG_COLON_REMOTES:
-    return r'\nTest: \S+'
-  else:
-    return r'\nTEST=\S+'
+def _get_test_field_re(_):
+  """Provide the regular expression that matches the test field."""
+  return r'\nTest: \S+'
 
 
 def _check_change_has_test_field(project, commit):
@@ -1033,7 +1020,7 @@ def _check_change_has_test_field(project, commit):
 
   TEST_FIELD_RE = _get_test_field_re(project)
   if not re.search(TEST_FIELD_RE, _get_commit_desc(commit)):
-    tag = 'Test:' if project.remote in TAG_COLON_REMOTES else 'TEST='
+    tag = 'Test:'
     msg = ('Changelist description needs %s field (after first line)\n%s' %
            (tag, SEE_ALSO,))
     return HookFailure(msg)
@@ -1087,35 +1074,13 @@ def _check_change_has_bug_field(project, commit):
            'the chromium tracker in your BUG= line now.')
     return HookFailure(msg)
 
-  # Android internal and external projects use "Bug: " to track bugs in
-  # buganizer.
-  if project.remote in TAG_COLON_REMOTES:
-    BUG_RE = r'\nBug: ?([Nn]one|\d+)'
-    if not re.search(BUG_RE, _get_commit_desc(commit)):
-      msg = ('Changelist description needs Bug field (after first line):\n'
-             'Examples:\n'
-             'Bug: 9999 (for buganizer)\n'
-             'Bug: None\n%s' % (SEE_ALSO,))
-      return HookFailure(msg)
-  else:
-    BUG_BARE_NUMBER_RE = r'\nBUG=(\d+)'
-    bare_bug = re.search(BUG_BARE_NUMBER_RE, _get_commit_desc(commit))
-    if bare_bug:
-      msg = ('BUG field in changelist description missing chromium: or b: '
-             'prefix.\nExamples:\n'
-             'BUG=chromium:%s (for public tracker)\n'
-             'BUG=b:%s (for buganizer)\n%s' %
-             (bare_bug[1], bare_bug[1], SEE_ALSO,))
-      return HookFailure(msg)
-
-    BUG_RE = r'\nBUG=([Nn]one|(chromium|b):\d+)'
-    if not re.search(BUG_RE, _get_commit_desc(commit)):
-      msg = ('Changelist description needs BUG field (after first line):\n'
-             'Examples:\n'
-             'BUG=chromium:9999 (for public tracker)\n'
-             'BUG=b:9999 (for buganizer)\n'
-             'BUG=None\n%s' % (SEE_ALSO,))
-      return HookFailure(msg)
+  BUG_RE = r'\nBug: ?([Nn]one|\d+)'
+  if not re.search(BUG_RE, _get_commit_desc(commit)):
+    msg = ('Changelist description needs Bug field (after first line):\n'
+           'Examples:\n'
+           'Bug: 9999 (for buganizer)\n'
+           'Bug: None\n%s' % (SEE_ALSO,))
+    return HookFailure(msg)
 
   TEST_BEFORE_BUG_RE = _get_test_field_re(project) + r'.*' + BUG_RE
 

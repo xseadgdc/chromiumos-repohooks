@@ -22,6 +22,30 @@
       },
       "revId": "37b57fa907780c75972ae031598b61cc70dcbedf",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "17094f5c_c314d06b",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 2381,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2023-01-26T05:21:07Z",
+      "side": 1,
+      "message": "i agree that\u0027s a better name.  i went with `errors` though to be consistent with the other checks in this file that use that name, especially `_check_gofmt` \u0026 `_check_rustfmt`.",
+      "parentUuid": "dd9517ec_3e85d537",
+      "range": {
+        "startLine": 2381,
+        "startChar": 4,
+        "endLine": 2381,
+        "endChar": 10
+      },
+      "revId": "37b57fa907780c75972ae031598b61cc70dcbedf",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

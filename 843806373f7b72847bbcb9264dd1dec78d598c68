@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "86648882_f02d4b9b",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1289508
+      },
+      "writtenOn": "2023-02-10T15:36:22Z",
+      "side": 1,
+      "message": "The one in chromite that just fails and points you to repo upload, so chromite would just always fail repo upload checks right now with this, right?",
+      "range": {
+        "startLine": 9,
+        "startChar": 33,
+        "endLine": 10,
+        "endChar": 23
+      },
+      "revId": "843806373f7b72847bbcb9264dd1dec78d598c68",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "cabb6142_cd9fd42c",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 2813,
+      "author": {
+        "id": 1289508
+      },
+      "writtenOn": "2023-02-10T15:36:22Z",
+      "side": 1,
+      "message": "nit: line length",
+      "range": {
+        "startLine": 2813,
+        "startChar": 80,
+        "endLine": 2813,
+        "endChar": 81
+      },
+      "revId": "843806373f7b72847bbcb9264dd1dec78d598c68",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}

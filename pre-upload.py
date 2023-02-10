@@ -2802,6 +2802,33 @@ def _check_exec_files(_project, commit):
     return None
 
 
+def _check_git_cl_presubmit(_project, commit):
+    """Run git-cl presubmit automatically if PRESUBMIT.py exists."""
+    if not os.path.exists("PRESUBMIT.py"):
+        return None
+
+    presubmit_support = shutil.which("presubmit_support.py")
+    if not presubmit_support:
+        return HookFailure(
+            "presubmit_support.py not found.  Make sure depot_tools is in $PATH."
+        )
+    cmd = ["vpython3", presubmit_support]
+    if commit == "pre-submit":
+        cmd += ["--commit"]
+    result = cros_build_lib.run(
+        cmd,
+        print_cmd=False,
+        input="",
+        check=False,
+        encoding="utf-8",
+        stdout=True,
+        stderr=subprocess.STDOUT,
+    )
+    if result.returncode:
+        return HookFailure(f"git-cl presubmit failed: {result.stdout}")
+    return None
+
+
 # Base
 
 # A list of hooks which are not project specific and check patch description
@@ -2830,6 +2857,7 @@ _COMMON_HOOKS = [
     _check_ebuild_virtual_pv,
     _check_exec_files,
     _check_for_uprev,
+    _check_git_cl_presubmit,
     _check_gofmt,
     _check_keywords,
     _check_layout_conf,
@@ -2862,6 +2890,7 @@ _HOOK_FLAGS = {
     "cros_license_check": _check_cros_license,
     "exec_files_check": _check_exec_files,
     "filepath_chartype_check": _check_filepath_chartype,
+    "git_cl_presubmit": _check_git_cl_presubmit,
     "gofmt_check": _check_gofmt,
     "handle_eintr_close_check": _check_no_handle_eintr_close,
     "json_check": _run_json_check,

@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "866f80ad_0f996fed",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2023-02-21T17:31:52Z",
+      "side": 1,
+      "message": "all custom scripts should be migrated now.  sending out a psa, and then i\u0027ll merge after the branch this week.",
+      "revId": "c50a8cbfc0ce447eeb07f31d5ee5014fcfb6212a",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}

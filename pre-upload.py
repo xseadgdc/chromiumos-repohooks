@@ -12,6 +12,7 @@ import argparse
 import collections
 import concurrent.futures
 import configparser
+import contextlib
 import datetime
 import fnmatch
 import functools
@@ -35,7 +36,6 @@ from errors import VerifyException
 
 # Path to the repohooks dir itself.
 REPOHOOKS_DIR = Path(__file__).resolve().parent
-
 
 if __name__ in ("__builtin__", "builtins"):
     # If repo imports us, the __name__ will be __builtin__, and the cwd will be
@@ -64,6 +64,7 @@ from chromite.lib import osutils
 from chromite.lib import patch
 from chromite.lib import path_util
 from chromite.lib import portage_util
+from chromite.lib import sudo
 from chromite.lib import terminal
 from chromite.licensing import licenses_lib
 from chromite.utils import timer
@@ -71,20 +72,16 @@ from chromite.utils import timer
 
 assert sys.version_info >= (3, 6), "This module requires Python 3.6+"
 
-
 PRE_SUBMIT = "pre-submit"
-
 
 # Terminal escape sequence to erase the current line after the cursor.
 CSI_ERASE_LINE_AFTER = "\x1b[K"
-
 
 # Link to commit message documentation for users.
 DOC_COMMIT_MSG_URL = (
     "https://chromium.googlesource.com/chromiumos/docs/+/HEAD"
     "/contributing.md#commit-messages"
 )
-
 
 CPP_PATHS = [
     # C++ and friends
@@ -101,7 +98,6 @@ CPP_PATHS = [
     r".*\.s$",
     r".*\.S$",
 ]
-
 
 COMMON_INCLUDED_PATHS = CPP_PATHS + [
     # Scripts
@@ -130,7 +126,6 @@ COMMON_INCLUDED_PATHS = CPP_PATHS + [
     r".*\.eclass$",
     r"(^OWNERS|/OWNERS)",
 ]
-
 
 COMMON_EXCLUDED_PATHS = [
     # For ebuild trees, ignore any caches and manifest data.
@@ -162,7 +157,6 @@ LICENSE_EXCLUDED_PATHS = [
 ]
 
 _CONFIG_FILE = "PRESUBMIT.cfg"
-
 
 # File containing wildcards, one per line, matching files that should be
 # excluded from presubmit checks. Lines beginning with '#' are ignored.
@@ -252,7 +246,6 @@ class Cache(object):
 
 
 CACHE = Cache()
-
 
 Project = collections.namedtuple("Project", ["name", "dir", "remote"])
 
@@ -1081,10 +1074,6 @@ def _run_clippy_on_dir(root, cmd, errors):
             "-D",
             "warnings",
         ]
-
-    if not cros_build_lib.IsInsideChroot():
-        print("\nRunning cargo commands inside the chroot.")
-        print("You may be prompted to authenticate by sudo.")
 
     # If Cargo.lock isn't tracked by git, regenerate it. This fixes the case a
     # dependency has been updated since the last time the presubmit checks
@@ -2867,6 +2856,10 @@ _COMMON_HOOKS = [
     _check_tabbed_indents,
 ]
 
+# A list of hooks that require sudo.
+_SUDO_HOOKS = [
+    "cargo_clippy_check",
+]
 
 # A dictionary of flags (keys) that can appear in the config file, and the hook
 # that the flag controls (value).
@@ -3187,12 +3180,21 @@ def _run_project_hooks(
     commit_count = len(commit_list)
     hook_count = len(hooks)
 
+    require_sudo = False
+    if any(h.__name__ in _SUDO_HOOKS for h in hooks):
+        require_sudo = True
+
     def _run_hook(hook, project, commit):
         with timer.Timer() as delta:
             result = hook(project, commit)
         return (hook, result, delta)
 
-    with concurrent.futures.ThreadPoolExecutor(max_workers=jobs) as executor:
+    with contextlib.ExitStack() as stack:
+        executor = stack.enter_context(
+            concurrent.futures.ThreadPoolExecutor(max_workers=jobs)
+        )
+        if require_sudo:
+            stack.enter_context(sudo.SudoKeepAlive())
         for i, commit in enumerate(commit_list):
             CACHE.clear()
 

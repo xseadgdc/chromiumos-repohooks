@@ -16,6 +16,23 @@
       "message": "sending to you Mike in case you want to object with \"we already have a lib for that somewhere in chromite!\"\nDoesn\u0027t look like we do though",
       "revId": "d6ee9e7101589308ea4fd00dcd65e9d5f3fa7277",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "62bbbc4f_7e55f3da",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1474888
+      },
+      "writtenOn": "2023-03-03T23:40:13Z",
+      "side": 1,
+      "message": "seems that with python3.6 I get:\n```\nERROR: Traceback (most recent call last):\n  File \"/mnt/host/source/.repo/repo/hooks.py\", line 343, in _ExecuteHookViaImport\n    context[\u0027main\u0027](**kwargs)\n  File \"/mnt/host/source/src/repohooks/pre-upload.py\", line 3345, in main\n    if _run_project_hooks(project, proj_dir\u003dworktree):\n  File \"/mnt/host/source/src/repohooks/pre-upload.py\", line 3194, in _run_project_hooks\n    ) as executor, sudo.SudoKeepAlive() if require_sudo else contextlib.nullcontext() as _:\nAttributeError: module \u0027contextlib\u0027 has no attribute \u0027nullcontext\u0027\n\nFailed to run main() for pre-upload hook; see traceback above.\n```",
+      "revId": "d6ee9e7101589308ea4fd00dcd65e9d5f3fa7277",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

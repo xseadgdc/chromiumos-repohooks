@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "19265d92_386f570c",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 39,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2023-03-04T03:28:21Z",
+      "side": 0,
+      "message": "what\u0027s with all these changes ?  `cros format` doesn\u0027t do this.",
+      "revId": "02fcf7efc293445d09effce2445a86392b1051e7",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}

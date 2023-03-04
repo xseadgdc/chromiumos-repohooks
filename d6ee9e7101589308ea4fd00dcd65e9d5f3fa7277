@@ -33,6 +33,24 @@
       "message": "seems that with python3.6 I get:\n```\nERROR: Traceback (most recent call last):\n  File \"/mnt/host/source/.repo/repo/hooks.py\", line 343, in _ExecuteHookViaImport\n    context[\u0027main\u0027](**kwargs)\n  File \"/mnt/host/source/src/repohooks/pre-upload.py\", line 3345, in main\n    if _run_project_hooks(project, proj_dir\u003dworktree):\n  File \"/mnt/host/source/src/repohooks/pre-upload.py\", line 3194, in _run_project_hooks\n    ) as executor, sudo.SudoKeepAlive() if require_sudo else contextlib.nullcontext() as _:\nAttributeError: module \u0027contextlib\u0027 has no attribute \u0027nullcontext\u0027\n\nFailed to run main() for pre-upload hook; see traceback above.\n```",
       "revId": "d6ee9e7101589308ea4fd00dcd65e9d5f3fa7277",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c2dcf5e0_d0b63272",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2023-03-04T03:28:21Z",
+      "side": 1,
+      "message": "in the bad old days, you\u0027d use `cros_build_lib.ContextManagerStack()`.  but with Python 3.6+, you can use `contextlib.ExitStack()`.\n\nhttps://docs.python.org/3/library/contextlib.html#contextlib.ExitStack\n\n```\nwith ..., contextlib.ExitStack() as stack:\n    if require_sudo:\n        stack.enter_context(sudo.SudoKeepAlive())\n```",
+      "parentUuid": "77b0694d_9c481b36",
+      "revId": "d6ee9e7101589308ea4fd00dcd65e9d5f3fa7277",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

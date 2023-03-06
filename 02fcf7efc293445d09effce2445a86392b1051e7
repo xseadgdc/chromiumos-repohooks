@@ -16,6 +16,24 @@
       "message": "what\u0027s with all these changes ?  `cros format` doesn\u0027t do this.",
       "revId": "02fcf7efc293445d09effce2445a86392b1051e7",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f4977530_f6f7e389",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 39,
+      "author": {
+        "id": 1474888
+      },
+      "writtenOn": "2023-03-06T23:00:14Z",
+      "side": 0,
+      "message": "I did run `cros format` before upload then and now.\n\nOne explanation is that these changes were automatically done (by black) in VSCode, but `cros format` doesn\u0027t undo those changes.",
+      "parentUuid": "19265d92_386f570c",
+      "revId": "02fcf7efc293445d09effce2445a86392b1051e7",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

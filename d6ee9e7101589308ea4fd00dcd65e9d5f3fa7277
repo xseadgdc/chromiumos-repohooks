@@ -51,6 +51,42 @@
       "parentUuid": "77b0694d_9c481b36",
       "revId": "d6ee9e7101589308ea4fd00dcd65e9d5f3fa7277",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "896fb7b0_960cb118",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1474888
+      },
+      "writtenOn": "2023-03-06T23:00:14Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "c2dcf5e0_d0b63272",
+      "revId": "d6ee9e7101589308ea4fd00dcd65e9d5f3fa7277",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "99c42366_eb71c000",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1474888
+      },
+      "writtenOn": "2023-03-06T23:00:14Z",
+      "side": 1,
+      "message": "seems to work with both python3.10 and 3.6",
+      "parentUuid": "62bbbc4f_7e55f3da",
+      "revId": "d6ee9e7101589308ea4fd00dcd65e9d5f3fa7277",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

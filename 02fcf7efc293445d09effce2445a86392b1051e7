@@ -34,6 +34,24 @@
       "parentUuid": "19265d92_386f570c",
       "revId": "02fcf7efc293445d09effce2445a86392b1051e7",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b37a9761_2652bff5",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 39,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2023-03-07T15:53:21Z",
+      "side": 0,
+      "message": "interesting, but that doesn\u0027t mean we should be doing this.  revert the formatting changes and fix your vscode to invoke `cros format` instead of `black` directly.  we explicitly have the version of black pinned in cros format so that we don\u0027t have diff devs running diff versions and constantly churning on the agree format -- black has, and will continue to, change output formats across major versions.",
+      "parentUuid": "f4977530_f6f7e389",
+      "revId": "02fcf7efc293445d09effce2445a86392b1051e7",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

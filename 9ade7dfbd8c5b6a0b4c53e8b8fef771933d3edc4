@@ -34,6 +34,24 @@
       "parentUuid": "e213d38b_c1dd4a7c",
       "revId": "9ade7dfbd8c5b6a0b4c53e8b8fef771933d3edc4",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2f306385_8767b643",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2023-03-07T21:10:02Z",
+      "side": 1,
+      "message": "some custom `[Hook Scripts]` can trigger cros_sdk too.  might be an argument for blocking that.",
+      "parentUuid": "b94652d0_a1dd8dad",
+      "revId": "9ade7dfbd8c5b6a0b4c53e8b8fef771933d3edc4",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

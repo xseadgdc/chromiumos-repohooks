@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "db264577_d472ef11",
+        "filename": "third_party/clang-format.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1330845
+      },
+      "writtenOn": "2023-03-07T17:25:05Z",
+      "side": 1,
+      "message": "This sure doesn\u0027t look third-party:\n\n```\n#!/usr/bin/env python3\n# Copyright 2017 The ChromiumOS Authors\n# Use of this source code is governed by a BSD-style license that can be\n# found in the LICENSE file.\n\n\"\"\"Wrapper to run git-clang-format and parse its output.\"\"\"\n```",
+      "revId": "360bcf2d93ce7a2d1894ad99ac60cad84cf1b300",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}

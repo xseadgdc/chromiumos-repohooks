@@ -52,6 +52,24 @@
       "parentUuid": "f4977530_f6f7e389",
       "revId": "02fcf7efc293445d09effce2445a86392b1051e7",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3519f2c4_e95fdf67",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 39,
+      "author": {
+        "id": 1474888
+      },
+      "writtenOn": "2023-03-07T21:03:18Z",
+      "side": 0,
+      "message": "\u003e  fix your vscode to invoke cros format instead of black directly\n\ndoesn\u0027t seem possible without a custom plugin",
+      "parentUuid": "b37a9761_2652bff5",
+      "revId": "02fcf7efc293445d09effce2445a86392b1051e7",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

@@ -18,6 +18,24 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "b69b1ded_2c1bffb1",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 2860,
+      "author": {
+        "id": 1474888
+      },
+      "writtenOn": "2023-03-07T21:03:18Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "9c9412f0_7c1b2516",
+      "revId": "31d34fc6f8a721fdf94b72de0cf457087021cb7a",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "702977e1_7fbea10a",
@@ -31,6 +49,24 @@
       "writtenOn": "2023-03-07T15:53:21Z",
       "side": 1,
       "message": "any reason to define this variable and not just inline the test where it\u0027s used in the one place below ?  are you thinking about adding more checks here in the future ?",
+      "revId": "31d34fc6f8a721fdf94b72de0cf457087021cb7a",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "387664b6_91c2f85e",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 3183,
+      "author": {
+        "id": 1474888
+      },
+      "writtenOn": "2023-03-07T21:03:18Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "702977e1_7fbea10a",
       "revId": "31d34fc6f8a721fdf94b72de0cf457087021cb7a",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }

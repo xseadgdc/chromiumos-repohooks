@@ -16,6 +16,24 @@
       "message": "This sure doesn\u0027t look third-party:\n\n```\n#!/usr/bin/env python3\n# Copyright 2017 The ChromiumOS Authors\n# Use of this source code is governed by a BSD-style license that can be\n# found in the LICENSE file.\n\n\"\"\"Wrapper to run git-clang-format and parse its output.\"\"\"\n```",
       "revId": "360bcf2d93ce7a2d1894ad99ac60cad84cf1b300",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c2f71fd5_abe9605e",
+        "filename": "third_party/clang-format.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2023-03-07T17:41:36Z",
+      "side": 1,
+      "message": "it is a weird tool.  i went back \u0026 forth on this one.  it\u0027s actually forked from a diff project (AOSP repohooks) with the header block changed, and it\u0027s a thin wrapper around a 3rd party tool -- git-clang-format.  i\u0027m trying to delete this entirely and move the logic to `cros format`.\n\ni can leave it in the top-level if you prefer.  i\u0027m ambivalent.",
+      "parentUuid": "db264577_d472ef11",
+      "revId": "360bcf2d93ce7a2d1894ad99ac60cad84cf1b300",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

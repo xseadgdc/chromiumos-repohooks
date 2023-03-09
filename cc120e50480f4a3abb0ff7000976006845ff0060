@@ -34,6 +34,24 @@
       "parentUuid": "615f6698_1b2f5878",
       "revId": "cc120e50480f4a3abb0ff7000976006845ff0060",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "edbdf467_51d3f921",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1474888
+      },
+      "writtenOn": "2023-03-09T02:42:42Z",
+      "side": 1,
+      "message": "I did not get prompted, but I am not sure if cargo_clippy is enabled in this repo",
+      "parentUuid": "449df3ee_56e7f29d",
+      "revId": "cc120e50480f4a3abb0ff7000976006845ff0060",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

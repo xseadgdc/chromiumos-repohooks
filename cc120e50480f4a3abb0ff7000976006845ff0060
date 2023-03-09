@@ -52,6 +52,24 @@
       "parentUuid": "449df3ee_56e7f29d",
       "revId": "cc120e50480f4a3abb0ff7000976006845ff0060",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "62682573_87f0052c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1474888
+      },
+      "writtenOn": "2023-03-09T02:47:38Z",
+      "side": 1,
+      "message": "Seems it is:\n```\n[RUNNING 1/39] _check_portage_make_use_var, _check_change_has_valid_cq_depend, stray_whitespace_check, _check_rustfmt, _check_change_has_proper_changeid, _check_change_has_no_signoff_field, _check_commit_message_style, _check_change_has_bug_field, cros_license_check, tab_check, _check_change_no_include_oem, _check_no_extra_blank_lines, cros format, long_line_check, _check_no_handle_eintr_close, _check_layout_conf, _check_change_no_include_board_phase, _check_exec_files, _check_no_new_gyp, _check_for_uprev, _check_git_cl_presubmit, _check_ebuild_eapi, _check_ebuild_keywords, blocked_terms_unittest, _check_ebuild_licenses, _check_ebuild_owners, pre-upload_unittest, _check_keywords, _check_ebuild_r0, _check_cargo_clippy, _check_tabbed_indents, clang-format smoke, _check_ebuild_virtual_pv, cros lint, _check_gofmt, _check_ebuild_localname_exists, _check_change_has_test_field, _check_change_has_no_branch_field 0.000s\n```",
+      "parentUuid": "edbdf467_51d3f921",
+      "revId": "cc120e50480f4a3abb0ff7000976006845ff0060",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

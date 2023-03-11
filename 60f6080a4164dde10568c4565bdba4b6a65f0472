@@ -1,0 +1,78 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c6f966ec_4006d720",
+        "filename": "README.md",
+        "patchSetId": 1
+      },
+      "lineNbr": 158,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2023-03-11T04:58:48Z",
+      "side": 1,
+      "message": "this prob deserves to be outside \u0026 above the \"config files\" chapter since the feedback could be generalized for people writing hooks directly in repohooks\n\nor a sub-section of \"[Hook Scripts]\" since this seems to be targeting that audience specifically",
+      "revId": "60f6080a4164dde10568c4565bdba4b6a65f0472",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "dac61511_1aef061d",
+        "filename": "README.md",
+        "patchSetId": 1
+      },
+      "lineNbr": 164,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2023-03-11T04:58:48Z",
+      "side": 1,
+      "message": "lists use 4 space indents",
+      "revId": "60f6080a4164dde10568c4565bdba4b6a65f0472",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2ee06387_171518a2",
+        "filename": "README.md",
+        "patchSetId": 1
+      },
+      "lineNbr": 166,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2023-03-11T04:58:48Z",
+      "side": 1,
+      "message": "drop \"either\" since it\u0027s in the previous fragment",
+      "range": {
+        "startLine": 166,
+        "startChar": 68,
+        "endLine": 166,
+        "endChar": 74
+      },
+      "revId": "60f6080a4164dde10568c4565bdba4b6a65f0472",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "67156fb5_1ee1a8fb",
+        "filename": "README.md",
+        "patchSetId": 1
+      },
+      "lineNbr": 175,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2023-03-11T04:58:48Z",
+      "side": 1,
+      "message": "period at the end",
+      "revId": "60f6080a4164dde10568c4565bdba4b6a65f0472",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}

@@ -2793,7 +2793,7 @@ def _check_git_cl_presubmit(_project, commit):
         return HookFailure(
             "presubmit_support.py not found; make sure depot_tools is in $PATH."
         )
-    cmd = ["vpython3", presubmit_support]
+    cmd = [presubmit_support]
     if commit == "pre-submit":
         cmd += ["--commit"]
     result = cros_build_lib.run(

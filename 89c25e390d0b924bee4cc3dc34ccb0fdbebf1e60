@@ -16,6 +16,23 @@
       "message": "See some extra notes on $BUG, if you\u0027d like. I\u0027m also OK with not fixing this.",
       "revId": "89c25e390d0b924bee4cc3dc34ccb0fdbebf1e60",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6cf38893_de099c67",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 2791,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2023-03-23T02:13:45Z",
+      "side": 1,
+      "message": "instead of searching $PATH, what if we switched to chromite\u0027s constants.DEPOT_TOOLS_DIR ?",
+      "revId": "89c25e390d0b924bee4cc3dc34ccb0fdbebf1e60",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

@@ -33,6 +33,24 @@
       "message": "instead of searching $PATH, what if we switched to chromite\u0027s constants.DEPOT_TOOLS_DIR ?",
       "revId": "89c25e390d0b924bee4cc3dc34ccb0fdbebf1e60",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "bf9b14fb_75395490",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 2791,
+      "author": {
+        "id": 1132414
+      },
+      "writtenOn": "2023-03-24T18:01:04Z",
+      "side": 1,
+      "message": "cool, that works too. it sidesteps the non-python .py file, but seems good enough.\n\ndone.",
+      "parentUuid": "6cf38893_de099c67",
+      "revId": "89c25e390d0b924bee4cc3dc34ccb0fdbebf1e60",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

@@ -2584,7 +2584,7 @@ def _check_change_has_no_signoff_field(_project, commit):
     return None
 
 
-def _run_project_hook_script(script, project, commit):
+def _run_project_hook_script(script, project, commit, *, presubmit):
     """Runs a project hook script.
 
     The script is run with the following environment variables set:
@@ -2598,6 +2598,7 @@ def _run_project_hook_script(script, project, commit):
     env = dict(os.environ)
     env["PRESUBMIT_PROJECT"] = project.name
     env["PRESUBMIT_COMMIT"] = commit
+    env["PRESUBMIT_MODE"] = "1" if presubmit else "0"
 
     # Put affected files in an environment variable
     files = _get_affected_files(commit, relative=True)
@@ -3010,7 +3011,9 @@ def _get_project_hooks(presubmit, config):
     hooks = list(enabled_hooks) + hooks
 
     for name, script in _get_project_hook_scripts(config):
-        func = functools.partial(_run_project_hook_script, script)
+        func = functools.partial(
+            _run_project_hook_script, script, presubmit=presubmit
+        )
         func.__name__ = name
         hooks.append(func)
 

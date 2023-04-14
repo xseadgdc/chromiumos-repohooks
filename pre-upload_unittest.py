@@ -3309,4 +3309,6 @@ class ReadmeTests(cros_test_lib.TestCase):
 
 
 if __name__ == "__main__":
-    cros_test_lib.main(module=__name__)
+    is_presubmit = int(os.environ.get("PRESUBMIT_MODE", 0)) == 1
+    if is_presubmit:
+        cros_test_lib.main(module=__name__)

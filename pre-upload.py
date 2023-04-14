@@ -3010,6 +3010,9 @@ def _get_project_hooks(presubmit, config):
     hooks = list(enabled_hooks) + hooks
 
     for name, script in _get_project_hook_scripts(config):
+        if not presubmit and "unittest" in name:
+            continue
+
         func = functools.partial(_run_project_hook_script, script)
         func.__name__ = name
         hooks.append(func)

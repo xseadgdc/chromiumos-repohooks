@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "382e4cd4_f5a7bc27",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2023-04-15T00:29:34Z",
+      "side": 1,
+      "message": "PRESUBMIT_COMMIT is set to \"pre-submit\", so the unittests can check that instead of adding a new var",
+      "revId": "cc222792ee75cfcf63ec11904eecc8239e5bdb75",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}

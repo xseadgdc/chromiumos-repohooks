@@ -16,6 +16,24 @@
       "message": "should add a little detail here.  now that we have CQ coverage, we can move unittest enforcement to that and follow current best practices with preupload checks.",
       "revId": "171bda803d0bf6365cb8cf95275f4b68579d50f9",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "da85ac4e_055bf855",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 8,
+      "author": {
+        "id": 1289508
+      },
+      "writtenOn": "2023-04-17T18:35:22Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "5b60d594_af23a6a6",
+      "revId": "171bda803d0bf6365cb8cf95275f4b68579d50f9",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

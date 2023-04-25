@@ -681,6 +681,7 @@ def _check_no_long_lines(_project, commit, options=()):
         # "it should not be enforced in code reviews or presubmit scripts".
         # https://bazel.build/build/style-guide?hl=en
         r".*\.bazel$",
+        r".*\.gn$",
         # Go has no line length limit.
         # https://golang.org/doc/effective_go.html#formatting
         r".*\.go$",

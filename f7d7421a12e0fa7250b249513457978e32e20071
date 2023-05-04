@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c880334b_64dac093",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 2792,
+      "author": {
+        "id": 1483403
+      },
+      "writtenOn": "2023-05-04T21:31:43Z",
+      "side": 1,
+      "message": "Shouldn\u0027t this need the commit id passed in?",
+      "range": {
+        "startLine": 2792,
+        "startChar": 11,
+        "endLine": 2792,
+        "endChar": 30
+      },
+      "revId": "f7d7421a12e0fa7250b249513457978e32e20071",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}

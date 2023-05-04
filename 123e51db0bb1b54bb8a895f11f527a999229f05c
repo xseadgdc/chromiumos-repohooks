@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d6284670_c3864dee",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 2796,
+      "author": {
+        "id": 1325055
+      },
+      "writtenOn": "2023-05-04T19:15:41Z",
+      "side": 0,
+      "message": "I\u0027m a bit unsure about how these flags map between `pre-upload.py` and `presubmit_support.py` / `git-cl presubmit`. The only related flag provided by `git-cl presubmit` is `-u, --upload   Run upload hook instead of the push hook`, are there cases we want to run this in `pre-upload.py`?",
+      "range": {
+        "startLine": 2795,
+        "startChar": 0,
+        "endLine": 2796,
+        "endChar": 27
+      },
+      "revId": "123e51db0bb1b54bb8a895f11f527a999229f05c",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}

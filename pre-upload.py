@@ -2783,17 +2783,13 @@ def _check_exec_files(_project, commit):
     return None
 
 
-def _check_git_cl_presubmit(_project, commit):
+def _check_git_cl_presubmit(_project, _commit):
     """Run git-cl presubmit automatically if PRESUBMIT.py exists."""
     if not os.path.exists("PRESUBMIT.py"):
         return None
 
-    presubmit_support = os.path.join(
-        constants.DEPOT_TOOLS_DIR, "presubmit_support.py"
-    )
-    cmd = ["vpython3", presubmit_support]
-    if commit == "pre-submit":
-        cmd += ["--commit"]
+    presubmit_support = os.path.join(constants.DEPOT_TOOLS_DIR, "git-cl")
+    cmd = [presubmit_support, "presubmit"]
     result = cros_build_lib.run(
         cmd,
         print_cmd=False,

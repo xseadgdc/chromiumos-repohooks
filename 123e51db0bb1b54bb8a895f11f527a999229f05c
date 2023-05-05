@@ -22,6 +22,30 @@
       },
       "revId": "123e51db0bb1b54bb8a895f11f527a999229f05c",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3da45a2a_8b33c544",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 2796,
+      "author": {
+        "id": 1289508
+      },
+      "writtenOn": "2023-05-05T15:40:14Z",
+      "side": 0,
+      "message": "I\u0027m not familiar with git-cl, so grain of salt, but I\u0027d guess based on the names that it\u0027d be `git-cl presubmit -u` when `commit !\u003d \"pre-submit\"`, and `git-cl presubmit` when `commit \u003d\u003d \"pre-submit\"`.\n\n`commit \u003d\u003d \"pre-submit\"` when it\u0027s running on the bots, before it submits the code. e.g. we use it to run the repohooks unit tests on bots for unit test coverage, but skip the tests on upload so devs don\u0027t have to run them each time.",
+      "parentUuid": "d6284670_c3864dee",
+      "range": {
+        "startLine": 2795,
+        "startChar": 0,
+        "endLine": 2796,
+        "endChar": 27
+      },
+      "revId": "123e51db0bb1b54bb8a895f11f527a999229f05c",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

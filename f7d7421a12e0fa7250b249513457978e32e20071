@@ -22,6 +22,30 @@
       },
       "revId": "f7d7421a12e0fa7250b249513457978e32e20071",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "8f45bf50_ca23463d",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 2792,
+      "author": {
+        "id": 1325055
+      },
+      "writtenOn": "2023-05-05T16:44:52Z",
+      "side": 1,
+      "message": "`git-cl` doesn\u0027t give an option to run on specific commits, only `HEAD`. From the help string:\n\n```\n$ git-cl presubmit -h\nUsage: git cl presubmit [options]\n\nRuns presubmit tests on the current changelist.\n...\n```\n\nSo we are assuming that by this point the builder has checked out the change going through CQ (or `repo upload` has).",
+      "parentUuid": "c880334b_64dac093",
+      "range": {
+        "startLine": 2792,
+        "startChar": 11,
+        "endLine": 2792,
+        "endChar": 30
+      },
+      "revId": "f7d7421a12e0fa7250b249513457978e32e20071",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

@@ -70,6 +70,30 @@
       },
       "revId": "123e51db0bb1b54bb8a895f11f527a999229f05c",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f12489f3_7a2a37df",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 2796,
+      "author": {
+        "id": 1325055
+      },
+      "writtenOn": "2023-05-05T16:45:05Z",
+      "side": 0,
+      "message": "Done",
+      "parentUuid": "b82bc4e6_1e5b14a9",
+      "range": {
+        "startLine": 2795,
+        "startChar": 0,
+        "endLine": 2796,
+        "endChar": 27
+      },
+      "revId": "123e51db0bb1b54bb8a895f11f527a999229f05c",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

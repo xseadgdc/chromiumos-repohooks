@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "46c9134c_8931a566",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 1460,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2023-05-09T20:00:35Z",
+      "side": 1,
+      "message": "add `DIR_METADATA` too while you\u0027re here ?",
+      "revId": "ff36856e2902c05dd741c9f18c6b4301a93d5707",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}

@@ -1458,6 +1458,7 @@ def _check_for_uprev(project, commit, project_top=None):
         allowed_files = {
             "ChangeLog",
             "Manifest",
+            "METADATA",
             "metadata.xml",
             "OWNERS",
             "README.md",

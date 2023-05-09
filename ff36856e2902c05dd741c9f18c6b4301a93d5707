@@ -16,6 +16,24 @@
       "message": "add `DIR_METADATA` too while you\u0027re here ?",
       "revId": "ff36856e2902c05dd741c9f18c6b4301a93d5707",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "14db5cea_6b9357fd",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 1460,
+      "author": {
+        "id": 1265562
+      },
+      "writtenOn": "2023-05-09T20:01:36Z",
+      "side": 1,
+      "message": "Sure. I probably should update cros_uprev too but that will be a different CL.",
+      "parentUuid": "46c9134c_8931a566",
+      "revId": "ff36856e2902c05dd741c9f18c6b4301a93d5707",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

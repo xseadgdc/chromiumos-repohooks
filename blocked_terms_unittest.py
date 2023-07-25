@@ -23,6 +23,7 @@ sys.path.insert(
 
 # The sys.path monkey patching confuses the linter.
 # pylint: disable=wrong-import-position
+from chromite.lib import analyzer_util
 from chromite.lib import cros_test_lib
 
 
@@ -60,7 +61,7 @@ class CheckFilesTest(cros_test_lib.MockTestCase, cros_test_lib.TempDirTestCase):
         """Initialize the test instance mockers."""
         pre_upload.CACHE.clear()
         self.PatchObject(
-            pre_upload, "_get_affected_files", return_value=["x.ebuild"]
+            analyzer_util, "get_affected_files", return_value=["x.ebuild"]
         )
         self.PatchObject(pre_upload, "_filter_files", return_value=["x.ebuild"])
 

@@ -22,11 +22,8 @@ from pathlib import Path
 import re
 import shlex
 import shutil
-import stat
 import subprocess
 import sys
-import threading
-from typing import Tuple
 
 from errors import HookFailure
 from errors import PrintErrorForProject
@@ -55,6 +52,7 @@ elif __name__ == "__main__":
 # The sys.path monkey patching confuses the linter.
 # pylint: disable=wrong-import-position
 from chromite.format import formatters
+from chromite.lib import analyzer_util
 from chromite.lib import commandline
 from chromite.lib import constants
 from chromite.lib import cros_build_lib
@@ -72,10 +70,6 @@ from chromite.utils import timer
 
 
 assert sys.version_info >= (3, 6), "This module requires Python 3.6+"
-
-
-PRE_SUBMIT = "pre-submit"
-
 
 # Path to bundled tools.
 TOOLS_DIR = REPOHOOKS_DIR / "third_party"
@@ -173,10 +167,6 @@ LICENSE_EXCLUDED_PATHS = [
 _CONFIG_FILE = "PRESUBMIT.cfg"
 
 
-# File containing wildcards, one per line, matching files that should be
-# excluded from presubmit checks. Lines beginning with '#' are ignored.
-_IGNORE_FILE = ".presubmitignore"
-
 BLOCKED_TERMS_FILE = "blocked_terms.txt"
 UNBLOCKED_TERMS_FILE = "unblocked_terms.txt"
 
@@ -197,70 +187,7 @@ class BadInvocation(Exception):
 # General Helpers
 
 
-class Cache:
-    """General helper for caching git content."""
-
-    def __init__(self):
-        self._cache = {}
-
-    def clear(self):
-        # Retain existing scopes (and their locks) while clearing all keys.
-        for lock, scope in self._cache.values():
-            with lock:
-                scope.clear()
-
-    def _get_or_compute(self, scope, key, fn) -> Tuple[threading.RLock, dict]:
-        """Get the current value of a key, or compute its value.
-
-        The provided scope must already exist.
-
-        This is thread-safe and the first thread to request the
-        value for a given key will block all other threads accessing the same
-        scope until the value is computed, avoiding duplicate work when values
-        for the same input are requested concurrently.
-        """
-        (lock, items) = self._cache[scope]
-        with lock:
-            if key not in items:
-                items[key] = fn()
-            return items[key]
-
-    def cache_function(self, f):
-        """Decorator to cache the return value of a function.
-
-        The first positional argument to the function is used as the cache key.
-        All other parameters are ignored and passed through.
-
-        Cached values are partitioned by the name of the wrapped function;
-        functions with unique names will never see cached values from other
-        functions.
-
-        >>> cache = Cache()
-        >>> @cache.cache_function
-        ... def fact(n):
-        ...     if n == 1:
-        ...         return 1
-        ...     else:
-        ...         return n * fact(n - 1)
-        >>> fact(4)
-        24
-        >>> cache._get_or_compute('fact', 4, lambda: None)
-        24
-        """
-        scope = f.__name__
-        # Initialize the cache partition for this function.
-        self._cache[scope] = (threading.RLock(), {})
-
-        @functools.wraps(f)
-        def _do_cached_function(*args, **kwargs):
-            return self._get_or_compute(
-                scope, args[0], lambda: f(*args, **kwargs)
-            )
-
-        return _do_cached_function
-
-
-CACHE = Cache()
+CACHE = analyzer_util.Cache()
 
 
 Project = collections.namedtuple("Project", ["name", "dir", "remote"])
@@ -356,7 +283,7 @@ def _get_upstream_branch():
 
 def _get_patch(commit):
     """Returns the patch for this commit."""
-    if commit == PRE_SUBMIT:
+    if commit == analyzer_util.PRE_SUBMIT:
         return _run_command(["git", "diff", "--cached", "HEAD"])
     else:
         return _run_command(
@@ -376,13 +303,14 @@ def _get_file_content(path, commit):
     content will not have any newlines.
     """
     # Make sure people don't accidentally pass in full paths which will never
-    # work.  You need to use relative=True with _get_affected_files.
+    # work.  You need to use relative=True with
+    # analyzer_util.get_affected_files.
     if path.startswith("/"):
         raise ValueError(
             "_get_file_content must be called with relative paths: %s" % (path,)
         )
 
-    if commit == PRE_SUBMIT:
+    if commit == analyzer_util.PRE_SUBMIT:
         content = _run_command(["git", "diff", "HEAD", "--", path], stderr=True)
     else:
         content = _run_command(
@@ -394,7 +322,7 @@ def _get_file_content(path, commit):
 @CACHE.cache_function
 def _get_file_diff(path, commit):
     """Returns a list of (linenum, lines) tuples that the commit touched."""
-    if commit == PRE_SUBMIT:
+    if commit == analyzer_util.PRE_SUBMIT:
         command = [
             "git",
             "diff",
@@ -432,143 +360,6 @@ def _get_file_diff(path, commit):
     return new_lines
 
 
-def _get_ignore_wildcards(directory, cache):
-    """Get wildcards listed in a directory's _IGNORE_FILE.
-
-    Args:
-        directory: A string containing a directory path.
-        cache: A dictionary (opaque to caller) caching previously-read
-            wildcards.
-
-    Returns:
-        A list of wildcards from _IGNORE_FILE or an empty list if _IGNORE_FILE
-        wasn't present.
-    """
-    # In the cache, keys are directories and values are lists of wildcards from
-    # _IGNORE_FILE within those directories (and empty if no file was present).
-    if directory not in cache:
-        wildcards = []
-        dotfile_path = os.path.join(directory, _IGNORE_FILE)
-        if os.path.exists(dotfile_path):
-            # TODO(derat): Consider using _get_file_content() to get the file as
-            # of this commit instead of the on-disk version. This may have a
-            # noticeable performance impact, as each call to _get_file_content()
-            # runs git.
-            with open(dotfile_path, "r", encoding="utf-8") as dotfile:
-                for line in dotfile.readlines():
-                    line = line.strip()
-                    if line.startswith("#"):
-                        continue
-                    if line.endswith("/"):
-                        line += "*"
-                    wildcards.append(line)
-        cache[directory] = wildcards
-
-    return cache[directory]
-
-
-def _path_is_ignored(path, cache):
-    """Check whether a path is ignored by _IGNORE_FILE.
-
-    Args:
-        path: A string containing a path.
-        cache: A dictionary (opaque to caller) caching previously-read
-            wildcards.
-
-    Returns:
-        True if a file named _IGNORE_FILE in one of the passed-in path's parent
-        directories contains a wildcard matching the path.
-    """
-    # Skip ignore files.
-    if os.path.basename(path) == _IGNORE_FILE:
-        return True
-
-    path = os.path.abspath(path)
-    base = os.getcwd()
-
-    prefix = os.path.dirname(path)
-    while prefix.startswith(base):
-        rel_path = path[len(prefix) + 1 :]
-        for wildcard in _get_ignore_wildcards(prefix, cache):
-            if fnmatch.fnmatch(rel_path, wildcard):
-                return True
-        prefix = os.path.dirname(prefix)
-
-    return False
-
-
-@CACHE.cache_function
-def _get_all_affected_files(commit, path):
-    """Return the unfiltered list of file paths affected by a commit.
-
-    This function exists only to provide caching for _get_affected_files();
-    users should call that function instead.
-    """
-    if commit == PRE_SUBMIT:
-        return _run_command(
-            ["git", "diff-index", "--cached", "--name-only", "HEAD"]
-        ).split()
-
-    return git.RawDiff(path, "%s^!" % commit)
-
-
-def _get_affected_files(
-    commit,
-    include_deletes=False,
-    relative=False,
-    include_symlinks=False,
-    include_adds=True,
-    full_details=False,
-    use_ignore_files=True,
-):
-    """Returns list of file paths that were modified/added, excluding symlinks.
-
-    Args:
-        commit: The commit
-        include_deletes: If true, we'll include deleted files in the result
-        relative: Whether to return relative or full paths to files
-        include_symlinks: If true, we'll include symlinks in the result
-        include_adds: If true, we'll include new files in the result
-        full_details: If False, return filenames, else return structured
-            results.
-        use_ignore_files: Whether we ignore files matched by _IGNORE_FILE files.
-
-    Returns:
-        A list of modified/added (and perhaps deleted) files
-    """
-    if not relative and full_details:
-        raise ValueError("full_details only supports relative paths currently")
-
-    path = os.getcwd()
-    files = _get_all_affected_files(commit, path)
-
-    # Filter out symlinks.
-    if not include_symlinks:
-        files = [x for x in files if not stat.S_ISLNK(int(x.dst_mode, 8))]
-
-    if not include_deletes:
-        files = [x for x in files if x.status != "D"]
-
-    if not include_adds:
-        files = [x for x in files if x.status != "A"]
-
-    if use_ignore_files:
-        cache = {}
-        is_ignored = lambda x: _path_is_ignored(x.dst_file or x.src_file, cache)
-        files = [x for x in files if not is_ignored(x)]
-
-    if full_details:
-        # Caller wants the raw objects to parse status/etc... themselves.
-        return files
-    else:
-        # Caller only cares about filenames.
-        files = [x.dst_file if x.dst_file else x.src_file for x in files]
-        if relative:
-            return files
-        else:
-            return [os.path.join(path, x) for x in files]
-
-
 def _get_commits(ignore_merged_commits=False):
     """Returns a list of commits for this review."""
     cmd = [
@@ -586,7 +377,7 @@ def _get_commits(ignore_merged_commits=False):
 @CACHE.cache_function
 def _get_commit_desc(commit):
     """Returns the full commit message of a commit."""
-    if commit == PRE_SUBMIT:
+    if commit == analyzer_util.PRE_SUBMIT:
         return ""
 
     return _run_command(["git", "log", "--format=%B", commit + "^!"])
@@ -645,7 +436,7 @@ def _check_no_extra_blank_lines(_project, commit, options=()):
     """Checks there are no multiple blank lines at end of file."""
     included, excluded = _parse_common_inclusion_options(options)
     files = _filter_files(
-        _get_affected_files(commit, relative=True),
+        analyzer_util.get_affected_files(commit, relative=True),
         included + COMMON_INCLUDED_PATHS,
         excluded + COMMON_EXCLUDED_PATHS,
     )
@@ -664,7 +455,7 @@ def _check_no_handle_eintr_close(_project, commit, options=()):
     """Checks that there is no HANDLE_EINTR(close(...))."""
     included, excluded = _parse_common_inclusion_options(options)
     files = _filter_files(
-        _get_affected_files(commit),
+        analyzer_util.get_affected_files(commit),
         included + CPP_PATHS,
         excluded + COMMON_EXCLUDED_PATHS,
     )
@@ -715,7 +506,7 @@ def _check_no_long_lines(_project, commit, options=()):
 
     included, excluded = _parse_common_inclusion_options(options)
     files = _filter_files(
-        _get_affected_files(commit, relative=True),
+        analyzer_util.get_affected_files(commit, relative=True),
         included + COMMON_INCLUDED_PATHS,
         excluded + COMMON_EXCLUDED_PATHS + LONG_LINE_OK_PATHS,
     )
@@ -767,7 +558,7 @@ def _check_no_stray_whitespace(_project, commit, options=()):
     """Checks that there is no stray whitespace at source lines end."""
     included, excluded = _parse_common_inclusion_options(options)
     files = _filter_files(
-        _get_affected_files(commit),
+        analyzer_util.get_affected_files(commit),
         included + COMMON_INCLUDED_PATHS + [r"^.*\.md$"],
         excluded + COMMON_EXCLUDED_PATHS,
     )
@@ -794,7 +585,7 @@ def _check_no_tabs(_project, commit, options=()):
 
     included, excluded = _parse_common_inclusion_options(options)
     files = _filter_files(
-        _get_affected_files(commit),
+        analyzer_util.get_affected_files(commit),
         included + COMMON_INCLUDED_PATHS,
         excluded + COMMON_EXCLUDED_PATHS + TAB_OK_PATHS,
     )
@@ -932,7 +723,7 @@ def _check_keywords(project, commit, options=()):
     keywords = set(common_keywords | set(opts.block))
 
     files = _filter_files(
-        _get_affected_files(commit),
+        analyzer_util.get_affected_files(commit),
         opts.include_regex + COMMON_INCLUDED_PATHS + [r"^.*\.md$"],
         opts.exclude_regex + COMMON_EXCLUDED_PATHS,
     )
@@ -964,7 +755,7 @@ def _check_tabbed_indents(_project, commit, options=()):
 
     included, excluded = _parse_common_inclusion_options(options)
     files = _filter_files(
-        _get_affected_files(commit),
+        analyzer_util.get_affected_files(commit),
         included + TABS_REQUIRED_PATHS,
         excluded + COMMON_EXCLUDED_PATHS,
     )
@@ -981,7 +772,7 @@ def _check_gofmt(project, commit, options=()):
     included, excluded = _parse_common_inclusion_options(options)
     errors = []
     files = _filter_files(
-        _get_affected_files(commit, relative=True),
+        analyzer_util.get_affected_files(commit, relative=True),
         included + [r"\.go$"],
         excluded,
     )
@@ -1002,7 +793,7 @@ def _check_rustfmt(project, commit):
     """Checks that Rust files are formatted with rustfmt."""
     errors = []
     files = _filter_files(
-        _get_affected_files(commit, relative=True), [r"\.rs$"]
+        analyzer_util.get_affected_files(commit, relative=True), [r"\.rs$"]
     )
 
     project_path = Path(project.dir)
@@ -1148,7 +939,7 @@ def _check_cargo_clippy(project, commit, options=()):
             )
         ]
     files = _filter_files(
-        _get_affected_files(commit), [r"\.rs$", r"clippy\.toml$"]
+        analyzer_util.get_affected_files(commit), [r"\.rs$", r"clippy\.toml$"]
     )
     if not files:
         # No rust or clippy config files modified, skip this check.
@@ -1478,7 +1269,7 @@ def _check_for_uprev(project, commit, project_top=None):
 
         return False
 
-    affected_path_objs = _get_affected_files(
+    affected_path_objs = analyzer_util.get_affected_files(
         commit,
         include_deletes=True,
         include_symlinks=True,
@@ -1575,7 +1366,7 @@ def _check_ebuild_eapi(project, commit):
 
     ebuilds_re = [r"\.ebuild$"]
     ebuilds = _filter_files(
-        _get_affected_files(commit, relative=True), ebuilds_re
+        analyzer_util.get_affected_files(commit, relative=True), ebuilds_re
     )
     bad_ebuilds = []
 
@@ -1640,7 +1431,7 @@ def _check_ebuild_keywords(_project, commit):
 
     ebuilds_re = [r"\.ebuild$"]
     ebuilds = _filter_files(
-        _get_affected_files(commit, relative=True), ebuilds_re
+        analyzer_util.get_affected_files(commit, relative=True), ebuilds_re
     )
 
     bad_ebuilds = []
@@ -1676,7 +1467,7 @@ def _check_ebuild_keywords(_project, commit):
 
 def _check_ebuild_licenses(_project, commit):
     """Check if the LICENSE field in the ebuild is correct."""
-    affected_paths = _get_affected_files(commit, relative=True)
+    affected_paths = analyzer_util.get_affected_files(commit, relative=True)
     touched_ebuilds = [x for x in affected_paths if x.endswith(".ebuild")]
 
     # A list of licenses to ignore for now.
@@ -1740,7 +1531,7 @@ def _check_ebuild_owners(project, commit):
     """Require all new packages include an OWNERS file."""
     # Look for all adds/removes since we're going to ignore changes that only
     # update a package.  We only want to flag new package imports for now.
-    affected_files_objs = _get_affected_files(
+    affected_files_objs = analyzer_util.get_affected_files(
         commit,
         include_deletes=True,
         include_symlinks=True,
@@ -1819,7 +1610,9 @@ def _check_ebuild_owners(project, commit):
 def _check_ebuild_r0(_project, commit):
     """Do not allow ebuilds to end with -r0 versions."""
     ebuilds = _filter_files(
-        _get_affected_files(commit, include_symlinks=True, relative=True),
+        analyzer_util.get_affected_files(
+            commit, include_symlinks=True, relative=True
+        ),
         (r"-r0\.ebuild$",),
     )
     if ebuilds:
@@ -1867,7 +1660,7 @@ def _check_ebuild_virtual_pv(project, commit):
 
     ebuilds_re = [r"\.ebuild$"]
     ebuilds = _filter_files(
-        _get_affected_files(commit, relative=True), ebuilds_re
+        analyzer_util.get_affected_files(commit, relative=True), ebuilds_re
     )
     bad_ebuilds = []
 
@@ -1935,7 +1728,7 @@ def _check_ebuild_localname_exists(_project, commit):
     """Validate CROS_WORKON_LOCALNAME values."""
     ebuilds_re = [r"-9999\.ebuild$"]
     ebuilds = _filter_files(
-        _get_affected_files(commit, relative=True), ebuilds_re
+        analyzer_util.get_affected_files(commit, relative=True), ebuilds_re
     )
 
     bad_localnames = []
@@ -2008,7 +1801,7 @@ def _check_ebuild_localname_exists(_project, commit):
 def _check_portage_make_use_var(_project, commit):
     """Verify that $USE is set correctly in make.conf and make.defaults."""
     files = _filter_files(
-        _get_affected_files(commit, relative=True),
+        analyzer_util.get_affected_files(commit, relative=True),
         [r"(^|/)make.(conf|defaults)$"],
     )
 
@@ -2173,12 +1966,14 @@ def _check_cros_license(_project, commit, options=()):
     bad_period_files = []
 
     files = _filter_files(
-        _get_affected_files(commit, relative=True),
+        analyzer_util.get_affected_files(commit, relative=True),
         included + COMMON_INCLUDED_PATHS,
         excluded + COMMON_EXCLUDED_PATHS + LICENSE_EXCLUDED_PATHS,
     )
     existing_files = set(
-        _get_affected_files(commit, relative=True, include_adds=False)
+        analyzer_util.get_affected_files(
+            commit, relative=True, include_adds=False
+        )
     )
 
     current_year = datetime.datetime.now().year
@@ -2264,7 +2059,7 @@ def _check_aosp_license(_project, commit, options=()):
     included, excluded = _parse_common_inclusion_options(options)
 
     files = _filter_files(
-        _get_affected_files(commit, relative=True),
+        analyzer_util.get_affected_files(commit, relative=True),
         included + COMMON_INCLUDED_PATHS,
         excluded + COMMON_EXCLUDED_PATHS + LICENSE_EXCLUDED_PATHS,
     )
@@ -2296,7 +2091,7 @@ def _check_layout_conf(_project, commit):
     layout_paths = []
 
     # Handle multiple overlays in a single commit (like the public tree).
-    for f in _get_affected_files(commit, relative=True):
+    for f in analyzer_util.get_affected_files(commit, relative=True):
         if f.endswith(repo_name):
             repo_names.append(f)
         elif f.endswith(layout_path):
@@ -2364,7 +2159,9 @@ def _check_layout_conf(_project, commit):
 def _check_no_new_gyp(_project, commit):
     """Verifies no project starts to use GYP."""
     gypfiles = _filter_files(
-        _get_affected_files(commit, include_symlinks=True, relative=True),
+        analyzer_util.get_affected_files(
+            commit, include_symlinks=True, relative=True
+        ),
         [r"\.gyp$"],
     )
 
@@ -2384,7 +2181,9 @@ def _check_black(project, commit, options=()):
     included += [re.compile(r"\.pyi?$")]
     excluded += [re.compile(r"third_party/")]
     files = _filter_files(
-        _get_affected_files(commit, relative=True), included, excluded
+        analyzer_util.get_affected_files(commit, relative=True),
+        included,
+        excluded,
     )
 
     errors = []
@@ -2407,7 +2206,7 @@ def _check_black(project, commit, options=()):
 def _check_clang_format(_project, commit, options=()):
     """Runs clang-format on the given project"""
     options = list(options)
-    if commit == PRE_SUBMIT:
+    if commit == analyzer_util.PRE_SUBMIT:
         options.append("--commit=HEAD")
     else:
         options.extend(["--commit", commit])
@@ -2444,7 +2243,7 @@ def _run_checkpatch(_project, commit, options=()):
         cmdpath = options.pop(0)
     else:
         cmdpath = os.path.join(TOOLS_DIR, "checkpatch.pl")
-    if commit == PRE_SUBMIT:
+    if commit == analyzer_util.PRE_SUBMIT:
         # The --ignore option must be present and include 'MISSING_SIGN_OFF' in
         # this case.
         options.append("--ignore=MISSING_SIGN_OFF")
@@ -2478,7 +2277,9 @@ def _run_kerneldoc(_project, commit, options=()):
     """Runs kernel-doc validator on the given project"""
     included, excluded = _parse_common_inclusion_options(options)
     files = _filter_files(
-        _get_affected_files(commit, relative=True), included, excluded
+        analyzer_util.get_affected_files(commit, relative=True),
+        included,
+        excluded,
     )
     if files:
         cmd = [TOOLS_DIR / "kernel-doc", "-none"] + files
@@ -2492,7 +2293,7 @@ def _run_kerneldoc(_project, commit, options=()):
 
 def _kernel_configcheck(_project, commit):
     """Makes sure kernel config changes are not mixed with code changes"""
-    files = _get_affected_files(commit)
+    files = analyzer_util.get_affected_files(commit)
     if len(_filter_files(files, [r"chromeos/config"])) not in [0, len(files)]:
         return HookFailure(
             "Changes to chromeos/config/ and regular files must "
@@ -2506,7 +2307,8 @@ def _check_manifests(_project, commit):
     ret = []
 
     manifests = _filter_files(
-        _get_affected_files(commit, relative=True), [r".*/Manifest$"]
+        analyzer_util.get_affected_files(commit, relative=True),
+        [r".*/Manifest$"],
     )
     for path in manifests:
         data = _get_file_content(path, commit)
@@ -2557,7 +2359,7 @@ def _check_change_has_branch_field(_project, commit, options=()):
     parser.add_argument("--required", action="store_false", dest="optional")
     opts = parser.parse_args(options)
 
-    if commit == PRE_SUBMIT:
+    if commit == analyzer_util.PRE_SUBMIT:
         return None
     branch_re = re.compile(r"\nBRANCH=([^\n]+)")
     branch_match = branch_re.search(_get_commit_desc(commit))
@@ -2583,7 +2385,7 @@ def _check_change_has_branch_field(_project, commit, options=()):
 
 def _check_change_has_no_branch_field(_project, commit):
     """Verify 'BRANCH=' field does not exist in the commit message."""
-    if commit == PRE_SUBMIT:
+    if commit == analyzer_util.PRE_SUBMIT:
         return None
     BRANCH_RE = r"\nBRANCH=\S+"
 
@@ -2595,7 +2397,7 @@ def _check_change_has_no_branch_field(_project, commit):
 
 def _check_change_has_signoff_field(_project, commit):
     """Check for a non-empty 'Signed-off-by:' field in the commit message."""
-    if commit == PRE_SUBMIT:
+    if commit == analyzer_util.PRE_SUBMIT:
         return None
     SIGNOFF_RE = r"\nSigned-off-by: \S+"
 
@@ -2610,7 +2412,7 @@ def _check_change_has_signoff_field(_project, commit):
 
 def _check_change_has_no_signoff_field(_project, commit):
     """Verify 'Signed-off-by:' field does not exist in the commit message."""
-    if commit == PRE_SUBMIT:
+    if commit == analyzer_util.PRE_SUBMIT:
         return None
     SIGNOFF_RE = r"\nSigned-off-by: \S+"
 
@@ -2636,7 +2438,7 @@ def _run_project_hook_script(script, project, commit):
     env["PRESUBMIT_COMMIT"] = commit
 
     # Put affected files in an environment variable
-    files = _get_affected_files(commit, relative=True)
+    files = analyzer_util.get_affected_files(commit, relative=True)
     env["PRESUBMIT_FILES"] = "\n".join(files)
 
     # Replace placeholders ourselves so arguments expand correctly.
@@ -2678,7 +2480,9 @@ def _run_project_hook_script(script, project, commit):
 def _check_project_prefix(_project, commit):
     """Require the commit message have a project specific prefix as needed."""
 
-    files = _get_affected_files(commit, include_deletes=True, relative=True)
+    files = analyzer_util.get_affected_files(
+        commit, include_deletes=True, relative=True
+    )
     prefix = os.path.commonprefix(files)
     prefix = os.path.dirname(prefix)
 
@@ -2690,7 +2494,7 @@ def _check_project_prefix(_project, commit):
 
     # The common files may all be within a subdirectory of the main project
     # directory, so walk up the tree until we find an alias file.
-    # _get_affected_files() should return relative paths, but check against '/'
+    # get_affected_files() should return relative paths, but check against '/'
     # to ensure that this loop terminates even if it receives an absolute path.
     while prefix and prefix != "/":
         alias_file = os.path.join(prefix, ".project_alias")
@@ -2723,7 +2527,8 @@ def _check_filepath_chartype(_project, commit):
         )
     )
     files = _filter_files(
-        _get_affected_files(commit, relative=True), [r".*\.(cc|h)$"]
+        analyzer_util.get_affected_files(commit, relative=True),
+        [r".*\.(cc|h)$"],
     )
 
     errors = []
@@ -2800,7 +2605,9 @@ def _check_exec_files(_project, commit):
             return obj.dst_file
 
     bad_files = []
-    files = _get_affected_files(commit, relative=True, full_details=True)
+    files = analyzer_util.get_affected_files(
+        commit, relative=True, full_details=True
+    )
     for f in files:
         mode = int(f.dst_mode, 8)
         if not mode & 0o111:
@@ -3234,7 +3041,11 @@ def _run_project_hooks(
 
             # If run with --pre-submit, then commit is PRE_SUBMIT, and not a
             # commit. Use that as the description.
-            desc = commit if commit == PRE_SUBMIT else _get_commit_desc(commit)
+            desc = (
+                commit
+                if commit == analyzer_util.PRE_SUBMIT
+                else _get_commit_desc(commit)
+            )
             print(
                 "[%s %i/%i %s] %s"
                 % (
@@ -3520,7 +3331,7 @@ def direct_main(argv):
                 % " ".join(opts.commits)
             )
         opts.commits = [
-            PRE_SUBMIT,
+            analyzer_util.PRE_SUBMIT,
         ]
 
     # Check/normalize git dir; if unspecified, we'll use the root of the git

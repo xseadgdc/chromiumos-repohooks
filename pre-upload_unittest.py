@@ -25,6 +25,7 @@ sys.path.insert(0, str(DIR.parent.parent))
 # The sys.path monkey patching confuses the linter.
 # pylint: disable=wrong-import-position
 from chromite.format import formatters
+from chromite.lib import analyzer_util
 from chromite.lib import constants
 from chromite.lib import cros_test_lib
 from chromite.lib import git
@@ -91,44 +92,12 @@ class TryUTF8DecodeTest(PreUploadTestCase):
         self.assertEqual("hi \ufffd there", ret)
 
 
-class CacheTest(cros_test_lib.MockTestCase):
-    """Tests for Cache."""
-
-    def setUp(self):
-        self.cache = pre_upload.Cache()
-
-    def testDistinctScopes(self):
-        """Keys are separated between scopes."""
-
-        @self.cache.cache_function
-        def s1(_):
-            return 1
-
-        @self.cache.cache_function
-        def s2(_):
-            return 2
-
-        self.assertEqual(1, s1("value"))
-        # cache_function doesn't return the value from s1
-        self.assertEqual(2, s2("value"))
-
-    def testDecorator(self):
-        """Cached functions return cached values when present."""
-        mock_fn = mock.Mock(return_value=123)
-        mock_fn.__name__ = "decorated"
-
-        cached_fn = self.cache.cache_function(mock_fn)
-        self.assertEqual(123, cached_fn("a"))
-        self.assertEqual(123, cached_fn("a"))
-        mock_fn.assert_called_once_with("a")
-
-
 class CheckKeywordsTest(PreUploadTestCase, cros_test_lib.TempDirTestCase):
     """Tests for _check_keywords."""
 
     def setUp(self):
         self.PatchObject(
-            pre_upload, "_get_affected_files", return_value=["x.ebuild"]
+            analyzer_util, "get_affected_files", return_value=["x.ebuild"]
         )
         self.PatchObject(pre_upload, "_filter_files", return_value=["x.ebuild"])
         # First call reads blocked_terms.txt, second call reads
@@ -344,7 +313,9 @@ class CheckNoBlankLinesTest(PreUploadTestCase):
         return cls.MOCK_FILE_CONTENT[path]
 
     def _run_check(self, files):
-        self.PatchObject(pre_upload, "_get_affected_files", return_value=files)
+        self.PatchObject(
+            analyzer_util, "get_affected_files", return_value=files
+        )
         self.PatchObject(
             pre_upload, "_get_file_content", new=self._get_file_content
         )
@@ -372,7 +343,9 @@ class CheckNoHandleEintrCloseTest(PreUploadTestCase):
 
     def testGoodCase(self):
         path = "x.cc"
-        self.PatchObject(pre_upload, "_get_affected_files", return_value=[path])
+        self.PatchObject(
+            analyzer_util, "get_affected_files", return_value=[path]
+        )
         self.diff_mock.return_value = [
             (1, "  int fd = HANDLE_EINTR(open(path, 0));"),  # Good
             (2, "  IGNORE_EINTR(close(fd));"),  # Good
@@ -384,7 +357,9 @@ class CheckNoHandleEintrCloseTest(PreUploadTestCase):
 
     def testBadCase(self):
         path = "x.cc"
-        self.PatchObject(pre_upload, "_get_affected_files", return_value=[path])
+        self.PatchObject(
+            analyzer_util, "get_affected_files", return_value=[path]
+        )
         self.diff_mock.return_value = [
             (1, "  int fd = HANDLE_EINTR(open(path, 0));"),  # Good
             (2, "  HANDLE_EINTR(close(fd));"),  # Bad
@@ -408,7 +383,9 @@ class CheckNoLongLinesTest(PreUploadTestCase):
 
     def testCheck(self):
         path = "x.cc"
-        self.PatchObject(pre_upload, "_get_affected_files", return_value=[path])
+        self.PatchObject(
+            analyzer_util, "get_affected_files", return_value=[path]
+        )
         self.diff_mock.return_value = [
             (1, "x" * 80),  # OK
             (2, "\x80" * 80),  # OK
@@ -435,7 +412,7 @@ class CheckNoLongLinesTest(PreUploadTestCase):
         )
 
     def testCheckTreatsOwnersFilesSpecially(self):
-        affected_files = self.PatchObject(pre_upload, "_get_affected_files")
+        affected_files = self.PatchObject(analyzer_util, "get_affected_files")
 
         mock_files = (
             ("foo-OWNERS", False),
@@ -472,7 +449,7 @@ class CheckNoLongLinesTest(PreUploadTestCase):
 
     def testIncludeOptions(self):
         self.PatchObject(
-            pre_upload, "_get_affected_files", return_value=["foo.txt"]
+            analyzer_util, "get_affected_files", return_value=["foo.txt"]
         )
         self.diff_mock.return_value = [(1, "x" * 81)]
         self.assertFalse(
@@ -488,7 +465,7 @@ class CheckNoLongLinesTest(PreUploadTestCase):
 
     def testExcludeOptions(self):
         self.PatchObject(
-            pre_upload, "_get_affected_files", return_value=["foo.cc"]
+            analyzer_util, "get_affected_files", return_value=["foo.cc"]
         )
         self.diff_mock.return_value = [(1, "x" * 81)]
         self.assertTrue(
@@ -510,7 +487,7 @@ class CheckNoLongLinesTest(PreUploadTestCase):
             ("x" * 80, False),
         )
         self.PatchObject(
-            pre_upload, "_get_affected_files", return_value=["foo.java"]
+            analyzer_util, "get_affected_files", return_value=["foo.java"]
         )
         for line, is_ok in mock_lines:
             self.diff_mock.return_value = [(1, line)]
@@ -533,7 +510,7 @@ class CheckTabbedIndentsTest(PreUploadTestCase):
 
     def setUp(self):
         self.PatchObject(
-            pre_upload, "_get_affected_files", return_value=["x.ebuild"]
+            analyzer_util, "get_affected_files", return_value=["x.ebuild"]
         )
         self.diff_mock = self.PatchObject(pre_upload, "_get_file_diff")
 
@@ -575,7 +552,7 @@ class CheckProjectPrefix(PreUploadTestCase, cros_test_lib.TempDirTestCase):
 
     def setUp(self):
         os.chdir(self.tempdir)
-        self.file_mock = self.PatchObject(pre_upload, "_get_affected_files")
+        self.file_mock = self.PatchObject(analyzer_util, "get_affected_files")
         self.desc_mock = self.PatchObject(pre_upload, "_get_commit_desc")
 
     def _WriteAliasFile(self, filename, project):
@@ -636,7 +613,7 @@ class CheckFilePathCharTypeTest(PreUploadTestCase):
 
     def testCheck(self):
         self.PatchObject(
-            pre_upload, "_get_affected_files", return_value=["x.cc"]
+            analyzer_util, "get_affected_files", return_value=["x.cc"]
         )
         self.diff_mock.return_value = [
             (1, "base::FilePath"),  # OK
@@ -680,7 +657,7 @@ class CheckKernelConfig(PreUploadTestCase):
     """Tests for _kernel_configcheck."""
 
     def setUp(self):
-        self.file_mock = self.PatchObject(pre_upload, "_get_affected_files")
+        self.file_mock = self.PatchObject(analyzer_util, "get_affected_files")
 
     def testMixedChanges(self):
         """Mixing of changes should fail."""
@@ -713,7 +690,7 @@ class CheckManifests(PreUploadTestCase):
     """Tests _check_manifests."""
 
     def setUp(self):
-        self.file_mock = self.PatchObject(pre_upload, "_get_affected_files")
+        self.file_mock = self.PatchObject(analyzer_util, "get_affected_files")
         self.content_mock = self.PatchObject(pre_upload, "_get_file_content")
 
     def testNoManifests(self):
@@ -786,7 +763,7 @@ class CheckPortageMakeUseVar(PreUploadTestCase):
     """Tests for _check_portage_make_use_var."""
 
     def setUp(self):
-        self.file_mock = self.PatchObject(pre_upload, "_get_affected_files")
+        self.file_mock = self.PatchObject(analyzer_util, "get_affected_files")
         self.content_mock = self.PatchObject(pre_upload, "_get_file_content")
 
     def testMakeConfOmitsOriginalUseValue(self):
@@ -836,7 +813,7 @@ class CheckEbuildEapi(PreUploadTestCase):
     PORTAGE_STABLE = ProjectNamed("chromiumos/overlays/portage-stable")
 
     def setUp(self):
-        self.file_mock = self.PatchObject(pre_upload, "_get_affected_files")
+        self.file_mock = self.PatchObject(analyzer_util, "get_affected_files")
         self.content_mock = self.PatchObject(pre_upload, "_get_file_content")
         self.diff_mock = self.PatchObject(
             pre_upload, "_get_file_diff", side_effect=Exception()
@@ -936,7 +913,7 @@ class CheckEbuildKeywords(PreUploadTestCase):
     """Tests for _check_ebuild_keywords."""
 
     def setUp(self):
-        self.file_mock = self.PatchObject(pre_upload, "_get_affected_files")
+        self.file_mock = self.PatchObject(analyzer_util, "get_affected_files")
         self.content_mock = self.PatchObject(pre_upload, "_get_file_content")
 
     def testNoEbuilds(self):
@@ -1005,7 +982,7 @@ class CheckEbuildLicense(PreUploadTestCase):
     """Tests for _check_ebuild_licenses."""
 
     def setUp(self):
-        self.file_mock = self.PatchObject(pre_upload, "_get_affected_files")
+        self.file_mock = self.PatchObject(analyzer_util, "get_affected_files")
         self.content_mock = self.PatchObject(pre_upload, "_get_file_content")
 
     def testNoEbuilds(self):
@@ -1095,7 +1072,7 @@ class CheckEbuildLocalnameExists(
     """Tests for _check_ebuild_localname_exists."""
 
     def setUp(self):
-        self.file_mock = self.PatchObject(pre_upload, "_get_affected_files")
+        self.file_mock = self.PatchObject(analyzer_util, "get_affected_files")
         self.content_mock = self.PatchObject(pre_upload, "_get_file_content")
         self.PatchObject(constants, "SOURCE_ROOT", new=str(self.tempdir))
 
@@ -1266,7 +1243,7 @@ class CheckEbuildOwners(PreUploadTestCase):
     """Tests for _check_ebuild_owners."""
 
     def setUp(self):
-        self.file_mock = self.PatchObject(pre_upload, "_get_affected_files")
+        self.file_mock = self.PatchObject(analyzer_util, "get_affected_files")
         self.content_mock = self.PatchObject(
             pre_upload, "_get_file_content", return_value=None
         )
@@ -1473,7 +1450,7 @@ class CheckEbuildR0(PreUploadTestCase):
     """Tests for _check_ebuild_r0."""
 
     def setUp(self):
-        self.file_mock = self.PatchObject(pre_upload, "_get_affected_files")
+        self.file_mock = self.PatchObject(analyzer_util, "get_affected_files")
 
     def testNoMatches(self):
         """Handle no matching files."""
@@ -1501,7 +1478,7 @@ class CheckEbuildVirtualPv(PreUploadTestCase):
     )
 
     def setUp(self):
-        self.file_mock = self.PatchObject(pre_upload, "_get_affected_files")
+        self.file_mock = self.PatchObject(analyzer_util, "get_affected_files")
 
     def testNoVirtuals(self):
         """Skip non virtual packages."""
@@ -1599,7 +1576,7 @@ class CheckCrosLicenseCopyrightHeader(PreUploadTestCase):
     """Tests for _check_cros_license."""
 
     def setUp(self):
-        self.file_mock = self.PatchObject(pre_upload, "_get_affected_files")
+        self.file_mock = self.PatchObject(analyzer_util, "get_affected_files")
         self.content_mock = self.PatchObject(pre_upload, "_get_file_content")
 
     def testNewFileYear(self):
@@ -1733,7 +1710,7 @@ class CheckAOSPLicenseCopyrightHeader(PreUploadTestCase):
     """Tests for _check_aosp_license."""
 
     def setUp(self):
-        self.file_mock = self.PatchObject(pre_upload, "_get_affected_files")
+        self.file_mock = self.PatchObject(analyzer_util, "get_affected_files")
         self.content_mock = self.PatchObject(pre_upload, "_get_file_content")
 
     def testHeaders(self):
@@ -1817,7 +1794,7 @@ class CheckLayoutConfTestCase(PreUploadTestCase):
     """Tests for _check_layout_conf."""
 
     def setUp(self):
-        self.file_mock = self.PatchObject(pre_upload, "_get_affected_files")
+        self.file_mock = self.PatchObject(analyzer_util, "get_affected_files")
         self.content_mock = self.PatchObject(pre_upload, "_get_file_content")
 
     def assertAccepted(
@@ -2344,130 +2321,6 @@ def DiffEntry(
     )
 
 
-class HelpersTest(PreUploadTestCase, cros_test_lib.TempDirTestCase):
-    """Various tests for utility functions."""
-
-    def setUp(self):
-        os.chdir(self.tempdir)
-
-        self.PatchObject(
-            git,
-            "RawDiff",
-            return_value=[
-                # A modified normal file.
-                DiffEntry(src_file="buildbot/constants.py", status="M"),
-                # A new symlink file.
-                DiffEntry(
-                    dst_file="scripts/cros_env_allowlist",
-                    dst_mode="120000",
-                    status="A",
-                ),
-                # A deleted file.
-                DiffEntry(src_file="scripts/sync_sonic.py", status="D"),
-            ],
-        )
-
-    def _WritePresubmitIgnoreFile(self, subdir, data):
-        """Writes to a .presubmitignore file in the passed-in subdirectory."""
-        osutils.WriteFile(
-            self.tempdir / subdir / pre_upload._IGNORE_FILE, data, makedirs=True
-        )
-
-    def testGetAffectedFilesNoDeletesNoRelative(self):
-        """Verify _get_affected_files() works w/no delete & not relative."""
-        path = Path.cwd()
-        files = pre_upload._get_affected_files(
-            "HEAD", include_deletes=False, relative=False
-        )
-        exp_files = [os.path.join(path, "buildbot/constants.py")]
-        self.assertEqual(files, exp_files)
-
-    def testGetAffectedFilesDeletesNoRelative(self):
-        """Verify _get_affected_files() works w/delete & not relative."""
-        path = Path.cwd()
-        files = pre_upload._get_affected_files(
-            "HEAD", include_deletes=True, relative=False
-        )
-        exp_files = [
-            os.path.join(path, "buildbot/constants.py"),
-            os.path.join(path, "scripts/sync_sonic.py"),
-        ]
-        self.assertEqual(files, exp_files)
-
-    def testGetAffectedFilesNoDeletesRelative(self):
-        """Verify _get_affected_files() works w/no delete & relative."""
-        files = pre_upload._get_affected_files(
-            "HEAD", include_deletes=False, relative=True
-        )
-        exp_files = ["buildbot/constants.py"]
-        self.assertEqual(files, exp_files)
-
-    def testGetAffectedFilesDeletesRelative(self):
-        """Verify _get_affected_files() works w/delete & relative."""
-        files = pre_upload._get_affected_files(
-            "HEAD", include_deletes=True, relative=True
-        )
-        exp_files = ["buildbot/constants.py", "scripts/sync_sonic.py"]
-        self.assertEqual(files, exp_files)
-
-    def testGetAffectedFilesDetails(self):
-        """Verify _get_affected_files() works w/full_details."""
-        files = pre_upload._get_affected_files(
-            "HEAD", full_details=True, relative=True
-        )
-        self.assertEqual(files[0].src_file, "buildbot/constants.py")
-
-    def testGetAffectedFilesPresubmitIgnoreDirectory(self):
-        """Verify .presubmitignore can be used to exclude a directory."""
-        self._WritePresubmitIgnoreFile(".", "buildbot/")
-        self.assertEqual(
-            pre_upload._get_affected_files("HEAD", relative=True), []
-        )
-
-    def testGetAffectedFilesPresubmitIgnoreDirectoryWildcard(self):
-        """Verify .presubmitignore can be used with a directory wildcard."""
-        self._WritePresubmitIgnoreFile(".", "*/constants.py")
-        self.assertEqual(
-            pre_upload._get_affected_files("HEAD", relative=True), []
-        )
-
-    def testGetAffectedFilesPresubmitIgnoreWithinDirectory(self):
-        """Verify .presubmitignore can be placed in a subdirectory."""
-        self._WritePresubmitIgnoreFile("buildbot", "*.py")
-        self.assertEqual(
-            pre_upload._get_affected_files("HEAD", relative=True), []
-        )
-
-    def testGetAffectedFilesPresubmitIgnoreDoesntMatch(self):
-        """Verify .presubmitignore has no effect when it doesn't match."""
-        self._WritePresubmitIgnoreFile("buildbot", "*.txt")
-        self.assertEqual(
-            pre_upload._get_affected_files("HEAD", relative=True),
-            ["buildbot/constants.py"],
-        )
-
-    def testGetAffectedFilesPresubmitIgnoreAddedFile(self):
-        """Verify .presubmitignore matches added files."""
-        self._WritePresubmitIgnoreFile(".", "buildbot/\nscripts/")
-        self.assertEqual(
-            pre_upload._get_affected_files(
-                "HEAD", relative=True, include_symlinks=True
-            ),
-            [],
-        )
-
-    def testGetAffectedFilesPresubmitIgnoreSkipIgnoreFile(self):
-        """Verify .presubmitignore files are automatically skipped."""
-        self.PatchObject(
-            git,
-            "RawDiff",
-            return_value=[DiffEntry(src_file=".presubmitignore", status="M")],
-        )
-        self.assertEqual(
-            pre_upload._get_affected_files("HEAD", relative=True), []
-        )
-
-
 class ExecFilesTest(PreUploadTestCase):
     """Tests for _check_exec_files."""
 
@@ -2827,8 +2680,8 @@ class CheckBlack(PreUploadTestCase, cros_test_lib.TempDirTestCase):
     def testNoFilesAffected(self):
         """Don't complain when only unrelated files are changed."""
         self.PatchObject(
-            pre_upload,
-            "_get_affected_files",
+            analyzer_util,
+            "get_affected_files",
             return_value=["third_party/not_our_code.py", "not_python.cc"],
         )
         result = pre_upload._check_black(ProjectNamed("PROJECT"), "COMMIT")
@@ -2837,7 +2690,7 @@ class CheckBlack(PreUploadTestCase, cros_test_lib.TempDirTestCase):
     def testOkCodeAffected(self):
         """Don't complain when only formatted code is affected."""
         self.PatchObject(
-            pre_upload, "_get_affected_files", return_value=["ok.py"]
+            analyzer_util, "get_affected_files", return_value=["ok.py"]
         )
         result = pre_upload._check_black(ProjectNamed("PROJECT"), "COMMIT")
         self.assertIsNone(result)
@@ -2845,8 +2698,8 @@ class CheckBlack(PreUploadTestCase, cros_test_lib.TempDirTestCase):
     def testBadCodeAffected(self):
         """When non-formatted code is affected, the hook should complain."""
         self.PatchObject(
-            pre_upload,
-            "_get_affected_files",
+            analyzer_util,
+            "get_affected_files",
             return_value=["needs_reformatted.py", "not_python.cc"],
         )
         result = pre_upload._check_black(ProjectNamed("PROJECT"), "COMMIT")
@@ -2856,7 +2709,7 @@ class CheckBlack(PreUploadTestCase, cros_test_lib.TempDirTestCase):
     def testLocalConfig(self):
         """When a pyproject.toml exists in the project, it should be used."""
         self.PatchObject(
-            pre_upload, "_get_affected_files", return_value=["ok.py"]
+            analyzer_util, "get_affected_files", return_value=["ok.py"]
         )
         project = pre_upload.Project("PROJECT", self.tempdir, None)
         (self.tempdir / "pyproject.toml").write_text(
@@ -2875,7 +2728,7 @@ class CheckRustfmtTest(PreUploadTestCase):
 
     def testBadRustFile(self):
         self.PatchObject(
-            pre_upload, "_get_affected_files", return_value=["a.rs"]
+            analyzer_util, "get_affected_files", return_value=["a.rs"]
         )
         # Bad because it's missing trailing newline.
         content = "fn main() {}"
@@ -2892,7 +2745,7 @@ class CheckRustfmtTest(PreUploadTestCase):
 
     def testGoodRustFile(self):
         self.PatchObject(
-            pre_upload, "_get_affected_files", return_value=["a.rs"]
+            analyzer_util, "get_affected_files", return_value=["a.rs"]
         )
         content = "fn main() {}\n"
         self.content_mock.return_value = content
@@ -2902,8 +2755,8 @@ class CheckRustfmtTest(PreUploadTestCase):
 
     def testFilterNonRustFiles(self):
         self.PatchObject(
-            pre_upload,
-            "_get_affected_files",
+            analyzer_util,
+            "get_affected_files",
             return_value=["a.cc", "a.rsa", "a.irs", "rs.cc"],
         )
         self.content_mock.return_value = "fn main() {\n}"
@@ -2949,8 +2802,8 @@ class CheckCargoClippyTest(PreUploadTestCase, cros_test_lib.TempDirTestCase):
         rc_mock = self.PatchObject(pre_upload, "_run_command", return_value="")
 
         self.PatchObject(
-            pre_upload,
-            "_get_affected_files",
+            analyzer_util,
+            "get_affected_files",
             return_value=[f"{self.project.dir}/repo_a/a.rs"],
         )
 
@@ -2977,8 +2830,8 @@ class CheckCargoClippyTest(PreUploadTestCase, cros_test_lib.TempDirTestCase):
 
         # A file under `repo_a` was monitored.
         self.PatchObject(
-            pre_upload,
-            "_get_affected_files",
+            analyzer_util,
+            "get_affected_files",
             return_value=[f"{self.project.dir}/repo_a/a.rs"],
         )
         # But, we only care about files under `repo_b`.
@@ -2996,8 +2849,8 @@ class CheckCargoClippyTest(PreUploadTestCase, cros_test_lib.TempDirTestCase):
 
         # A C++ file was changed.
         self.PatchObject(
-            pre_upload,
-            "_get_affected_files",
+            analyzer_util,
+            "get_affected_files",
             return_value=[f"{self.project.dir}/repo_b/a.cc"],
         )
         # But, we only care about Rust files.
@@ -3014,8 +2867,8 @@ class CheckCargoClippyTest(PreUploadTestCase, cros_test_lib.TempDirTestCase):
         rc_mock = self.PatchObject(pre_upload, "_run_command", return_value="")
 
         self.PatchObject(
-            pre_upload,
-            "_get_affected_files",
+            analyzer_util,
+            "get_affected_files",
             return_value=[f"{self.project.dir}/repo_b/b.rs"],
         )
 

@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0985b6c0_054687ce",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 2651,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2023-07-27T16:45:44Z",
+      "side": 1,
+      "message": "let\u0027s only print this when `commit \u003d\u003d PRE_SUBMIT`.  i don\u0027t think it\u0027s necessary during normal `repo upload` as it\u0027s basically unactionable, and devs aren\u0027t going to care.",
+      "revId": "729ba9f4121fd3c389c3f48737f6886f0af29aa5",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9a12f6c9_fe0da7ab",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 2652,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2023-07-27T16:45:44Z",
+      "side": 1,
+      "message": "```suggestion\n                    f\"\\n{name}: Skipping in {project.name} because it uses\"\n```",
+      "revId": "729ba9f4121fd3c389c3f48737f6886f0af29aa5",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}

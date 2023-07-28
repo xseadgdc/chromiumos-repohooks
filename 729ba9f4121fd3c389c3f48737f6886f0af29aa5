@@ -18,6 +18,24 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "ad7157ef_28804298",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 2651,
+      "author": {
+        "id": 1002092
+      },
+      "writtenOn": "2023-07-28T03:01:27Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "0985b6c0_054687ce",
+      "revId": "729ba9f4121fd3c389c3f48737f6886f0af29aa5",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "9a12f6c9_fe0da7ab",
@@ -31,6 +49,24 @@
       "writtenOn": "2023-07-27T16:45:44Z",
       "side": 1,
       "message": "```suggestion\n                    f\"\\n{name}: Skipping in {project.name} because it uses\"\n```",
+      "revId": "729ba9f4121fd3c389c3f48737f6886f0af29aa5",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "bb454764_14825510",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 2652,
+      "author": {
+        "id": 1002092
+      },
+      "writtenOn": "2023-07-28T03:01:27Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "9a12f6c9_fe0da7ab",
       "revId": "729ba9f4121fd3c389c3f48737f6886f0af29aa5",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }

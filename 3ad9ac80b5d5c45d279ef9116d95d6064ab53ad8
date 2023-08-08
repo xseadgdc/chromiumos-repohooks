@@ -22,6 +22,30 @@
       },
       "revId": "3ad9ac80b5d5c45d279ef9116d95d6064ab53ad8",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "00482342_9200fae9",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 2295,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2023-08-08T00:28:54Z",
+      "side": 1,
+      "message": "the formatter modules don\u0027t display errors.  they only format data.  if they encounter any syntax issues, they throw a syntax exception.  so there is no output to capture, and it\u0027s left to the caller to decide what to do with the output (with `cros format` showing the diff itself).  the formatter modules are consistent in this API because they\u0027re a recent invention, and because we don\u0027t really need format-specific diagnostics.\n\nthe linter modules are much more inconsistent because they\u0027re much older, and pulling diagnostics from diff tools with their own formats, and we haven\u0027t really spent time on picking an interface to commit to.  that said, i think the linter interfaces have to returns errors and not emit them themselves in order to generate consistent output.\n\nas for this particular bit of code, the linter is only linting (looking for bad practices/etc...), it isn\u0027t checking formatting, by design.  and we want to run both all the time so that we show all the problems in a single pass so the dev doesn\u0027t have to edit+save+upload multiple times to resolve all problems.",
+      "parentUuid": "2332af79_3b3663a4",
+      "range": {
+        "startLine": 2295,
+        "startChar": 11,
+        "endLine": 2295,
+        "endChar": 65
+      },
+      "revId": "3ad9ac80b5d5c45d279ef9116d95d6064ab53ad8",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3648710a_80b45bc8",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1285951
+      },
+      "writtenOn": "2023-08-17T14:28:10Z",
+      "side": 1,
+      "message": "Just wondering, should this be the default behavior of the `cros_build_lib.sudo_run` and `cros_build_lib.run` rather than having to add a `dbg_run`. If the user passes --debug, these methods can enable debug printing.",
+      "revId": "90f3521ce112c236cfbfb741c7076dfff17f9084",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}

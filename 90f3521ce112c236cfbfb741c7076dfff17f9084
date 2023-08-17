@@ -16,6 +16,24 @@
       "message": "Just wondering, should this be the default behavior of the `cros_build_lib.sudo_run` and `cros_build_lib.run` rather than having to add a `dbg_run`. If the user passes --debug, these methods can enable debug printing.",
       "revId": "90f3521ce112c236cfbfb741c7076dfff17f9084",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "75bfb1ba_2d5dc9b2",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2023-08-17T14:33:04Z",
+      "side": 1,
+      "message": "the default behavior is aligned with our general intentions, just not with how many tools currently work.  we really want our default log level to be NOTICE, and that\u0027s what things like `cros` do, which is why `run` logs at INFO by default.\n\nchanging this specific tool to NOTICE by default is a little trickier because repo imports it rather than executes it, so we don\u0027t want to perturb the global logger state.",
+      "parentUuid": "3648710a_80b45bc8",
+      "revId": "90f3521ce112c236cfbfb741c7076dfff17f9084",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

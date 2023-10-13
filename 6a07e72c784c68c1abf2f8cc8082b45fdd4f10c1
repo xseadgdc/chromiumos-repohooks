@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f5b41a5e_1c82bac1",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1132414
+      },
+      "writtenOn": "2023-10-13T23:16:11Z",
+      "side": 1,
+      "message": "I wonder if we have better places to put (and link) this kind of docs. As with many things, it\u0027s not very discoverable for people.",
+      "revId": "6a07e72c784c68c1abf2f8cc8082b45fdd4f10c1",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}

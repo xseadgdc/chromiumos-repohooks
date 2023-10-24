@@ -2269,6 +2269,7 @@ class CheckCommitMessageStyle(CommitMessageTestCase):
         self.assertMessageAccepted("one sentence.\n")
         self.assertMessageAccepted("some.module: do it!\n")
         self.assertMessageAccepted("one line\n\nmore stuff here.")
+        self.assertMessageAccepted("command ... --with-ellipsis")
 
     def testNoBlankSecondLine(self):
         """Reject messages that have stuff on the second line."""

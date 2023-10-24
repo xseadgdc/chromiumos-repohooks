@@ -139,6 +139,24 @@
       "parentUuid": "76d398d0_72c8daa8",
       "revId": "745746d66356b5258be01362979c672a1cc5eaea",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e3bce7fd_c8e9a3bc",
+        "filename": "third_party/clang-format.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1520537
+      },
+      "writtenOn": "2023-10-24T18:53:32Z",
+      "side": 1,
+      "message": "You\u0027re right, I misread this as being a Chromite module, and in that context this looked like we were leaving things behind. Disregard these concerns.",
+      "parentUuid": "c8179bf2_648042b7",
+      "revId": "745746d66356b5258be01362979c672a1cc5eaea",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

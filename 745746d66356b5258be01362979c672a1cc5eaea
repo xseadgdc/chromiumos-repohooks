@@ -18,6 +18,24 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "3875441d_aa4090b4",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 12,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2023-10-24T18:36:28Z",
+      "side": 1,
+      "message": "i fixed the ec main branch already.  i\u0027m not sure how their release branches work, but i think they\u0027ll eventually merge it.  looking at their commit history, they periodically do merge commits from ToT, at which point they\u0027ll get the update.\n\ni posted CLs for Wi-FiTestSuite-Linux-DUT already, but haven\u0027t heard back.  the repo seems pretty quiet.\n\nkernel/upstream will merge the updates from v6.1 at some point.  i don\u0027t think they cherry-pick changes directly in.",
+      "parentUuid": "527093fa_c94a3cb5",
+      "revId": "745746d66356b5258be01362979c672a1cc5eaea",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "76d398d0_72c8daa8",
@@ -65,6 +83,60 @@
       "writtenOn": "2023-10-24T17:31:11Z",
       "side": 1,
       "message": "chromite/format/formatters/proto.py still invokes clang-format. Do we need to delete it as part of this CL?",
+      "revId": "745746d66356b5258be01362979c672a1cc5eaea",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c8179bf2_648042b7",
+        "filename": "third_party/clang-format.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2023-10-24T18:36:28Z",
+      "side": 1,
+      "message": "the two scripts are independent.  we still need/want chromite/scripts/clang-format because code inside of chromite (like formatters) use it.",
+      "parentUuid": "99b2bad4_b58968b0",
+      "revId": "745746d66356b5258be01362979c672a1cc5eaea",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ae7d67c7_a6268751",
+        "filename": "third_party/clang-format.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2023-10-24T18:36:28Z",
+      "side": 1,
+      "message": "that code doesn\u0027t depend on repohooks",
+      "parentUuid": "0a6870cc_c44461b7",
+      "revId": "745746d66356b5258be01362979c672a1cc5eaea",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "bc0af1a5_78009cb3",
+        "filename": "third_party/clang-format.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2023-10-24T18:36:28Z",
+      "side": 1,
+      "message": "that code doesn\u0027t depend on repohooks",
+      "parentUuid": "76d398d0_72c8daa8",
       "revId": "745746d66356b5258be01362979c672a1cc5eaea",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }

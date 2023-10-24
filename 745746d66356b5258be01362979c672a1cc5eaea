@@ -1,0 +1,72 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "527093fa_c94a3cb5",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 12,
+      "author": {
+        "id": 1520537
+      },
+      "writtenOn": "2023-10-24T17:31:11Z",
+      "side": 1,
+      "message": "There seem to be a bunch of release/firmware/ec/other uses of clang-format and git-glang-format. Do we need to remove those before this submits, or are they relying on non-Chromite versions of those tools?",
+      "revId": "745746d66356b5258be01362979c672a1cc5eaea",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "76d398d0_72c8daa8",
+        "filename": "third_party/clang-format.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1520537
+      },
+      "writtenOn": "2023-10-24T17:31:11Z",
+      "side": 1,
+      "message": "chromite/format/formatters/cpp.py still invokes clang-format. Do we need to delete it as part of this CL?",
+      "revId": "745746d66356b5258be01362979c672a1cc5eaea",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "99b2bad4_b58968b0",
+        "filename": "third_party/clang-format.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1520537
+      },
+      "writtenOn": "2023-10-24T17:31:11Z",
+      "side": 1,
+      "message": "Is there a reason not to delete chromite/scripts/clang-format at the same time we delete this?",
+      "revId": "745746d66356b5258be01362979c672a1cc5eaea",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0a6870cc_c44461b7",
+        "filename": "third_party/clang-format.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1520537
+      },
+      "writtenOn": "2023-10-24T17:31:11Z",
+      "side": 1,
+      "message": "chromite/format/formatters/proto.py still invokes clang-format. Do we need to delete it as part of this CL?",
+      "revId": "745746d66356b5258be01362979c672a1cc5eaea",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}

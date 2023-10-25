@@ -16,6 +16,24 @@
       "message": "should have a test case up here that accepts `some func().`",
       "revId": "79c52eb6052380ffeef9b0aa34a50b9e96fcc459",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "02a4b747_b2d9eceb",
+        "filename": "pre-upload_unittest.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 2273,
+      "author": {
+        "id": 1132414
+      },
+      "writtenOn": "2023-10-25T18:02:26Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "0ba49823_34f3b79e",
+      "revId": "79c52eb6052380ffeef9b0aa34a50b9e96fcc459",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

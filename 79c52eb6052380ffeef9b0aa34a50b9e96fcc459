@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0ba49823_34f3b79e",
+        "filename": "pre-upload_unittest.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 2273,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2023-10-25T16:58:26Z",
+      "side": 1,
+      "message": "should have a test case up here that accepts `some func().`",
+      "revId": "79c52eb6052380ffeef9b0aa34a50b9e96fcc459",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "22a2381f_e48ae1f8",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 2098,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2023-10-25T08:36:01Z",
+      "side": 1,
+      "message": "this doesn\u0027t handle `blah blah foo().  so do it diff.`.\n\nmight be easier to trim ellipsis\u0027s first and then do the `in` ?",
+      "revId": "4955961e4fe0b9e4efe1244bcd80a708ee65c468",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}

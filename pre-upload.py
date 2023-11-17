@@ -2971,6 +2971,7 @@ def _run_project_hooks(
     config_file=None,
     cla_check=True,
     jobs=None,
+    remote_branch=None,
 ):
     """For each project run its project specific hook from the hooks dictionary.
 
@@ -2988,6 +2989,7 @@ def _run_project_hooks(
         cla_check: A Boolean, True if CLA check is to be run.
         jobs: Maximum number of tasks to run in parallel, or choose
             automatically if None.
+        remote_branch: If provided, overrides the remote branch.
 
     Returns:
         Boolean value of whether any errors were ecountered while running the
@@ -3031,9 +3033,10 @@ def _run_project_hooks(
 
     color = terminal.Color()
 
-    remote_branch = _run_command(
-        ["git", "rev-parse", "--abbrev-ref", "--symbolic-full-name", "@{u}"]
-    ).strip()
+    if not remote_branch:
+        remote_branch = _run_command(
+            ["git", "rev-parse", "--abbrev-ref", "--symbolic-full-name", "@{u}"]
+        ).strip()
     if not remote_branch:
         print(
             "Your project %s doesn't track any remote repo." % project_name,
@@ -3335,6 +3338,10 @@ def direct_main(argv):
         "on a branch.",
     )
     parser.add_argument(
+        "--remote-branch",
+        help="The name of the remote branch (eg. 'cros/main')",
+    )
+    parser.add_argument(
         "-j",
         "--jobs",
         type=int,
@@ -3415,6 +3422,7 @@ def direct_main(argv):
         config_file=opts.presubmit_config,
         cla_check=opts.cla_check,
         jobs=opts.jobs,
+        remote_branch=opts.remote_branch,
     )
     if found_error:
         return 1

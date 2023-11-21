@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ec568821_a180143d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2023-11-21T00:09:34Z",
+      "side": 1,
+      "message": "we should be able to parse the current repo manifest and get the default branch from there right ?  for the scenario you describe, this is what the user would want.  i can\u0027t think of a case where they\u0027d point to some other branch.\n\nchromite provides APIs for this already, so we shouldn\u0027t have to implement our own ...",
+      "revId": "9e4dbad853eaa746e5012d577dfddea996882999",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}

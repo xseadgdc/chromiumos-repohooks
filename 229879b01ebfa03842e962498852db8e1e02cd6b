@@ -1,0 +1,67 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a0bf7f18_2706ff6c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1132414
+      },
+      "writtenOn": "2024-03-20T16:49:22Z",
+      "side": 1,
+      "message": "needs another stamp now that I fixed the unit tests (sorry)",
+      "revId": "229879b01ebfa03842e962498852db8e1e02cd6b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2d98dace_060e8d04",
+        "filename": "PRESUBMIT.cfg",
+        "patchSetId": 3
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1132414
+      },
+      "writtenOn": "2024-03-20T16:49:22Z",
+      "side": 1,
+      "message": "I don\u0027t get why we have this, when...",
+      "range": {
+        "startLine": 7,
+        "startChar": 0,
+        "endLine": 7,
+        "endChar": 23
+      },
+      "revId": "229879b01ebfa03842e962498852db8e1e02cd6b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7a6da47a_e5cf292d",
+        "filename": "run_tests",
+        "patchSetId": 3
+      },
+      "lineNbr": 28,
+      "author": {
+        "id": 1132414
+      },
+      "writtenOn": "2024-03-20T16:49:22Z",
+      "side": 1,
+      "message": "(continued)\n...we have this exception. It\u0027s like we\u0027re trying to confuse developers.",
+      "range": {
+        "startLine": 28,
+        "startChar": 6,
+        "endLine": 28,
+        "endChar": 30
+      },
+      "revId": "229879b01ebfa03842e962498852db8e1e02cd6b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}

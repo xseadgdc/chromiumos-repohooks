@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a0246bf9_a7eb7548",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 26,
+      "author": {
+        "id": 1270601
+      },
+      "writtenOn": "2024-03-20T15:54:31Z",
+      "side": 1,
+      "message": "Thanks! I was wondering why I wasn\u0027t nagged.",
+      "range": {
+        "startLine": 26,
+        "startChar": 0,
+        "endLine": 26,
+        "endChar": 87
+      },
+      "revId": "9b44d57814a48c70b45447c6e5b72c0bab2d2f09",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}

@@ -227,6 +227,21 @@ writing your hooks:
 9.  **Don't report issues with files the user didn't touch.**  Use
     `${PRESUBMIT_FILES}` to determine which files you are to check.
 
+# Ignoring specific files
+If you have a specific set of files that you want excluded from pre-upload
+checks, you can create a `.presubmitignore` file to exclude them. You would do
+this if you are commiting test data. The format is as follows:
+* Each line in the file specifies a pattern.
+* Lines beginning with `#` are ignored.
+* Leading and trailing whitespace are ignored.
+* Patterns ending in `/` will ignore the files contained in the directory.
+* `*` matches everything.
+* `?` matches a single characater.
+* `[set]` matches any character contained in between the brackets.
+* `[!set]` matches any character that is not contained between the brackets.
+* All the `.presubmitignore` files in the file's ancestry chain are checked.
+
+
 # Reporting issues
 
 You can file bugs

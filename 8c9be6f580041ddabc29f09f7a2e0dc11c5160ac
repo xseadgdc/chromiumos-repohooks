@@ -16,6 +16,24 @@
       "message": "we really don\u0027t want people adopting this file, so imo it\u0027s better to not document it",
       "revId": "8c9be6f580041ddabc29f09f7a2e0dc11c5160ac",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f0f03bbd_46c9f896",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1270601
+      },
+      "writtenOn": "2024-04-22T15:18:49Z",
+      "side": 1,
+      "message": "It seems used for third_party code and test code. It\u0027s probably better than teaching people to use --no-verify.",
+      "parentUuid": "c848ce9c_1ccbb6fc",
+      "revId": "8c9be6f580041ddabc29f09f7a2e0dc11c5160ac",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

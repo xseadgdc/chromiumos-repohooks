@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c848ce9c_1ccbb6fc",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2024-04-22T15:14:23Z",
+      "side": 1,
+      "message": "we really don\u0027t want people adopting this file, so imo it\u0027s better to not document it",
+      "revId": "8c9be6f580041ddabc29f09f7a2e0dc11c5160ac",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}

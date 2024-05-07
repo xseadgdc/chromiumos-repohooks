@@ -26,7 +26,7 @@ import stat
 import subprocess
 import sys
 import threading
-from typing import Tuple
+from typing import Sequence, Tuple
 
 import errors
 
@@ -2740,6 +2740,39 @@ def _check_git_cl_presubmit(_project, commit):
     return None
 
 
+def _check_cl_size(_project: Project, commit: str, options: Sequence[str] = ()):
+    """Print a warning on large CLs."""
+    # The line limit for a change to be considered medium. See
+    # https://gerrit.googlesource.com/gerrit/+/5ed0f9b6eef11bb2a7900c2a278d75baa2279c8f/polygerrit-ui/app/elements/change-list/gr-change-list-item/gr-change-list-item.ts#48
+    # for how Gerrit defines CL sizes.
+    MEDIUM_SIZE_LIMIT = 250
+
+    included, excluded = _parse_common_inclusion_options(options)
+
+    files = _filter_files(
+        _get_affected_files(
+            commit,
+            include_deletes=False,
+            include_symlinks=False,
+        ),
+        included + COMMON_INCLUDED_PATHS,
+        excluded + COMMON_EXCLUDED_PATHS,
+    )
+    lines_changed = len(
+        list(itertools.chain(*[_get_file_diff(f, commit) for f in files]))
+    )
+    if lines_changed >= MEDIUM_SIZE_LIMIT:
+        msg = (
+            "Large CLs are often more error-prone and take longer to review, "
+            "consider splitting this change up. See "
+            "https://google.github.io/eng-practices/review/developer/"
+            "small-cls.html."
+        )
+        return errors.HookWarning(msg)
+
+    return None
+
+
 # Base
 
 # A list of hooks which are not project specific and check patch description
@@ -2769,6 +2802,7 @@ _COMMON_HOOKS = [
     _check_exec_files,
     _check_for_uprev,
     _check_git_cl_presubmit,
+    _check_cl_size,
     _check_keywords,
     _check_layout_conf,
     _check_no_extra_blank_lines,
@@ -3194,7 +3228,9 @@ def _run_project_hooks(
                     errors.PrintErrorsForCommit(
                         color, hook, project.name, hook_error
                     )
-                    error_found = True
+                    error_found = any(
+                        isinstance(e, errors.HookFailure) for e in hook_error
+                    )
 
             # Clear status line after running all hooks for this commit.
             if isatty:

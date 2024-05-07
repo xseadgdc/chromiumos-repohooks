@@ -12,7 +12,7 @@ class VerifyException(Exception):
     """Basic checks failed."""
 
 
-class HookFailure(object):
+class HookFailure:
     """Contains an error message and a list of error details."""
 
     def __init__(self, msg, items=None):
@@ -21,6 +21,10 @@ class HookFailure(object):
 
     def __str__(self):
         return _FormatHookFailure(self)
+
+
+class HookWarning(HookFailure):
+    """Contains a warning message and a list of warning details."""
 
 
 _INDENT = " " * 4
@@ -68,12 +72,15 @@ def PrintErrorsForCommit(color, hook, project, error_list):
         color: terminal.Color object for colorizing output.
         hook: Hook function that generated these errors.
         project: project name
-        error_list: a list of HookFailure instances
+        error_list: a list of HookFailure and HookWarning instances
     """
-    print(
-        "[%s] %s: %s"
-        % (color.Color(color.RED, "FAILED"), project, hook.__name__)
+    contains_error = any(isinstance(e, HookFailure) for e in error_list)
+    prefix = (
+        color.Color(color.RED, "FAILED")
+        if contains_error
+        else color.Color(color.YELLOW, "WARNING")
     )
+    print("[%s] %s: %s" % (prefix, project, hook.__name__))
 
     for error in error_list:
         _PrintWithIndent(error.msg.strip(), 1)

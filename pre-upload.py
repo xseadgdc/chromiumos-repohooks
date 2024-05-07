@@ -2713,6 +2713,26 @@ def _check_git_cl_presubmit(_project, commit):
     return None
 
 
+def _check_cl_size(_project, commit, options=()):
+    included, excluded = _parse_common_inclusion_options(options)
+
+    files = _filter_files(
+        _get_affected_files(
+            commit,
+            include_deletes=False,
+            include_symlinks=False,
+        ),
+        included + COMMON_INCLUDED_PATHS,
+        excluded + COMMON_EXCLUDED_PATHS,
+    )
+
+    lines_changed = len(
+        list(itertools.chain(_get_file_diff(f, commit) for f in files))
+    )
+    if lines_changed >= 250:
+        return errors.HookWarning("Large cl")
+
+
 # Base
 
 # A list of hooks which are not project specific and check patch description
@@ -2742,6 +2762,7 @@ _COMMON_HOOKS = [
     _check_exec_files,
     _check_for_uprev,
     _check_git_cl_presubmit,
+    _check_cl_size,
     _check_keywords,
     _check_layout_conf,
     _check_no_extra_blank_lines,

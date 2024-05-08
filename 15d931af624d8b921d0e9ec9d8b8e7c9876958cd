@@ -18,6 +18,24 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "147652bf_e030c3a6",
+        "filename": "pre-upload.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 2716,
+      "author": {
+        "id": 1325055
+      },
+      "writtenOn": "2024-05-08T19:27:25Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "0acafb6a_96105d77",
+      "revId": "15d931af624d8b921d0e9ec9d8b8e7c9876958cd",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "1c94d57c_73e8e84c",
@@ -65,6 +83,30 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "d24d72b9_6bef7c04",
+        "filename": "pre-upload.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 2721,
+      "author": {
+        "id": 1325055
+      },
+      "writtenOn": "2024-05-08T19:27:25Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "cf2c2162_97827b0b",
+      "range": {
+        "startLine": 2721,
+        "startChar": 22,
+        "endLine": 2721,
+        "endChar": 40
+      },
+      "revId": "15d931af624d8b921d0e9ec9d8b8e7c9876958cd",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "c5745fa0_2e10d7f6",
@@ -78,6 +120,30 @@
       "writtenOn": "2024-05-08T16:38:18Z",
       "side": 1,
       "message": "we should probably filter known generated files too",
+      "range": {
+        "startLine": 2727,
+        "startChar": 12,
+        "endLine": 2727,
+        "endChar": 25
+      },
+      "revId": "15d931af624d8b921d0e9ec9d8b8e7c9876958cd",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1b388303_ef4b4969",
+        "filename": "pre-upload.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 2727,
+      "author": {
+        "id": 1325055
+      },
+      "writtenOn": "2024-05-08T19:27:25Z",
+      "side": 1,
+      "message": "I think most generate files would already be filtered by `COMMON_[INCLUDED|EXCLUDED]_PATHS`, e.g. `.json`, `.cfg`, `.pb2.py`, etc. are already filtered (https://source.corp.google.com/h/chromium/chromiumos/codesearch/+/main:src/repohooks/pre-upload.py;l\u003d110-139;drc\u003d95bb759a41a94230daeeb0ba36ce86aa49a746d7). These files would probably be failing long line / license checks if they were currently included.\n\nAny common generated files you think should be excluded?",
+      "parentUuid": "c5745fa0_2e10d7f6",
       "range": {
         "startLine": 2727,
         "startChar": 12,
@@ -113,6 +179,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "02567e94_4a756836",
+        "filename": "pre-upload.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 2737,
+      "author": {
+        "id": 1325055
+      },
+      "writtenOn": "2024-05-08T19:27:25Z",
+      "side": 1,
+      "message": "https://www.chromium.org/chromium-os/developer-library/reference/style-guides/python/ references https://github.com/google/styleguide/blob/gh-pages/pyguide.md, which suggests not using multiple for clauses in a comprehension: https://github.com/google/styleguide/blob/gh-pages/pyguide.md#274-decision.\n\nSo if we are strictly following the Python style guide I don\u0027t think we should use a single comprehension here. Don\u0027t have a strong opinion though. Just writing a loop an incrementing a var might be the simplest way.",
+      "parentUuid": "146cfcba_ef0a1ceb",
+      "range": {
+        "startLine": 2737,
+        "startChar": 8,
+        "endLine": 2737,
+        "endChar": 74
+      },
+      "revId": "15d931af624d8b921d0e9ec9d8b8e7c9876958cd",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "e57f19ab_67e644ed",
         "filename": "pre-upload.py",
         "patchSetId": 6
@@ -124,6 +214,30 @@
       "writtenOn": "2024-05-08T16:38:18Z",
       "side": 1,
       "message": "Instead of printing a warning for only large CLs, why not we inform the uploader of the sizes of all their commits during upload, which can help reward small CLs too.  Here\u0027s a rough example of what I\u0027m thinking (printed before hooks run):\n\n```\ncommit abcdef    S    🎉\ncommit ab1cd2    M    👍\ncommit 234abc    L    😐\ncommit 112ab1    XL   😞\n\nSave your reviewers time and reduce errors.  Small CLs are encouraged!\n```",
+      "range": {
+        "startLine": 2739,
+        "startChar": 4,
+        "endLine": 2739,
+        "endChar": 42
+      },
+      "revId": "15d931af624d8b921d0e9ec9d8b8e7c9876958cd",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "fd2bb6d0_bf264eba",
+        "filename": "pre-upload.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 2739,
+      "author": {
+        "id": 1325055
+      },
+      "writtenOn": "2024-05-08T19:27:25Z",
+      "side": 1,
+      "message": "Hmm yeah, adding the CL size to each commit line makes sense. Do you think the message about small CLs at the end would be a permanent change, or we\u0027d eventually remove it? I.e. I wonder if it feels spammy to print it on every single CL forever.",
+      "parentUuid": "e57f19ab_67e644ed",
       "range": {
         "startLine": 2739,
         "startChar": 4,
@@ -175,6 +289,54 @@
         "startChar": 37,
         "endLine": 2742,
         "endChar": 43
+      },
+      "revId": "15d931af624d8b921d0e9ec9d8b8e7c9876958cd",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c923754c_1c3287c2",
+        "filename": "pre-upload.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 2742,
+      "author": {
+        "id": 1325055
+      },
+      "writtenOn": "2024-05-08T19:27:25Z",
+      "side": 1,
+      "message": "Fix applied.",
+      "parentUuid": "a1b927c3_0d994370",
+      "range": {
+        "startLine": 2742,
+        "startChar": 37,
+        "endLine": 2742,
+        "endChar": 43
+      },
+      "revId": "15d931af624d8b921d0e9ec9d8b8e7c9876958cd",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "26301958_6acdab4a",
+        "filename": "pre-upload.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 2742,
+      "author": {
+        "id": 1325055
+      },
+      "writtenOn": "2024-05-08T19:27:25Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "10c8662d_790573dc",
+      "range": {
+        "startLine": 2742,
+        "startChar": 52,
+        "endLine": 2742,
+        "endChar": 75
       },
       "revId": "15d931af624d8b921d0e9ec9d8b8e7c9876958cd",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"

@@ -3,6 +3,23 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "0acafb6a_96105d77",
+        "filename": "pre-upload.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 2716,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2024-05-08T17:03:48Z",
+      "side": 1,
+      "message": "docstring+typing please",
+      "revId": "15d931af624d8b921d0e9ec9d8b8e7c9876958cd",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "1c94d57c_73e8e84c",
         "filename": "pre-upload.py",
         "patchSetId": 6
@@ -14,6 +31,30 @@
       "writtenOn": "2024-05-08T16:38:18Z",
       "side": 1,
       "message": "If this is just a warning, why have an option to disable it?",
+      "range": {
+        "startLine": 2721,
+        "startChar": 22,
+        "endLine": 2721,
+        "endChar": 40
+      },
+      "revId": "15d931af624d8b921d0e9ec9d8b8e7c9876958cd",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "cf2c2162_97827b0b",
+        "filename": "pre-upload.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 2721,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2024-05-08T17:03:48Z",
+      "side": 1,
+      "message": "yeah, drop this",
+      "parentUuid": "1c94d57c_73e8e84c",
       "range": {
         "startLine": 2721,
         "startChar": 22,

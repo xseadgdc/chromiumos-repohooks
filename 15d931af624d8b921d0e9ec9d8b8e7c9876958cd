@@ -322,6 +322,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "877133d4_c81a033b",
+        "filename": "pre-upload.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 2739,
+      "author": {
+        "id": 1325055
+      },
+      "writtenOn": "2024-05-09T14:46:02Z",
+      "side": 1,
+      "message": "Created https://chromium-review.googlesource.com/c/chromiumos/repohooks/+/5525711. I\u0027ll abandon this for now.",
+      "parentUuid": "1aaa676d_7d684421",
+      "range": {
+        "startLine": 2739,
+        "startChar": 4,
+        "endLine": 2739,
+        "endChar": 42
+      },
+      "revId": "15d931af624d8b921d0e9ec9d8b8e7c9876958cd",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "10c8662d_790573dc",
         "filename": "pre-upload.py",
         "patchSetId": 6

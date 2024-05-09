@@ -298,6 +298,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "1aaa676d_7d684421",
+        "filename": "pre-upload.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 2739,
+      "author": {
+        "id": 1325055
+      },
+      "writtenOn": "2024-05-09T14:03:37Z",
+      "side": 1,
+      "message": "I\u0027ll draft another CL to see what this would look like. I think at least printing the sizes w/ each commit would be useful.",
+      "parentUuid": "c26c5f65_151ceb13",
+      "range": {
+        "startLine": 2739,
+        "startChar": 4,
+        "endLine": 2739,
+        "endChar": 42
+      },
+      "revId": "15d931af624d8b921d0e9ec9d8b8e7c9876958cd",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "10c8662d_790573dc",
         "filename": "pre-upload.py",
         "patchSetId": 6

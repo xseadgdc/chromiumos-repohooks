@@ -26,6 +26,23 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "8a2c8ec8_c43114e5",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 3135,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2024-05-10T08:07:13Z",
+      "side": 1,
+      "message": "the size string is not the same width all the time which messes up alignment here.  all the other fields inside the `[...]` are kept fixed.",
+      "revId": "7fb475bbe53c85371c6816b990a93c9266bfd67c",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "21729ed4_310942e9",
         "filename": "pre-upload.py",
         "patchSetId": 2

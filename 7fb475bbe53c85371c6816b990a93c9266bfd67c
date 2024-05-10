@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a7929cb4_12784fbc",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 607,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2024-05-10T08:03:04Z",
+      "side": 1,
+      "message": "```suggestion\n    lines_changed \u003d sum(len(_get_file_diff(x, commit)) for x in files)\n```",
+      "range": {
+        "startLine": 605,
+        "startChar": 0,
+        "endLine": 607,
+        "endChar": 58
+      },
+      "revId": "7fb475bbe53c85371c6816b990a93c9266bfd67c",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "21729ed4_310942e9",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 3300,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2024-05-10T08:03:04Z",
+      "side": 1,
+      "message": "this warning (\"tip\") is always shown which is not what we want.  it should only be displayed when people have large CLs.  otherwise it\u0027s just spam, especially when i\u0027m already uploading small CLs.",
+      "revId": "7fb475bbe53c85371c6816b990a93c9266bfd67c",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}

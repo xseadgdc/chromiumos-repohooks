@@ -56,6 +56,24 @@
       "message": "this warning (\"tip\") is always shown which is not what we want.  it should only be displayed when people have large CLs.  otherwise it\u0027s just spam, especially when i\u0027m already uploading small CLs.",
       "revId": "7fb475bbe53c85371c6816b990a93c9266bfd67c",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d6d5a0c4_b8983c5a",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 3300,
+      "author": {
+        "id": 1325055
+      },
+      "writtenOn": "2024-05-10T13:22:08Z",
+      "side": 1,
+      "message": "Ended up doing this b/c of the thread here: https://chromium-review.googlesource.com/c/chromiumos/repohooks/+/5522347/6..8/pre-upload.py#b2739. I\u0027m happy to move back to it just being a warning (and keeping the size on the commit lines added in this CL). +jrosenth@chromium.org for thoughts.",
+      "parentUuid": "21729ed4_310942e9",
+      "revId": "7fb475bbe53c85371c6816b990a93c9266bfd67c",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

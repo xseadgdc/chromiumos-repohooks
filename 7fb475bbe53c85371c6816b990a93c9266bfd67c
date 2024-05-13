@@ -22,6 +22,30 @@
       },
       "revId": "7fb475bbe53c85371c6816b990a93c9266bfd67c",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "029fc706_a2d209d1",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 3302,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2024-05-13T17:41:14Z",
+      "side": 0,
+      "message": "correct, although i\u0027m good doing that as a follow up CL so we can keep the sizes in place rather than pull the whole thing",
+      "parentUuid": "ca432343_fc935006",
+      "range": {
+        "startLine": 3300,
+        "startChar": 12,
+        "endLine": 3302,
+        "endChar": 31
+      },
+      "revId": "7fb475bbe53c85371c6816b990a93c9266bfd67c",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

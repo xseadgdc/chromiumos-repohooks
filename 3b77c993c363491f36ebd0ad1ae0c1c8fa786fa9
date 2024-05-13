@@ -22,6 +22,30 @@
       },
       "revId": "3b77c993c363491f36ebd0ad1ae0c1c8fa786fa9",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "855f4a6a_f1bf707a",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 3139,
+      "author": {
+        "id": 1325055
+      },
+      "writtenOn": "2024-05-13T19:33:54Z",
+      "side": 1,
+      "message": "Fix applied.",
+      "parentUuid": "0700d1e7_c0de43d8",
+      "range": {
+        "startLine": 3133,
+        "startChar": 0,
+        "endLine": 3139,
+        "endChar": 64
+      },
+      "revId": "3b77c993c363491f36ebd0ad1ae0c1c8fa786fa9",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

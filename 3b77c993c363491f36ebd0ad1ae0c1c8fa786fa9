@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0700d1e7_c0de43d8",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 3139,
+      "author": {
+        "id": 1330845
+      },
+      "writtenOn": "2024-05-13T15:55:11Z",
+      "side": 1,
+      "message": "```suggestion\n                \"[%s %i/%i %s %-2s] %s\"\n                % (\n                    color.Color(color.CYAN, \"COMMIT\"),\n                    i + 1,\n                    commit_count,\n                    commit[0:12],\n                    _get_cl_size_string(color, commit),\n```",
+      "range": {
+        "startLine": 3133,
+        "startChar": 0,
+        "endLine": 3139,
+        "endChar": 64
+      },
+      "revId": "3b77c993c363491f36ebd0ad1ae0c1c8fa786fa9",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}

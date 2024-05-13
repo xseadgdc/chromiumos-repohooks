@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ca432343_fc935006",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 3302,
+      "author": {
+        "id": 1330845
+      },
+      "writtenOn": "2024-05-13T15:56:25Z",
+      "side": 0,
+      "message": "From the conversation on the original CL, it sounds like we still want this to show when at least one commit is XL sized?",
+      "range": {
+        "startLine": 3300,
+        "startChar": 12,
+        "endLine": 3302,
+        "endChar": 31
+      },
+      "revId": "7fb475bbe53c85371c6816b990a93c9266bfd67c",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}

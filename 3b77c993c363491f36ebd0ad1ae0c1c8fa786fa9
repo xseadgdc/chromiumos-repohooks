@@ -46,6 +46,30 @@
       },
       "revId": "3b77c993c363491f36ebd0ad1ae0c1c8fa786fa9",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f1e3608f_5553e554",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 3139,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2024-05-14T07:33:27Z",
+      "side": 1,
+      "message": "hrm neither of these versions work because they adjust the size after the escape sequences have been added, so they\u0027re always at least 2 bytes\n\nprob easiest to change _get_cl_size_string directly where it constructs the constant strings.",
+      "parentUuid": "855f4a6a_f1bf707a",
+      "range": {
+        "startLine": 3133,
+        "startChar": 0,
+        "endLine": 3139,
+        "endChar": 64
+      },
+      "revId": "3b77c993c363491f36ebd0ad1ae0c1c8fa786fa9",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

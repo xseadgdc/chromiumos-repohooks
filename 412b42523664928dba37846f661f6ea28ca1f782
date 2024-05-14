@@ -1,0 +1,78 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "490ca774_8ad3f0e6",
+        "filename": "errors.py",
+        "patchSetId": 10
+      },
+      "lineNbr": 15,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2024-05-14T18:21:12Z",
+      "side": 1,
+      "message": "let\u0027s refactor this into a base `HookResult`, and have `HookFailure` and `HookWarning` extend those classes",
+      "revId": "412b42523664928dba37846f661f6ea28ca1f782",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "cd521078_264c9b62",
+        "filename": "errors.py",
+        "patchSetId": 10
+      },
+      "lineNbr": 84,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2024-05-14T18:21:12Z",
+      "side": 1,
+      "message": "the approach i took in the aosp repohooks fork was to define a `is_warning` method and when instantiating the result, declare it to be an \"error\" as appropriate.  then we don\u0027t need to test identity.",
+      "revId": "412b42523664928dba37846f661f6ea28ca1f782",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8c69866b_98ec9992",
+        "filename": "errors.py",
+        "patchSetId": 10
+      },
+      "lineNbr": 90,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2024-05-14T18:21:12Z",
+      "side": 1,
+      "message": "while you\u0027re here\n\n```suggestion\n    print(f\"[{prefix}] {project}: {hook.__name__}\")\n```",
+      "revId": "412b42523664928dba37846f661f6ea28ca1f782",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c9ee2e10_5f9cc89a",
+        "filename": "pre-upload.py",
+        "patchSetId": 10
+      },
+      "lineNbr": 597,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2024-05-14T18:21:12Z",
+      "side": 1,
+      "message": "would `enum.IntEnum` make this cleaner ?\n\n```\nclass ChangeSize(enum.IntEnum):\n  XS \u003d 10\n  S \u003d 50\n  M \u003d 250\n  L \u003d 1000\n```",
+      "range": {
+        "startLine": 594,
+        "startChar": 0,
+        "endLine": 597,
+        "endChar": 20
+      },
+      "revId": "412b42523664928dba37846f661f6ea28ca1f782",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}

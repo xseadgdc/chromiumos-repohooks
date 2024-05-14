@@ -225,6 +225,30 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "67110159_bc494dc0",
+        "filename": "pre-upload.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 2737,
+      "author": {
+        "id": 1325055
+      },
+      "writtenOn": "2024-05-14T18:02:13Z",
+      "side": 1,
+      "message": "Lines are now counted with `sum(len(_get_file_diff(x, commit)) for x in files)`.",
+      "parentUuid": "d7c4bddc_344cd226",
+      "range": {
+        "startLine": 2737,
+        "startChar": 8,
+        "endLine": 2737,
+        "endChar": 74
+      },
+      "revId": "15d931af624d8b921d0e9ec9d8b8e7c9876958cd",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "e57f19ab_67e644ed",
@@ -334,6 +358,30 @@
       "side": 1,
       "message": "Created https://chromium-review.googlesource.com/c/chromiumos/repohooks/+/5525711. I\u0027ll abandon this for now.",
       "parentUuid": "1aaa676d_7d684421",
+      "range": {
+        "startLine": 2739,
+        "startChar": 4,
+        "endLine": 2739,
+        "endChar": 42
+      },
+      "revId": "15d931af624d8b921d0e9ec9d8b8e7c9876958cd",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c43b76af_a887933c",
+        "filename": "pre-upload.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 2739,
+      "author": {
+        "id": 1325055
+      },
+      "writtenOn": "2024-05-14T18:02:13Z",
+      "side": 1,
+      "message": "Reviving this CL after feedback on that CL that people don\u0027t like the tip always being printed.",
+      "parentUuid": "877133d4_c81a033b",
       "range": {
         "startLine": 2739,
         "startChar": 4,

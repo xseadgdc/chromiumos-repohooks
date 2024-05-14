@@ -16,6 +16,24 @@
       "message": "```suggestion\ndef _check_cl_size(_project: Project, commit: str, options: Sequence[str] \u003d ()) -\u003e None:\n```",
       "revId": "5d7b3548c7e7b7a5f0c479e82a3b43f7af503984",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ecb378ac_0c14ef3f",
+        "filename": "pre-upload.py",
+        "patchSetId": 8
+      },
+      "lineNbr": 2716,
+      "author": {
+        "id": 1325055
+      },
+      "writtenOn": "2024-05-14T18:02:13Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "aa2df7d0_cbd9f4bc",
+      "revId": "5d7b3548c7e7b7a5f0c479e82a3b43f7af503984",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ],
   "submitRequirementResults": [

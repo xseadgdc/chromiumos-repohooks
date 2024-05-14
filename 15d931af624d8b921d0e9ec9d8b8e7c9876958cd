@@ -154,6 +154,30 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "953e7106_620befbf",
+        "filename": "pre-upload.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 2727,
+      "author": {
+        "id": 1325055
+      },
+      "writtenOn": "2024-05-14T18:06:31Z",
+      "side": 1,
+      "message": "There\u0027s a unit test for this (checks .cfg files are filtered). Happy to add more file to the exclude list.",
+      "parentUuid": "1b388303_ef4b4969",
+      "range": {
+        "startLine": 2727,
+        "startChar": 12,
+        "endLine": 2727,
+        "endChar": 25
+      },
+      "revId": "15d931af624d8b921d0e9ec9d8b8e7c9876958cd",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "146cfcba_ef0a1ceb",

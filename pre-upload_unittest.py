@@ -12,6 +12,7 @@ from unittest import mock
 
 import errors
 
+from chromite.lib import build_query
 from chromite.lib import constants
 from chromite.lib import cros_test_lib
 from chromite.lib import git
@@ -2474,6 +2475,48 @@ class HelpersTest(PreUploadTestCase, cros_test_lib.TempDirTestCase):
         self.assertEqual(
             pre_upload._get_affected_files("HEAD", relative=True), []
         )
+
+
+class CrosWorkonRevbumpEclassTest(PreUploadTestCase):
+    """Tests for _check_cros_workon_revbump_eclass."""
+
+    def setUp(self):
+        self.file_mock = self.PatchObject(pre_upload, "_get_affected_files")
+        self.bq_mock = self.PatchObject(build_query, "Overlay")
+
+    def _constructEbuilds(self, attrs=()):
+        Attr = cros_test_lib.EasyAttr
+        ebuilds = []
+        for x in attrs:
+            ebuilds.append(Attr(eclasses=x[0], package_info=Attr(cp=x[1])))
+        return Attr(ebuilds=ebuilds)
+
+    def testPass(self):
+        """All packages revbumped with the modified eclass"""
+        self.file_mock.return_value = [
+            "eclass/base.eclass",
+            "category/pkg1/files/revision_bump",
+            "category/pkg2/pkg2.ebuild",
+        ]
+        self.bq_mock.return_value = self._constructEbuilds(
+            attrs=[
+                ("base", "category/pkg1"),
+                ("base", "category/pkg2"),
+                ("irrelevant-eclass", "fake/fake"),
+            ]
+        )
+
+        failures = pre_upload._check_cros_workon_revbump_eclass(
+            ProjectNamed("PROJECT"),
+            "COMMIT",
+            options=("base.eclass",),
+        )
+
+        if failures:
+            for x in failures:
+                print(errors._FormatHookFailure(x))
+
+        self.assertIsNone(failures)
 
 
 class ExecFilesTest(PreUploadTestCase):

@@ -16,6 +16,24 @@
       "message": "needs switching to new API",
       "revId": "36c4c9fe2c9f8060c9a9a178631e6757b38fdd87",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3a38b644_86b7f482",
+        "filename": "pre-upload.py",
+        "patchSetId": 13
+      },
+      "lineNbr": 3280,
+      "author": {
+        "id": 1325055
+      },
+      "writtenOn": "2024-05-15T14:11:43Z",
+      "side": 1,
+      "message": "Sent https://chromium-review.googlesource.com/c/chromiumos/repohooks/+/5541825.",
+      "parentUuid": "b2b86c84_ebb0a24c",
+      "revId": "36c4c9fe2c9f8060c9a9a178631e6757b38fdd87",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

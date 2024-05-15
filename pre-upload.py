@@ -52,6 +52,7 @@ elif __name__ == "__main__":
 # The sys.path monkey patching confuses the linter.
 # pylint: disable=wrong-import-position
 from chromite.format import formatters
+from chromite.lib import build_query
 from chromite.lib import commandline
 from chromite.lib import constants
 from chromite.lib import cros_build_lib
@@ -2611,6 +2612,48 @@ def _check_filepath_chartype(_project, commit):
     return None
 
 
+def _check_eclass(project, commit, options=()):
+    """Checks if packages inheriting the updated eclass also get rev-bumped."""
+
+    OVERLAY = Path(project.dir)
+
+    # Only the eclasses listed here will be checked. Extend the list if needed.
+    ECLASS_PATHS = [
+        r"cros-kernel.eclass$",
+        r"cros-kernel2.eclass$",
+    ]
+
+    files = _get_affected_files(commit, relative=True)
+    eclasses = _filter_files(files, ECLASS_PATHS)
+
+    for eclass in eclasses:
+        eclass = Path(eclass)
+
+        # Find all the ebuilds that are under the same project overlay
+        # (e.g. src/third_party/chromiumos-overlay/) and inherit this eclass,
+        # and extract their category/package string.
+        pkgs = {
+            ebuild.package_info.cp
+            for ebuild in build_query.Ebuild.find_all()
+            if OVERLAY == ebuild.overlay.path and eclass.stem in ebuild.eclasses
+        }
+
+        # Filter out the packages that didn't get updated in this commit.
+        pkgs_without_update = {
+            pkg for pkg in pkgs if not any(x.startswith(pkg) for x in files)
+        }
+
+        if pkgs_without_update:
+            pkgs_str = "\n".join(sorted(str(x) for x in pkgs_without_update))
+            return errors.HookFailure(
+                f"(b/201299127) '{eclass}' is modified.\n"
+                f"Commit some changes for following package(s), preferably\n"
+                f"in 'files/revision_bump':\n"
+                f"{pkgs_str}"
+            )
+    return None
+
+
 def _check_exec_files(_project, commit):
     """Make +x bits on files."""
     # List of files that should never be +x.
@@ -2737,6 +2780,7 @@ _COMMON_HOOKS = [
     _check_ebuild_owners,
     _check_ebuild_r0,
     _check_ebuild_virtual_pv,
+    _check_eclass,
     _check_exec_files,
     _check_for_uprev,
     _check_git_cl_presubmit,
@@ -2764,6 +2808,7 @@ _HOOK_FLAGS = {
     "checkpatch_check": _run_checkpatch,
     "contribution_check": _check_change_is_contribution,
     "cros_license_check": _check_cros_license,
+    "eclass_check": _check_eclass,
     "exec_files_check": _check_exec_files,
     "filepath_chartype_check": _check_filepath_chartype,
     "git_cl_presubmit": _check_git_cl_presubmit,

@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "79fc5b83_98d5f851",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1302705
+      },
+      "writtenOn": "2024-05-16T04:42:42Z",
+      "side": 1,
+      "message": "The counterpart change for PRESUBMIT is in CL:5541540",
+      "revId": "276a57645b3191d58302ec377e14181ed61ce118",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}

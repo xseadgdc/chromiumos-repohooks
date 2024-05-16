@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "81f812f7_6797fb09",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2024-05-16T19:34:09Z",
+      "side": 1,
+      "message": "i\u0027m based towards right justified instead of left, but i won\u0027t fight ya over it :P",
+      "revId": "973220e5f53c69c14f8c82456ad057879a670d01",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}

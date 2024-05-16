@@ -119,6 +119,24 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "8acbe977_9fc1d009",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 3135,
+      "author": {
+        "id": 1325055
+      },
+      "writtenOn": "2024-05-16T19:25:11Z",
+      "side": 1,
+      "message": "Yeah, this wasn\u0027t working b/c of the color codes. Fix in https://chromium-review.googlesource.com/c/chromiumos/repohooks/+/5544306.",
+      "parentUuid": "f68bba9b_c1056180",
+      "revId": "7fb475bbe53c85371c6816b990a93c9266bfd67c",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "21729ed4_310942e9",

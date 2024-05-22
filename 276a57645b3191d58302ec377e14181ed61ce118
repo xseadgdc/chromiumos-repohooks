@@ -16,6 +16,193 @@
       "message": "The counterpart change for PRESUBMIT is in CL:5541540",
       "revId": "276a57645b3191d58302ec377e14181ed61ce118",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d83a9b1e_057a8c8b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2024-05-22T05:54:46Z",
+      "side": 1,
+      "message": "can you write unittests ?  we should have mocks/examples for _get_affected_files usage.  i think you\u0027d just have to mock out the build_query API yourself after that.",
+      "revId": "276a57645b3191d58302ec377e14181ed61ce118",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "075d7b97_178f19a9",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 2620,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2024-05-22T05:54:46Z",
+      "side": 1,
+      "message": "we could move this into the PRESUBMIT.cfg file so we don\u0027t have to hardcode anything in this file\n\n```\n# PRESUBMIT.cfg\n[Hook Overrides Options]\neclass_check: cros-kernel.eclass cros-kernel2.eclass\n```\n```\n# pre-upload.py\n  eclass_paths \u003d [re.escape(x) for x in options]\n  if not eclass_paths:\n    return None\n```",
+      "revId": "276a57645b3191d58302ec377e14181ed61ce118",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b6ab0705_7d69395c",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 2624,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2024-05-22T05:54:46Z",
+      "side": 1,
+      "message": "```suggestion\n    ECLASS_PATHS \u003d (\n        r\"cros-kernel.eclass$\",\n        r\"cros-kernel2.eclass$\",\n    )\n```\n\nuse tuples for constants",
+      "range": {
+        "startLine": 2621,
+        "startChar": 0,
+        "endLine": 2624,
+        "endChar": 5
+      },
+      "fixSuggestions": [
+        {
+          "fixId": "8f8a7d41_4e57fa24",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "pre-upload.py",
+              "range": {
+                "startLine": 2621,
+                "startChar": 0,
+                "endLine": 2622,
+                "endChar": 0
+              },
+              "replacement": "    ECLASS_PATHS \u003d (\n"
+            },
+            {
+              "path": "pre-upload.py",
+              "range": {
+                "startLine": 2624,
+                "startChar": 0,
+                "endLine": 2625,
+                "endChar": 0
+              },
+              "replacement": "    )\n"
+            }
+          ]
+        }
+      ],
+      "revId": "276a57645b3191d58302ec377e14181ed61ce118",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1fbdd65f_d7035eea",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 2637,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2024-05-22T05:54:46Z",
+      "side": 1,
+      "message": "this walks every overlay in the source checkout which we don\u0027t want as that\u0027s pretty expensive.  yes, you filter it out below with the OVERLAY check, but we shouldn\u0027t enumerate it in the first place.\n\ni think you want `build_query.Overlay(project.dir).ebuilds` instead",
+      "revId": "276a57645b3191d58302ec377e14181ed61ce118",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "88d8a6a6_a746411f",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 2643,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2024-05-22T05:54:46Z",
+      "side": 1,
+      "message": "this does partial matches.  so it\u0027d incorrectly match `foo/bar-blah` if `foo/bar` is touched.  i think you need to force a `/` in here.\n\n```suggestion\n            pkg for pkg in pkgs if not any(x.startswith(f\"{pkg}/\") for x in files)\n```",
+      "revId": "276a57645b3191d58302ec377e14181ed61ce118",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "88fbb20c_6d4f90cf",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 2647,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2024-05-22T05:54:46Z",
+      "side": 1,
+      "message": "you don\u0027t need to do this yourself.  pass pkgs_without_update to HookFailure as the 2nd argument and it\u0027ll format the list of items for you.",
+      "revId": "276a57645b3191d58302ec377e14181ed61ce118",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e7d14ff8_83e8551b",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 2648,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2024-05-22T05:54:46Z",
+      "side": 1,
+      "message": "don\u0027t return right away -- accumulate the errors and return at the end\n\n```\nerrors \u003d []\n...\n  errors.append(errors.HookFailure(....))\n...\nreturn errors\n```",
+      "revId": "276a57645b3191d58302ec377e14181ed61ce118",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e21ee9e6_3f2c4ae2",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 2783,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2024-05-22T05:54:46Z",
+      "side": 1,
+      "message": "by listing it here, you\u0027re enabling it by default in every project.  i don\u0027t think that\u0027s what you intended.  or at least, we don\u0027t need https://crrev.com/c/5541540 if we turn it on here.\n\ni think it\u0027s fine to leave it here, but we have to be careful above in the hook to make sure it\u0027s cheap in the noop case.",
+      "revId": "276a57645b3191d58302ec377e14181ed61ce118",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5125e6c9_303d01d0",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 2811,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2024-05-22T05:54:46Z",
+      "side": 1,
+      "message": "this is a very generic name.  let\u0027s go with something like \"cros_workon_revbump_eclass_check\", or something along those lines.",
+      "revId": "276a57645b3191d58302ec377e14181ed61ce118",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

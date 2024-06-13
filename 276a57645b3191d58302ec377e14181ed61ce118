@@ -53,6 +53,24 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "69f66941_2576b05f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1302705
+      },
+      "writtenOn": "2024-06-13T18:05:52Z",
+      "side": 1,
+      "message": "Sorry for the delay. I\u0027m new to the unittest so it took me some time to realize how to mock the attributes for build_query.",
+      "parentUuid": "c3859901_3ae680c9",
+      "revId": "276a57645b3191d58302ec377e14181ed61ce118",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "075d7b97_178f19a9",
@@ -66,6 +84,24 @@
       "writtenOn": "2024-05-22T05:54:46Z",
       "side": 1,
       "message": "we could move this into the PRESUBMIT.cfg file so we don\u0027t have to hardcode anything in this file\n\n```\n# PRESUBMIT.cfg\n[Hook Overrides Options]\neclass_check: cros-kernel.eclass cros-kernel2.eclass\n```\n```\n# pre-upload.py\n  eclass_paths \u003d [re.escape(x) for x in options]\n  if not eclass_paths:\n    return None\n```",
+      "revId": "276a57645b3191d58302ec377e14181ed61ce118",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "0c15b664_da9aca50",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 2620,
+      "author": {
+        "id": 1302705
+      },
+      "writtenOn": "2024-06-13T18:05:52Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "075d7b97_178f19a9",
       "revId": "276a57645b3191d58302ec377e14181ed61ce118",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
@@ -121,6 +157,30 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "824d0899_4587e3c9",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 2624,
+      "author": {
+        "id": 1302705
+      },
+      "writtenOn": "2024-06-13T18:05:52Z",
+      "side": 1,
+      "message": "Moved to PRESUBMIT.cfg",
+      "parentUuid": "b6ab0705_7d69395c",
+      "range": {
+        "startLine": 2621,
+        "startChar": 0,
+        "endLine": 2624,
+        "endChar": 5
+      },
+      "revId": "276a57645b3191d58302ec377e14181ed61ce118",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "1fbdd65f_d7035eea",
@@ -134,6 +194,24 @@
       "writtenOn": "2024-05-22T05:54:46Z",
       "side": 1,
       "message": "this walks every overlay in the source checkout which we don\u0027t want as that\u0027s pretty expensive.  yes, you filter it out below with the OVERLAY check, but we shouldn\u0027t enumerate it in the first place.\n\ni think you want `build_query.Overlay(project.dir).ebuilds` instead",
+      "revId": "276a57645b3191d58302ec377e14181ed61ce118",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ecd57fdc_7600c21b",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 2637,
+      "author": {
+        "id": 1302705
+      },
+      "writtenOn": "2024-06-13T18:05:52Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "1fbdd65f_d7035eea",
       "revId": "276a57645b3191d58302ec377e14181ed61ce118",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
@@ -155,6 +233,24 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "a3a60848_7952dfe9",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 2643,
+      "author": {
+        "id": 1302705
+      },
+      "writtenOn": "2024-06-13T18:05:52Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "88d8a6a6_a746411f",
+      "revId": "276a57645b3191d58302ec377e14181ed61ce118",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "88fbb20c_6d4f90cf",
@@ -168,6 +264,24 @@
       "writtenOn": "2024-05-22T05:54:46Z",
       "side": 1,
       "message": "you don\u0027t need to do this yourself.  pass pkgs_without_update to HookFailure as the 2nd argument and it\u0027ll format the list of items for you.",
+      "revId": "276a57645b3191d58302ec377e14181ed61ce118",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a25bce4e_9b6a1bcb",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 2647,
+      "author": {
+        "id": 1302705
+      },
+      "writtenOn": "2024-06-13T18:05:52Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "88fbb20c_6d4f90cf",
       "revId": "276a57645b3191d58302ec377e14181ed61ce118",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
@@ -189,6 +303,24 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "ce7f435d_d0ead6c9",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 2648,
+      "author": {
+        "id": 1302705
+      },
+      "writtenOn": "2024-06-13T18:05:52Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "e7d14ff8_83e8551b",
+      "revId": "276a57645b3191d58302ec377e14181ed61ce118",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "e21ee9e6_3f2c4ae2",
@@ -206,6 +338,24 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "bace6d1c_a36540a7",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 2783,
+      "author": {
+        "id": 1302705
+      },
+      "writtenOn": "2024-06-13T18:05:52Z",
+      "side": 1,
+      "message": "Right, that\u0027s not what I expected. Removed.",
+      "parentUuid": "e21ee9e6_3f2c4ae2",
+      "revId": "276a57645b3191d58302ec377e14181ed61ce118",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "5125e6c9_303d01d0",
@@ -219,6 +369,24 @@
       "writtenOn": "2024-05-22T05:54:46Z",
       "side": 1,
       "message": "this is a very generic name.  let\u0027s go with something like \"cros_workon_revbump_eclass_check\", or something along those lines.",
+      "revId": "276a57645b3191d58302ec377e14181ed61ce118",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "75f85bd5_8d047c00",
+        "filename": "pre-upload.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 2811,
+      "author": {
+        "id": 1302705
+      },
+      "writtenOn": "2024-06-13T18:05:52Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "5125e6c9_303d01d0",
       "revId": "276a57645b3191d58302ec377e14181ed61ce118",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }

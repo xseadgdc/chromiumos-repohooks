@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6559c412_2bb96078",
+        "filename": "pre-upload.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 2655,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2024-06-15T04:08:09Z",
+      "side": 1,
+      "message": "you don\u0027t need `or None`.  the framework should handle `[]` fine.\n\n\n\n```suggestion\n    return error_list\n```",
+      "revId": "0fa3c79daafea1d8af5a6c75a5cb59cf6b63be76",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}

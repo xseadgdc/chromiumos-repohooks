@@ -22,6 +22,30 @@
       },
       "revId": "2b3d85d422e0ef2ee892c65eee17a759e2a15a1e",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3d20d7d7_1ccd0953",
+        "filename": "pre-upload.py",
+        "patchSetId": 8
+      },
+      "lineNbr": 2716,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2024-06-17T21:31:34Z",
+      "side": 1,
+      "message": "you\u0027re not wrong, but i think it\u0027s uncommon enough to not worry about getting it perfect, especially wrt low overhead check running outside the SDK.\n\nour metadata generator runs every ~20 minutes to update the checked in md5-cache files.  so for this to be flaky, you\u0027d have to:\n\n* a CL landed that added usage of the eclass\n* you synced before the generator ran (a ~20 min window)\n* you change the eclass and pre-upload misses the new usage\n* a sync+rebase would fix\n\nor\n\n* a CL landed that removed usage of the eclass\n* you synced before the generator ran (a ~20 min window)\n* you change the eclass and pre-upload incorrectly thinks it\u0027s still in use\n* a sync+rebase would fix\n\nor\n\n* you change an ebuild to add or remove the eclass usage\n* you change an eclass\n* pre-upload thinks the eclass isn\u0027t/is used when it should/shouldn\u0027t be",
+      "parentUuid": "727492a2_ef252b94",
+      "range": {
+        "startLine": 2716,
+        "startChar": 30,
+        "endLine": 2716,
+        "endChar": 45
+      },
+      "revId": "2b3d85d422e0ef2ee892c65eee17a759e2a15a1e",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

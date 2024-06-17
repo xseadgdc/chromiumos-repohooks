@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "727492a2_ef252b94",
+        "filename": "pre-upload.py",
+        "patchSetId": 8
+      },
+      "lineNbr": 2716,
+      "author": {
+        "id": 1330845
+      },
+      "writtenOn": "2024-06-17T19:48:18Z",
+      "side": 1,
+      "message": "Note this currently relies upon the `md5-cache` files being up-to-date to have any value at all.  I suspect it\u0027ll cause this pre-upload hook to have flaky results.",
+      "range": {
+        "startLine": 2716,
+        "startChar": 30,
+        "endLine": 2716,
+        "endChar": 45
+      },
+      "revId": "2b3d85d422e0ef2ee892c65eee17a759e2a15a1e",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}

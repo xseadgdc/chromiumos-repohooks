@@ -16,6 +16,92 @@
       "message": "Automatically set CQ+1 by AutoRunner. See go/chromeos-cqw:auto-runner-doc for details. \nReport Bugs/Feedback: go/cros-auto-runner-bug. \n",
       "revId": "11ed02edf4a427e9bc975cfab48fe7967e02135b",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "730dd11c_4e28c7ab",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 2840,
+      "author": {
+        "id": 1289508
+      },
+      "writtenOn": "2024-09-24T23:29:19Z",
+      "side": 1,
+      "message": "This name should be more specific. The prefix requirement isn\u0027t a generic JSON requirement, so the name should be more specific to the use case.\n\nWe could almost leave the first condition here and enable it globally, and move just the prefix check to a separate, more specific function that checks the project name, but we have at least the disk_layout.json files that allow comments (there\u0027s custom parsing to support them), so it\u0027d be best to check if there\u0027s any other weird .json files in our tree first rather than doing it here and just hoping it doesn\u0027t affect anyone. To be clear, that\u0027s not something you need to do, just adding context.",
+      "range": {
+        "startLine": 2840,
+        "startChar": 4,
+        "endLine": 2840,
+        "endChar": 22
+      },
+      "revId": "11ed02edf4a427e9bc975cfab48fe7967e02135b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ebace413_5f3d3e98",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 2868,
+      "author": {
+        "id": 1289508
+      },
+      "writtenOn": "2024-09-24T23:29:19Z",
+      "side": 1,
+      "message": "It\u0027s only the top level dict that has to meet the no-prefix requirement, or do nested dicts need that too?",
+      "revId": "11ed02edf4a427e9bc975cfab48fe7967e02135b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ef9e159e_ee802dc8",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 2873,
+      "author": {
+        "id": 1289508
+      },
+      "writtenOn": "2024-09-24T23:29:19Z",
+      "side": 1,
+      "message": "nit: if you sort them, then you should be able to always say key1 is a prefix of key2, i.e. `sorted([\u0027ab\u0027, \u0027a\u0027]) \u003d\u003d [\u0027a\u0027, \u0027ab\u0027]`.\n\n```suggestion\n                        file_prefix_errors.append(sorted([key1, key2]))\n```",
+      "range": {
+        "startLine": 2873,
+        "startChar": 50,
+        "endLine": 2873,
+        "endChar": 62
+      },
+      "revId": "11ed02edf4a427e9bc975cfab48fe7967e02135b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "dc6cbc0d_74577585",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 2889,
+      "author": {
+        "id": 1289508
+      },
+      "writtenOn": "2024-09-24T23:29:19Z",
+      "side": 1,
+      "message": "see above comment\n```suggestion\n                    f\"{file}: Key \u0027{key1}\u0027 is a prefix of \u0027{key2}\u0027\"\n```",
+      "range": {
+        "startLine": 2888,
+        "startChar": 20,
+        "endLine": 2889,
+        "endChar": 48
+      },
+      "revId": "11ed02edf4a427e9bc975cfab48fe7967e02135b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

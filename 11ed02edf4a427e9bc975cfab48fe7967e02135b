@@ -41,6 +41,30 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "8c6d3e76_22edabcb",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 2840,
+      "author": {
+        "id": 1526258
+      },
+      "writtenOn": "2024-09-25T07:47:47Z",
+      "side": 1,
+      "message": "Function name updated.\n\nThe first condition loads json file to ensure it\u0027s parseable. However the json module in Python doesn\u0027t allow comment. So if we want to enable it globally, we need some pre-processing to ignore the comments and then check the payload part.",
+      "parentUuid": "730dd11c_4e28c7ab",
+      "range": {
+        "startLine": 2840,
+        "startChar": 4,
+        "endLine": 2840,
+        "endChar": 22
+      },
+      "revId": "11ed02edf4a427e9bc975cfab48fe7967e02135b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "ebace413_5f3d3e98",
@@ -54,6 +78,24 @@
       "writtenOn": "2024-09-24T23:29:19Z",
       "side": 1,
       "message": "It\u0027s only the top level dict that has to meet the no-prefix requirement, or do nested dicts need that too?",
+      "revId": "11ed02edf4a427e9bc975cfab48fe7967e02135b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "20a18c58_6b26380e",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 2868,
+      "author": {
+        "id": 1526258
+      },
+      "writtenOn": "2024-09-25T07:47:47Z",
+      "side": 1,
+      "message": "Only the top level dict has to meet the requirement. \n\nThe json file consists of multiple battery config:\n```\n{\n    \"battery_config_1\": { (information of the battery)... },\n    \"battery_config_2\": {...},\n    ... \n}\n```\nWe need to make sure the key of battery config meets the no-prefix condition.\n\nReference: https://docs.google.com/document/d/1KweeFgsb4wKAu1eprS2mBqHCs7WZicogWCC_lHU2z4g/edit?tab\u003dt.0",
+      "parentUuid": "ebace413_5f3d3e98",
       "revId": "11ed02edf4a427e9bc975cfab48fe7967e02135b",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
@@ -81,6 +123,30 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "d6864b10_cd18787b",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 2873,
+      "author": {
+        "id": 1526258
+      },
+      "writtenOn": "2024-09-25T07:47:47Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "ef9e159e_ee802dc8",
+      "range": {
+        "startLine": 2873,
+        "startChar": 50,
+        "endLine": 2873,
+        "endChar": 62
+      },
+      "revId": "11ed02edf4a427e9bc975cfab48fe7967e02135b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "dc6cbc0d_74577585",
@@ -94,6 +160,30 @@
       "writtenOn": "2024-09-24T23:29:19Z",
       "side": 1,
       "message": "see above comment\n```suggestion\n                    f\"{file}: Key \u0027{key1}\u0027 is a prefix of \u0027{key2}\u0027\"\n```",
+      "range": {
+        "startLine": 2888,
+        "startChar": 20,
+        "endLine": 2889,
+        "endChar": 48
+      },
+      "revId": "11ed02edf4a427e9bc975cfab48fe7967e02135b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e4e51b9b_bdc6e8b3",
+        "filename": "pre-upload.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 2889,
+      "author": {
+        "id": 1526258
+      },
+      "writtenOn": "2024-09-25T07:47:47Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "dc6cbc0d_74577585",
       "range": {
         "startLine": 2888,
         "startChar": 20,

@@ -24,6 +24,30 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "f6f661c9_fd1efbf9",
+        "filename": "pre-upload.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 2840,
+      "author": {
+        "id": 1526258
+      },
+      "writtenOn": "2024-09-26T06:38:31Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "39d7af84_aeb8a623",
+      "range": {
+        "startLine": 2840,
+        "startChar": 27,
+        "endLine": 2840,
+        "endChar": 42
+      },
+      "revId": "c553093b0e2f1540805008e2348b49b0ba4a1267",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "79961771_14b8aa05",
@@ -37,6 +61,30 @@
       "writtenOn": "2024-09-25T15:41:40Z",
       "side": 1,
       "message": "nit: A descriptor here for what type of JSON requires the prefix check seems like it would be helpful as a breadcrumb, e.g. `BCIC JSON configs` or whatever makes sense.",
+      "range": {
+        "startLine": 2841,
+        "startChar": 44,
+        "endLine": 2841,
+        "endChar": 54
+      },
+      "revId": "c553093b0e2f1540805008e2348b49b0ba4a1267",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3eabf98b_47303bb9",
+        "filename": "pre-upload.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 2841,
+      "author": {
+        "id": 1526258
+      },
+      "writtenOn": "2024-09-26T06:38:31Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "79961771_14b8aa05",
       "range": {
         "startLine": 2841,
         "startChar": 44,
@@ -70,6 +118,30 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "49432bc5_3fdf13f7",
+        "filename": "pre-upload.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 2845,
+      "author": {
+        "id": 1526258
+      },
+      "writtenOn": "2024-09-26T06:38:31Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "61889f2b_e77d120c",
+      "range": {
+        "startLine": 2845,
+        "startChar": 0,
+        "endLine": 2845,
+        "endChar": 80
+      },
+      "revId": "c553093b0e2f1540805008e2348b49b0ba4a1267",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "f2c98d33_6778ad1b",
@@ -83,6 +155,30 @@
       "writtenOn": "2024-09-25T15:41:40Z",
       "side": 1,
       "message": "```suggestion\n    \"\"\"Tests for _check_json_key_prefix.\"\"\"\n```",
+      "range": {
+        "startLine": 3430,
+        "startChar": 17,
+        "endLine": 3430,
+        "endChar": 35
+      },
+      "revId": "c553093b0e2f1540805008e2348b49b0ba4a1267",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "52638fb3_5914e8fc",
+        "filename": "pre-upload_unittest.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 3430,
+      "author": {
+        "id": 1526258
+      },
+      "writtenOn": "2024-09-26T06:38:31Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "f2c98d33_6778ad1b",
       "range": {
         "startLine": 3430,
         "startChar": 17,

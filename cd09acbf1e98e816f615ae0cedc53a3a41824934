@@ -24,6 +24,30 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "a277dda1_cb67df1e",
+        "filename": "pre-upload_unittest.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 1829,
+      "author": {
+        "id": 1541085
+      },
+      "writtenOn": "2024-09-30T22:21:05Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "5be91804_1ea61a58",
+      "range": {
+        "startLine": 1827,
+        "startChar": 12,
+        "endLine": 1829,
+        "endChar": 13
+      },
+      "revId": "cd09acbf1e98e816f615ae0cedc53a3a41824934",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "adc38a32_a6057d38",
@@ -37,6 +61,30 @@
       "writtenOn": "2024-09-30T21:38:24Z",
       "side": 1,
       "message": "Same as above.\n```suggestion\n            self.assertTrue(pre_upload._check_egis_license(\"proj\", \"sha1\"))\n```",
+      "range": {
+        "startLine": 1846,
+        "startChar": 12,
+        "endLine": 1848,
+        "endChar": 13
+      },
+      "revId": "cd09acbf1e98e816f615ae0cedc53a3a41824934",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ff5b24a6_a201c4fe",
+        "filename": "pre-upload_unittest.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 1848,
+      "author": {
+        "id": 1541085
+      },
+      "writtenOn": "2024-09-30T22:21:05Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "adc38a32_a6057d38",
       "range": {
         "startLine": 1846,
         "startChar": 12,

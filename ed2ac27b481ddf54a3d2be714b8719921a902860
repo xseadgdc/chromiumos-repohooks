@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7d192e3c_affb87f5",
+        "filename": "pre-upload.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 2385,
+      "author": {
+        "id": 1289508
+      },
+      "writtenOn": "2024-09-30T21:38:24Z",
+      "side": 1,
+      "message": "f-strings preferred for new formatting instances.\n```suggestion\n        msg \u003d (\n            f\"License must match:\\n{license_re.pattern}\\n\"\n            \"Found a bad header in these files:\"\n        )\n```",
+      "range": {
+        "startLine": 2381,
+        "startChar": 8,
+        "endLine": 2385,
+        "endChar": 9
+      },
+      "revId": "ed2ac27b481ddf54a3d2be714b8719921a902860",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "619c8131_6a8205e3",
+        "filename": "pre-upload.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 2391,
+      "author": {
+        "id": 1289508
+      },
+      "writtenOn": "2024-09-30T21:38:24Z",
+      "side": 1,
+      "message": "f-strings\n```suggestion\n        msg \u003d (\n            f\"Use current year ({current_year}) as the end year \"\n            \"in the copyright end in new files:\"\n        )\n```",
+      "range": {
+        "startLine": 2388,
+        "startChar": 8,
+        "endLine": 2391,
+        "endChar": 9
+      },
+      "revId": "ed2ac27b481ddf54a3d2be714b8719921a902860",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4ddd6282_62ba8924",
+        "filename": "pre-upload.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 2397,
+      "author": {
+        "id": 1289508
+      },
+      "writtenOn": "2024-09-30T21:38:24Z",
+      "side": 1,
+      "message": "f-strings\n```suggestion\n        msg \u003d (\n            f\"Use current year ({current_year}) as the end year and 2015 as \"\n            \"the start year in the copyright range in new files:\"\n        )\n```",
+      "range": {
+        "startLine": 2394,
+        "startChar": 8,
+        "endLine": 2397,
+        "endChar": 9
+      },
+      "revId": "ed2ac27b481ddf54a3d2be714b8719921a902860",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}

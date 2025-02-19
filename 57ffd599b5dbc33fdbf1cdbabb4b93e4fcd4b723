@@ -16,6 +16,24 @@
       "message": "you\u0027ll need to update pre-upload_unittest.py too i think",
       "revId": "57ffd599b5dbc33fdbf1cdbabb4b93e4fcd4b723",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2dce63ca_c5d4bca0",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 3355336
+      },
+      "writtenOn": "2025-02-19T22:09:00Z",
+      "side": 1,
+      "message": "ty, I assumed the upload checks ran unittests.  I assume the CQ runs the tests?",
+      "parentUuid": "35362c2c_cb1ef76c",
+      "revId": "57ffd599b5dbc33fdbf1cdbabb4b93e4fcd4b723",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
